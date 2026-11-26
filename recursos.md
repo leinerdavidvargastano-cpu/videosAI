@@ -21,3 +21,4 @@ Herramientas y bibliotecas gratuitas para los videos.
   2. En los filtros, marca **"Use commercially"** y **"Modify or adapt"** si el video es para un negocio o vas a editar el sonido.
   3. Abre el resultado, revisa la licencia y descarga desde la fuente original.
   4. Si la licencia es CC BY, copia el texto de atribución que ofrece Openverse y pégalo en la descripción del video.
+- **Pack de sonidos ya elegidos:** [sonidos/LICENCIAS.md](sonidos/LICENCIAS.md) (whoosh, impact y pop en CC0 para los efectos).
