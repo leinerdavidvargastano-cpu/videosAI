@@ -22,3 +22,32 @@ Herramientas y bibliotecas gratuitas para los videos.
   3. Abre el resultado, revisa la licencia y descarga desde la fuente original.
   4. Si la licencia es CC BY, copia el texto de atribución que ofrece Openverse y pégalo en la descripción del video.
 - **Pack de sonidos ya elegidos:** [sonidos/LICENCIAS.md](sonidos/LICENCIAS.md) (whoosh, impact y pop en CC0 para los efectos).
+
+### 02. Clipwing/skills: Real SFX (skill para Claude Code)
+
+- **Código:** [github.com/Clipwing/skills](https://github.com/Clipwing/skills)
+- **Qué es:** un repositorio de *skills* (habilidades) de Clipwing para Claude Code, enfocado en la edición y el diseño de sonido de video.
+- **Real SFX:** coloca efectos de sonido reales (de una librería o de sonidos incluidos) en fotogramas concretos del video, respetando la voz y la música.
+- **Para qué sirve en tus videos:** automatizar lo que hoy harías a mano: poner el *whoosh* en cada digital zoom, el *boom* en el gancho, el *pop* cuando aparece un texto… Encaja con el pack de [sonidos/](sonidos/LICENCIAS.md).
+- **Cómo se usa:** una *skill* no es un programa con instalador. Es una carpeta con instrucciones (y a veces scripts) que se copia dentro de `C:\Users\<tu-usuario>\.claude\skills\`. Después se le pide a Claude Code, por ejemplo: *"pon efectos de sonido a este video"*. Sigue las instrucciones del README del repositorio.
+- **Revisión (26/11/2026, commit `edbefcb`):** no se encontró nada malicioso. Necesita **Python 3.9+** y **FFmpeg**; Node.js es opcional. Trae 78 sonidos de interfaz CC0 (uisfx), pero no trae whoosh, impact ni pop: hay que darle una carpeta con tus sonidos. Se trabaja en inglés, con comandos de Python. El repositorio no tiene un archivo de licencia propio.
+- **Instalación recomendada:** copiar la carpeta `skills/real-sfx` del repositorio (no el `.skill` de `packages/`, que está desactualizado) en `C:\Users\<tu-usuario>\.claude\skills\real-sfx`.
+- **Funciones opcionales con descargas grandes** (solo si se piden): `listen.py install` (16 MB) y `hear.py install` (~3,1 GB).
+
+### 03. Leonxlnx/earshot: Earshot, "oídos" para Claude
+
+- **Código:** [github.com/Leonxlnx/earshot](https://github.com/Leonxlnx/earshot)
+- **Qué es:** una herramienta de código abierto para que agentes como Claude Code puedan analizar y "escuchar" audio, y generar o sintetizar efectos de sonido y foley con código. Funciona en local mediante MCP o skills.
+- **Para qué sirve en tus videos:**
+  - **Escuchar:** Claude no puede oír. Con Earshot podría comprobar si un *whoosh* tapa tu voz o si el *boom* suena a tiempo, en lugar de deducirlo solo por números.
+  - **Generar:** crear efectos de sonido cuando no tengas uno adecuado en `sonidos/`.
+- **Con Real SFX (02):** se complementan. Real SFX coloca sonidos reales y Earshot aporta el oído. Ojo: Real SFX evita a propósito los sonidos sintetizados, así que conviene usar la parte de generación de Earshot solo cuando no haya una grabación real que sirva.
+- **Revisión (26/11/2026, commit `7a7f7c5`):** no se encontró nada malicioso. Licencia MIT; los sonidos se aprenden de grabaciones de dominio público (CC0) con créditos. Necesita Python 3.10+ y FFmpeg.
+  - **Instalación base (~350 MB):** genera sonidos (922 diseños: whoosh, impact, pop, riser, UI, foley…) sin descargar nada más ni usar internet.
+  - **Extra `listen` (~1,1 GB de descarga, 2,2 GB en disco):** los "oídos": dos modelos abiertos de Hugging Face (CLAP y AST), con versión fijada y en formato seguro (safetensors).
+  - **Extra `mcp`:** permite que Claude use Earshot como herramienta.
+  - **Opcional:** crítica con Gemini. Solo funciona si pones tu propia clave de API y aceptas subir el audio a Google.
+- **Instalación correcta:** `pip install "earshot @ git+https://github.com/Leonxlnx/earshot"`. No usar `pip install earshot`, porque ese nombre en PyPI es de otro proyecto.
+- **Estado (26/11/2026):** instalada la base, fijada en la versión revisada (`7a7f7c5`). Generó el pack de 25 sonidos de [sonidos/](sonidos/LICENCIAS.md), ya conectado a Real SFX como biblioteca. Pendientes:
+  - **Extra `mcp`:** falló por un error de red al descargar el paquete `mcp` de PyPI. Reintentar más tarde: `python -m pip install mcp`.
+  - **Extra `listen`:** sin instalar (unos 2,2 GB).
