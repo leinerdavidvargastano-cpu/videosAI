@@ -51,3 +51,20 @@ Herramientas y bibliotecas gratuitas para los videos.
 - **Estado (26/11/2026):** instalada la base, fijada en la versión revisada (`7a7f7c5`). Generó el pack de 25 sonidos de [sonidos/](sonidos/LICENCIAS.md), ya conectado a Real SFX como biblioteca. Pendientes:
   - **Extra `mcp`:** falló por un error de red al descargar el paquete `mcp` de PyPI. Reintentar más tarde: `python -m pip install mcp`.
   - **Extra `listen`:** sin instalar (unos 2,2 GB).
+
+## Otras skills
+
+### claude-youtube (AgriciDaniel): estrategia para creadores de YouTube
+
+- **Código:** [github.com/AgriciDaniel/claude-youtube](https://github.com/AgriciDaniel/claude-youtube)
+- **Qué es:** una skill para Claude Code con 14 sub-skills: auditoría de canal, SEO, guiones de retención, ganchos, miniaturas, estrategia, calendario de contenido, Shorts, analíticas, monetización, competencia, reutilización de contenido, metadatos e ideas de videos. Se usa con comandos como `/youtube script`, `/youtube hook` o `/youtube shorts`.
+- **Revisión (26/11/2026, commit `84c3fa6`, del 10/04/2026):** no se encontró nada malicioso. Licencia MIT, unos 460 KB. Casi todo son guías en Markdown, más 4 scripts de Python que solo **leen** datos de YouTube (no suben, editan ni borran nada).
+- **Funciona sin nada extra:** guiones, ganchos, ideas, SEO, Shorts y calendario se basan en sus guías y en búsquedas web.
+- **Funciones opcionales:**
+  - **Datos de canales:** necesita una clave gratuita de la API de YouTube (`YOUTUBE_API_KEY`).
+  - **Tus analíticas:** pide iniciar sesión con Google, con permisos de solo lectura.
+  - **Transcripciones:** usa `yt-dlp`.
+  - **Investigación de palabras clave:** usa DataForSEO, que es de pago (unos 0,002–0,04 USD por consulta).
+  - **Miniaturas generadas:** usa NanoBanana (Gemini).
+- **A tener en cuenta:** está en inglés y pensada sobre todo para YouTube en EE. UU. Se activa con palabras muy comunes ("video", "script", "hook"), así que puede tomar el control cuando pidas un guion de 8 piezas.
+- **Estado (26/11/2026):** instalada en `C:\Users\eduar\.claude\skills\youtube`, en la versión revisada (`84c3fa6`), sin funciones opcionales configuradas. Se usa con `/youtube` o pidiendo ideas, ganchos, SEO, Shorts o miniaturas.
