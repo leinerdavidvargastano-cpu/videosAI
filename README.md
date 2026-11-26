@@ -7,6 +7,7 @@ Plantillas y prompts para crear guiones de videos cortos (Reels, TikTok, Shorts)
 | Archivo | Qué es |
 |---------|--------|
 | [plantilla-8-piezas.md](plantilla-8-piezas.md) | Estructura de las 8 piezas, prompt reutilizable y guion en blanco. |
+| [efectos.md](efectos.md) | Efectos y movimientos de cámara (orbit…) con prompts para IA. |
 
 ## La estructura de las 8 piezas
 
