@@ -68,3 +68,49 @@ Herramientas y bibliotecas gratuitas para los videos.
   - **Miniaturas generadas:** usa NanoBanana (Gemini).
 - **A tener en cuenta:** está en inglés y pensada sobre todo para YouTube en EE. UU. Se activa con palabras muy comunes ("video", "script", "hook"), así que puede tomar el control cuando pidas un guion de 8 piezas.
 - **Estado (26/11/2026):** instalada en `C:\Users\eduar\.claude\skills\youtube`, en la versión revisada (`84c3fa6`), sin funciones opcionales configuradas. Se usa con `/youtube` o pidiendo ideas, ganchos, SEO, Shorts o miniaturas.
+
+## 15 skills recomendadas (reel de marketingagency)
+
+Lista de un reel que plantea que "Claude sin skills no rinde". **Ninguna está revisada ni instalada.** El origen es probable, pero no está verificado: confirmar el repositorio y revisarlo antes de instalar, como se hizo con Real SFX, Earshot y claude-youtube.
+
+| # | Skill | Qué hace | ¿Ya lo tienes? | Probable origen (sin verificar) |
+|---|-------|----------|----------------|---------------------------------|
+| **Que Claude trabaje mejor** |||||
+| 1 | Grill Me | Te entrevista con preguntas hasta que tu idea queda clara | No | mattpocock/skills |
+| 2 | Caveman | Respuestas más cortas y directas para gastar menos tokens | No | — |
+| 3 | Agent Browser | Abre y usa el navegador por su cuenta | **Sí, en parte:** la app trae navegador integrado | vercel-labs |
+| 4 | Find Skills | Busca la skill adecuada para tu tarea | No | vercel-labs (skills.sh) |
+| 5 | Skill Creator | Te ayuda a crear tus propias skills | **Sí:** `skill-creator` viene incluida | anthropics/skills |
+| **Diseño** |||||
+| 6 | Hallmark | Quita el aspecto "genérico de IA" a tus diseños | No | — |
+| 7 | Impeccable | Revisa tus diseños como un experto | No | pbakaus/impeccable |
+| 8 | Web Design Guidelines | Pautas para que una web se vea profesional | **Parecido:** `artifact-design` | vercel-labs/agent-skills |
+| 9 | Canvas Design | Crea pósters y piezas gráficas | No | anthropics/skills |
+| **Que te encuentren (SEO)** |||||
+| 10 | SEO Audit | Mejora cómo apareces en Google | **En parte:** `/youtube seo` (solo YouTube) | coreyhaines31/marketingskills |
+| 11 | AI SEO | Que ChatGPT o Perplexity citen tu negocio | No | coreyhaines31/marketingskills |
+| **Video** |||||
+| 12 | Video Lens | Resume un video de YouTube en el chat | **En parte:** `/youtube` lee transcripciones si instalas `yt-dlp` | — |
+| 13 | Video Use | Edita video desde Claude | **En parte:** Real SFX solo hace el sonido | **browser-use/video-use** (revisada, ver abajo) |
+| **Tu negocio** |||||
+| 14 | Content Strategy | Estrategia y calendario de contenido | **Sí, en parte:** `/youtube strategy` y `/youtube calendar` | coreyhaines31/marketingskills |
+| 15 | Pricing | Cuánto cobrar por un servicio o producto | **Parecido:** `/youtube monetize` (solo YouTube) | coreyhaines31/marketingskills |
+
+### Video Use (browser-use/video-use): editar video conversando
+
+- **Código:** [github.com/browser-use/video-use](https://github.com/browser-use/video-use)
+- **Qué hace:** pones tus tomas en una carpeta, le dices a Claude, por ejemplo, *"edita esto en un reel"*, y te devuelve `edit/final.mp4`. Puede:
+  - quitar muletillas ("eh", "umm"), errores y silencios;
+  - igualar el color;
+  - poner subtítulos (por defecto en bloques de 2 palabras en MAYÚSCULAS);
+  - añadir animaciones superpuestas (con HyperFrames, Remotion, Manim o PIL);
+  - revisar su propio resultado en cada corte.
+
+  Siempre te propone un plan y espera tu OK antes de cortar.
+- **Cómo funciona:** Claude no "ve" el video. Lee una transcripción palabra por palabra y, solo cuando lo necesita, mira imágenes del timeline. Por eso gasta pocos tokens.
+- **Revisión (26/11/2026, commit `43cfc56`, del 08/10/2026):** no se encontró nada malicioso. Licencia MIT, unos 860 KB y unas 2500 líneas de Python. Solo ejecuta FFmpeg y solo borra sus propios archivos temporales. Todo lo que produce queda en `<tu carpeta>/edit/`; tus videos originales no se tocan.
+- **Requisito importante: una clave de ElevenLabs** (servicio de pago, con un plan gratuito limitado). Toda la transcripción se hace con ElevenLabs Scribe: el **audio** de cada toma (no el video) se sube a sus servidores. Sin esa clave no funciona. La clave la pones tú en el archivo `.env` (Claude no debe escribirla).
+- **Otros requisitos:** Python 3.10+, FFmpeg y las librerías `requests`, `librosa`, `matplotlib`, `pillow` y `numpy`. Opcionales: `yt-dlp` (videos de internet), Node 22+ (HyperFrames o Remotion) y Manim + LaTeX.
+- **En Windows:** la guía usa un enlace simbólico (`ln -s`); en su lugar se copia la carpeta entera (con `helpers/` junto a `SKILL.md`) en `C:\Users\<tu-usuario>\.claude\skills\video-use`.
+- **Con tus otras herramientas:** Video Use corta, pone color, subtítulos y animaciones. Después, Real SFX pone los sonidos de `sonidos/`.
+- **Estado:** revisada, sin instalar.

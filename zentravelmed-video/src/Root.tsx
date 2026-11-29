@@ -1,0 +1,149 @@
+import { Composition, Folder, Still } from "remotion";
+import { ZenTravelMedAd, totalDuration } from "./ZenTravelMedAd";
+import { Hook } from "./scenes/Hook";
+import { Intro } from "./scenes/Intro";
+import { Problem } from "./scenes/Problem";
+import { LoopNotTheWorst, LoopSomethingDifferent } from "./scenes/OpenLoop";
+import { NotATemplate } from "./scenes/NotATemplate";
+import { Reveal } from "./scenes/Reveal";
+import { CallToAction } from "./scenes/CallToAction";
+import { CruceroVideo, cruceroTotal } from "./crucero/CruceroVideo";
+import { ElevatorHook } from "./crucero/scenes/ElevatorHook";
+import { SailingIntro } from "./crucero/scenes/SailingIntro";
+import { WaterFromSea } from "./crucero/scenes/WaterFromSea";
+import { CruiseLoopCrazier, CruiseLoopTrick } from "./crucero/scenes/CruiseLoops";
+import { FloatingCity } from "./crucero/scenes/FloatingCity";
+import { MysteryFour } from "./crucero/scenes/MysteryFour";
+import { CruiseCTA } from "./crucero/scenes/CruiseCTA";
+import { ErroresVideo, erroresTotal } from "./errores/ErroresVideo";
+import { DeniedHook } from "./errores/scenes/DeniedHook";
+import { ThreeMistakesIntro } from "./errores/scenes/ThreeMistakesIntro";
+import { PassportMistake } from "./errores/scenes/PassportMistake";
+import { LoopEveryone, LoopPocket } from "./errores/scenes/MistakesLoops";
+import { LuggageMistake } from "./errores/scenes/LuggageMistake";
+import { InsuranceMistake } from "./errores/scenes/InsuranceMistake";
+import { MistakesCTA } from "./errores/scenes/MistakesCTA";
+import { EdayVideo, edayTotal } from "./edaycopy/EdayVideo";
+import { HotPaperHook } from "./edaycopy/scenes/HotPaperHook";
+import { TonerIntro } from "./edaycopy/scenes/TonerIntro";
+import { FirstCopyScene } from "./edaycopy/scenes/FirstCopyScene";
+import { EdayLoopAfter, EdayLoopUseful } from "./edaycopy/scenes/EdayLoops";
+import { RejectedScene } from "./edaycopy/scenes/RejectedScene";
+import { RentOrBuy } from "./edaycopy/scenes/RentOrBuy";
+import { EdayCTA } from "./edaycopy/scenes/EdayCTA";
+import { AtascosVideo, atascosTotal } from "./atascos/AtascosVideo";
+import { ZenCartagena, ZenCotizar, ZenCruceros, ZenPersonas } from "./marathon/videos";
+import { ZenJapon } from "./marathon/japon";
+import { EdayImpresora } from "./edaycopy/impresora";
+import { EdayAdPost } from "./edaycopy/AdPost";
+import { TanoGitGitHub } from "./tanosoft/gitgithub";
+import { TanoLedAzul } from "./tanosoft/led/ledazul";
+
+// Vertical 9:16 for Reels / TikTok / Shorts.
+export const RemotionRoot: React.FC = () => {
+  return (
+    <>
+      <Composition
+        id="ZenTravelMedAd"
+        component={ZenTravelMedAd}
+        width={1080}
+        height={1920}
+        fps={30}
+        durationInFrames={totalDuration}
+      />
+      <Folder name="Escenas">
+        <Composition id="Gancho" component={Hook} width={1080} height={1920} fps={30} durationInFrames={90} />
+        <Composition id="Introduccion" component={Intro} width={1080} height={1920} fps={30} durationInFrames={90} />
+        <Composition id="Cuerpo1" component={Problem} width={1080} height={1920} fps={30} durationInFrames={150} />
+        <Composition id="Bucle1" component={LoopNotTheWorst} width={1080} height={1920} fps={30} durationInFrames={60} />
+        <Composition id="Cuerpo2" component={NotATemplate} width={1080} height={1920} fps={30} durationInFrames={150} />
+        <Composition id="Bucle2" component={LoopSomethingDifferent} width={1080} height={1920} fps={30} durationInFrames={60} />
+        <Composition id="Cuerpo3" component={Reveal} width={1080} height={1920} fps={30} durationInFrames={180} />
+        <Composition id="CTA" component={CallToAction} width={1080} height={1920} fps={30} durationInFrames={150} />
+      </Folder>
+
+      <Composition
+        id="CruceroCuriosidades"
+        component={CruceroVideo}
+        width={1080}
+        height={1920}
+        fps={30}
+        durationInFrames={cruceroTotal}
+      />
+      <Folder name="Crucero-Escenas">
+        <Composition id="Crucero-Gancho" component={ElevatorHook} width={1080} height={1920} fps={30} durationInFrames={90} />
+        <Composition id="Crucero-Intro" component={SailingIntro} width={1080} height={1920} fps={30} durationInFrames={120} />
+        <Composition id="Crucero-Agua" component={WaterFromSea} width={1080} height={1920} fps={30} durationInFrames={180} />
+        <Composition id="Crucero-Bucle1" component={CruiseLoopCrazier} width={1080} height={1920} fps={30} durationInFrames={60} />
+        <Composition id="Crucero-Ciudad" component={FloatingCity} width={1080} height={1920} fps={30} durationInFrames={240} />
+        <Composition id="Crucero-Bucle2" component={CruiseLoopTrick} width={1080} height={1920} fps={30} durationInFrames={75} />
+        <Composition id="Crucero-Cuatro" component={MysteryFour} width={1080} height={1920} fps={30} durationInFrames={240} />
+        <Composition id="Crucero-CTA" component={CruiseCTA} width={1080} height={1920} fps={30} durationInFrames={240} />
+      </Folder>
+
+      <Composition
+        id="ErroresViaje"
+        component={ErroresVideo}
+        width={1080}
+        height={1920}
+        fps={30}
+        durationInFrames={erroresTotal}
+      />
+      <Folder name="Errores-Escenas">
+        <Composition id="Errores-Gancho" component={DeniedHook} width={1080} height={1920} fps={30} durationInFrames={90} />
+        <Composition id="Errores-Intro" component={ThreeMistakesIntro} width={1080} height={1920} fps={30} durationInFrames={120} />
+        <Composition id="Errores-Pasaporte" component={PassportMistake} width={1080} height={1920} fps={30} durationInFrames={210} />
+        <Composition id="Errores-Bucle1" component={LoopPocket} width={1080} height={1920} fps={30} durationInFrames={75} />
+        <Composition id="Errores-Maleta" component={LuggageMistake} width={1080} height={1920} fps={30} durationInFrames={240} />
+        <Composition id="Errores-Bucle2" component={LoopEveryone} width={1080} height={1920} fps={30} durationInFrames={75} />
+        <Composition id="Errores-Seguro" component={InsuranceMistake} width={1080} height={1920} fps={30} durationInFrames={240} />
+        <Composition id="Errores-CTA" component={MistakesCTA} width={1080} height={1920} fps={30} durationInFrames={240} />
+      </Folder>
+
+      {/* Client: EdayCopy Digital (copier repair and rental, Medellín) */}
+      <Composition
+        id="EdayCopyCuriosidades"
+        component={EdayVideo}
+        width={1080}
+        height={1920}
+        fps={30}
+        durationInFrames={edayTotal}
+      />
+      <Folder name="EdayCopy-Escenas">
+        <Composition id="Eday-Gancho" component={HotPaperHook} width={1080} height={1920} fps={30} durationInFrames={90} />
+        <Composition id="Eday-Toner" component={TonerIntro} width={1080} height={1920} fps={30} durationInFrames={150} />
+        <Composition id="Eday-1938" component={FirstCopyScene} width={1080} height={1920} fps={30} durationInFrames={210} />
+        <Composition id="Eday-Bucle1" component={EdayLoopAfter} width={1080} height={1920} fps={30} durationInFrames={75} />
+        <Composition id="Eday-Rechazado" component={RejectedScene} width={1080} height={1920} fps={30} durationInFrames={270} />
+        <Composition id="Eday-Bucle2" component={EdayLoopUseful} width={1080} height={1920} fps={30} durationInFrames={75} />
+        <Composition id="Eday-Alquilar" component={RentOrBuy} width={1080} height={1920} fps={30} durationInFrames={270} />
+        <Composition id="Eday-CTA" component={EdayCTA} width={1080} height={1920} fps={30} durationInFrames={270} />
+      </Folder>
+
+      <Still id="EdayAdPost" component={EdayAdPost} width={1080} height={1350} />
+      <Composition id="EdayCopyImpresora" component={EdayImpresora.Component} width={1080} height={1920} fps={30} durationInFrames={EdayImpresora.total} />
+      {/* EdayCopy Digital: tutorial in the preferred style (guion-ejemplo-tutorial.md) */}
+      <Composition
+        id="EdayCopyAtascos"
+        component={AtascosVideo}
+        width={1080}
+        height={1920}
+        fps={30}
+        durationInFrames={atascosTotal}
+      />
+
+      {/* Client: TanoSoft (software company) */}
+      <Composition id="TanoSoft-GitGitHub" component={TanoGitGitHub.Component} width={1080} height={1920} fps={30} durationInFrames={TanoGitGitHub.total} />
+      <Composition id="TanoSoft-LedAzul" component={TanoLedAzul.Component} width={1080} height={1920} fps={30} durationInFrames={TanoLedAzul.total} />
+
+      {/* Zen Travel Medellín: TikTok marathon, built from the website recording */}
+      <Folder name="Maraton-ZenTravel">
+        <Composition id="Zen-Cotizar" component={ZenCotizar.Component} width={1080} height={1920} fps={30} durationInFrames={ZenCotizar.total} />
+        <Composition id="Zen-Cruceros" component={ZenCruceros.Component} width={1080} height={1920} fps={30} durationInFrames={ZenCruceros.total} />
+        <Composition id="Zen-Cartagena" component={ZenCartagena.Component} width={1080} height={1920} fps={30} durationInFrames={ZenCartagena.total} />
+        <Composition id="Zen-Personas" component={ZenPersonas.Component} width={1080} height={1920} fps={30} durationInFrames={ZenPersonas.total} />
+        <Composition id="Zen-Japon" component={ZenJapon.Component} width={1080} height={1920} fps={30} durationInFrames={ZenJapon.total} />
+      </Folder>
+    </>
+  );
+};

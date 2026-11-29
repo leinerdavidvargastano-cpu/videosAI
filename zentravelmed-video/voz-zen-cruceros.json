@@ -1,0 +1,37 @@
+{
+  "nota": "Maratón TikTok · Cruceros. Estilo tutorial (ver guion-ejemplo-tutorial.md). Ejecuta: npm run voz -- --video zen-cruceros",
+  "voz": "cgSgspJ2msm6clMCkdW9",
+  "voz_nombre": "Jessica - Playful, Bright, Warm (gratuita). Para Cristina Campos (plan Starter): CaJslL1xziwefCeTNzHv",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pronunciacion": "'Sen Trável Medellín' = Zen Travel Medellín (escrito así para que la voz lo diga en español). En los subtítulos se muestra el nombre real.",
+  "pantalla": {
+    "Sen": "Zen",
+    "Trável": "Travel"
+  },
+  "escenas": [
+    {
+      "pieza": "Gancho",
+      "texto": "¿Sabías que en un solo crucero puedes conocer varios destinos sin cambiar de hotel?"
+    },
+    {
+      "pieza": "El barco es tu hotel",
+      "texto": "El barco es tu hotel: tiene hospedaje, comidas y entretenimiento a bordo."
+    },
+    {
+      "pieza": "Asesoría",
+      "texto": "En Sen Trável Medellín te ayudamos a elegir el barco y la ruta, para viajar en pareja, en familia o en grupo."
+    },
+    {
+      "pieza": "Grupos",
+      "texto": "Y si van en grupo, somos especialistas en grupos de Royal Caribbean."
+    },
+    {
+      "pieza": "Contacto",
+      "texto": "Cotiza tu crucero o pregúntanos por WhatsApp. Te dejo los datos aquí."
+    }
+  ]
+}

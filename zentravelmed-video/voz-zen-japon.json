@@ -1,0 +1,38 @@
+{
+  "nota": "Curiosidades del mundo · Japón (certificado de retraso de los trenes). Estilo tutorial. Ejecuta: npm run voz -- --video zen-japon",
+  "voz": "cgSgspJ2msm6clMCkdW9",
+  "voz_nombre": "Jessica - Playful, Bright, Warm (gratuita). Para Cristina Campos (plan Starter): CaJslL1xziwefCeTNzHv",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pronunciacion": "'Sen Trável Medellín' = Zen Travel Medellín (escrito así para que la voz lo diga en español).",
+  "pantalla": {
+    "Sen": "Zen",
+    "Trável": "Travel"
+  },
+  "verificacion": "En Japón las compañías de tren entregan un 'certificado de retraso' (chien shōmeisho) cuando un tren se retrasa, para justificarlo en el trabajo o la escuela. El tren bala (Shinkansen) conecta las grandes ciudades en pocas horas (por ejemplo, Tokio–Osaka en unas 2,5 h). Los cerezos florecen en primavera (finales de marzo e inicios de abril en buena parte del país; varía según la región).",
+  "escenas": [
+    {
+      "pieza": "Gancho",
+      "texto": "¿Sabías que en Japón, si tu tren llega tarde, te dan un certificado para mostrárselo a tu jefe?"
+    },
+    {
+      "pieza": "Certificado",
+      "texto": "Se llama certificado de retraso, y existe porque allá los trenes casi nunca se demoran."
+    },
+    {
+      "pieza": "Moverse",
+      "texto": "Por eso moverse por Japón es tan fácil: subes al tren bala y en pocas horas cruzas el país."
+    },
+    {
+      "pieza": "Cerezos",
+      "texto": "Y si vas en primavera, te toca ver los cerezos en flor."
+    },
+    {
+      "pieza": "Contacto",
+      "texto": "¿Quieres conocer Japón? En Sen Trável Medellín te cotizamos el mejor viaje, a tu comodidad y como tú lo deseas. Escríbenos."
+    }
+  ]
+}

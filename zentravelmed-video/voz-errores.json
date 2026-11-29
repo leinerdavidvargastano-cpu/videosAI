@@ -1,0 +1,50 @@
+{
+  "nota": "Voz del video '3 errores que arruinan tu primer viaje' (Eleven v3: admite etiquetas como [whispers], [excited], [sighs], [serious]). Edita y ejecuta: npm run voz -- --video errores",
+  "voz": "cgSgspJ2msm6clMCkdW9",
+  "voz_nombre": "Jessica - Playful, Bright, Warm (gratuita). Para Cristina Campos (plan Starter): CaJslL1xziwefCeTNzHv",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "escenas": [
+    {
+      "pieza": "1 Gancho",
+      "texto": "[serious] Este error puede dejarte sin subir al avión."
+    },
+    {
+      "pieza": "2 Introducción",
+      "texto": "Te cuento tres errores de viajeros primerizos… y el tercero lo comete muchísima gente."
+    },
+    {
+      "pieza": "3 Error 1",
+      "texto": "Error número uno: no revisar la vigencia de tu pasaporte. Muchos países piden que tenga al menos seis meses de validez. Revísalo antes de comprar el vuelo."
+    },
+    {
+      "pieza": "4 Bucle abierto 1",
+      "texto": "Pero el siguiente… [sighs] duele en el bolsillo."
+    },
+    {
+      "pieza": "5 Error 2",
+      "texto": "Error número dos: no mirar qué equipaje incluye tu tarifa. Las más baratas muchas veces no incluyen maleta, y pagarla en el aeropuerto suele salir más caro."
+    },
+    {
+      "pieza": "6 Bucle abierto 2",
+      "texto": "[whispers] Y el tercero… lo comete muchísima gente."
+    },
+    {
+      "pieza": "7 Error 3",
+      "texto": "Error número tres: viajar sin seguro. Una emergencia médica en el extranjero puede costar muchísimo, y algunos destinos te lo piden para entrar."
+    },
+    {
+      "pieza": "8 Llamada a la acción",
+      "texto": "¿Cuál de estos errores has cometido tú? [excited] Cuéntamelo en los comentarios. Y si quieres viajar tranquilo, en Sen Trável Medellín un asesor real revisa todo esto contigo."
+    }
+  ],
+  "pronunciacion": "Los nombres se escriben como se pronuncian en español para que la voz no los lea en inglés: 'Sen Trável Medellín' = Zen Travel Medellín, 'Edai Copi Digital' = EdayCopy Digital. En pantalla y en los subtítulos se muestra el nombre real.",
+  "pantalla": {
+    "Sen": "Zen",
+    "Trável": "Travel",
+    "Edai": "EdayCopy",
+    "Copi": ""
+  }
+}

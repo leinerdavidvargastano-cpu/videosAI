@@ -1,0 +1,55 @@
+{
+  "nota": "Voz del tutorial de EdayCopy sobre atascos de papel. Estilo natural de tutorial (sin susurros ni etiquetas). Guarda marcas de tiempo por palabra para los subtítulos. Edita y ejecuta: npm run voz -- --video atascos",
+  "voz": "cgSgspJ2msm6clMCkdW9",
+  "voz_nombre": "Jessica - Playful, Bright, Warm (gratuita). Para Cristina Campos (plan Starter): CaJslL1xziwefCeTNzHv",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "escenas": [
+    {
+      "pieza": "Gancho",
+      "texto": "¿Sabías que muchas veces tu fotocopiadora se traba por cómo cargás el papel? Te muestro cómo hacerlo bien, como un técnico."
+    },
+    {
+      "pieza": "Abanicar",
+      "texto": "Primero, abanicás la resma para que las hojas se despeguen."
+    },
+    {
+      "pieza": "Humedad",
+      "texto": "Si vienen pegadas por la humedad, la máquina jala dos a la vez y ahí se atasca."
+    },
+    {
+      "pieza": "Emparejar",
+      "texto": "Después golpeás el bloque contra la mesa para emparejar los bordes."
+    },
+    {
+      "pieza": "Guías",
+      "texto": "Lo ponés en la bandeja y ajustás las guías hasta que toquen el papel, sin apretarlo."
+    },
+    {
+      "pieza": "Línea de llenado",
+      "texto": "Y nunca pasés de la línea de llenado: el rodillo no alcanza a tomar las hojas."
+    },
+    {
+      "pieza": "Sacar la hoja",
+      "texto": "Si igual se traba, la apagás y sacás la hoja despacio, hacia donde sale el papel, para no dejar pedacitos adentro."
+    },
+    {
+      "pieza": "Rodillo gastado",
+      "texto": "Y si sigue pasando, el rodillo puede estar gastado: ahí ya toca un técnico."
+    },
+    {
+      "pieza": "Cierre",
+      "texto": "Si no lo sabías, seguí a Edai Copi Digital para más trucos."
+    }
+  ],
+  "pronunciacion": "Los nombres se escriben como se pronuncian en español para que la voz no los lea en inglés: 'Sen Trável Medellín' = Zen Travel Medellín, 'Edai Copi Digital' = EdayCopy Digital. En pantalla y en los subtítulos se muestra el nombre real.",
+  "pantalla": {
+    "Sen": "Zen",
+    "Trável": "Travel",
+    "Edai": "EdayCopy",
+    "Copi": ""
+  }
+}

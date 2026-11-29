@@ -1,0 +1,50 @@
+{
+  "nota": "Voz del video de EdayCopy Digital (Eleven v3: admite etiquetas como [curious], [whispers], [excited], [laughs]). Edita y ejecuta: npm run voz -- --video edaycopy",
+  "voz": "cgSgspJ2msm6clMCkdW9",
+  "voz_nombre": "Jessica - Playful, Bright, Warm (gratuita). Para Cristina Campos (plan Starter): CaJslL1xziwefCeTNzHv",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "escenas": [
+    {
+      "pieza": "1 Gancho",
+      "texto": "[curious] ¿Por qué las hojas salen calientes de la fotocopiadora?"
+    },
+    {
+      "pieza": "2 Introducción",
+      "texto": "Porque el tóner es un polvo que se derrite con calor sobre el papel. Y esa es solo la primera curiosidad… [whispers] la tercera te va a servir."
+    },
+    {
+      "pieza": "3 Cuerpo 1",
+      "texto": "Curiosidad dos: la primera fotocopia de la historia se hizo en mil novecientos treinta y ocho, y solo decía: diez, veintidós, treinta y ocho… Astoria."
+    },
+    {
+      "pieza": "4 Bucle abierto 1",
+      "texto": "Pero lo más loco… [excited] es lo que pasó después."
+    },
+    {
+      "pieza": "5 Cuerpo 2",
+      "texto": "Más de veinte empresas rechazaron el invento. Nadie creía en él… y hoy hay una fotocopiadora en casi cualquier oficina."
+    },
+    {
+      "pieza": "6 Bucle abierto 2",
+      "texto": "[whispers] Y ahora, el dato que sí te sirve…"
+    },
+    {
+      "pieza": "7 Cuerpo 3",
+      "texto": "¿Comprar o alquilar? Alquilar te evita pagar la máquina completa de entrada. Y si algo falla, lo importante es tener un técnico que la repare rápido."
+    },
+    {
+      "pieza": "8 Llamada a la acción",
+      "texto": "¿En tu oficina la fotocopiadora es tu mejor amiga o tu peor enemiga? [laughs] Cuéntamelo en los comentarios. Y si necesitas alquilar o reparar tu fotocopiadora en Medellín, escríbele a Edai Copi Digital."
+    }
+  ],
+  "pronunciacion": "Los nombres se escriben como se pronuncian en español para que la voz no los lea en inglés: 'Sen Trável Medellín' = Zen Travel Medellín, 'Edai Copi Digital' = EdayCopy Digital. En pantalla y en los subtítulos se muestra el nombre real.",
+  "pantalla": {
+    "Sen": "Zen",
+    "Trável": "Travel",
+    "Edai": "EdayCopy",
+    "Copi": ""
+  }
+}

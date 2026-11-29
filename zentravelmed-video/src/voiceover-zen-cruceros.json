@@ -1,0 +1,382 @@
+{
+  "seconds": [
+    4.32,
+    5.52,
+    6.64,
+    4.16,
+    4
+  ],
+  "words": [
+    [
+      {
+        "w": "¿Sabías",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "w": "que",
+        "start": 0.44,
+        "end": 0.56
+      },
+      {
+        "w": "en",
+        "start": 0.587,
+        "end": 0.64
+      },
+      {
+        "w": "un",
+        "start": 0.667,
+        "end": 0.72
+      },
+      {
+        "w": "solo",
+        "start": 0.784,
+        "end": 1.04
+      },
+      {
+        "w": "crucero",
+        "start": 1.088,
+        "end": 1.44
+      },
+      {
+        "w": "puedes",
+        "start": 1.497,
+        "end": 1.84
+      },
+      {
+        "w": "conocer",
+        "start": 1.89,
+        "end": 2.24
+      },
+      {
+        "w": "varios",
+        "start": 2.286,
+        "end": 2.56
+      },
+      {
+        "w": "destinos",
+        "start": 2.608,
+        "end": 3.12
+      },
+      {
+        "w": "sin",
+        "start": 3.2,
+        "end": 3.44
+      },
+      {
+        "w": "cambiar",
+        "start": 3.48,
+        "end": 3.76
+      },
+      {
+        "w": "de",
+        "start": 3.787,
+        "end": 3.84
+      },
+      {
+        "w": "hotel?",
+        "start": 3.893,
+        "end": 4.32
+      }
+    ],
+    [
+      {
+        "w": "El",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "barco",
+        "start": 0.14,
+        "end": 0.48
+      },
+      {
+        "w": "es",
+        "start": 0.613,
+        "end": 0.88
+      },
+      {
+        "w": "tu",
+        "start": 0.933,
+        "end": 1.04
+      },
+      {
+        "w": "hotel:",
+        "start": 1.107,
+        "end": 2.08
+      },
+      {
+        "w": "tiene",
+        "start": 2.12,
+        "end": 2.32
+      },
+      {
+        "w": "hospedaje,",
+        "start": 2.352,
+        "end": 3.04
+      },
+      {
+        "w": "comidas",
+        "start": 3.1,
+        "end": 3.6
+      },
+      {
+        "w": "y",
+        "start": 3.68,
+        "end": 3.76
+      },
+      {
+        "w": "entretenimiento",
+        "start": 3.813,
+        "end": 4.56
+      },
+      {
+        "w": "a",
+        "start": 4.6,
+        "end": 4.64
+      },
+      {
+        "w": "bordo.",
+        "start": 4.688,
+        "end": 5.52
+      }
+    ],
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "Zen",
+        "start": 0.14,
+        "end": 0.32
+      },
+      {
+        "w": "Travel",
+        "start": 0.347,
+        "end": 0.56
+      },
+      {
+        "w": "Medellín",
+        "start": 0.6,
+        "end": 1.04
+      },
+      {
+        "w": "te",
+        "start": 1.173,
+        "end": 1.44
+      },
+      {
+        "w": "ayudamos",
+        "start": 1.488,
+        "end": 1.92
+      },
+      {
+        "w": "a",
+        "start": 2,
+        "end": 2.08
+      },
+      {
+        "w": "elegir",
+        "start": 2.112,
+        "end": 2.32
+      },
+      {
+        "w": "el",
+        "start": 2.347,
+        "end": 2.4
+      },
+      {
+        "w": "barco",
+        "start": 2.46,
+        "end": 2.72
+      },
+      {
+        "w": "y",
+        "start": 2.76,
+        "end": 2.8
+      },
+      {
+        "w": "la",
+        "start": 2.827,
+        "end": 2.88
+      },
+      {
+        "w": "ruta,",
+        "start": 2.96,
+        "end": 3.36
+      },
+      {
+        "w": "para",
+        "start": 3.472,
+        "end": 3.92
+      },
+      {
+        "w": "viajar",
+        "start": 3.96,
+        "end": 4.24
+      },
+      {
+        "w": "en",
+        "start": 4.267,
+        "end": 4.32
+      },
+      {
+        "w": "pareja,",
+        "start": 4.389,
+        "end": 5.04
+      },
+      {
+        "w": "en",
+        "start": 5.067,
+        "end": 5.12
+      },
+      {
+        "w": "familia",
+        "start": 5.2,
+        "end": 5.76
+      },
+      {
+        "w": "o",
+        "start": 5.84,
+        "end": 5.92
+      },
+      {
+        "w": "en",
+        "start": 5.947,
+        "end": 6
+      },
+      {
+        "w": "grupo.",
+        "start": 6.08,
+        "end": 6.64
+      }
+    ],
+    [
+      {
+        "w": "Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "si",
+        "start": 0.133,
+        "end": 0.24
+      },
+      {
+        "w": "van",
+        "start": 0.28,
+        "end": 0.4
+      },
+      {
+        "w": "en",
+        "start": 0.427,
+        "end": 0.48
+      },
+      {
+        "w": "grupo,",
+        "start": 0.547,
+        "end": 1.12
+      },
+      {
+        "w": "somos",
+        "start": 1.18,
+        "end": 1.52
+      },
+      {
+        "w": "especialistas",
+        "start": 1.573,
+        "end": 2.32
+      },
+      {
+        "w": "en",
+        "start": 2.373,
+        "end": 2.48
+      },
+      {
+        "w": "grupos",
+        "start": 2.537,
+        "end": 2.88
+      },
+      {
+        "w": "de",
+        "start": 2.933,
+        "end": 3.04
+      },
+      {
+        "w": "Royal",
+        "start": 3.093,
+        "end": 3.36
+      },
+      {
+        "w": "Caribbean.",
+        "start": 3.424,
+        "end": 4.16
+      }
+    ],
+    [
+      {
+        "w": "Cotiza",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "w": "tu",
+        "start": 0.507,
+        "end": 0.56
+      },
+      {
+        "w": "crucero",
+        "start": 0.624,
+        "end": 1.04
+      },
+      {
+        "w": "o",
+        "start": 1.16,
+        "end": 1.28
+      },
+      {
+        "w": "pregúntanos",
+        "start": 1.328,
+        "end": 1.84
+      },
+      {
+        "w": "por",
+        "start": 1.88,
+        "end": 2
+      },
+      {
+        "w": "WhatsApp.",
+        "start": 2.053,
+        "end": 2.68
+      },
+      {
+        "w": "Te",
+        "start": 2.747,
+        "end": 2.88
+      },
+      {
+        "w": "dejo",
+        "start": 2.907,
+        "end": 3.04
+      },
+      {
+        "w": "los",
+        "start": 3.08,
+        "end": 3.2
+      },
+      {
+        "w": "datos",
+        "start": 3.253,
+        "end": 3.52
+      },
+      {
+        "w": "aquí.",
+        "start": 3.584,
+        "end": 4
+      }
+    ]
+  ],
+  "voiceId": "cgSgspJ2msm6clMCkdW9"
+}
