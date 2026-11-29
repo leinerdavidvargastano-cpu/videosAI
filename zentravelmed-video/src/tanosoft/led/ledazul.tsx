@@ -574,6 +574,6 @@ export const TanoLedAzul = makeMarathonVideo({
     { name: "Nakamura", shots: [scene(SmallCompany, 1.4), scene(Repair), scene(DayNight, 0.7)] },
     { name: "Jefe", shots: [scene(Boss), scene(Ignore)] },
     { name: "Éxito", shots: [scene(Year1993, 0.55), scene(BlueOn, 1.0), scene(NobelMedal, 0.8), scene(Podium, 1.0)] },
-    { name: "Cierre", shots: [scene(LitDevices, 0.6), scene(LightCity, 0.6), scene(TanoOutro, 1.8)] },
+    { name: "Cierre", shots: [scene(LitDevices, 0.6), scene(LightCity, 0.6), scene(TanoOutro, 3.7)] },
   ],
 });

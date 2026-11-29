@@ -11,6 +11,7 @@ import { Postcard } from "./Postcard";
 const FPS = 30;
 const VOICE_DELAY = 2;
 const TAIL = 4;
+const END_HOLD = 90; // 3 s of breathing room at the end
 
 type Clip = { from: number; to: number; start: Focus; end: Focus; cursor?: Focus; still?: boolean };
 
@@ -95,8 +96,9 @@ export const makeMarathonVideo = ({
   brand?: Brand;
 }) => {
   const seconds = steps.map((_, i) => voice.seconds[i] ?? 3);
-  // The contact outro stays 1.5 s longer so people can read it or take a screenshot.
-  const durations = seconds.map((s, i) => Math.ceil((s / rate) * FPS) + VOICE_DELAY + TAIL + (shotsOf(steps[i]).length ? 0 : 45));
+  // The last step (the outro) stays 3 s longer after the voice ends, so the video does not
+  // cut off abruptly and people can read the contact or take a screenshot.
+  const durations = seconds.map((s, i) => Math.ceil((s / rate) * FPS) + VOICE_DELAY + TAIL + (i === steps.length - 1 ? END_HOLD : 0));
   const total = durations.reduce((a, b) => a + b, 0);
   const starts = durations.map((_, i) => durations.slice(0, i).reduce((a, b) => a + b, 0));
 
@@ -126,7 +128,7 @@ export const makeMarathonVideo = ({
       (level, [a, b]) => Math.min(level, interpolate(f, [a - 6, a, b, b + 8], [1, 0, 0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })),
       1,
     );
-    const fade = interpolate(f, [0, 10, total - 30, total - 1], [0, 1, 1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+    const fade = interpolate(f, [0, 10, total - 45, total - 1], [0, 1, 1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
     return (0.1 + 0.22 * open) * fade;
   };
 
