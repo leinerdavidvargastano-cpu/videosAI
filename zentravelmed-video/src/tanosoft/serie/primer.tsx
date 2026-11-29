@@ -566,7 +566,7 @@ const TeamBuilds: React.FC = () => {
 };
 
 // ---------- Next video: algorithms explained with arepas ----------
-const Arepa: React.FC<{ position: V3; done: number }> = ({ position, done }) => (
+export const Arepa: React.FC<{ position: V3; done: number }> = ({ position, done }) => (
   <group position={position}>
     <mesh>
       <cylinderGeometry args={[0.32, 0.32, 0.1, 32]} />

@@ -5,6 +5,7 @@ import { Desk, KID, Casa, Lot, BUILDER, PAINTER, ELECTRICIAN } from "../html/cas
 import { CafeTable, CHEF, CUSTOMERS, Plate, Seated, Tray, Waiter } from "../frontback/restaurante";
 import { Confetti, Led3D, Smoke, Sparks, Toy } from "../led/kit3d";
 import { Archive, GiftBox } from "./escenarios";
+import { Arepa } from "./primer";
 import { Miniatura } from "./Miniatura";
 
 const NAKAMURA = { coat: true, shirt: "#2B6CB0", glasses: true, hair: "#151515", skin: "#E8B98F" } as const;
@@ -88,5 +89,22 @@ export const MiniPrimer: React.FC = () => (
     <Desk position={[-0.4, 0, -0.3]} screen="#F3CF6A" />
     <Toy position={[0.55, 0, 0.35]} rotY={-0.3} {...KID} mood="happy" anim="jump" />
     <Confetti count={24} area={2} top={3.5} />
+  </Miniatura>
+);
+
+// ¿Qué es un algoritmo?: arepas on the budare.
+export const MiniAlgoritmo: React.FC = () => (
+  <Miniatura env="arena" title={["¿Qué es un", "algoritmo?"]} stamp="explicado con arepas" stampColor={T.wine} cam={[0.2, 2.0, 3.9]} look={[0, 1.35, 0]}>
+    <mesh position={[0, 0.45, 0]}>
+      <boxGeometry args={[2.2, 0.9, 1.0]} />
+      <meshStandardMaterial color="#E9E2D8" />
+    </mesh>
+    <mesh position={[0, 0.93, 0]}>
+      <cylinderGeometry args={[0.8, 0.8, 0.06, 40]} />
+      <meshStandardMaterial color="#1B1B1F" roughness={0.5} metalness={0.4} />
+    </mesh>
+    <Arepa position={[-0.36, 1.01, 0]} done={1} />
+    <Arepa position={[0.36, 1.01, 0.05]} done={0.8} />
+    <Toy position={[0.2, 0, -0.85]} {...KID} mood="happy" anim="jump" />
   </Miniatura>
 );

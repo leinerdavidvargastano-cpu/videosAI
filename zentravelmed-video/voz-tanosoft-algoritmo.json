@@ -1,0 +1,52 @@
+{
+  "nota": "TanoSoft · ¿Qué es un algoritmo? Explicado con una receta de arepas (4 ideas; la cuarta: 'el algoritmo de TikTok' es esto mismo). Cumple lo prometido al final de 'Tu primer programa'. Venta: los pasos que repite tu negocio se vuelven un programa a tu medida. Ejecuta: npm run voz -- --video tanosoft-algoritmo",
+  "voz": "uCQe5kObQIjtylU0HL3m",
+  "voz_nombre": "Brian C. - Professional Latin Narrator (voz fija de la serie TanoSoft)",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pantalla": {
+    "pe se int": "PSeInt"
+  },
+  "verificacion": "Un algoritmo es un conjunto finito y ordenado de instrucciones precisas que, a partir de unas entradas, produce un resultado (definición general). Las plataformas como TikTok usan algoritmos de recomendación para decidir qué video mostrar a cada persona. Regalo comprobado el 2026-11-29: PSeInt (pseint.sourceforge.net, gratis, pseudocódigo en español y diagramas de flujo, para Windows, macOS y Linux; versión 20250314) y Scratch (scratch.mit.edu, gratis, en el navegador, con interfaz en español). La receta de arepa es la básica: harina de maíz precocida, agua tibia y sal; amasar, formar, asar en el budare.",
+  "escenas": [
+    {
+      "pieza": "Gancho",
+      "texto": "¿Sabías que cada vez que haces arepas sigues un algoritmo? Te lo explico en cuatro ideas, y espera al final, que te paso dos herramientas gratis para crear los tuyos."
+    },
+    {
+      "pieza": "Idea 1 · Pasos",
+      "texto": "Uno: un algoritmo es una lista de pasos para resolver algo. Entran ingredientes, harina, agua y sal, y sale un resultado: la arepa."
+    },
+    {
+      "pieza": "Idea 2 · Orden",
+      "texto": "Dos: el orden importa. Si la pones en el budare antes de amasar, no tienes arepa, tienes un desastre. Al computador le pasa igual."
+    },
+    {
+      "pieza": "Idea 3 · Claro",
+      "texto": "Tres: cada paso tiene que ser clarito. Un computador no entiende un poquito de sal; entiende una cucharadita. Y debe saber cuándo parar: voltéala hasta que esté dorada."
+    },
+    {
+      "pieza": "Seguir",
+      "texto": "¿Vas entendiendo? Dale al botón de seguir y no te pierdes los que vienen."
+    },
+    {
+      "pieza": "Idea 4 · TikTok",
+      "texto": "Y la cuatro te va a sorprender: cuando dicen que el algoritmo de TikTok te muestra videos, hablan de esto mismo: pasos que deciden qué ves después."
+    },
+    {
+      "pieza": "Regalo",
+      "texto": "Tu regalo: la receta de la arepa escrita como algoritmo, y dos herramientas gratis en español para practicar: pe se int y Scratch. Guárdala en tu galería."
+    },
+    {
+      "pieza": "Venta",
+      "texto": "¿Y en tu negocio repiten los mismos pasos todos los días? Eso se puede volver un programa, y en TanoSoft lo diseñamos a tu medida."
+    },
+    {
+      "pieza": "Próximo video",
+      "texto": "En el próximo video: el si esto, entonces aquello, la frase con la que todas las apps toman decisiones. Te espero en ese."
+    }
+  ]
+}
