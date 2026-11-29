@@ -40,7 +40,7 @@ const FiveThings: React.FC = () => {
   );
 };
 
-const MindBlown: React.FC<{ env?: "rosa" | "lila" }> = ({ env = "rosa" }) => {
+export const MindBlown: React.FC<{ env?: "rosa" | "lila" | "arena" | "azul" }> = ({ env = "rosa" }) => {
   const f = useCurrentFrame();
   return (
     <World env={env} cam={lerp3([0, 1.5, 4.6], [0, 1.45, 3.6], ramp(f, 0, 60))} look={[0, 1.2, 0]}>
@@ -258,7 +258,7 @@ const WeatherApp: React.FC = () => (
 );
 
 // ---------- Follow the page ----------
-const ProfileScreen: React.FC<{ tapAt: number }> = ({ tapAt }) => {
+export const ProfileScreen: React.FC<{ tapAt: number }> = ({ tapAt }) => {
   const f = useCurrentFrame();
   const done = f >= tapAt + 3;
   const press = interpolate(f, [tapAt, tapAt + 3, tapAt + 9], [0, 1, 0], clamp);
@@ -493,7 +493,7 @@ const CodeKey: React.FC = () => {
 };
 
 // ---------- The gift ----------
-const GiftOpen: React.FC = () => {
+export const GiftOpen: React.FC = () => {
   const f = useCurrentFrame();
   return (
     <World env="menta" cam={[0, 2.0, 4.6]} look={[0, 1.0, 0]}>

@@ -42,6 +42,9 @@ import { TanoFrontBack } from "./tanosoft/frontback";
 import { TanoFrontBack as TanoFrontBackCorto } from "./tanosoft/frontback/frontback";
 import { TanoHtmlCssJs } from "./tanosoft/html/html";
 import { TanoApis } from "./tanosoft/serie/apis";
+import { TanoSql } from "./tanosoft/serie/sql";
+import { MiniApis, MiniFrontBack, MiniGit, MiniHtml, MiniLed, MiniSql } from "./tanosoft/serie/miniaturas";
+import { withCover } from "./tanosoft/serie/Miniatura";
 
 // Vertical 9:16 for Reels / TikTok / Shorts.
 export const RemotionRoot: React.FC = () => {
@@ -137,12 +140,21 @@ export const RemotionRoot: React.FC = () => {
       />
 
       {/* Client: TanoSoft (software company) */}
-      <Composition id="TanoSoft-GitGitHub" component={TanoGitGitHub.Component} width={1080} height={1920} fps={30} durationInFrames={TanoGitGitHub.total} />
-      <Composition id="TanoSoft-LedAzul" component={TanoLedAzul.Component} width={1080} height={1920} fps={30} durationInFrames={TanoLedAzul.total} />
-      <Composition id="TanoSoft-FrontendBackend" component={TanoFrontBack.Component} width={1080} height={1920} fps={30} durationInFrames={TanoFrontBack.total} />
-      <Composition id="TanoSoft-FrontBack" component={TanoFrontBackCorto.Component} width={1080} height={1920} fps={30} durationInFrames={TanoFrontBackCorto.total} />
-      <Composition id="TanoSoft-HtmlCssJs" component={TanoHtmlCssJs.Component} width={1080} height={1920} fps={30} durationInFrames={TanoHtmlCssJs.total} />
-      <Composition id="TanoSoft-Apis" component={TanoApis.Component} width={1080} height={1920} fps={30} durationInFrames={TanoApis.total} />
+      <Composition id="TanoSoft-GitGitHub" component={withCover(TanoGitGitHub.Component, MiniGit)} width={1080} height={1920} fps={30} durationInFrames={TanoGitGitHub.total} />
+      <Composition id="TanoSoft-LedAzul" component={withCover(TanoLedAzul.Component, MiniLed)} width={1080} height={1920} fps={30} durationInFrames={TanoLedAzul.total} />
+      <Composition id="TanoSoft-FrontendBackend" component={withCover(TanoFrontBack.Component, MiniFrontBack)} width={1080} height={1920} fps={30} durationInFrames={TanoFrontBack.total} />
+      <Composition id="TanoSoft-FrontBack" component={withCover(TanoFrontBackCorto.Component, MiniFrontBack)} width={1080} height={1920} fps={30} durationInFrames={TanoFrontBackCorto.total} />
+      <Composition id="TanoSoft-HtmlCssJs" component={withCover(TanoHtmlCssJs.Component, MiniHtml)} width={1080} height={1920} fps={30} durationInFrames={TanoHtmlCssJs.total} />
+      <Composition id="TanoSoft-Apis" component={withCover(TanoApis.Component, MiniApis)} width={1080} height={1920} fps={30} durationInFrames={TanoApis.total} />
+      <Composition id="TanoSoft-Sql" component={withCover(TanoSql.Component, MiniSql)} width={1080} height={1920} fps={30} durationInFrames={TanoSql.total} />
+      <Folder name="Miniaturas-TanoSoft">
+        <Still id="Miniatura-GitGitHub" component={MiniGit} width={1080} height={1920} />
+        <Still id="Miniatura-LedAzul" component={MiniLed} width={1080} height={1920} />
+        <Still id="Miniatura-FrontBack" component={MiniFrontBack} width={1080} height={1920} />
+        <Still id="Miniatura-HtmlCssJs" component={MiniHtml} width={1080} height={1920} />
+        <Still id="Miniatura-Apis" component={MiniApis} width={1080} height={1920} />
+        <Still id="Miniatura-Sql" component={MiniSql} width={1080} height={1920} />
+      </Folder>
 
       {/* Zen Travel Medellín: TikTok marathon, built from the website recording */}
       <Folder name="Maraton-ZenTravel">

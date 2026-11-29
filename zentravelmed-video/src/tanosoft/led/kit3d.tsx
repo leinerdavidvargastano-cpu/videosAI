@@ -134,7 +134,7 @@ export const Toy: React.FC<{
     default:
       break;
   }
-  const blink = f % 90 < 4 ? 0.12 : 1;
+  const blink = (f + 45) % 90 < 4 ? 0.12 : 1; // never blinking on frame 0 (thumbnails, first frame)
   const eyeR = mood === "shock" ? 0.075 : 0.055;
   const body = coat ? "#F5F1EA" : shirt;
   const arm = coat ? "#F5F1EA" : shirt;

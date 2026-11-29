@@ -1,0 +1,52 @@
+{
+  "nota": "TanoSoft · SQL y MySQL no son lo mismo (4 puntos; el cuarto: tu celular está lleno de bases de datos). Misma estructura que APIs con palabras nuevas. Ejecuta: npm run voz -- --video tanosoft-sql",
+  "voz": "uCQe5kObQIjtylU0HL3m",
+  "voz_nombre": "Brian C. - Professional Latin Narrator (voz fija de la serie TanoSoft desde el 2026-11-29)",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pronunciacion": "Las siglas se escriben como se dicen en Colombia: 'ese cu ele' = SQL, 'mai ese cu ele' = MySQL, 'ese cu lait' = SQLite, 'Postgres' = PostgreSQL. 'pantalla' las junta en los subtítulos.",
+  "pantalla": {
+    "mai ese cu ele": "MySQL",
+    "ese cu ele": "SQL",
+    "ese cu lait": "SQLite",
+    "Postgres": "PostgreSQL"
+  },
+  "verificacion": "Conceptos generales: una base de datos relacional guarda los datos en tablas (filas y columnas); SQL es el lenguaje estándar de consultas (SELECT ... FROM ... WHERE ...); MySQL, PostgreSQL y SQLite son sistemas gestores de bases de datos que usan SQL, cada uno con su propio dialecto. WhatsApp guarda el historial de chats en el teléfono en una base de datos SQLite (msgstore.db en Android, ChatStorage.sqlite en iPhone). Regalo comprobado el 2026-11-29 (respondieron 200): mystery.knightlab.com (The SQL Murder Mystery, juego, en inglés), sqlbolt.com (lecciones interactivas, en inglés), www.db-fiddle.com (MySQL y PostgreSQL en el navegador), sqliteonline.com (SQLite en el navegador).",
+  "escenas": [
+    {
+      "pieza": "Gancho",
+      "texto": "Ese cu ele y mai ese cu ele no son lo mismo, y casi todo el que empieza los confunde. Te lo aclaro en cuatro pasos, y no te vayas antes del final, que te dejo un juego gratis para practicar."
+    },
+    {
+      "pieza": "Uno · Bodega",
+      "texto": "Uno: una base de datos es la bodega donde una app guarda todo: usuarios, pedidos, mensajes. Por dentro parece una hoja de cálculo, con filas y columnas."
+    },
+    {
+      "pieza": "Dos · Idioma",
+      "texto": "Dos: ese cu ele es el idioma con el que le pides cosas a esa bodega. Escribes: selecciona los clientes de Medellín, y ella te los entrega."
+    },
+    {
+      "pieza": "Tres · Programa",
+      "texto": "Tres: mai ese cu ele no es un idioma, es un programa que habla ese cu ele. Piensa en el español y en las personas que lo hablan: Postgres y ese cu lait también lo hablan, cada uno con su acento."
+    },
+    {
+      "pieza": "Seguir",
+      "texto": "Si llegaste hasta aquí, ya vas un paso adelante. Síguenos, que esta serie apenas arranca."
+    },
+    {
+      "pieza": "Cuatro · Celular",
+      "texto": "Y el cuatro es el que más sorprende: tu celular está lleno de bases de datos. WhatsApp, por ejemplo, guarda tus chats en una base de datos ese cu lait, ahí mismo en tu teléfono."
+    },
+    {
+      "pieza": "Regalo",
+      "texto": "Lo prometido: un juego gratis donde aprendes ese cu ele resolviendo un crimen, y tres páginas para practicar sin instalar nada. Guarda esta imagen."
+    },
+    {
+      "pieza": "Próximo video",
+      "texto": "Y en el siguiente video, la pregunta del millón: ¿con qué empiezo, Python o JavaScript? Dale seguir a TanoSoft y te avisamos."
+    }
+  ]
+}

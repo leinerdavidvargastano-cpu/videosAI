@@ -1,0 +1,65 @@
+// One cover per TanoSoft video. Render: npx remotion still Miniatura-<Nombre> ../miniaturas/<nombre>.png --gl=angle
+import React from "react";
+import { T } from "../gitgithub";
+import { Desk, KID, Casa, Lot, BUILDER, PAINTER, ELECTRICIAN } from "../html/casa";
+import { CafeTable, CHEF, CUSTOMERS, Plate, Seated, Tray, Waiter } from "../frontback/restaurante";
+import { Confetti, Led3D, Smoke, Sparks, Toy } from "../led/kit3d";
+import { Archive, GiftBox } from "./escenarios";
+import { Miniatura } from "./Miniatura";
+
+const NAKAMURA = { coat: true, shirt: "#2B6CB0", glasses: true, hair: "#151515", skin: "#E8B98F" } as const;
+
+export const MiniGit: React.FC = () => (
+  <Miniatura env="rosa" title={["Así no pierdes", "tu código"]} stamp="Git y GitHub" stampColor={T.wine} cam={[0.2, 1.6, 4.6]} look={[0, 1.6, 0]}>
+    <Desk position={[-0.35, 0, -0.4]} screen="#EF4444" />
+    <Toy position={[0.75, 0, 0.35]} rotY={-0.3} {...KID} mood="shock" anim="shake" />
+    <Smoke origin={[-0.35, 1.5, -0.3]} size={0.25} start={-40} />
+    <Sparks origin={[-0.35, 1.3, -0.1]} start={-10} count={20} color="#FF8A2A" seed="mg" />
+  </Miniatura>
+);
+
+export const MiniLed: React.FC = () => (
+  <Miniatura env="noche" title={["El LED azul", "fue casi imposible"]} cam={[0.4, 1.7, 4.4]} look={[0, 1.6, 0]}>
+    <Led3D color="#3B82F6" on={1.2} scale={1.3} position={[-0.3, 0, 0]} />
+    <Toy position={[0.85, 0, 0.5]} rotY={-0.5} {...NAKAMURA} mood="happy" anim="jump" />
+    <Confetti count={30} area={2} top={3.5} />
+  </Miniatura>
+);
+
+export const MiniFrontBack: React.FC = () => (
+  <Miniatura env="restaurante" title={["Frontend", "vs Backend"]} stamp="explicado con un restaurante" stampColor={T.wine} cam={[0.2, 1.7, 5.0]} look={[0, 1.5, 0]}>
+    <CafeTable position={[0.55, 0, 0]} r={0.45} cloth="#FFFFFF">
+      <Plate position={[0, 0, 0.1]} />
+    </CafeTable>
+    <Seated position={[0.55, 0, -0.6]} who={CUSTOMERS[0]} anim="wave" chair="#B07A4A" />
+    <Waiter position={[-0.45, 0, 0.5]} rotY={0.4} anim="serve" holding={<Tray><Plate cloche={0} scale={0.9} /></Tray>} />
+    <Toy position={[-1.2, 0, -0.9]} rotY={0.4} {...CHEF} anim="wave" />
+  </Miniatura>
+);
+
+export const MiniHtml: React.FC = () => (
+  <Miniatura env="calle" title={["HTML, CSS", "y JavaScript"]} stamp="explicado con una casa" stampColor={T.wine} cam={[0.6, 1.8, 9.2]} look={[0, 2.0, 0]}>
+    <Lot grass={1} />
+    <Casa built={1} door={1} paint={1} decor={1} lights={1} />
+    <Toy position={[-0.9, 0, 2.6]} {...BUILDER} anim="jump" scale={0.85} />
+    <Toy position={[0, 0, 2.8]} {...PAINTER} anim="wave" scale={0.85} />
+    <Toy position={[0.9, 0, 2.6]} {...ELECTRICIAN} anim="jump" scale={0.85} phase={5} />
+  </Miniatura>
+);
+
+export const MiniApis: React.FC = () => (
+  <Miniatura env="azul" title={["5 cosas", "de las APIs"]} stamp="la 4 casi nadie la sabe" cam={[0.2, 1.5, 4.6]} look={[0, 1.55, 0]}>
+    <Toy position={[-0.45, 0, 0]} rotY={0.25} {...KID} mood="shock" anim="shake" />
+    <Sparks origin={[-0.45, 1.75, 0]} start={-12} count={40} color="#F3CF6A" seed="ma" speed={0.12} />
+    <GiftBox position={[0.75, 0, 0.3]} scale={0.6} />
+    <Confetti count={24} area={2} top={3.5} />
+  </Miniatura>
+);
+
+export const MiniSql: React.FC = () => (
+  <Miniatura env="archivo" title={["SQL y MySQL", "no son lo mismo"]} stamp="🎁 regalo al final" cam={[0, 1.7, 3.0]} look={[0, 1.6, -6]}>
+    <Archive rows={7} />
+    <Toy position={[0, 0, -0.4]} rotY={0} {...KID} mood="shock" anim="shrug" />
+    <pointLight position={[0, 2.6, -1]} color="#9EE6FF" intensity={6} distance={8} />
+  </Miniatura>
+);

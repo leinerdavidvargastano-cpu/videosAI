@@ -1,0 +1,57 @@
+# Instrucciones para hacer los videos
+
+Todo lo que el usuario ha pedido, en un solo lugar. Se aplica a **todos** los videos. Si una regla nueva contradice una vieja, gana la más reciente (la fecha va entre paréntesis).
+
+## Meta
+
+- Crecer una cuenta que empezó con 0 seguidores. Cada video tiene que enganchar, retener hasta el final y convertir en seguidores. (2026-11-29)
+
+## Duración y ritmo
+
+- Mínimo **1 minuto**. Lo normal: 65–80 s. (2026-11-29)
+- Un corte cada ~2 s, con muchos cambios de escena. (2026-11-28)
+- Dejar ~3 s de aire después de la última palabra; nunca cortar en seco. (2026-11-28)
+
+## Estructura de cada video (misma sintaxis, palabras distintas)
+
+1. **Gancho** (2–3 s) del banco `ganchos.md`: lista con número («las 5 cosas… la cuarta te va a volar la cabeza»), «¿cuál es la diferencia…?», «si vas a hacer X, mira este video», etc.
+2. **Promesa del regalo** en los primeros ~8 s («quédate hasta el final, te tengo un regalo»).
+3. **Contenido** en puntos con número, cada ejemplo en su propio ambiente. Uno de los puntos debe sorprender de verdad.
+4. **Llamado a seguir** a mitad del video («sigue la página para aprender más»).
+5. **El regalo**: algo útil y comprobado, para tomar captura (2–3 s extra en pantalla).
+6. **Gancho al próximo video**: «en el próximo video: [tema siguiente]».
+7. **Cierre**: seguir a la página. Sin tarjetas de contacto.
+
+**No repetir las mismas palabras de un video a otro** (2026-11-29): la estructura es la misma, pero el gancho, la promesa del regalo, el llamado a seguir, el anuncio del próximo video y el cierre se dicen cada vez de otra forma. Antes de grabar, comparar el guion con los de los videos anteriores (`voz-*.json`) y cambiar cualquier frase repetida.
+
+## Guion
+
+- Español de Colombia, en tú, tono de tutorial práctico.
+- Explicar con analogías de la vida diaria (restaurante, casa, carta, discoteca…).
+- Sin cifras inventadas: todo dato o regalo se comprueba (fuentes en el campo `verificacion` del `voz-*.json`).
+- Las siglas se escriben como se dicen («Api», «Yeison», «ese cu ele») y el campo `pantalla` las muestra bien en los subtítulos.
+
+## Voz
+
+- ElevenLabs plan Starter. Voz fija de la serie TanoSoft: **Brian C. – Professional Latin Narrator** (`uCQe5kObQIjtylU0HL3m`, modelo `eleven_v3`, velocidad 1.2). (2026-11-29)
+- Nada en inglés: ni voz con acento gringo ni texto en pantalla en inglés (salvo nombres de marcas y código).
+
+## Imagen
+
+- **Escenarios variados**: cada ejemplo en un ambiente distinto (estudios de color, calle, restaurante, discoteca de noche, bóveda, archivo…). El vinotinto y el beige de TanoSoft van como acento, no como fondo de todo. (2026-11-29)
+- **Efectos variados**: mezclar al menos 5 tipos de `animaciones.md`; nunca la misma transición dos veces seguidas.
+- Animación 3D con muñequitos (`src/tanosoft/led/kit3d.tsx`); en vertical, cámara a ≥ 6 unidades (≥ 8,5 si sale una casa entera).
+- Evitar las 19 señales de «hecho con IA»: píldoras encima de títulos, puntos « · » entre palabras, fondos crema, ✨, todo dentro de tarjetas, la palabra «silencioso», brillos detrás del título, la fuente Instrument Serif, bordes de color a la izquierda, tres tarjetas con íconos, la palabra «real», estadísticas inventadas, frases de dos palabras, apariciones al hacer scroll.
+
+## Miniatura (2026-11-29)
+
+- **Cada video se entrega con su miniatura** (PNG 1080×1920) para subirla como portada.
+- La miniatura también va como **primer fotograma del video**, así la plataforma no muestra una pantalla blanca aunque no se cambie la portada.
+- Diseño: título enorme de 2–5 palabras, un muñequito con emoción o el objeto del tema, el logo pequeño y alto contraste. Todo lo importante en el centro (las cuadrículas de perfil recortan arriba y abajo).
+- Se guardan en `miniaturas/` (en esta carpeta y en GitHub) y salen de las composiciones `Miniatura-*` de Remotion.
+
+## Dónde se guarda todo
+
+- Código, guiones, voz, miniaturas e instrucciones: en esta carpeta y en GitHub (repo `videosAI`, rama `videos-remotion`).
+- Los .mp4 renderizados quedan en `zentravelmed-video/out/` (no van a GitHub por su tamaño).
+- Ganchos nuevos del usuario: tal cual en `ganchos.md`, y se suben a GitHub.
