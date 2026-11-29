@@ -81,3 +81,12 @@ export const MiniPyJs: React.FC = () => (
     <pointLight position={[0, 3.5, 1.5]} color="#FFFFFF" intensity={14} distance={8} decay={1.2} />
   </Miniatura>
 );
+
+// Tu primer programa: the kid at the computer, with the first line of code floating above.
+export const MiniPrimer: React.FC = () => (
+  <Miniatura env="lila" title={["Tu primer", "programa"]} stamp="sin instalar nada" stampColor="#2B6CB0" cam={[0.3, 1.5, 4.4]} look={[0, 1.55, 0]}>
+    <Desk position={[-0.4, 0, -0.3]} screen="#F3CF6A" />
+    <Toy position={[0.55, 0, 0.35]} rotY={-0.3} {...KID} mood="happy" anim="jump" />
+    <Confetti count={24} area={2} top={3.5} />
+  </Miniatura>
+);

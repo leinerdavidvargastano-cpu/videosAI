@@ -21,7 +21,7 @@ export const Miniatura: React.FC<{
   ambient?: number;
   children: React.ReactNode; // the 3D hero
 }> = ({ env, title, accent = 1, stamp, stampColor = T.rose, cam, look, ambient, children }) => {
-  const size = (s: string) => Math.min(230, Math.floor(1700 / Math.max(5, s.length)));
+  const size = (s: string) => Math.min(230, Math.floor(1560 / Math.max(5, s.length)));
   return (
     <AbsoluteFill>
       <World env={env} cam={cam} look={look} ambient={ambient}>
@@ -69,9 +69,12 @@ export const Miniatura: React.FC<{
           </div>
         ) : null}
       </div>
-      <div style={{ position: "absolute", left: 0, right: 0, top: 1560, display: "flex", justifyContent: "center", alignItems: "center", gap: 16 }}>
+      <div style={{ position: "absolute", left: 0, right: 0, top: 1530, display: "flex", justifyContent: "center", alignItems: "center", gap: 16 }}>
         <TanoMark size={86} />
-        <div style={{ fontFamily: serif, fontWeight: 800, fontSize: 64, color: "#FFFFFF", WebkitTextStroke: `7px ${INK}`, paintOrder: "stroke fill" }}>TanoSoft</div>
+        <div style={{ display: "flex", flexDirection: "column", lineHeight: 1.0 }}>
+          <div style={{ fontFamily: serif, fontWeight: 800, fontSize: 64, color: "#FFFFFF", WebkitTextStroke: `7px ${INK}`, paintOrder: "stroke fill" }}>TanoSoft</div>
+          <div style={{ fontFamily: sans, fontWeight: 700, fontSize: 34, color: "#F3CF6A", WebkitTextStroke: `6px ${INK}`, paintOrder: "stroke fill" }}>Software a tu medida</div>
+        </div>
       </div>
     </AbsoluteFill>
   );

@@ -5,6 +5,7 @@ Todo lo que el usuario ha pedido, en un solo lugar. Se aplica a **todos** los vi
 ## Meta
 
 - Crecer una cuenta que empezó con 0 seguidores. Cada video tiene que enganchar, retener hasta el final y convertir en seguidores. (2026-11-29)
+- **Vender**: TanoSoft es una empresa que crea **software a tu medida**. Cada video, además de enseñar, deja claro que hacemos programas a la medida de cada negocio. (2026-11-29)
 
 ## Duración y ritmo
 
@@ -19,10 +20,11 @@ Todo lo que el usuario ha pedido, en un solo lugar. Se aplica a **todos** los vi
 3. **Contenido** en puntos con número, cada ejemplo en su propio ambiente. Uno de los puntos debe sorprender de verdad.
 4. **Llamado a seguir** a mitad del video («sigue la página para aprender más»).
 5. **El regalo**: algo útil y comprobado, para tomar captura (2–3 s extra en pantalla).
-6. **Gancho al próximo video**: «en el próximo video: [tema siguiente]».
-7. **Cierre**: seguir a la página. Sin tarjetas de contacto.
+6. **Venta**: una frase corta de que TanoSoft crea software a la medida de tu negocio (cada vez dicha distinto), con su plano propio. Sin inventar precios, clientes ni datos de contacto.
+7. **Gancho al próximo video**: «en el próximo video: [tema siguiente]».
+8. **Cierre**: seguir a la página. Sin tarjetas de contacto.
 
-**No repetir las mismas palabras de un video a otro** (2026-11-29): la estructura es la misma, pero el gancho, la promesa del regalo, el llamado a seguir, el anuncio del próximo video y el cierre se dicen cada vez de otra forma. Antes de grabar, comparar el guion con los de los videos anteriores (`voz-*.json`) y cambiar cualquier frase repetida.
+**No repetir las mismas palabras de un video a otro** (2026-11-29): la estructura es la misma, pero el gancho, la promesa del regalo, el llamado a seguir, la frase de venta, el anuncio del próximo video y el cierre se dicen cada vez de otra forma. Antes de grabar, comparar el guion con los de los videos anteriores (`voz-*.json`) y cambiar cualquier frase repetida.
 
 ## Guion
 
@@ -47,7 +49,7 @@ Todo lo que el usuario ha pedido, en un solo lugar. Se aplica a **todos** los vi
 
 - **Cada video se entrega con su miniatura** (PNG 1080×1920) para subirla como portada. Solo se manda la del video nuevo: una por video. (2026-11-29)
 - La miniatura también va como **primer fotograma del video**, así la plataforma no muestra una pantalla blanca aunque no se cambie la portada.
-- Diseño: título enorme de 2–5 palabras, un muñequito con emoción o el objeto del tema, el logo pequeño y alto contraste. Todo lo importante en el centro (las cuadrículas de perfil recortan arriba y abajo).
+- Diseño: título enorme de 2–5 palabras, un muñequito con emoción o el objeto del tema, el logo con «Software a tu medida» y alto contraste. Todo lo importante en el centro (las cuadrículas de perfil recortan arriba y abajo).
 - Se guardan en `miniaturas/` (en esta carpeta y en GitHub) y salen de las composiciones `Miniatura-*` de Remotion.
 
 ## Dónde se guarda todo

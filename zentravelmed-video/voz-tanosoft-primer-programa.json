@@ -1,0 +1,57 @@
+{
+  "nota": "TanoSoft · Tu primer programa, paso a paso, sin instalar nada (consola del navegador, JavaScript). Cumple lo prometido al final del video de Python o JavaScript. Incluye la venta: TanoSoft crea software a tu medida. Ejecuta: npm run voz -- --video tanosoft-primer-programa",
+  "voz": "uCQe5kObQIjtylU0HL3m",
+  "voz_nombre": "Brian C. - Professional Latin Narrator (voz fija de la serie TanoSoft)",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pantalla": {
+    "efe doce": "F12",
+    "console punto log": "console.log"
+  },
+  "verificacion": "En Chrome y Edge, F12 abre las herramientas de desarrollador; la pestaña Consola (Console) ejecuta JavaScript en la página abierta (en Mac: Cmd + Opción + J). console.log() escribe en la consola; prompt() muestra una ventana que pide un texto y lo devuelve; alert() muestra un mensaje. Escribir el código a mano funciona; Chrome solo pide escribir 'allow pasting' si se pega código. JavaScript es el lenguaje que usan casi todas las páginas web para la interactividad. Regalo: el código completo del video en una imagen (lo mostramos en pantalla).",
+  "escenas": [
+    {
+      "pieza": "Gancho",
+      "texto": "Hoy vas a escribir tu primer programa sin instalar nada: solo necesitas un computador con navegador. Y al final te dejo todo el código en una imagen, para que lo copies."
+    },
+    {
+      "pieza": "Paso 1 · Consola",
+      "texto": "Paso uno: abre Chrome o Edge en cualquier página y presiona efe doce. Se abre un panel; entra a la pestaña que dice Consola."
+    },
+    {
+      "pieza": "Paso 2 · Hola mundo",
+      "texto": "Paso dos: escribe console punto log, abre paréntesis, y entre comillas pon: Hola, mundo. Dale Enter… y ahí está tu primera línea de código."
+    },
+    {
+      "pieza": "Paso 3 · Preguntar",
+      "texto": "Paso tres: haz que tu programa pregunte. Escribe let nombre igual a prompt, y entre comillas: ¿Cómo te llamas? Sale una ventanita; escribe tu nombre."
+    },
+    {
+      "pieza": "Seguir",
+      "texto": "Vas muy bien. Para no perderte lo que viene, sigue a TanoSoft."
+    },
+    {
+      "pieza": "Paso 4 · Saludar",
+      "texto": "Paso cuatro: que te salude. Escribe alert, y entre paréntesis: Hola, más nombre. Enter… ¡y tu programa te saluda por tu nombre!"
+    },
+    {
+      "pieza": "Dato",
+      "texto": "Y esto te va a gustar: ese mismo lenguaje, JavaScript, es el que hace funcionar los botones de casi todas las páginas que visitas."
+    },
+    {
+      "pieza": "Regalo",
+      "texto": "Aquí tienes el código completo, de principio a fin. Hazle pantallazo y pruébalo hoy mismo."
+    },
+    {
+      "pieza": "Venta",
+      "texto": "Y si tu negocio necesita un programa hecho a su medida, para ventas, inventario o citas, en TanoSoft lo creamos por ti."
+    },
+    {
+      "pieza": "Próximo video",
+      "texto": "En el próximo video: qué es un algoritmo, explicado con una receta de arepas. Nos vemos allá."
+    }
+  ]
+}

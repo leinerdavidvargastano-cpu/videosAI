@@ -107,7 +107,10 @@ const GiftBadge: React.FC = () => {
 const BrandBug: React.FC = () => (
   <div style={{ position: "absolute", left: 40, top: 110, display: "flex", alignItems: "center", gap: 14, pointerEvents: "none" }}>
     <TanoMark size={70} />
-    <div style={{ fontFamily: sans, fontWeight: 700, fontSize: 38, color: "#FFFFFF", WebkitTextStroke: "6px #1B1220", paintOrder: "stroke fill" }}>TanoSoft</div>
+    <div style={{ display: "flex", flexDirection: "column", lineHeight: 1.05 }}>
+      <div style={{ fontFamily: sans, fontWeight: 700, fontSize: 38, color: "#FFFFFF", WebkitTextStroke: "6px #1B1220", paintOrder: "stroke fill" }}>TanoSoft</div>
+      <div style={{ fontFamily: sans, fontWeight: 700, fontSize: 24, color: "#F3CF6A", WebkitTextStroke: "5px #1B1220", paintOrder: "stroke fill" }}>Software a tu medida</div>
+    </div>
   </div>
 );
 
