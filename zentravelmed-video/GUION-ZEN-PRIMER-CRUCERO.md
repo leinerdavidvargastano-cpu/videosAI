@@ -1,8 +1,8 @@
 # Zen Travel Medellín · 6 trucos para tu primer crucero (estilo B, papel recortado)
 
-- Composición: `Zen-PrimerCrucero` (src/marathon/primerCruceroPapel.tsx), ~97 s, 1080×1920. La versión anterior en 3D (5 trucos) quedó en src/marathon/primerCrucero.tsx, sin registrar.
+- Composición: `Zen-PrimerCrucero` (src/marathon/primerCruceroPapel.tsx), ~88 s, 1080×1920. La versión anterior en 3D (5 trucos) quedó en src/marathon/primerCrucero.tsx, sin registrar.
 - Miniatura: `Miniatura-ZenPrimerCrucero` → `../miniaturas/zen-PrimerCrucero.png` (también es el fotograma 0).
-- Voz: Valentina (`kd5kUGaa17tlaf9G7ZXj`), velocidad 1.2. Música: `music/warm.wav`.
+- Voz: Lina (`yfUfwZTRubVrsUZWqzwp`), velocidad 1.2 (Valentina se descartó: no le gustó al usuario). Dura ~88 s. Música: `music/warm.wav`.
 - Variedad: 6 puntos, la sorpresa es el último; regalo = truco extra secreto (no lista).
 - Grabar: `npm run voz -- --video zen-primer-crucero` · Render: `npx remotion render Zen-PrimerCrucero out/zen-primer-crucero.mp4 --concurrency=3 --timeout=120000` y normalizar a -14 LUFS.
 

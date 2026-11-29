@@ -1,7 +1,7 @@
 {
   "nota": "Zen Travel Medellín · 6 trucos para tu primer crucero (ESTILO B, papel recortado). Sorpresa: el sexto (el barco no te espera y vale la hora del barco). Regalo: truco extra secreto (ganchos con imán). Venta: grupos de Royal Caribbean, te atiende una persona. Próximo video: la maleta de mano. Ejecuta: npm run voz -- --video zen-primer-crucero",
-  "voz": "kd5kUGaa17tlaf9G7ZXj",
-  "voz_nombre": "Valentina - Friendly Woman (colombiana), voz fija de Zen Travel Medellín desde el 2026-11-29",
+  "voz": "yfUfwZTRubVrsUZWqzwp",
+  "voz_nombre": "Lina - Colombian Warm & Confident, voz fija de Zen Travel Medellín desde el 2026-11-29 (reemplaza a Valentina, que no le gustó al usuario)",
   "modelo": "eleven_v3",
   "ajustes": {
     "stability": 0.5

@@ -239,9 +239,9 @@ const PackCarry: React.FC = () => (
       ahí van…
     </Hand>
     {[
-      { e: "🛂", t: "pasaporte", x: 300, at: 0.9 },
-      { e: "💊", t: "remedios", x: 540, at: 1.8 },
-      { e: "👙", t: "vestido de baño", x: 790, at: 2.7 },
+      { e: "🛂", t: "pasaporte", x: 300, at: 0.6 },
+      { e: "💊", t: "remedios", x: 540, at: 1.4 },
+      { e: "👙", t: "vestido de baño", x: 790, at: 2.0 },
     ].map((it, i) => (
       <React.Fragment key={it.t}>
         <Emoji e={it.e} x={it.x} y={900} at={s(it.at)} size={180} rot={(i - 1) * 10} seed={`pk${i}`} />
@@ -277,7 +277,7 @@ const PaidApart: React.FC = () => (
       <div style={{ fontFamily: hand, fontSize: 52, color: "#FFFFFF", textAlign: "center" }}>Restaurante especial</div>
       <div style={{ fontSize: 150, textAlign: "center" }}>🍣</div>
     </Paper>
-    <Stamp x={540} y={1060} at={s(2.4)} text="SE PAGA APARTE" color={P.red} size={74} rot={-8} />
+    <Stamp x={540} y={1060} at={s(2.8)} text="SE PAGA APARTE" color={P.red} size={74} rot={-8} />
     <Doodle d="M 200 1240 l 40 -60 M 300 1250 l 30 -70 M 760 1240 l 40 -60 M 860 1250 l 30 -70" at={s(2.8)} color={P.yellow} width={10} />
   </Desk>
 );
@@ -313,7 +313,7 @@ const AirplanePaper: React.FC = () => {
   return (
     <Desk name="azul">
       <Sticker x={540} y={800} at={0} rot={-5} seed="ph">
-        <PhonePaper on={f > s(1.1)} />
+        <PhonePaper on={f > s(1.5)} />
       </Sticker>
       <Strip x={540} y={330} at={s(0.2)} size={66}>
         al zarpar ⚓
@@ -367,7 +367,7 @@ const WifiPaper: React.FC = () => (
 // ---------- Follow ----------
 const FollowBoard: React.FC = () => {
   const f = useCurrentFrame();
-  const done = f > s(1.0);
+  const done = f > s(1.4);
   return (
     <Desk name="verde">
       <Sticker x={540} y={560} at={0} seed="lg" rot={-3}>
@@ -418,7 +418,7 @@ const Seasick: React.FC = () => {
 
 const CutawayPaper: React.FC = () => {
   const f = useCurrentFrame();
-  const mark = f > s(1.2);
+  const mark = f > s(1.0);
   return (
     <Desk name="cuadricula">
       <Hand x={540} y={380} at={0} size={70} color={P.blue} font="hand">
@@ -436,7 +436,7 @@ const CutawayPaper: React.FC = () => {
           <rect x={300} y={40} width={80} height={100} fill={P.red} stroke={P.ink} strokeWidth={5} />
         </svg>
       </Paper>
-      <Doodle d={circlePath(540, 1005, 80, 50)} at={s(1.2)} color={P.red} width={12} />
+      <Doodle d={circlePath(540, 1005, 80, 50)} at={s(1.0)} color={P.red} width={12} />
       <Hand x={810} y={1240} at={s(1.5)} size={80} color={P.red}>
         ¡aquí!
       </Hand>
@@ -476,7 +476,7 @@ const LifeJacket: React.FC = () => (
     <Strip x={540} y={400} at={s(0.2)} size={70}>
       simulacro de seguridad
     </Strip>
-    <Stamp x={540} y={1150} at={s(1.6)} text="OBLIGATORIO" color="#FFFFFF" size={84} rot={-6} />
+    <Stamp x={540} y={1150} at={s(1.4)} text="OBLIGATORIO" color="#FFFFFF" size={84} rot={-6} />
   </Desk>
 );
 const MusterMap: React.FC = () => (
@@ -515,7 +515,7 @@ const SixWarning: React.FC = () => (
 
 const ShipSails: React.FC = () => {
   const f = useCurrentFrame();
-  const go = interpolate(Math.floor((f * 12) / 30) * 2.5, [s(1.4), s(3.6)], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const go = interpolate(Math.floor((f * 12) / 30) * 2.5, [s(1.2), s(3.2)], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   return (
     <Desk name="kraft">
       <AbsoluteFill style={{ background: "linear-gradient(180deg, #F4A46A 0%, #F9D3A0 52%)", clipPath: "inset(0 0 48% 0)" }} />
@@ -568,7 +568,7 @@ const OpenEnvelope: React.FC = () => (
 
 const MetalWall: React.FC<{ hooks?: boolean }> = ({ hooks }) => {
   const f = useCurrentFrame();
-  const snap = stopIn(f, s(0.9), 5);
+  const snap = stopIn(f, s(1.4), 5);
   return (
     <AbsoluteFill style={{ background: "linear-gradient(90deg, #9AA6B0 0%, #C3CCD3 50%, #9AA6B0 100%)" }}>
       {Array.from({ length: 4 }, (_, c) =>
@@ -599,7 +599,7 @@ const MetalWall: React.FC<{ hooks?: boolean }> = ({ hooks }) => {
             paredes de metal
           </Hand>
           <div style={{ position: "absolute", left: 540, top: interpolate(snap, [0, 1], [1300, 800]), translate: "-50% -50%", fontSize: 260, rotate: `${(1 - snap) * 30}deg` }}>🧲</div>
-          {snap >= 1 ? <Doodle d="M 380 700 l -60 -40 M 380 800 h -80 M 380 900 l -60 40 M 700 700 l 60 -40 M 700 800 h 80 M 700 900 l 60 40" at={s(1.1)} color={P.yellow} width={12} /> : null}
+          {snap >= 1 ? <Doodle d="M 380 700 l -60 -40 M 380 800 h -80 M 380 900 l -60 40 M 700 700 l 60 -40 M 700 800 h 80 M 700 900 l 60 40" at={s(1.6)} color={P.yellow} width={12} /> : null}
         </>
       )}
     </AbsoluteFill>
@@ -713,18 +713,18 @@ export const ZenPrimerCrucero = makeSerieVideo({
   Badge: NoteBadge,
   brand: { Bug: ZenBugPapel, highlight: P.yellow, captionBox: "rgba(30,26,22,0.85)", base: P.kraft },
   steps: [
-    { name: "Gancho", shots: [{ C: HookPolaroid, w: 2.4 }, { C: HookSix, w: 2.2 }, { C: HookLast, w: 2.1 }] },
-    { name: "Promesa", shots: [{ C: SecretEnvelope, w: 2.0 }, { C: NadieUsa, w: 1.6 }] },
-    { name: "1 Maleta", n: 1, shots: [{ C: CarryOn, w: 2.2 }, { C: BigBagLate, w: 2.9 }, { C: PackCarry, w: 3.9 }] },
-    { name: "2 Se paga", n: 2, shots: [{ C: BuffetIncluded, w: 3.4 }, { C: PaidApart, w: 3.6 }, { C: AskFirst, w: 1.7 }] },
-    { name: "3 Modo avión", n: 3, shots: [{ C: AirplanePaper, w: 2.2 }, { C: AntennaPaper, w: 2.8 }, { C: RoamingReceipt, w: 1.5 }, { C: WifiPaper, w: 1.3 }] },
-    { name: "Seguir", shots: [{ C: FollowBoard, w: 3.5 }, { C: PostcardFan, w: 2.6 }] },
-    { name: "4 Mareo", n: 4, shots: [{ C: Seasick, w: 2.3 }, { C: CutawayPaper, w: 3.6 }, { C: LessSway, w: 2.0 }] },
-    { name: "5 Simulacro", n: 5, shots: [{ C: DayOne, w: 2.0 }, { C: LifeJacket, w: 2.7 }, { C: MusterMap, w: 3.9 }] },
-    { name: "6 No espera", n: 6, shots: [{ C: SixWarning, w: 3.1 }, { C: ShipSails, w: 4.3 }, { C: ClocksPaper, w: 3.7 }] },
-    { name: "Regalo", hold: 75, shots: [{ C: OpenEnvelope, w: 1.1 }, { C: Magnet, w: 3.3 }, { C: Hooks, w: 5.3 }] },
-    { name: "Venta", shots: [{ C: MessyDesk, w: 2.2 }, { C: GroupPolaroid, w: 3.6 }, { C: AdvisorPaper, w: 3.5 }] },
-    { name: "Próximo video", shots: [{ C: NextBag, w: 3.8 }, { C: ContactPaper, w: 6.6 }] },
+    { name: "Gancho", shots: [{ C: HookPolaroid, w: 2.0 }, { C: HookSix, w: 1.1 }, { C: HookLast, w: 2.0 }] },
+    { name: "Promesa", shots: [{ C: SecretEnvelope, w: 1.9 }, { C: NadieUsa, w: 1.6 }] },
+    { name: "1 Maleta", n: 1, shots: [{ C: CarryOn, w: 1.8 }, { C: BigBagLate, w: 2.8 }, { C: PackCarry, w: 2.9 }] },
+    { name: "2 Se paga", n: 2, shots: [{ C: BuffetIncluded, w: 3.3 }, { C: PaidApart, w: 3.8 }, { C: AskFirst, w: 1.1 }] },
+    { name: "3 Modo avión", n: 3, shots: [{ C: AirplanePaper, w: 2.3 }, { C: AntennaPaper, w: 2.6 }, { C: RoamingReceipt, w: 1.4 }, { C: WifiPaper, w: 1.6 }] },
+    { name: "Seguir", shots: [{ C: FollowBoard, w: 2.7 }, { C: PostcardFan, w: 2.3 }] },
+    { name: "4 Mareo", n: 4, shots: [{ C: Seasick, w: 1.6 }, { C: CutawayPaper, w: 3.0 }, { C: LessSway, w: 2.1 }] },
+    { name: "5 Simulacro", n: 5, shots: [{ C: DayOne, w: 1.6 }, { C: LifeJacket, w: 2.1 }, { C: MusterMap, w: 3.6 }] },
+    { name: "6 No espera", n: 6, shots: [{ C: SixWarning, w: 2.4 }, { C: ShipSails, w: 3.5 }, { C: ClocksPaper, w: 3.3 }] },
+    { name: "Regalo", hold: 75, shots: [{ C: OpenEnvelope, w: 1.4 }, { C: Magnet, w: 2.4 }, { C: Hooks, w: 5.5 }] },
+    { name: "Venta", shots: [{ C: MessyDesk, w: 1.9 }, { C: GroupPolaroid, w: 3.6 }, { C: AdvisorPaper, w: 2.6 }] },
+    { name: "Próximo video", shots: [{ C: NextBag, w: 3.6 }, { C: ContactPaper, w: 6.5 }] },
   ],
 });
 
