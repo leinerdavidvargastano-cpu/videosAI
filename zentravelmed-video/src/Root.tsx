@@ -39,6 +39,8 @@ import { EdayAdPost } from "./edaycopy/AdPost";
 import { TanoGitGitHub } from "./tanosoft/gitgithub";
 import { TanoLedAzul } from "./tanosoft/led/ledazul";
 import { TanoFrontBack } from "./tanosoft/frontback";
+import { TanoFrontBack as TanoFrontBackCorto } from "./tanosoft/frontback/frontback";
+import { TanoHtmlCssJs } from "./tanosoft/html/html";
 
 // Vertical 9:16 for Reels / TikTok / Shorts.
 export const RemotionRoot: React.FC = () => {
@@ -137,6 +139,8 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="TanoSoft-GitGitHub" component={TanoGitGitHub.Component} width={1080} height={1920} fps={30} durationInFrames={TanoGitGitHub.total} />
       <Composition id="TanoSoft-LedAzul" component={TanoLedAzul.Component} width={1080} height={1920} fps={30} durationInFrames={TanoLedAzul.total} />
       <Composition id="TanoSoft-FrontendBackend" component={TanoFrontBack.Component} width={1080} height={1920} fps={30} durationInFrames={TanoFrontBack.total} />
+      <Composition id="TanoSoft-FrontBack" component={TanoFrontBackCorto.Component} width={1080} height={1920} fps={30} durationInFrames={TanoFrontBackCorto.total} />
+      <Composition id="TanoSoft-HtmlCssJs" component={TanoHtmlCssJs.Component} width={1080} height={1920} fps={30} durationInFrames={TanoHtmlCssJs.total} />
 
       {/* Zen Travel Medellín: TikTok marathon, built from the website recording */}
       <Folder name="Maraton-ZenTravel">

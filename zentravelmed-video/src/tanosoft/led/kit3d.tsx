@@ -54,7 +54,7 @@ export const lerp3 = (a: V3, b: V3, t: number): V3 => [a[0] + (b[0] - a[0]) * t,
 
 // ---------- Toy character ----------
 export type Mood = "happy" | "sad" | "shock" | "angry";
-export type Anim = "idle" | "jump" | "shake" | "wave" | "work" | "shrug" | "point" | "walk";
+export type Anim = "idle" | "jump" | "shake" | "wave" | "work" | "shrug" | "point" | "walk" | "carry" | "serve";
 
 const Mat: React.FC<{ c: string; r?: number; m?: number }> = ({ c, r = 0.55, m = 0 }) => <meshStandardMaterial color={c} roughness={r} metalness={m} />;
 
@@ -72,7 +72,10 @@ export const Toy: React.FC<{
   scale?: number;
   phase?: number;
   wrench?: boolean;
-}> = ({ position = [0, 0, 0], rotY = 0, shirt, skin = "#E7B58C", hair = "#2A1B12", coat, tie, glasses, mood = "happy", anim = "idle", scale = 1, phase = 0, wrench }) => {
+  hat?: boolean; // chef's hat
+  helmet?: string; // hard hat colour
+  tool?: React.ReactNode; // anything held in the right hand (roller, trowel…)
+}> = ({ position = [0, 0, 0], rotY = 0, shirt, skin = "#E7B58C", hair = "#2A1B12", coat, tie, glasses, mood = "happy", anim = "idle", scale = 1, phase = 0, wrench, hat, helmet, tool }) => {
   const f = useCurrentFrame() + phase;
   let y = Math.sin(f / 10) * 0.015;
   let armA: V3 = [0, 0, -0.15]; // viewer-left arm (x < 0)
@@ -117,6 +120,17 @@ export const Toy: React.FC<{
       armB = [legA * 0.8, 0, 0.12];
       y = Math.abs(Math.sin(f / 4)) * 0.05;
       break;
+    case "carry": // walking with both hands forward (a tray, a ticket…)
+      legA = Math.sin(f / 4) * 0.45;
+      legB = -legA;
+      armA = [-1.35, 0, -0.1];
+      armB = [-1.35, 0, 0.1];
+      y = Math.abs(Math.sin(f / 4)) * 0.04;
+      break;
+    case "serve": // standing, both hands forward
+      armA = [-1.35 + Math.sin(f / 9) * 0.05, 0, -0.1];
+      armB = [-1.35 + Math.sin(f / 9) * 0.05, 0, 0.1];
+      break;
     default:
       break;
   }
@@ -147,6 +161,7 @@ export const Toy: React.FC<{
           </mesh>
         </group>
       ) : null}
+      {tool && side === 1 ? <group position={[0, -0.5, 0.05]}>{tool}</group> : null}
     </group>
   );
 
@@ -228,6 +243,30 @@ export const Toy: React.FC<{
               ) : null}
             </group>
           ))}
+          {helmet ? (
+            <group position={[0, 0.12, 0]}>
+              <mesh>
+                <sphereGeometry args={[0.4, 28, 14, 0, Math.PI * 2, 0, Math.PI / 2]} />
+                <Mat c={helmet} r={0.35} />
+              </mesh>
+              <mesh position={[0, 0.0, 0.06]} scale={[1, 1, 1.12]}>
+                <cylinderGeometry args={[0.47, 0.47, 0.03, 28]} />
+                <Mat c={helmet} r={0.35} />
+              </mesh>
+            </group>
+          ) : null}
+          {hat ? (
+            <group position={[0, 0.3, -0.02]}>
+              <mesh position={[0, 0.1, 0]}>
+                <cylinderGeometry args={[0.27, 0.25, 0.26, 24]} />
+                <Mat c="#FFFFFF" r={0.8} />
+              </mesh>
+              <mesh position={[0, 0.33, 0]} scale={[1, 0.62, 1]}>
+                <sphereGeometry args={[0.36, 24, 16]} />
+                <Mat c="#FFFFFF" r={0.8} />
+              </mesh>
+            </group>
+          ) : null}
           {glasses ? (
             <mesh position={[0, 0.04, 0.36]}>
               <boxGeometry args={[0.07, 0.014, 0.014]} />

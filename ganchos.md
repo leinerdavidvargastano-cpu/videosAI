@@ -30,4 +30,6 @@ Texto original, tal como lo pasó el usuario:
 | ¿Sabías que un solo error puede borrar meses de código? | TanoSoft · Git y GitHub |
 | ¿Sabías que hacer una luz LED azul fue casi imposible? | TanoSoft · LED azul |
 | ¿Cuál es la diferencia entre frontend y backend? Te lo explico con un restaurante. | TanoSoft · Frontend y backend |
+| ¿Cuál es la diferencia entre el frontend y el backend? | TanoSoft · Frontend y backend (versión 42 s, TanoSoft-FrontBack) |
+| Si vas a crear tu primera página web, primero mira este video. | TanoSoft · HTML, CSS y JavaScript |
 | ¿Impresora o fotocopiadora? Si elegís mal, terminás pagando de más en cada hoja. | EdayCopy · Impresora |

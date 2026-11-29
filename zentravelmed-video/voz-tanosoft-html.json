@@ -1,0 +1,63 @@
+{
+  "nota": "TanoSoft · HTML, CSS y JavaScript explicados con una casa (paredes = HTML, pintura = CSS, electricidad = JavaScript). Mínimo 1 minuto. Animación 3D con muñequitos y muchos cortes. Ejecuta: npm run voz -- --video tanosoft-html",
+  "voz": "cgSgspJ2msm6clMCkdW9",
+  "voz_nombre": "Jessica - Playful, Bright, Warm (gratuita). Para Cristina Campos (plan Starter): CaJslL1xziwefCeTNzHv",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pronunciacion": "'Hache Te Eme Ele' = HTML, 'Ce Ese Ese' = CSS y 'Yavascript' = JavaScript, escritos así para que la voz los diga como en Colombia. En pantalla se ven bien gracias a 'pantalla'. Ojo: 'Te', 'Ese' y 'Ce' con mayúscula solo pueden aparecer en esas siglas.",
+  "pantalla": {
+    "Hache": "HTML",
+    "Te": "",
+    "Eme": "",
+    "Ele": "",
+    "Ce": "CSS",
+    "Ese": "",
+    "Yavascript": "JavaScript"
+  },
+  "verificacion": "Conceptos generales, sin cifras: HTML marca la estructura y el contenido de la página (títulos, imágenes, botones); CSS define la presentación (colores, tipografías, tamaños, posición) y con media queries adapta el diseño a celular y computador; JavaScript agrega comportamiento e interactividad (abrir menús, reaccionar a clics, enviar formularios). Una página solo con HTML funciona con los estilos por defecto del navegador. La analogía de la casa (estructura, pintura, electricidad) y el orden de aprendizaje HTML → CSS → JavaScript son la explicación y el consejo habituales para principiantes.",
+  "escenas": [
+    {
+      "pieza": "Gancho",
+      "texto": "Si vas a crear tu primera página web, primero mira este video. Casi todas se hacen con tres piezas: Hache Te Eme Ele, Ce Ese Ese y Yavascript."
+    },
+    {
+      "pieza": "Casa",
+      "texto": "Y se entienden fácil si piensas en una casa."
+    },
+    {
+      "pieza": "HTML",
+      "texto": "Hache Te Eme Ele es la estructura: las paredes, las puertas y las ventanas. Le dice al navegador qué hay en la página: un título, una foto, un botón."
+    },
+    {
+      "pieza": "Obra negra",
+      "texto": "Una página solo con Hache Te Eme Ele funciona, pero se ve como una casa en obra negra: gris y sin gracia."
+    },
+    {
+      "pieza": "CSS",
+      "texto": "Ce Ese Ese es la pintura y la decoración: los colores, las letras, los tamaños y el lugar de cada cosa. Con el mismo Hache Te Eme Ele, la página puede verse totalmente distinta."
+    },
+    {
+      "pieza": "Celular",
+      "texto": "También la acomoda para que se vea bien en el celular y en el computador."
+    },
+    {
+      "pieza": "JavaScript",
+      "texto": "Yavascript es la electricidad: hace que las cosas pasen. Abres un menú, le das me gusta a una foto o envías un formulario, y eso es Yavascript trabajando."
+    },
+    {
+      "pieza": "Botón",
+      "texto": "Mira un botón de comprar: el Hache Te Eme Ele lo pone ahí, el Ce Ese Ese lo vuelve vinotinto y redondo, y el Yavascript lo hace funcionar cuando lo tocas."
+    },
+    {
+      "pieza": "Orden",
+      "texto": "Si estás empezando, apréndelos en ese orden: primero la estructura, luego el estilo y al final el movimiento."
+    },
+    {
+      "pieza": "Cierre",
+      "texto": "Paredes, pintura y electricidad. Si no lo sabías, sigue a TanoSoft."
+    }
+  ]
+}
