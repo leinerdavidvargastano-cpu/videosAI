@@ -1,0 +1,33 @@
+# Los 3 estilos de animación
+
+Cada video usa uno solo, y la misma marca nunca repite el estilo en dos videos seguidos. Llevar la cuenta en la tabla de abajo.
+
+## A · Juguetes 3D
+- Muñequitos y objetos 3D (`src/tanosoft/led/kit3d.tsx`, `escenarios.tsx`, barco 3D en `src/marathon/primerCrucero.tsx`).
+- Cada ejemplo pasa en un ambiente de color o en un lugar (mar, puerto, cocina…), con la cámara girando.
+- Transiciones: cubo, iris, voltear, reloj, empujón. El número gigante cae golpeando y se queda en la esquina.
+
+## B · Papel recortado (scrapbook)
+- Todo en 2D, como recortes de papel, postales y fotos pegadas con cinta sobre un cuaderno o una mesa.
+- Movimiento tipo stop-motion: las piezas tiemblan y se mueven a 12 cuadros por segundo, con sombras de papel.
+- Garabatos a mano: flechas, círculos con marcador, sellos y notas adhesivas.
+- Transiciones: pasar la página, papel que se rasga, foto que cae encima.
+- Los números se escriben a mano con marcador.
+
+## C · Tipografía en movimiento
+- Fondos planos de un solo color a pantalla completa, que cambian con cada frase.
+- Palabras gigantes que entran golpeando, se estiran o se parten, acompañadas de íconos de línea sencillos.
+- Pantalla dividida en 2 o en 4, mapas y gráficos simples.
+- Cortes secos al ritmo de la voz, con zoom rápido o un destello de color.
+- El número sale en un contador que sube hasta el punto en que vamos.
+
+## Registro
+
+| Video | Marca | Estilo | Puntos / sorpresa | Regalo |
+|---|---|---|---|---|
+| APIs | TanoSoft | A | 5 / el 4.º | APIs gratis |
+| SQL y MySQL | TanoSoft | A | 4 pasos | juego + páginas gratis |
+| Python o JavaScript | TanoSoft | A | 5 rounds | guías gratis |
+| Tu primer programa | TanoSoft | A | paso a paso | código completo |
+| Algoritmo | TanoSoft | A | 4 / el 4.º | receta-algoritmo + 2 herramientas |
+| Primer crucero | Zen | A | 5 / el 4.º | checklist para empacar |

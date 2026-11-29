@@ -26,6 +26,26 @@ Todo lo que el usuario ha pedido, en un solo lugar. Se aplica a **todos** los vi
 
 **No repetir las mismas palabras de un video a otro** (2026-11-29): la estructura es la misma, pero el gancho, la promesa del regalo, el llamado a seguir, la frase de venta, el anuncio del próximo video y el cierre se dicen cada vez de otra forma. Antes de grabar, comparar el guion con los de los videos anteriores (`voz-*.json`) y cambiar cualquier frase repetida.
 
+## Variedad entre videos (2026-11-29)
+
+Los videos se estaban viendo iguales. Desde ahora:
+
+- **Números distintos**: cambiar cuántos puntos tiene la lista (3, 6, 7, 9…) según el tema, y cuál es el punto que sorprende (el segundo, el tercero, el último, el sexto…). **No repetir «el cuarto»** ni la misma cantidad dos videos seguidos. A veces el video no es una lista (comparación, historia, paso a paso).
+- **Regalos distintos**: nunca el mismo tipo de regalo dos videos seguidos. Tipos para rotar:
+  - lista para revisar (checklist)
+  - herramientas o apps gratis, comprobadas
+  - mapa o ruta con lugares
+  - calendario: la mejor época o el mejor día para algo
+  - frases o palabras útiles
+  - un reto o ejercicio para hacer hoy
+  - un truco extra secreto (un punto «de regalo» que no estaba en la lista)
+  - el código o la plantilla lista para copiar
+  - una comparación en una sola imagen
+- **3 estilos de animación**, rotando (nunca el mismo estilo dos videos seguidos de la misma marca). Detalle en `estilos.md`:
+  - **A · Juguetes 3D**
+  - **B · Papel recortado**
+  - **C · Tipografía en movimiento**
+
 ## Guion
 
 - Español de Colombia, en tú, tono de tutorial práctico.
