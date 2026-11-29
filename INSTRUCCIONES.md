@@ -45,7 +45,7 @@ Todo lo que el usuario ha pedido, en un solo lugar. Se aplica a **todos** los vi
 
 ## Miniatura (2026-11-29)
 
-- **Cada video se entrega con su miniatura** (PNG 1080×1920) para subirla como portada.
+- **Cada video se entrega con su miniatura** (PNG 1080×1920) para subirla como portada. Solo se manda la del video nuevo: una por video. (2026-11-29)
 - La miniatura también va como **primer fotograma del video**, así la plataforma no muestra una pantalla blanca aunque no se cambie la portada.
 - Diseño: título enorme de 2–5 palabras, un muñequito con emoción o el objeto del tema, el logo pequeño y alto contraste. Todo lo importante en el centro (las cuadrículas de perfil recortan arriba y abajo).
 - Se guardan en `miniaturas/` (en esta carpeta y en GitHub) y salen de las composiciones `Miniatura-*` de Remotion.

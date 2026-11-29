@@ -43,7 +43,8 @@ import { TanoFrontBack as TanoFrontBackCorto } from "./tanosoft/frontback/frontb
 import { TanoHtmlCssJs } from "./tanosoft/html/html";
 import { TanoApis } from "./tanosoft/serie/apis";
 import { TanoSql } from "./tanosoft/serie/sql";
-import { MiniApis, MiniFrontBack, MiniGit, MiniHtml, MiniLed, MiniSql } from "./tanosoft/serie/miniaturas";
+import { TanoPythonJs } from "./tanosoft/serie/pyjs";
+import { MiniApis, MiniFrontBack, MiniGit, MiniHtml, MiniLed, MiniPyJs, MiniSql } from "./tanosoft/serie/miniaturas";
 import { withCover } from "./tanosoft/serie/Miniatura";
 
 // Vertical 9:16 for Reels / TikTok / Shorts.
@@ -147,6 +148,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="TanoSoft-HtmlCssJs" component={withCover(TanoHtmlCssJs.Component, MiniHtml)} width={1080} height={1920} fps={30} durationInFrames={TanoHtmlCssJs.total} />
       <Composition id="TanoSoft-Apis" component={withCover(TanoApis.Component, MiniApis)} width={1080} height={1920} fps={30} durationInFrames={TanoApis.total} />
       <Composition id="TanoSoft-Sql" component={withCover(TanoSql.Component, MiniSql)} width={1080} height={1920} fps={30} durationInFrames={TanoSql.total} />
+      <Composition id="TanoSoft-PythonJs" component={withCover(TanoPythonJs.Component, MiniPyJs)} width={1080} height={1920} fps={30} durationInFrames={TanoPythonJs.total} />
       <Folder name="Miniaturas-TanoSoft">
         <Still id="Miniatura-GitGitHub" component={MiniGit} width={1080} height={1920} />
         <Still id="Miniatura-LedAzul" component={MiniLed} width={1080} height={1920} />
@@ -154,6 +156,7 @@ export const RemotionRoot: React.FC = () => {
         <Still id="Miniatura-HtmlCssJs" component={MiniHtml} width={1080} height={1920} />
         <Still id="Miniatura-Apis" component={MiniApis} width={1080} height={1920} />
         <Still id="Miniatura-Sql" component={MiniSql} width={1080} height={1920} />
+        <Still id="Miniatura-PythonJs" component={MiniPyJs} width={1080} height={1920} />
       </Folder>
 
       {/* Zen Travel Medellín: TikTok marathon, built from the website recording */}

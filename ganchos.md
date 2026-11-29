@@ -38,7 +38,7 @@ Van al final de todos los videos para que la gente siga la página y vea el sigu
 |---|---|
 | En el próximo video: [tema siguiente] y por qué es tan importante. Síguenos para no perdértelo. | (después de frontend y backend) «en el próximo video, cómo funcionan las APIs y por qué son tan importantes» |
 
-Cierres ya usados (no repetirlos tal cual): APIs → «En el próximo video: dónde guarda una app todo lo que sabe de ti. Sigue a TanoSoft para no perdértelo.» · SQL → «Y en el siguiente video, la pregunta del millón: ¿con qué empiezo, Python o JavaScript? Dale seguir a TanoSoft y te avisamos.»
+Cierres ya usados (no repetirlos tal cual): APIs → «En el próximo video: dónde guarda una app todo lo que sabe de ti. Sigue a TanoSoft para no perdértelo.» · SQL → «Y en el siguiente video, la pregunta del millón: ¿con qué empiezo, Python o JavaScript? Dale seguir a TanoSoft y te avisamos.» · Python/JS → «En el próximo video escribimos juntos tu primer programa, paso a paso. Activa la campanita de TanoSoft para que no se te pase.»
 
 ## Ganchos que ya usamos
 
@@ -51,4 +51,5 @@ Cierres ya usados (no repetirlos tal cual): APIs → «En el próximo video: dó
 | Si vas a crear tu primera página web, primero mira este video. | TanoSoft · HTML, CSS y JavaScript |
 | Estas son las cinco cosas que tienes que saber de las APIs, y la cuarta te va a volar la cabeza. | TanoSoft · APIs |
 | SQL y MySQL no son lo mismo, y casi todo el que empieza los confunde. | TanoSoft · SQL y MySQL |
+| ¿Qué es mejor para empezar a programar: Python o JavaScript? | TanoSoft · Python o JavaScript |
 | ¿Impresora o fotocopiadora? Si elegís mal, terminás pagando de más en cada hoja. | EdayCopy · Impresora |

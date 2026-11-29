@@ -63,3 +63,21 @@ export const MiniSql: React.FC = () => (
     <pointLight position={[0, 2.6, -1]} color="#9EE6FF" intensity={6} distance={8} />
   </Miniatura>
 );
+
+// Python vs JavaScript: the two fighters in the ring.
+const PY_M = { shirt: "#3E7C6B", hair: "#151515", skin: "#C98B5E" } as const;
+const JS_M = { shirt: "#E8B020", hair: "#B07A3A", skin: "#F1C9A5" } as const;
+const GloveM: React.FC<{ c: string }> = ({ c }) => (
+  <mesh position={[0, -0.02, 0.02]}>
+    <sphereGeometry args={[0.16, 16, 12]} />
+    <meshStandardMaterial color={c} roughness={0.4} />
+  </mesh>
+);
+export const MiniPyJs: React.FC = () => (
+  <Miniatura env="noche" title={["¿Python o", "JavaScript?"]} stamp="5 rounds y un ganador" stampColor="#EF4444" cam={[0, 1.5, 4.4]} look={[0, 1.55, 0]} ambient={0.85}>
+    <Toy position={[-0.7, 0, 0]} rotY={0.9} {...PY_M} anim="shake" tool={<GloveM c="#3E7C6B" />} />
+    <Toy position={[0.7, 0, 0]} rotY={-0.9} {...JS_M} anim="shake" phase={7} tool={<GloveM c="#E8B020" />} />
+    <Sparks origin={[0, 1.4, 0]} start={-10} count={30} color="#F3CF6A" seed="mp" speed={0.1} />
+    <pointLight position={[0, 3.5, 1.5]} color="#FFFFFF" intensity={14} distance={8} decay={1.2} />
+  </Miniatura>
+);
