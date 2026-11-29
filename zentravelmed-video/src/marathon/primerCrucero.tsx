@@ -1,3 +1,5 @@
+// STYLE A version (3D toys) of the first-cruise video, replaced on 2026-11-29 by primerCruceroPapel.tsx
+// (style B). Not registered in Root; kept for its reusable 3D props: Ship3D, Sea, Dock, Suitcase, Pool.
 // Zen Travel Medellín · "5 trucos para tu primer crucero" (2026-11-29).
 // Uses the series template (varied transitions, big numbers, gift badge) with Zen's own mark.
 // Worlds: open sea, the port, a cabin, the pool deck, the buffet, a bar at night, the phone,
@@ -35,7 +37,7 @@ const M: React.FC<{ c: string; r?: number; m?: number; e?: string; ei?: number }
   <meshStandardMaterial color={c} roughness={r} metalness={m} emissive={e ?? "#000000"} emissiveIntensity={ei} />
 );
 
-const Sea: React.FC<{ color?: string }> = ({ color = "#2E86C1" }) => {
+export const Sea: React.FC<{ color?: string }> = ({ color = "#2E86C1" }) => {
   const f = useCurrentFrame();
   return (
     <group>
@@ -58,7 +60,7 @@ const Sea: React.FC<{ color?: string }> = ({ color = "#2E86C1" }) => {
 };
 
 // A cruise ship, bow to +x. `rock` = how much it rolls.
-const Ship3D: React.FC<{ position?: V3; rotY?: number; scale?: number; rock?: number; children?: React.ReactNode; antenna?: boolean }> = ({
+export const Ship3D: React.FC<{ position?: V3; rotY?: number; scale?: number; rock?: number; children?: React.ReactNode; antenna?: boolean }> = ({
   position = [0, 0, 0],
   rotY = 0,
   scale = 1,
@@ -139,7 +141,7 @@ const Ship3D: React.FC<{ position?: V3; rotY?: number; scale?: number; rock?: nu
   );
 };
 
-const Suitcase: React.FC<{ position?: V3; rotation?: V3; scale?: number; color?: string; tag?: boolean }> = ({ position = [0, 0, 0], rotation = [0, 0, 0], scale = 1, color = "#E53935", tag }) => (
+export const Suitcase: React.FC<{ position?: V3; rotation?: V3; scale?: number; color?: string; tag?: boolean }> = ({ position = [0, 0, 0], rotation = [0, 0, 0], scale = 1, color = "#E53935", tag }) => (
   <group position={position} rotation={rotation} scale={scale}>
     <mesh position={[0, 0.42, 0]}>
       <boxGeometry args={[0.6, 0.8, 0.3]} />
@@ -170,7 +172,7 @@ const Suitcase: React.FC<{ position?: V3; rotation?: V3; scale?: number; color?:
   </group>
 );
 
-const Dock: React.FC<{ width?: number }> = ({ width = 9 }) => (
+export const Dock: React.FC<{ width?: number }> = ({ width = 9 }) => (
   <group>
     <mesh position={[0, 0.15, 2.2]}>
       <boxGeometry args={[width, 0.3, 2.6]} />
@@ -189,7 +191,7 @@ const Dock: React.FC<{ width?: number }> = ({ width = 9 }) => (
   </group>
 );
 
-const Pool: React.FC<{ splash?: number }> = ({ splash = 0 }) => (
+export const Pool: React.FC<{ splash?: number }> = ({ splash = 0 }) => (
   <group>
     <mesh position={[0, 0.15, 0]}>
       <boxGeometry args={[3.2, 0.3, 1.8]} />
@@ -1068,7 +1070,7 @@ const ZenBug: React.FC = () => (
   </div>
 );
 
-export const ZenPrimerCrucero = makeSerieVideo({
+export const ZenPrimerCrucero3D = makeSerieVideo({
   voice,
   voiceFolder: "zen-primer-crucero",
   rate: 1.2,
@@ -1091,7 +1093,7 @@ export const ZenPrimerCrucero = makeSerieVideo({
 });
 
 // ---------- Thumbnail (also frame 0 of the video) ----------
-export const MiniZenPrimerCrucero: React.FC = () => (
+export const MiniZenPrimerCrucero3D: React.FC = () => (
   <AbsoluteFill>
     <World env="atardecer" floor={null} cam={[0.4, 4.4, 12.5]} look={[0, 4.0, 0]}>
       <Sea color="#4A5E8A" />

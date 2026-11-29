@@ -1,5 +1,5 @@
 {
-  "nota": "Zen Travel Medellín · 5 trucos para tu primer crucero (el cuarto: el barco no te espera y vale la hora del barco). Regalo: lista para empacar. Venta: especialistas en grupos de Royal Caribbean, te cotiza una persona. Próximo video: la maleta de mano. Ejecuta: npm run voz -- --video zen-primer-crucero",
+  "nota": "Zen Travel Medellín · 6 trucos para tu primer crucero (ESTILO B, papel recortado). Sorpresa: el sexto (el barco no te espera y vale la hora del barco). Regalo: truco extra secreto (ganchos con imán). Venta: grupos de Royal Caribbean, te atiende una persona. Próximo video: la maleta de mano. Ejecuta: npm run voz -- --video zen-primer-crucero",
   "voz": "kd5kUGaa17tlaf9G7ZXj",
   "voz_nombre": "Valentina - Friendly Woman (colombiana), voz fija de Zen Travel Medellín desde el 2026-11-29",
   "modelo": "eleven_v3",
@@ -12,51 +12,55 @@
     "Sen": "Zen",
     "Trável": "Travel"
   },
-  "verificacion": "Comprobado el 2026-11-29. (1) En el puerto entregas la maleta grande a los maleteros con la etiqueta de tu camarote y llega horas después; los camarotes suelen abrir hacia la 1–2 p. m. del día de embarque; las navieras recomiendan una maleta de mano con documentos, medicamentos y vestido de baño (royalcaribbean.com/guides/first-time-cruise-tips; royalcaribbeanblog.com). (2) El bufé y el restaurante principal van incluidos; los restaurantes de especialidad y la mayoría de bebidas (alcohol, gaseosas) se pagan aparte o con paquete (política general de Royal Caribbean y otras navieras). (3) En alta mar el celular puede conectarse a la red celular del barco, que cobra roaming marítimo aparte de tu plan; se recomienda modo avión y el wifi del barco. (4) Quien no regresa antes de la hora de abordar en un puerto se queda: el barco zarpa y el pasajero paga su traslado al siguiente puerto; la hora oficial a bordo es la hora del barco, que puede no coincidir con la del puerto ni con la del celular. (5) Los camarotes en la mitad del barco y en cubiertas bajas son los que menos movimiento sienten (cruisecritic.com, nerdwallet.com, royalcaribbeanblog.com 2025). Regalo: lista general de equipaje; las noches elegantes existen en Royal Caribbean ('noche de vestirse bien'). Lo de 'especialistas en grupos de Royal Caribbean' y 'atención humana' sale de la página de Zen Travel.",
+  "verificacion": "Comprobado el 2026-11-29. (1) En el puerto entregas la maleta grande a los maleteros con la etiqueta de tu camarote y llega horas después; los camarotes suelen abrir hacia la 1–2 p. m. del día de embarque; las navieras recomiendan una maleta de mano con documentos, medicamentos y vestido de baño (royalcaribbean.com/guides/first-time-cruise-tips; royalcaribbeanblog.com). (2) El bufé y el restaurante principal van incluidos; los restaurantes de especialidad y la mayoría de bebidas (alcohol, gaseosas) se pagan aparte o con paquete (política general de Royal Caribbean y otras navieras). (3) En alta mar el celular puede conectarse a la red celular del barco, que cobra roaming marítimo aparte de tu plan; se recomienda modo avión y el wifi del barco. (4) Quien no regresa antes de la hora de abordar en un puerto se queda: el barco zarpa y el pasajero paga su traslado al siguiente puerto; la hora oficial a bordo es la hora del barco, que puede no coincidir con la del puerto ni con la del celular. (5) Los camarotes en la mitad del barco y en cubiertas bajas son los que menos movimiento sienten (cruisecritic.com, nerdwallet.com, royalcaribbeanblog.com 2025). Simulacro: el simulacro de seguridad (muster drill) es obligatorio para todos los pasajeros al inicio del crucero por el convenio SOLAS; Royal Caribbean lo hace con su app y la visita a la estación de reunión. Regalo: las paredes de casi todos los camarotes son de acero, así que los ganchos con imán se pegan (cruisecritic.com 'best magnetic hooks', cruisemummy.co.uk); la ducha no es metálica. Lo de 'especialistas en grupos de Royal Caribbean' y 'atención humana' sale de la página de Zen Travel.",
   "escenas": [
     {
       "pieza": "Gancho",
-      "texto": "Si vas a hacer tu primer crucero, primero mira este video. Te traigo cinco trucos, y el cuarto casi nadie lo sabe."
+      "texto": "¿Primer crucero? Antes de empacar, mira esto: seis trucos, y el último te puede dejar en tierra."
     },
     {
       "pieza": "Promesa del regalo",
-      "texto": "Y no te vayas antes de tiempo: al final te dejo la lista para empacar, para que no se te quede nada."
+      "texto": "Quédate hasta el final, que te guardé un truco extra que casi nadie usa."
     },
     {
       "pieza": "1 Maleta de mano",
-      "texto": "Uno: lleva una maleta de mano. La grande la entregas en el puerto y llega a tu camarote horas después. Ahí metes el pasaporte, tus medicamentos y el vestido de baño, y estrenas la piscina desde el primer día."
+      "texto": "Uno: lleva maleta de mano. La grande llega a tu camarote horas después, así que ahí van el pasaporte, tus remedios y el vestido de baño."
     },
     {
       "pieza": "2 Lo que se paga",
-      "texto": "Dos: no todo está incluido. El bufé y el restaurante principal sí, pero los restaurantes especiales y casi todas las bebidas se pagan aparte. Pregunta antes, y la cuenta no te asusta."
-    },
-    {
-      "pieza": "Seguir",
-      "texto": "¿Te está sirviendo? Sigue a Sen Trável Medellín, que en cada video te llevamos a un destino nuevo."
+      "texto": "Dos: el bufé y el restaurante principal están incluidos, pero casi todas las bebidas y los restaurantes especiales se pagan aparte. Pregunta antes."
     },
     {
       "pieza": "3 Modo avión",
-      "texto": "Tres: al zarpar, pon el celular en modo avión. En alta mar se conecta a la antena del barco y te pueden cobrar un roaming carísimo. Mejor usa el wifi de a bordo."
+      "texto": "Tres: al zarpar, modo avión. En alta mar el celular se pega a la antena del barco y el roaming sale carísimo. Usa el wifi de a bordo."
     },
     {
-      "pieza": "4 El barco no espera",
-      "texto": "Y el cuarto, el que casi nadie sabe: en cada puerto, si no vuelves a tiempo, el barco se va sin ti. Y ojo: la hora que manda es la del barco, no la de tu celular."
+      "pieza": "Seguir",
+      "texto": "¿Te está sirviendo? Dale seguir a Sen Trável Medellín, que aquí viajamos contigo en cada video."
     },
     {
-      "pieza": "5 Mareo",
-      "texto": "Cinco: si te mareas fácil, pide un camarote en la mitad del barco y en una cubierta baja. Ahí es donde menos se siente el vaivén."
+      "pieza": "4 Mareo",
+      "texto": "Cuatro: ¿te mareas? Pide camarote en la mitad del barco y en una cubierta baja. Ahí se siente menos el vaivén."
+    },
+    {
+      "pieza": "5 Simulacro",
+      "texto": "Cinco: el primer día hay simulacro de seguridad, y es obligatorio. Te enseñan a dónde ir si pasa algo, así que no te lo saltes."
+    },
+    {
+      "pieza": "6 El barco no espera",
+      "texto": "Y el seis, el que te puede dejar en tierra: en cada puerto, si no vuelves a tiempo, el barco zarpa sin ti. Y la hora que cuenta es la del barco, no la de tu celular."
     },
     {
       "pieza": "Regalo",
-      "texto": "Y aquí va tu regalo, tómale captura: pasaporte y documentos, maleta de mano para el primer día, bloqueador, algo para el mareo, una pinta elegante para la noche de gala y un bolsito para bajar en los puertos."
+      "texto": "Tu truco extra: casi todas las paredes del camarote son de metal. Lleva unos ganchos con imán y tendrás dónde colgar todo."
     },
     {
       "pieza": "Venta",
-      "texto": "¿Te da pereza organizarlo todo? En Sen Trável Medellín somos especialistas en grupos de Royal Caribbean, y una persona, no un robot, te cotiza el crucero a tu comodidad y como tú lo deseas."
+      "texto": "¿Prefieres que alguien lo organice por ti? En Sen Trável Medellín somos especialistas en grupos de Royal Caribbean. Te atiende una persona y te cotiza como tú lo deseas."
     },
     {
       "pieza": "Próximo video",
-      "texto": "En el próximo video: cómo armar la maleta de mano perfecta para tu vuelo. Síguenos para que no te lo pierdas, y escríbenos por WhatsApp."
+      "texto": "En el próximo video: la maleta de mano perfecta para tu vuelo. Síguenos, y si ya quieres tu crucero, escríbenos por WhatsApp."
     }
   ]
 }

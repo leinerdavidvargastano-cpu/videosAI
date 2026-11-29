@@ -34,7 +34,7 @@ import { EdayCTA } from "./edaycopy/scenes/EdayCTA";
 import { AtascosVideo, atascosTotal } from "./atascos/AtascosVideo";
 import { ZenCartagena, ZenCotizar, ZenCruceros, ZenPersonas } from "./marathon/videos";
 import { ZenJapon } from "./marathon/japon";
-import { MiniZenPrimerCrucero, ZenPrimerCrucero } from "./marathon/primerCrucero";
+import { MiniZenPrimerCrucero, ZenPrimerCrucero } from "./marathon/primerCruceroPapel";
 import { EdayImpresora } from "./edaycopy/impresora";
 import { EdayAdPost } from "./edaycopy/AdPost";
 import { TanoGitGitHub } from "./tanosoft/gitgithub";

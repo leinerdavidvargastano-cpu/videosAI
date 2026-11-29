@@ -16,6 +16,7 @@ import { AbsoluteFill, Easing, interpolate, Sequence, staticFile, useCurrentFram
 import { Captions, Word } from "../../atascos/Captions";
 import { sans, serif } from "../../fonts";
 import { TanoMark } from "../gitgithub";
+import { drop, page, tear } from "../../estilos/papel";
 
 const FPS = 30;
 const W = 1080;
@@ -25,7 +26,7 @@ const TAIL = 4;
 const END_HOLD = 90;
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 
-export type Trans = "cube" | "flip" | "iris" | "clock" | "slide" | "wipe" | "push";
+export type Trans = "cube" | "flip" | "iris" | "clock" | "slide" | "wipe" | "push" | "page" | "tear" | "drop";
 export type SerieShot = { C: React.FC; w?: number; t?: Trans };
 export type SerieStep = { name: string; shots: SerieShot[]; n?: number; hold?: number };
 
@@ -49,9 +50,28 @@ const presentation = (t: Trans, k: number): TransitionPresentation<any> => {
       return wipe({ direction: k % 2 ? "from-top-left" : "from-left" });
     case "push":
       return pushCut();
+    case "page":
+      return page();
+    case "tear":
+      return tear();
+    case "drop":
+      return drop();
   }
 };
-const TLEN: Record<Trans, number> = { cube: 14, flip: 14, iris: 12, clock: 14, slide: 12, wipe: 12, push: 10 };
+const TLEN: Record<Trans, number> = { cube: 14, flip: 14, iris: 12, clock: 14, slide: 12, wipe: 12, push: 10, page: 14, tear: 12, drop: 10 };
+
+const SFX: Record<Trans, string> = {
+  push: "sfx/impact_1.wav",
+  cube: "sfx/swipe_1.wav",
+  flip: "sfx/swipe_1.wav",
+  iris: "sfx/whoosh_1.wav",
+  clock: "sfx/whoosh_1.wav",
+  slide: "sfx/whoosh_1.wav",
+  wipe: "sfx/whoosh_1.wav",
+  page: "sfx/swipe_1.wav",
+  tear: "sfx/glitch_1.wav",
+  drop: "sfx/pop_2.wav",
+};
 
 // Big number that slams in the middle and then parks in the top-right corner ("3 de 5").
 const NumberSlam: React.FC<{ n: number; of: number }> = ({ n, of }) => {
@@ -125,6 +145,9 @@ export const makeSerieVideo = ({
   giftStep,
   music = "music/playful.wav",
   brand,
+  cycle,
+  Num,
+  Badge,
 }: {
   voice: VoiceManifest;
   voiceFolder: string;
@@ -135,7 +158,15 @@ export const makeSerieVideo = ({
   music?: string;
   // Another client's look (Zen Travel…): its own corner mark and caption colours.
   brand?: { Bug: React.FC; highlight: string; captionBox: string; base: string };
+  // Look of the style (A 3D toys by default; B paper passes its own): transition order,
+  // the list number and the "gift at the end" badge.
+  cycle?: Trans[];
+  Num?: React.FC<{ n: number; of: number }>;
+  Badge?: React.FC;
 }) => {
+  const order = cycle ?? CYCLE;
+  const Numero = Num ?? NumberSlam;
+  const Insignia = Badge ?? GiftBadge;
   const Bug = brand?.Bug ?? BrandBug;
   const seconds = steps.map((_, i) => voice.seconds[i] ?? 3);
   const durations = seconds.map((s, i) => Math.ceil((s / rate) * FPS) + VOICE_DELAY + TAIL + (steps[i].hold ?? 0) + (i === steps.length - 1 ? END_HOLD : 0));
@@ -150,8 +181,8 @@ export const makeSerieVideo = ({
     let at = 0;
     step.shots.forEach((s, k) => {
       const len = k === step.shots.length - 1 ? durations[i] - at : Math.round((durations[i] * (s.w ?? 1)) / wsum);
-      let t = s.t ?? CYCLE[cyc % CYCLE.length];
-      if (flat.length && t === flat[flat.length - 1].t) t = CYCLE[(cyc + 1) % CYCLE.length];
+      let t = s.t ?? order[cyc % order.length];
+      if (flat.length && t === flat[flat.length - 1].t) t = order[(cyc + 1) % order.length];
       cyc++;
       flat.push({ C: s.C, len, t, at: starts[i] + at });
       at += len;
@@ -173,6 +204,8 @@ export const makeSerieVideo = ({
 
   const Component: React.FC = () => (
     <AbsoluteFill style={{ background: brand?.base ?? "#1B1220" }}>
+      {/* own stacking context, so transitions that raise a shot (page, tear, drop) never cover the overlays */}
+      <AbsoluteFill style={{ isolation: "isolate" }}>
       <TransitionSeries>
         {flat.flatMap((s, k) => {
           // Each sequence is stretched by the length of the transition that follows it,
@@ -190,15 +223,16 @@ export const makeSerieVideo = ({
           return items;
         })}
       </TransitionSeries>
+      </AbsoluteFill>
 
       <Bug />
       <Sequence durationInFrames={starts[giftStep]} layout="none">
-        <GiftBadge />
+        <Insignia />
       </Sequence>
       {steps.map((st, i) =>
         st.n ? (
           <Sequence key={`n${i}`} from={starts[i]} durationInFrames={durations[i]} layout="none">
-            <NumberSlam n={st.n} of={listOf} />
+            <Numero n={st.n} of={listOf} />
           </Sequence>
         ) : null,
       )}
@@ -209,7 +243,7 @@ export const makeSerieVideo = ({
       {flat.map((s, k) =>
         k === 0 ? null : (
           <Sequence key={`sfx${k}`} name="SFX transición" from={s.at} durationInFrames={14} layout="none">
-            <Audio src={staticFile(s.t === "push" ? "sfx/impact_1.wav" : s.t === "cube" || s.t === "flip" ? "sfx/swipe_1.wav" : "sfx/whoosh_1.wav")} volume={0.28} />
+            <Audio src={staticFile(SFX[s.t])} volume={0.28} />
           </Sequence>
         ),
       )}

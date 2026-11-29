@@ -8,6 +8,7 @@ Cada video usa uno solo, y la misma marca nunca repite el estilo en dos videos s
 - Transiciones: cubo, iris, voltear, reloj, empujón. El número gigante cae golpeando y se queda en la esquina.
 
 ## B · Papel recortado (scrapbook)
+- Kit: `src/estilos/papel.tsx` (Desk, Sticker, Emoji, Paper, Tape, Hand, Strip, Note, Stamp, Doodle, PaperNumber, NoteBadge y las transiciones page, tear y drop). Ejemplo: `src/marathon/primerCruceroPapel.tsx`. En `makeSerieVideo` se pasa `cycle`, `Num: PaperNumber` y `Badge: NoteBadge`.
 - Todo en 2D, como recortes de papel, postales y fotos pegadas con cinta sobre un cuaderno o una mesa.
 - Movimiento tipo stop-motion: las piezas tiemblan y se mueven a 12 cuadros por segundo, con sombras de papel.
 - Garabatos a mano: flechas, círculos con marcador, sellos y notas adhesivas.
@@ -30,4 +31,4 @@ Cada video usa uno solo, y la misma marca nunca repite el estilo en dos videos s
 | Python o JavaScript | TanoSoft | A | 5 rounds | guías gratis |
 | Tu primer programa | TanoSoft | A | paso a paso | código completo |
 | Algoritmo | TanoSoft | A | 4 / el 4.º | receta-algoritmo + 2 herramientas |
-| Primer crucero | Zen | A | 5 / el 4.º | checklist para empacar |
+| Primer crucero (rehecho 2026-11-29) | Zen | B | 6 / el último (el 6.º) | truco extra secreto (ganchos con imán) |
