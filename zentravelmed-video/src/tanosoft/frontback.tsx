@@ -668,6 +668,396 @@ const Iceberg: React.FC = () => {
   );
 };
 
+// ---------- Extra shots (1-minute version) ----------
+// A database drawn as a cylinder.
+const Database: React.FC<{ width: number; glow?: boolean }> = ({ width, glow }) => {
+  const h = width * 0.28;
+  return (
+    <div style={{ width, position: "relative", filter: glow ? "drop-shadow(0 0 30px rgba(34,197,94,0.6))" : "drop-shadow(0 20px 30px rgba(0,0,0,0.45))" }}>
+      {[0, 1, 2].map((k) => (
+        <div key={k} style={{ position: "relative", height: width * 0.32, marginTop: k ? -h * 0.5 : 0 }}>
+          <div style={{ position: "absolute", top: h * 0.5, left: 0, right: 0, bottom: -h * 0.5, background: [T.wine, "#8E2A42", T.rose][k], borderRadius: `0 0 ${width / 2}px ${width / 2}px / 0 0 ${h / 2}px ${h / 2}px` }} />
+          <div style={{ position: "absolute", top: 0, left: 0, right: 0, height: h, borderRadius: "50%", background: k === 0 ? T.beige : "transparent", border: k === 0 ? "none" : `4px solid rgba(255,255,255,0.25)`, boxSizing: "border-box" }} />
+        </div>
+      ))}
+    </div>
+  );
+};
+
+// Hook 2: "if you're going to build an app": a phone blueprint with an idea.
+const AppIdea: React.FC = () => {
+  const frame = useCurrentFrame();
+  const draw = interpolate(frame, [4, 30], [0, 1], ease);
+  return (
+    <AbsoluteFill style={{ fontFamily: sans }}>
+      <Centered top={330}>
+        <Pill bg={T.beige} color={T.ink} size={52} p={pop(frame, 0)}>
+          ¿Vas a crear una app? 📲
+        </Pill>
+      </Centered>
+      <div style={{ position: "absolute", top: 480, left: 190, width: 700, height: 760, borderRadius: 30, background: "#1E3A5F", backgroundImage: "linear-gradient(rgba(255,255,255,0.08) 2px, transparent 2px), linear-gradient(90deg, rgba(255,255,255,0.08) 2px, transparent 2px)", backgroundSize: "50px 50px", boxShadow: "0 30px 60px rgba(0,0,0,0.5)", rotate: "-2deg", translate: `0px ${slide(frame, 0, 12) * 900}px` }}>
+        <svg width={700} height={760} style={{ position: "absolute", inset: 0 }}>
+          <rect x={230} y={90} width={240} height={460} rx={36} fill="none" stroke="#FFFFFF" strokeWidth={6} pathLength={1} strokeDasharray="1 1" strokeDashoffset={1 - draw} />
+          {[0, 1, 2].map((k) => (
+            <rect key={k} x={260} y={170 + k * 90} width={180} height={60} rx={12} fill="none" stroke={T.beige} strokeWidth={5} pathLength={1} strokeDasharray="1 1" strokeDashoffset={1 - interpolate(frame, [14 + k * 5, 30 + k * 5], [0, 1], clamp)} />
+          ))}
+          <circle cx={350} cy={490} r={26} fill="none" stroke={T.green} strokeWidth={5} opacity={pop(frame, 32)} />
+        </svg>
+        <div style={{ position: "absolute", top: 600, left: 0, right: 0, textAlign: "center", fontFamily: mono, fontWeight: 700, fontSize: 38, color: "#FFFFFF", opacity: pop(frame, 30) }}>mi-app · plano v1</div>
+      </div>
+      <div style={{ position: "absolute", top: 440, right: 90, fontSize: 150, opacity: pop(frame, 22), scale: String(0.4 + 0.6 * pop(frame, 22)), rotate: `${Math.sin(frame / 5) * 10}deg` }}>💡</div>
+      <div style={{ position: "absolute", top: 1170, left: 0, right: 0, display: "flex", justifyContent: "center" }}>
+        <Pill bg={T.wine} size={48} rotate={-2} p={pop(frame, 38)}>
+          Primero entiende esto 👇
+        </Pill>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+// Frontend 3: a balance: pretty is good, easy to use weighs more.
+const PrettyEasy: React.FC = () => {
+  const frame = useCurrentFrame();
+  const tilt = interpolate(frame, [18, 34], [0, 12], { ...clamp, easing: Easing.bezier(0.34, 1.56, 0.64, 1) });
+  const pan = (label: string, sub: string, color: string, dark: boolean, side: -1 | 1, at: number) => {
+    const y = side * Math.sin((tilt * Math.PI) / 180) * 330;
+    return (
+      <div style={{ position: "absolute", left: 540 + side * 330 - 190, top: 620 - y, width: 380, display: "flex", flexDirection: "column", alignItems: "center" }}>
+        <div style={{ width: 4, height: 120, background: T.sand }} />
+        <div style={{ width: 380, background: color, color: dark ? T.ink : "#FFFFFF", borderRadius: "0 0 190px 190px", padding: "34px 10px 50px", textAlign: "center", fontWeight: 900, boxShadow: "0 20px 40px rgba(0,0,0,0.4)", opacity: pop(frame, at), scale: String(0.5 + 0.5 * pop(frame, at)) }}>
+          <div style={{ fontSize: 56 }}>{label}</div>
+          <div style={{ fontSize: 34, marginTop: 6, opacity: 0.8 }}>{sub}</div>
+        </div>
+      </div>
+    );
+  };
+  return (
+    <AbsoluteFill style={{ fontFamily: sans }}>
+      <div style={{ position: "absolute", top: 560, left: 515, width: 50, height: 560, background: T.sand, borderRadius: 25 }} />
+      <div style={{ position: "absolute", top: 1100, left: 390, width: 300, height: 50, background: T.sand, borderRadius: 25 }} />
+      <div style={{ position: "absolute", top: 590, left: 200, width: 680, height: 30, background: T.beige, borderRadius: 15, rotate: `${-tilt}deg` }} />
+      {pan("✨ Bonito", "se ve bien", T.beige, true, 1, 4)}
+      {pan("👌 Fácil", "de usar", T.wine, false, -1, 10)}
+      <Centered top={330}>
+        <Pill bg={T.green} color="#052E16" size={48} p={pop(frame, 34)}>
+          Fácil de usar pesa más
+        </Pill>
+      </Centered>
+    </AbsoluteFill>
+  );
+};
+
+// Frontend tools 1: HTML, CSS and JavaScript stack up like layers.
+const ThreeLayers: React.FC = () => {
+  const frame = useCurrentFrame();
+  const layers = [
+    { n: "HTML", e: "🧱", t: "la estructura", c: "#E07A5F", at: 4 },
+    { n: "CSS", e: "🎨", t: "el estilo", c: "#3D8BD9", at: 22 },
+    { n: "JavaScript", e: "⚡", t: "que reaccione", c: "#E9C46A", at: 40 },
+  ];
+  return (
+    <AbsoluteFill style={{ fontFamily: sans }}>
+      {layers.map((l, i) => {
+        const p = interpolate(frame, [l.at, l.at + 12], [0, 1], { ...clamp, easing: Easing.bezier(0.34, 1.4, 0.64, 1) });
+        return (
+          <div
+            key={l.n}
+            style={{
+              position: "absolute",
+              left: 110,
+              top: 1000 - i * 250,
+              width: 860,
+              height: 210,
+              borderRadius: 34,
+              background: l.c,
+              display: "flex",
+              alignItems: "center",
+              gap: 30,
+              padding: "0 40px",
+              boxSizing: "border-box",
+              boxShadow: "0 24px 40px rgba(0,0,0,0.45)",
+              translate: `0px ${(1 - p) * -900}px`,
+              opacity: frame >= l.at ? 1 : 0,
+              rotate: `${(i - 1) * 1.5}deg`,
+            }}
+          >
+            <span style={{ fontSize: 110 }}>{l.e}</span>
+            <div>
+              <div style={{ fontFamily: mono, fontWeight: 900, fontSize: 72, color: T.ink }}>{l.n}</div>
+              <div style={{ fontWeight: 800, fontSize: 42, color: "rgba(42,14,21,0.8)" }}>{l.t}</div>
+            </div>
+          </div>
+        );
+      })}
+    </AbsoluteFill>
+  );
+};
+
+// Frontend tools 2: the same button: bare HTML → styled with CSS → reacts with JavaScript.
+const ButtonEvolve: React.FC = () => {
+  const frame = useCurrentFrame();
+  const styled = interpolate(frame, [22, 34], [0, 1], ease);
+  const tapT = interpolate(frame, [46, 56], [0, 1], ease);
+  const pressed = frame >= 56 && frame < 62;
+  const reacted = frame >= 58;
+  const stage = frame < 22 ? 0 : frame < 46 ? 1 : 2;
+  const code = [
+    { c: "#E07A5F", t: '<button>Pedir</button>' },
+    { c: "#3D8BD9", t: "button { color: vino; }" },
+    { c: "#E9C46A", t: "onclick → ¡Listo! ✅" },
+  ];
+  return (
+    <AbsoluteFill style={{ fontFamily: sans }}>
+      <div style={{ position: "absolute", top: 340, left: 70, width: 940, background: "#1A0D12", borderRadius: 26, border: "3px solid #334155", padding: "26px 32px", boxSizing: "border-box", display: "flex", flexDirection: "column", gap: 14 }}>
+        {code.map((l, i) => (
+          <div key={i} style={{ fontFamily: mono, fontWeight: 700, fontSize: 40, color: l.c, opacity: i <= stage ? 1 : 0.15 }}>
+            {l.t}
+          </div>
+        ))}
+      </div>
+      <div style={{ position: "absolute", top: 760, left: 0, right: 0, display: "flex", justifyContent: "center" }}>
+        <div
+          style={{
+            fontFamily: styled > 0.5 ? sans : "'Times New Roman', serif",
+            fontWeight: styled > 0.5 ? 900 : 400,
+            fontSize: lerp(40, 70, styled),
+            padding: `${lerp(6, 34, styled)}px ${lerp(14, 90, styled)}px`,
+            background: reacted ? T.green : styled > 0.5 ? T.wine : "#E5E7EB",
+            color: styled > 0.5 ? "#FFFFFF" : "#111111",
+            border: styled > 0.5 ? "none" : "2px solid #767676",
+            borderRadius: lerp(3, 999, styled),
+            boxShadow: styled > 0.5 ? "0 20px 40px rgba(0,0,0,0.45)" : "none",
+            scale: pressed ? "0.9" : "1",
+          }}
+        >
+          {reacted ? "✅ ¡Listo!" : "Pedir"}
+        </div>
+      </div>
+      <div style={{ position: "absolute", left: lerp(860, 600, tapT), top: lerp(1300, 860, tapT), fontSize: 130, opacity: frame >= 44 ? 1 : 0, scale: pressed ? "0.85" : "1" }}>👆</div>
+      <div style={{ position: "absolute", top: 1120, left: 0, right: 0, display: "flex", justifyContent: "center", gap: 18 }}>
+        {["HTML", "CSS", "JS"].map((t, i) => (
+          <span key={t} style={{ fontFamily: mono, fontWeight: 900, fontSize: 40, padding: "8px 26px", borderRadius: 16, background: i <= stage ? ["#E07A5F", "#3D8BD9", "#E9C46A"][i] : "rgba(255,255,255,0.1)", color: i <= stage ? T.ink : "rgba(255,255,255,0.4)" }}>
+            {t}
+          </span>
+        ))}
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+// Backend tools 1: languages on the server: Python and JavaScript (Node.js).
+const LangCards: React.FC = () => {
+  const frame = useCurrentFrame();
+  const cards = [
+    { n: "Python", e: "🐍", code: ["def pagar(total):", "  guardar(total)"], c: "#3D8BD9", at: 0 },
+    { n: "JavaScript", e: "🟨", code: ["app.post('/pagar',", "  guardar)"], c: "#E9C46A", at: 10, badge: "Node.js" },
+  ];
+  return (
+    <AbsoluteFill style={{ fontFamily: sans }}>
+      <Centered top={320}>
+        <Pill bg={T.wine} size={50} p={pop(frame, 0)}>
+          ⚙️ En el servidor
+        </Pill>
+      </Centered>
+      {cards.map((k, i) => {
+        const typed = Math.floor(interpolate(frame, [k.at + 12, k.at + 40], [0, 40], clamp));
+        return (
+          <div key={k.n} style={{ position: "absolute", top: 470 + i * 400, left: 80, width: 920, height: 350, background: CREAM, borderRadius: 34, borderLeft: `20px solid ${k.c}`, boxSizing: "border-box", padding: "28px 36px", boxShadow: "0 24px 44px rgba(0,0,0,0.4)", translate: `${slide(frame, k.at, 12) * (i ? 1000 : -1000)}px 0px` }}>
+            <div style={{ display: "flex", alignItems: "center", gap: 20 }}>
+              <span style={{ fontSize: 80 }}>{k.e}</span>
+              <span style={{ fontSize: 66, fontWeight: 900, color: T.ink }}>{k.n}</span>
+              {k.badge ? <span style={{ marginLeft: "auto", fontFamily: mono, fontWeight: 900, fontSize: 36, background: T.green, color: "#052E16", padding: "6px 20px", borderRadius: 999 }}>{k.badge}</span> : null}
+            </div>
+            <div style={{ marginTop: 20, background: "#1A0D12", borderRadius: 18, padding: "18px 24px", fontFamily: mono, fontWeight: 700, fontSize: 38, color: T.beige, whiteSpace: "pre", height: 120 }}>
+              {k.code.join("\n").slice(0, typed)}
+              <span style={{ opacity: frame % 16 < 8 ? 1 : 0 }}>▌</span>
+            </div>
+          </div>
+        );
+      })}
+    </AbsoluteFill>
+  );
+};
+
+// Backend tools 2: the database is the pantry: everything the app must remember.
+const Pantry: React.FC = () => {
+  const frame = useCurrentFrame();
+  const jars = [
+    { e: "👤", t: "usuarios", c: T.beige },
+    { e: "🧾", t: "pedidos", c: T.rose },
+    { e: "💳", t: "pagos", c: T.green },
+    { e: "🍕", t: "menú", c: T.sand },
+  ];
+  return (
+    <AbsoluteFill style={{ fontFamily: sans }}>
+      <Centered top={320}>
+        <Pill bg={T.beige} color={T.ink} size={50} p={pop(frame, 0)}>
+          🗄️ Base de datos = la despensa
+        </Pill>
+      </Centered>
+      <div style={{ position: "absolute", top: 470, left: 70, width: 600, height: 720, background: "#5A3A2E", borderRadius: 24, border: "16px solid #3E2820", boxSizing: "border-box", boxShadow: "0 30px 60px rgba(0,0,0,0.5)" }}>
+        {[0, 1].map((row) => (
+          <div key={row} style={{ position: "absolute", left: 0, right: 0, top: 40 + row * 330, height: 300, display: "flex", justifyContent: "space-around", alignItems: "flex-end", borderBottom: "18px solid #3E2820" }}>
+            {jars.slice(row * 2, row * 2 + 2).map((j, k) => {
+              const at = 6 + (row * 2 + k) * 6;
+              return (
+                <div key={j.t} style={{ width: 220, display: "flex", flexDirection: "column", alignItems: "center", opacity: pop(frame, at), translate: `0px ${slide(frame, at, 12) * -300}px` }}>
+                  <div style={{ width: 120, height: 26, background: j.c, borderRadius: 8 }} />
+                  <div style={{ width: 170, height: 200, background: "rgba(255,255,255,0.22)", border: "5px solid rgba(255,255,255,0.5)", borderRadius: "16px 16px 30px 30px", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 6 }}>
+                    <span style={{ fontSize: 70 }}>{j.e}</span>
+                    <span style={{ fontWeight: 900, fontSize: 30, color: "#FFFFFF", background: "rgba(0,0,0,0.35)", padding: "2px 12px", borderRadius: 10 }}>{j.t}</span>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        ))}
+      </div>
+      <div style={{ position: "absolute", top: 640, right: 90, opacity: pop(frame, 30), scale: String(0.5 + 0.5 * pop(frame, 30)) }}>
+        <Database width={250} />
+        <div style={{ textAlign: "center", marginTop: 50, fontFamily: mono, fontWeight: 700, fontSize: 34, color: T.beige }}>base de datos</div>
+      </div>
+      <div style={{ position: "absolute", top: 520, right: 150, fontSize: 90, opacity: pop(frame, 36) }}>🧠</div>
+    </AbsoluteFill>
+  );
+};
+
+// Example 2: the backend saves the order in the database.
+const SaveDb: React.FC = () => {
+  const frame = useCurrentFrame();
+  const fly = interpolate(frame, [8, 24], [0, 1], ease);
+  const rows = [
+    { id: "#1022", m: "$32.000", s: "✅" },
+    { id: "#1023", m: "$18.500", s: "✅" },
+  ];
+  const newRow = pop(frame, 26);
+  return (
+    <AbsoluteFill style={{ fontFamily: sans }}>
+      <div style={{ position: "absolute", top: 340, left: 80, opacity: pop(frame, 0) }}>
+        <Server width={260} ok={pop(frame, 4)} />
+        <div style={{ textAlign: "center", marginTop: 10, fontWeight: 900, fontSize: 36, color: "#FFFFFF" }}>💳 Tarjeta OK</div>
+      </div>
+      <div style={{ position: "absolute", top: 360, right: 110, opacity: pop(frame, 2) }}>
+        <Database width={230} glow={frame >= 26} />
+      </div>
+      <div style={{ position: "absolute", top: lerp(450, 470, fly), left: lerp(380, 720, fly), fontSize: 90, opacity: frame >= 8 && frame < 26 ? 1 : 0, rotate: `${fly * 20}deg` }}>🧾</div>
+      <div style={{ position: "absolute", top: 780, left: 80, width: 920, background: CREAM, borderRadius: 28, overflow: "hidden", boxShadow: "0 24px 44px rgba(0,0,0,0.4)" }}>
+        <div style={{ display: "flex", background: "#EADFCF", padding: "18px 30px", fontWeight: 900, fontSize: 36, color: T.ink }}>
+          <span style={{ width: 280 }}>Pedido</span>
+          <span style={{ flex: 1 }}>Total</span>
+          <span>Estado</span>
+        </div>
+        {[...rows, { id: "#1024", m: "$45.000", s: "✅" }].map((r, i) => {
+          const isNew = i === rows.length;
+          return (
+            <div key={r.id} style={{ display: "flex", padding: "20px 30px", fontSize: 40, fontWeight: 800, color: T.ink, borderTop: "2px solid #EADFCF", background: isNew ? `rgba(34,197,94,${0.25 * newRow})` : undefined, opacity: isNew ? newRow : 1, translate: isNew ? `${(1 - newRow) * 300}px 0px` : undefined }}>
+              <span style={{ width: 280, fontFamily: mono }}>{r.id}</span>
+              <span style={{ flex: 1 }}>{r.m}</span>
+              <span>{r.s}</span>
+            </div>
+          );
+        })}
+      </div>
+      <Centered top={1200}>
+        <Pill bg={T.green} color="#052E16" size={48} p={pop(frame, 32)}>
+          💾 Guardado
+        </Pill>
+      </Centered>
+    </AbsoluteFill>
+  );
+};
+
+// If it fails 1: an ugly, confusing app: the customer leaves.
+const UglyApp: React.FC = () => {
+  const frame = useCurrentFrame();
+  const leave = interpolate(frame, [34, 56], [0, 1], { ...clamp, easing: Easing.in(Easing.quad) });
+  const chaos = ["#FF00FF", "#00FF00", "#FFFF00", "#00FFFF", "#FF6600"];
+  return (
+    <AbsoluteFill style={{ fontFamily: sans }}>
+      <Centered top={320}>
+        <Pill bg={T.red} size={50} rotate={-3} p={pop(frame, 0)}>
+          😵 Salón feo y confuso
+        </Pill>
+      </Centered>
+      <div style={{ position: "absolute", top: 470, left: 120, rotate: `${Math.sin(frame / 3) * 1.5}deg` }}>
+        <Phone width={380}>
+          <div style={{ position: "absolute", inset: 0, background: "#FFFF66" }}>
+            {Array.from({ length: 14 }, (_, i) => (
+              <div
+                key={i}
+                style={{
+                  position: "absolute",
+                  left: random(`ux${i}`) * 260,
+                  top: 20 + random(`uy${i}`) * 560,
+                  fontFamily: i % 2 ? "'Comic Sans MS', cursive" : "'Times New Roman', serif",
+                  fontSize: 14 + random(`us${i}`) * 26,
+                  background: chaos[i % chaos.length],
+                  color: i % 3 ? "#000" : "#FF0000",
+                  padding: "2px 6px",
+                  rotate: `${(random(`ur${i}`) - 0.5) * 40}deg`,
+                  opacity: pop(frame, i),
+                }}
+              >
+                {["Pagar??", "click", "MENU", "ok", "x", "Pedir", "!!!", "ver+", "aquí", "no", "sí", "→", "?", "login"][i]}
+              </div>
+            ))}
+          </div>
+        </Phone>
+      </div>
+      <div style={{ position: "absolute", top: 780, left: lerp(560, 1150, leave), translate: `0px ${Math.abs(Math.sin(frame / 2)) * -10 * (leave > 0 ? 1 : 0)}px` }}>
+        <Person size={240} mood="frustrated" shirt={T.rose} skin="#E7B58C" hair="#2A1B12" />
+      </div>
+      <div style={{ position: "absolute", top: 700, left: 640, opacity: pop(frame, 20) * (1 - leave) }}>
+        <Pill bg={CREAM} color={T.ink} size={44}>
+          Me voy 👋
+        </Pill>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+// If it fails 2: the kitchen fails: the order never arrives.
+const KitchenFail: React.FC = () => {
+  const frame = useCurrentFrame();
+  const spin = frame * 12;
+  return (
+    <AbsoluteFill style={{ fontFamily: sans }}>
+      <Centered top={320}>
+        <Pill bg={T.red} size={50} rotate={2} p={pop(frame, 0)}>
+          🔥 La cocina falló
+        </Pill>
+      </Centered>
+      <div style={{ position: "absolute", top: 470, left: 110 }}>
+        <Phone width={360}>
+          <AppBar title="Tu pedido" size={30} />
+          <div style={{ position: "absolute", top: 200, left: 0, right: 0, display: "flex", flexDirection: "column", alignItems: "center", gap: 30 }}>
+            <div style={{ width: 120, height: 120, borderRadius: "50%", border: "14px solid #EADFCF", borderTopColor: T.wine, rotate: `${spin}deg`, opacity: frame < 30 ? 1 : 0 }} />
+            <div style={{ fontWeight: 900, fontSize: 38, color: T.red, textAlign: "center", opacity: pop(frame, 30) }}>
+              ⚠️ Error
+              <br />
+              <span style={{ fontFamily: mono, fontSize: 32 }}>500</span>
+            </div>
+            <div style={{ fontSize: 28, color: "#64748B", fontWeight: 700, opacity: pop(frame, 30) }}>Inténtalo más tarde</div>
+          </div>
+        </Phone>
+      </div>
+      <div style={{ position: "absolute", top: 520, right: 90, width: 400, height: 400, opacity: pop(frame, 6) }}>
+        <Server width={300} />
+        <div style={{ position: "absolute", top: -20, left: 90, fontSize: 110, opacity: frame >= 14 ? 1 : 0, scale: String(0.8 + 0.2 * Math.abs(Math.sin(frame / 3))) }}>🔥</div>
+        <div style={{ position: "absolute", top: 120, left: 40, fontSize: 70, opacity: frame >= 18 ? 1 : 0 }}>💨</div>
+      </div>
+      <div style={{ position: "absolute", top: 960, right: 120, opacity: pop(frame, 22) }}>
+        <Person size={190} mood="frustrated" shirt={T.beige} skin="#C98B5E" hair="#1E140D" />
+      </div>
+      <Centered top={1220}>
+        <Pill bg={T.beige} color={T.ink} size={48} p={pop(frame, 44)}>
+          ⚖️ Los dos importan
+        </Pill>
+      </Centered>
+    </AbsoluteFill>
+  );
+};
+
 const FrontBackOutro: React.FC = () => <TanoOutro tags={["Frontend", "Backend", "API"]} />;
 
 const scene = (C: React.FC, weight = 1): Shot => ({ kind: "scene", C, weight });
@@ -679,11 +1069,14 @@ export const TanoFrontBack = makeMarathonVideo({
   rate: 1.2,
   brand: { ...TANO_BRAND, Outro: FrontBackOutro },
   steps: [
-    { name: "Gancho", shots: [scene(VsSplit, 1.3), scene(Storefront)] },
-    { name: "Frontend", shots: [scene(DiningRoom), scene(AppScreen, 1.2)] },
+    { name: "Gancho", shots: [scene(VsSplit, 1.2), scene(AppIdea), scene(Storefront)] },
+    { name: "Frontend", shots: [scene(DiningRoom), scene(AppScreen, 1.2), scene(PrettyEasy)] },
+    { name: "Herramientas frontend", shots: [scene(ThreeLayers, 1.1), scene(ButtonEvolve, 1.2)] },
     { name: "Backend", shots: [scene(Kitchen), scene(ServerJobs, 1.2)] },
+    { name: "Herramientas backend", shots: [scene(LangCards), scene(Pantry, 1.2)] },
     { name: "API", shots: [scene(Waiter, 1.3), scene(ApiFlow)] },
-    { name: "Ejemplo", shots: [scene(PayTap, 1.3), scene(Approved)] },
+    { name: "Ejemplo", shots: [scene(PayTap, 1.2), scene(SaveDb), scene(Approved, 0.9)] },
+    { name: "Si falla", shots: [scene(UglyApp), scene(KitchenFail, 1.1)] },
     { name: "TanoSoft", shots: [scene(BothSides, 1.2), scene(Iceberg)] },
     { name: "Cierre" },
   ],

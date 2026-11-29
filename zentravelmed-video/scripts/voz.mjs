@@ -116,10 +116,32 @@ for (const [i, escena] of config.escenas.entries()) {
     // "pantalla" maps a phonetic spelling (written so the voice says it in Spanish)
     // back to the real name for the captions: {"Edai": "EdayCopy", "Copi": ""}.
     // An empty string merges that word into the previous one.
+    // A key with spaces is a phrase: {"hache te eme ele": "HTML"} joins those words into one.
     const pantalla = config.pantalla || {};
+    const strip = (w) => w.replace(/[¿?¡!.,:;…]+/g, "");
+    const phrases = Object.keys(pantalla)
+      .filter((k) => k.includes(" "))
+      .map((k) => ({ parts: k.toLowerCase().split(/\s+/), to: pantalla[k] }));
+    const spoken = words.filter((x) => !/^\[.*\]$/.test(x.w));
+    for (let j = 0; j < spoken.length; j++) {
+      for (const ph of phrases) {
+        const run = spoken.slice(j, j + ph.parts.length);
+        if (run.length === ph.parts.length && run.every((x, k) => strip(x.w).toLowerCase() === ph.parts[k])) {
+          const last = run[run.length - 1];
+          const head = run[0].w.match(/^[¿¡]*/)[0];
+          const tail = last.w.match(/[?!.,:;…]*$/)[0];
+          spoken.splice(j, run.length, { w: head + ph.to + tail, start: run[0].start, end: last.end, fixed: true });
+          break;
+        }
+      }
+    }
     const shown = [];
-    for (const x of words.filter((x) => !/^\[.*\]$/.test(x.w))) {
-      const bare = x.w.replace(/[¿?¡!.,:;…]+/g, "");
+    for (const x of spoken) {
+      if (x.fixed) {
+        shown.push(x);
+        continue;
+      }
+      const bare = strip(x.w);
       if (bare in pantalla) {
         if (pantalla[bare] === "" && shown.length) {
           shown[shown.length - 1].end = x.end;
