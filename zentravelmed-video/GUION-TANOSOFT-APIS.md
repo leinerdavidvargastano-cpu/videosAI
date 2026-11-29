@@ -1,17 +1,17 @@
-# TanoSoft · 5 cosas que tienes que saber de las APIs (≈68 s, vertical 9:16) — estilo nuevo
+# TanoSoft · 5 cosas que tienes que saber de las APIs (≈73 s, vertical 9:16) — estilo nuevo
 
 Composición: `TanoSoft-Apis` (src/tanosoft/serie/apis.tsx, plantilla nueva en SerieTemplate.tsx, ambientes y utilería en escenarios.tsx) · Voz: `voz-tanosoft-apis.json` → `npm run voz -- --video tanosoft-apis` · Salida: `out/tanosoft-apis-final.mp4`
 
-## Estado de la voz (2026-11-29)
+## Voz
 
-La cuota gratis de ElevenLabs del mes se acabó a mitad de la generación: las escenas 1 a 5 tienen voz; la 6 a la 9 están en silencio con una duración estimada, y los subtítulos de todo el video son aproximados. Cuando haya cuota (~1.150 créditos), regenerar **todas** las escenas para que los subtítulos queden sincronizados:
+Brian C. – Professional Latin Narrator (`uCQe5kObQIjtylU0HL3m`, biblioteca de ElevenLabs, plan Starter), elegida por el usuario el 2026-11-29 entre 7 muestras como voz fija de la serie. Para regrabar:
 
 ```
 npm run voz -- --video tanosoft-apis
 npx remotion render TanoSoft-Apis out/tanosoft-apis.mp4 --gl=angle --concurrency=3 --timeout=120000
 ```
 
-Luego loudnorm a -14 LUFS → `out/tanosoft-apis-final.mp4`. Ahora `scripts/voz.mjs` guarda el avance después de cada escena, así un corte por cuota ya no pierde lo pagado.
+Luego loudnorm a -14 LUFS → `out/tanosoft-apis-final.mp4`. `scripts/voz.mjs` guarda el avance después de cada escena.
 
 ## Qué cambia en el estilo
 

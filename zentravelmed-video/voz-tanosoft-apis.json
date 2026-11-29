@@ -1,7 +1,7 @@
 {
   "nota": "TanoSoft · 5 cosas que tienes que saber de las APIs (la cuarta: «Continuar con Google»). Estilo nuevo: ambientes distintos, transiciones variadas, regalo al final y gancho al próximo video (bases de datos). Ejecuta: npm run voz -- --video tanosoft-apis",
-  "voz": "cgSgspJ2msm6clMCkdW9",
-  "voz_nombre": "Jessica - Playful, Bright, Warm (gratuita). Para Cristina Campos (plan Starter): CaJslL1xziwefCeTNzHv",
+  "voz": "uCQe5kObQIjtylU0HL3m",
+  "voz_nombre": "Brian C. - Professional Latin Narrator (biblioteca de ElevenLabs, plan Starter). Elegida por el usuario el 2026-11-29 como voz de la serie TanoSoft.",
   "modelo": "eleven_v3",
   "ajustes": {
     "stability": 0.5
