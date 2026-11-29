@@ -34,6 +34,7 @@ import { EdayCTA } from "./edaycopy/scenes/EdayCTA";
 import { AtascosVideo, atascosTotal } from "./atascos/AtascosVideo";
 import { ZenCartagena, ZenCotizar, ZenCruceros, ZenPersonas } from "./marathon/videos";
 import { ZenJapon } from "./marathon/japon";
+import { MiniZenPrimerCrucero, ZenPrimerCrucero } from "./marathon/primerCrucero";
 import { EdayImpresora } from "./edaycopy/impresora";
 import { EdayAdPost } from "./edaycopy/AdPost";
 import { TanoGitGitHub } from "./tanosoft/gitgithub";
@@ -172,6 +173,8 @@ export const RemotionRoot: React.FC = () => {
         <Composition id="Zen-Cartagena" component={ZenCartagena.Component} width={1080} height={1920} fps={30} durationInFrames={ZenCartagena.total} />
         <Composition id="Zen-Personas" component={ZenPersonas.Component} width={1080} height={1920} fps={30} durationInFrames={ZenPersonas.total} />
         <Composition id="Zen-Japon" component={ZenJapon.Component} width={1080} height={1920} fps={30} durationInFrames={ZenJapon.total} />
+        <Composition id="Zen-PrimerCrucero" component={withCover(ZenPrimerCrucero.Component, MiniZenPrimerCrucero)} width={1080} height={1920} fps={30} durationInFrames={ZenPrimerCrucero.total} />
+        <Still id="Miniatura-ZenPrimerCrucero" component={MiniZenPrimerCrucero} width={1080} height={1920} />
       </Folder>
     </>
   );

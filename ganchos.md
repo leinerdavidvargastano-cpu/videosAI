@@ -40,7 +40,9 @@ Van al final de todos los videos para que la gente siga la página y vea el sigu
 
 Cierres ya usados (no repetirlos tal cual): APIs → «En el próximo video: dónde guarda una app todo lo que sabe de ti. Sigue a TanoSoft para no perdértelo.» · SQL → «Y en el siguiente video, la pregunta del millón: ¿con qué empiezo, Python o JavaScript? Dale seguir a TanoSoft y te avisamos.» · Python/JS → «En el próximo video escribimos juntos tu primer programa, paso a paso. Activa la campanita de TanoSoft para que no se te pase.» · Primer programa → «En el próximo video: qué es un algoritmo, explicado con una receta de arepas. Nos vemos allá.» · Algoritmo → «En el próximo video: el si esto, entonces aquello, la frase con la que todas las apps toman decisiones. Te espero en ese.»
 
-Frases de venta ya usadas: Primer programa → «Y si tu negocio necesita un programa hecho a su medida, para ventas, inventario o citas, en TanoSoft lo creamos por ti.» · Algoritmo → «¿Y en tu negocio repiten los mismos pasos todos los días? Eso se puede volver un programa, y en TanoSoft lo diseñamos a tu medida.»
+Zen Travel · Primer crucero → «En el próximo video: cómo armar la maleta de mano perfecta para tu vuelo. Síguenos para que no te lo pierdas, y escríbenos por WhatsApp.»
+
+Frases de venta ya usadas: Zen Travel · Primer crucero → «¿Te da pereza organizarlo todo? En Zen Travel Medellín somos especialistas en grupos de Royal Caribbean, y una persona, no un robot, te cotiza el crucero a tu comodidad y como tú lo deseas.» · Primer programa → «Y si tu negocio necesita un programa hecho a su medida, para ventas, inventario o citas, en TanoSoft lo creamos por ti.» · Algoritmo → «¿Y en tu negocio repiten los mismos pasos todos los días? Eso se puede volver un programa, y en TanoSoft lo diseñamos a tu medida.»
 
 ## Ganchos que ya usamos
 
@@ -57,3 +59,4 @@ Frases de venta ya usadas: Primer programa → «Y si tu negocio necesita un pro
 | Hoy vas a escribir tu primer programa sin instalar nada. | TanoSoft · Tu primer programa |
 | ¿Sabías que cada vez que haces arepas sigues un algoritmo? | TanoSoft · Algoritmo con arepas |
 | ¿Impresora o fotocopiadora? Si elegís mal, terminás pagando de más en cada hoja. | EdayCopy · Impresora |
+| Si vas a hacer tu primer crucero, primero mira este video. Te traigo cinco trucos, y el cuarto casi nadie lo sabe. | Zen Travel · Primer crucero |

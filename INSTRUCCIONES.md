@@ -36,6 +36,7 @@ Todo lo que el usuario ha pedido, en un solo lugar. Se aplica a **todos** los vi
 ## Voz
 
 - ElevenLabs plan Starter. Voz fija de la serie TanoSoft: **Brian C. – Professional Latin Narrator** (`uCQe5kObQIjtylU0HL3m`, modelo `eleven_v3`, velocidad 1.2). (2026-11-29)
+- Voz fija de **Zen Travel Medellín**: **Valentina – Friendly Woman** (`kd5kUGaa17tlaf9G7ZXj`, colombiana, `eleven_v3`, velocidad 1.2). En Zen la venta es «te cotiza una persona, a tu comodidad y como tú lo deseas» y el cierre sí lleva el contacto (WhatsApp, web y correo). (2026-11-29)
 - Nada en inglés: ni voz con acento gringo ni texto en pantalla en inglés (salvo nombres de marcas y código).
 
 ## Imagen

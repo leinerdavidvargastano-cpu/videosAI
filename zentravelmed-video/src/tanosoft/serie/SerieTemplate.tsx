@@ -124,6 +124,7 @@ export const makeSerieVideo = ({
   listOf,
   giftStep,
   music = "music/playful.wav",
+  brand,
 }: {
   voice: VoiceManifest;
   voiceFolder: string;
@@ -132,7 +133,10 @@ export const makeSerieVideo = ({
   listOf: number; // "/5"
   giftStep: number; // index of the step where the gift is shown (the badge disappears there)
   music?: string;
+  // Another client's look (Zen Travel…): its own corner mark and caption colours.
+  brand?: { Bug: React.FC; highlight: string; captionBox: string; base: string };
 }) => {
+  const Bug = brand?.Bug ?? BrandBug;
   const seconds = steps.map((_, i) => voice.seconds[i] ?? 3);
   const durations = seconds.map((s, i) => Math.ceil((s / rate) * FPS) + VOICE_DELAY + TAIL + (steps[i].hold ?? 0) + (i === steps.length - 1 ? END_HOLD : 0));
   const total = durations.reduce((a, b) => a + b, 0);
@@ -168,7 +172,7 @@ export const makeSerieVideo = ({
   };
 
   const Component: React.FC = () => (
-    <AbsoluteFill style={{ background: "#1B1220" }}>
+    <AbsoluteFill style={{ background: brand?.base ?? "#1B1220" }}>
       <TransitionSeries>
         {flat.flatMap((s, k) => {
           // Each sequence is stretched by the length of the transition that follows it,
@@ -187,7 +191,7 @@ export const makeSerieVideo = ({
         })}
       </TransitionSeries>
 
-      <BrandBug />
+      <Bug />
       <Sequence durationInFrames={starts[giftStep]} layout="none">
         <GiftBadge />
       </Sequence>
@@ -199,7 +203,7 @@ export const makeSerieVideo = ({
         ) : null,
       )}
 
-      <Captions words={words} fps={FPS} highlight="#F3CF6A" boxed boxBg="rgba(27,18,32,0.78)" />
+      <Captions words={words} fps={FPS} highlight={brand?.highlight ?? "#F3CF6A"} boxed boxBg={brand?.captionBox ?? "rgba(27,18,32,0.78)"} />
 
       <Audio name="Música" src={staticFile(music)} loop volume={musicVolume} />
       {flat.map((s, k) =>
