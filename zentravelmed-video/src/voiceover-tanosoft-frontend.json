@@ -1,0 +1,683 @@
+{
+  "estimado": "Tiempos estimados (aún sin voz real). Se reemplazan al correr: npm run voz -- --video tanosoft-frontend",
+  "seconds": [
+    5.01,
+    6.49,
+    7.72,
+    6.52,
+    7.92,
+    6.04,
+    4.08
+  ],
+  "words": [
+    [
+      {
+        "w": "¿Cuál",
+        "start": 0,
+        "end": 0.248
+      },
+      {
+        "w": "es",
+        "start": 0.278,
+        "end": 0.442
+      },
+      {
+        "w": "la",
+        "start": 0.472,
+        "end": 0.636
+      },
+      {
+        "w": "diferencia",
+        "start": 0.666,
+        "end": 1.166
+      },
+      {
+        "w": "entre",
+        "start": 1.196,
+        "end": 1.486
+      },
+      {
+        "w": "frontend",
+        "start": 1.516,
+        "end": 1.932
+      },
+      {
+        "w": "y",
+        "start": 1.962,
+        "end": 2.084
+      },
+      {
+        "w": "backend?",
+        "start": 2.114,
+        "end": 2.488
+      },
+      {
+        "w": "Te",
+        "start": 2.768,
+        "end": 2.932
+      },
+      {
+        "w": "lo",
+        "start": 2.962,
+        "end": 3.126
+      },
+      {
+        "w": "explico",
+        "start": 3.156,
+        "end": 3.53
+      },
+      {
+        "w": "con",
+        "start": 3.56,
+        "end": 3.766
+      },
+      {
+        "w": "un",
+        "start": 3.796,
+        "end": 3.96
+      },
+      {
+        "w": "restaurante.",
+        "start": 3.99,
+        "end": 4.532
+      }
+    ],
+    [
+      {
+        "w": "El",
+        "start": 0,
+        "end": 0.164
+      },
+      {
+        "w": "frontend",
+        "start": 0.194,
+        "end": 0.61
+      },
+      {
+        "w": "es",
+        "start": 0.64,
+        "end": 0.804
+      },
+      {
+        "w": "el",
+        "start": 0.834,
+        "end": 0.998
+      },
+      {
+        "w": "salón:",
+        "start": 1.028,
+        "end": 1.318
+      },
+      {
+        "w": "todo",
+        "start": 1.598,
+        "end": 1.846
+      },
+      {
+        "w": "lo",
+        "start": 1.876,
+        "end": 2.04
+      },
+      {
+        "w": "que",
+        "start": 2.07,
+        "end": 2.276
+      },
+      {
+        "w": "ves",
+        "start": 2.306,
+        "end": 2.512
+      },
+      {
+        "w": "y",
+        "start": 2.542,
+        "end": 2.664
+      },
+      {
+        "w": "tocas.",
+        "start": 2.694,
+        "end": 2.984
+      },
+      {
+        "w": "Los",
+        "start": 3.264,
+        "end": 3.47
+      },
+      {
+        "w": "botones,",
+        "start": 3.5,
+        "end": 3.874
+      },
+      {
+        "w": "los",
+        "start": 4.154,
+        "end": 4.36
+      },
+      {
+        "w": "colores",
+        "start": 4.39,
+        "end": 4.764
+      },
+      {
+        "w": "y",
+        "start": 4.794,
+        "end": 4.916
+      },
+      {
+        "w": "el",
+        "start": 4.946,
+        "end": 5.11
+      },
+      {
+        "w": "menú",
+        "start": 5.14,
+        "end": 5.388
+      },
+      {
+        "w": "de",
+        "start": 5.418,
+        "end": 5.582
+      },
+      {
+        "w": "la",
+        "start": 5.612,
+        "end": 5.776
+      },
+      {
+        "w": "app.",
+        "start": 5.806,
+        "end": 6.012
+      }
+    ],
+    [
+      {
+        "w": "El",
+        "start": 0,
+        "end": 0.164
+      },
+      {
+        "w": "backend",
+        "start": 0.194,
+        "end": 0.568
+      },
+      {
+        "w": "es",
+        "start": 0.598,
+        "end": 0.762
+      },
+      {
+        "w": "la",
+        "start": 0.792,
+        "end": 0.956
+      },
+      {
+        "w": "cocina:",
+        "start": 0.986,
+        "end": 1.318
+      },
+      {
+        "w": "no",
+        "start": 1.598,
+        "end": 1.762
+      },
+      {
+        "w": "la",
+        "start": 1.792,
+        "end": 1.956
+      },
+      {
+        "w": "ves,",
+        "start": 1.986,
+        "end": 2.192
+      },
+      {
+        "w": "pero",
+        "start": 2.472,
+        "end": 2.72
+      },
+      {
+        "w": "ahí",
+        "start": 2.75,
+        "end": 2.956
+      },
+      {
+        "w": "se",
+        "start": 2.986,
+        "end": 3.15
+      },
+      {
+        "w": "prepara",
+        "start": 3.18,
+        "end": 3.554
+      },
+      {
+        "w": "todo.",
+        "start": 3.584,
+        "end": 3.832
+      },
+      {
+        "w": "Guarda",
+        "start": 4.112,
+        "end": 4.444
+      },
+      {
+        "w": "tus",
+        "start": 4.474,
+        "end": 4.68
+      },
+      {
+        "w": "datos,",
+        "start": 4.71,
+        "end": 5
+      },
+      {
+        "w": "revisa",
+        "start": 5.28,
+        "end": 5.612
+      },
+      {
+        "w": "tu",
+        "start": 5.642,
+        "end": 5.806
+      },
+      {
+        "w": "clave",
+        "start": 5.836,
+        "end": 6.126
+      },
+      {
+        "w": "y",
+        "start": 6.156,
+        "end": 6.278
+      },
+      {
+        "w": "procesa",
+        "start": 6.308,
+        "end": 6.682
+      },
+      {
+        "w": "los",
+        "start": 6.712,
+        "end": 6.918
+      },
+      {
+        "w": "pagos.",
+        "start": 6.948,
+        "end": 7.238
+      }
+    ],
+    [
+      {
+        "w": "Y",
+        "start": 0,
+        "end": 0.122
+      },
+      {
+        "w": "entre",
+        "start": 0.152,
+        "end": 0.442
+      },
+      {
+        "w": "los",
+        "start": 0.472,
+        "end": 0.678
+      },
+      {
+        "w": "dos",
+        "start": 0.708,
+        "end": 0.914
+      },
+      {
+        "w": "va",
+        "start": 0.944,
+        "end": 1.108
+      },
+      {
+        "w": "el",
+        "start": 1.138,
+        "end": 1.302
+      },
+      {
+        "w": "mesero,",
+        "start": 1.332,
+        "end": 1.664
+      },
+      {
+        "w": "que",
+        "start": 1.944,
+        "end": 2.15
+      },
+      {
+        "w": "se",
+        "start": 2.18,
+        "end": 2.344
+      },
+      {
+        "w": "llama",
+        "start": 2.374,
+        "end": 2.664
+      },
+      {
+        "w": "API:",
+        "start": 2.694,
+        "end": 2.9
+      },
+      {
+        "w": "lleva",
+        "start": 3.18,
+        "end": 3.47
+      },
+      {
+        "w": "tu",
+        "start": 3.5,
+        "end": 3.664
+      },
+      {
+        "w": "pedido",
+        "start": 3.694,
+        "end": 4.026
+      },
+      {
+        "w": "a",
+        "start": 4.056,
+        "end": 4.178
+      },
+      {
+        "w": "la",
+        "start": 4.208,
+        "end": 4.372
+      },
+      {
+        "w": "cocina",
+        "start": 4.402,
+        "end": 4.734
+      },
+      {
+        "w": "y",
+        "start": 4.764,
+        "end": 4.886
+      },
+      {
+        "w": "te",
+        "start": 4.916,
+        "end": 5.08
+      },
+      {
+        "w": "trae",
+        "start": 5.11,
+        "end": 5.358
+      },
+      {
+        "w": "la",
+        "start": 5.388,
+        "end": 5.552
+      },
+      {
+        "w": "respuesta.",
+        "start": 5.582,
+        "end": 6.04
+      }
+    ],
+    [
+      {
+        "w": "Por",
+        "start": 0,
+        "end": 0.206
+      },
+      {
+        "w": "ejemplo,",
+        "start": 0.236,
+        "end": 0.61
+      },
+      {
+        "w": "cuando",
+        "start": 0.89,
+        "end": 1.222
+      },
+      {
+        "w": "tocas",
+        "start": 1.252,
+        "end": 1.542
+      },
+      {
+        "w": "pagar,",
+        "start": 1.572,
+        "end": 1.862
+      },
+      {
+        "w": "el",
+        "start": 2.142,
+        "end": 2.306
+      },
+      {
+        "w": "frontend",
+        "start": 2.336,
+        "end": 2.752
+      },
+      {
+        "w": "envía",
+        "start": 2.782,
+        "end": 3.072
+      },
+      {
+        "w": "el",
+        "start": 3.102,
+        "end": 3.266
+      },
+      {
+        "w": "pedido,",
+        "start": 3.296,
+        "end": 3.628
+      },
+      {
+        "w": "el",
+        "start": 3.908,
+        "end": 4.072
+      },
+      {
+        "w": "backend",
+        "start": 4.102,
+        "end": 4.476
+      },
+      {
+        "w": "lo",
+        "start": 4.506,
+        "end": 4.67
+      },
+      {
+        "w": "revisa,",
+        "start": 4.7,
+        "end": 5.032
+      },
+      {
+        "w": "y",
+        "start": 5.312,
+        "end": 5.434
+      },
+      {
+        "w": "en",
+        "start": 5.464,
+        "end": 5.628
+      },
+      {
+        "w": "un",
+        "start": 5.658,
+        "end": 5.822
+      },
+      {
+        "w": "segundo",
+        "start": 5.852,
+        "end": 6.226
+      },
+      {
+        "w": "ves:",
+        "start": 6.256,
+        "end": 6.462
+      },
+      {
+        "w": "pago",
+        "start": 6.742,
+        "end": 6.99
+      },
+      {
+        "w": "aprobado.",
+        "start": 7.02,
+        "end": 7.436
+      }
+    ],
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.164
+      },
+      {
+        "w": "TanoSoft",
+        "start": 0.194,
+        "end": 0.61
+      },
+      {
+        "w": "hacemos",
+        "start": 0.64,
+        "end": 1.014
+      },
+      {
+        "w": "los",
+        "start": 1.044,
+        "end": 1.25
+      },
+      {
+        "w": "dos:",
+        "start": 1.28,
+        "end": 1.486
+      },
+      {
+        "w": "un",
+        "start": 1.766,
+        "end": 1.93
+      },
+      {
+        "w": "frontend",
+        "start": 1.96,
+        "end": 2.376
+      },
+      {
+        "w": "bonito",
+        "start": 2.406,
+        "end": 2.738
+      },
+      {
+        "w": "y",
+        "start": 2.768,
+        "end": 2.89
+      },
+      {
+        "w": "fácil",
+        "start": 2.92,
+        "end": 3.21
+      },
+      {
+        "w": "de",
+        "start": 3.24,
+        "end": 3.404
+      },
+      {
+        "w": "usar,",
+        "start": 3.434,
+        "end": 3.682
+      },
+      {
+        "w": "y",
+        "start": 3.962,
+        "end": 4.084
+      },
+      {
+        "w": "un",
+        "start": 4.114,
+        "end": 4.278
+      },
+      {
+        "w": "backend",
+        "start": 4.308,
+        "end": 4.682
+      },
+      {
+        "w": "rápido",
+        "start": 4.712,
+        "end": 5.044
+      },
+      {
+        "w": "y",
+        "start": 5.074,
+        "end": 5.196
+      },
+      {
+        "w": "seguro.",
+        "start": 5.226,
+        "end": 5.558
+      }
+    ],
+    [
+      {
+        "w": "Si",
+        "start": 0,
+        "end": 0.164
+      },
+      {
+        "w": "no",
+        "start": 0.194,
+        "end": 0.358
+      },
+      {
+        "w": "lo",
+        "start": 0.388,
+        "end": 0.552
+      },
+      {
+        "w": "sabías,",
+        "start": 0.582,
+        "end": 0.914
+      },
+      {
+        "w": "sigue",
+        "start": 1.194,
+        "end": 1.484
+      },
+      {
+        "w": "a",
+        "start": 1.514,
+        "end": 1.636
+      },
+      {
+        "w": "TanoSoft",
+        "start": 1.666,
+        "end": 2.082
+      },
+      {
+        "w": "para",
+        "start": 2.112,
+        "end": 2.36
+      },
+      {
+        "w": "más",
+        "start": 2.39,
+        "end": 2.596
+      },
+      {
+        "w": "trucos",
+        "start": 2.626,
+        "end": 2.958
+      },
+      {
+        "w": "de",
+        "start": 2.988,
+        "end": 3.152
+      },
+      {
+        "w": "software.",
+        "start": 3.182,
+        "end": 3.598
+      }
+    ]
+  ]
+}

@@ -38,6 +38,7 @@ import { EdayImpresora } from "./edaycopy/impresora";
 import { EdayAdPost } from "./edaycopy/AdPost";
 import { TanoGitGitHub } from "./tanosoft/gitgithub";
 import { TanoLedAzul } from "./tanosoft/led/ledazul";
+import { TanoFrontBack } from "./tanosoft/frontback";
 
 // Vertical 9:16 for Reels / TikTok / Shorts.
 export const RemotionRoot: React.FC = () => {
@@ -135,6 +136,7 @@ export const RemotionRoot: React.FC = () => {
       {/* Client: TanoSoft (software company) */}
       <Composition id="TanoSoft-GitGitHub" component={TanoGitGitHub.Component} width={1080} height={1920} fps={30} durationInFrames={TanoGitGitHub.total} />
       <Composition id="TanoSoft-LedAzul" component={TanoLedAzul.Component} width={1080} height={1920} fps={30} durationInFrames={TanoLedAzul.total} />
+      <Composition id="TanoSoft-FrontendBackend" component={TanoFrontBack.Component} width={1080} height={1920} fps={30} durationInFrames={TanoFrontBack.total} />
 
       {/* Zen Travel Medellín: TikTok marathon, built from the website recording */}
       <Folder name="Maraton-ZenTravel">

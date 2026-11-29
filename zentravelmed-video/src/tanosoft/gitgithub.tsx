@@ -100,7 +100,7 @@ const TanoHeader: React.FC<{ label: string }> = ({ label }) => (
   </div>
 );
 
-export const TanoOutro: React.FC = () => {
+export const TanoOutro: React.FC<{ tags?: string[] }> = ({ tags = ["Git", "GitHub", "Equipo"] }) => {
   const frame = useCurrentFrame();
   return (
     <AbsoluteFill style={{ alignItems: "center", fontFamily: sans }}>
@@ -116,7 +116,7 @@ export const TanoOutro: React.FC = () => {
         </Pill>
       </Centered>
       <div style={{ position: "absolute", top: 1060, display: "flex", gap: 16 }}>
-        {["Git", "GitHub", "Equipo"].map((t, i) => (
+        {tags.map((t, i) => (
           <span key={t} style={{ fontFamily: mono, fontWeight: 700, fontSize: 38, color: "#E5E7EB", background: "rgba(255,255,255,0.08)", border: `2px solid ${[T.beige, T.wine, T.green][i]}`, padding: "8px 24px", borderRadius: 16, opacity: pop(frame, 18 + i * 4) }}>
             {t}
           </span>
