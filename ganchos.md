@@ -5,7 +5,8 @@ Banco de ganchos (la primera frase del video, la que detiene el scroll). Antes d
 Cómo se usan:
 - Se cambia el tema (cliente, producto, dato) y se deja la estructura del gancho.
 - Que dure 2–3 s como máximo y que vaya con el plano más llamativo del video.
-- Sin bucles forzados ni listas numeradas (ver la memoria del estilo preferido).
+- Desde el 2026-11-29 sí se permiten las listas con número y el «la cuarta te va a volar la cabeza», siempre que ese punto de verdad sorprenda.
+- Todo video cierra con un **gancho al próximo video** (sección de abajo), con la invitación a seguir la página y con el regalo prometido.
 
 ## Ganchos del usuario
 
@@ -22,6 +23,20 @@ Cómo se usan:
 Texto original, tal como lo pasó el usuario:
 
 > "5 ganchos que siempre funcionan. ¿Qué es mejor?, ¿Qué es mejor?, ¿construir o comprar una casa ya hecha? ¿Cuál es la diferencia entre, ¿cuál es la diferencia entre un video que funciona y uno que no? Si vas a hacer X, primero mira este video. Si te vas a sacar la muela del juicio, primero mira este video. Si tuviera que empezar de cero, si tuviera que empezar de cero, estas son las tres primeras cosas que haría. ¿Sabías qué? ¿Sabías qué le pasa a nuestro cuerpo si dejamos de tomar café durante 90 días?"
+
+### Gancho de lista (2026-11-29)
+
+| Fórmula | Ejemplo del usuario | Cómo lo usaríamos |
+|---|---|---|
+| Estas son las N cosas más importantes de X, y la número K te va a volar la cabeza. | estos son las 7 cosas mas importantes y la cuarta te va a volar la cabeza y nadie lo hace | TanoSoft: Estas son las 5 cosas que tienes que saber de las APIs, y la cuarta te va a volar la cabeza. |
+
+## Ganchos de cierre (el próximo video)
+
+Van al final de todos los videos para que la gente siga la página y vea el siguiente.
+
+| Fórmula | Ejemplo del usuario |
+|---|---|
+| En el próximo video: [tema siguiente] y por qué es tan importante. Síguenos para no perdértelo. | (después de frontend y backend) «en el próximo video, cómo funcionan las APIs y por qué son tan importantes» |
 
 ## Ganchos que ya usamos
 
