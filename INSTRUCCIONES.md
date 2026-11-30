@@ -6,6 +6,10 @@ Todo lo que el usuario ha pedido, en un solo lugar. Se aplica a **todos** los vi
 
 - Crecer una cuenta que empezó con 0 seguidores. Cada video tiene que enganchar, retener hasta el final y convertir en seguidores. (2026-11-29)
 - **Vender**: TanoSoft es una empresa que crea **software a tu medida**. Cada video, además de enseñar, deja claro que hacemos programas a la medida de cada negocio. (2026-11-29)
+- **Dos series en TanoSoft, alternadas** (2026-11-29): los videos que cuentan una historia funcionaron mejor (el LED azul). Se sube uno de cada una, por turnos:
+  - **Curiosidades**: una historia de la tecnología contada como cuento (personas, un problema, un giro, el resultado). Primera: el primer transistor.
+  - **Serie para aprender programación**: APIs, SQL, algoritmo, condicionales…
+  - El video de curiosidades anuncia al final el próximo tema de la serie de programación, y al revés. Las historias no van en lista con números, pero sí llevan regalo, llamado a seguir, venta y gancho al próximo video.
 
 ## Duración y ritmo
 

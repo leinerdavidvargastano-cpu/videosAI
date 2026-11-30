@@ -32,3 +32,4 @@ Cada video usa uno solo, y la misma marca nunca repite el estilo en dos videos s
 | Tu primer programa | TanoSoft | A | paso a paso | código completo |
 | Algoritmo | TanoSoft | A | 4 / el 4.º | receta-algoritmo + 2 herramientas |
 | Primer crucero (rehecho 2026-11-29) | Zen | B | 6 / el último (el 6.º) | truco extra secreto (ganchos con imán) |
+| El primer transistor (curiosidades) | TanoSoft | B | historia, sin lista / Bardeen con dos Nobel | comparación en una sola imagen (ENIAC vs celular) |

@@ -38,11 +38,11 @@ Van al final de todos los videos para que la gente siga la página y vea el sigu
 |---|---|
 | En el próximo video: [tema siguiente] y por qué es tan importante. Síguenos para no perdértelo. | (después de frontend y backend) «en el próximo video, cómo funcionan las APIs y por qué son tan importantes» |
 
-Cierres ya usados (no repetirlos tal cual): APIs → «En el próximo video: dónde guarda una app todo lo que sabe de ti. Sigue a TanoSoft para no perdértelo.» · SQL → «Y en el siguiente video, la pregunta del millón: ¿con qué empiezo, Python o JavaScript? Dale seguir a TanoSoft y te avisamos.» · Python/JS → «En el próximo video escribimos juntos tu primer programa, paso a paso. Activa la campanita de TanoSoft para que no se te pase.» · Primer programa → «En el próximo video: qué es un algoritmo, explicado con una receta de arepas. Nos vemos allá.» · Algoritmo → «En el próximo video: el si esto, entonces aquello, la frase con la que todas las apps toman decisiones. Te espero en ese.»
+Cierres ya usados (no repetirlos tal cual): APIs → «En el próximo video: dónde guarda una app todo lo que sabe de ti. Sigue a TanoSoft para no perdértelo.» · SQL → «Y en el siguiente video, la pregunta del millón: ¿con qué empiezo, Python o JavaScript? Dale seguir a TanoSoft y te avisamos.» · Python/JS → «En el próximo video escribimos juntos tu primer programa, paso a paso. Activa la campanita de TanoSoft para que no se te pase.» · Primer programa → «En el próximo video: qué es un algoritmo, explicado con una receta de arepas. Nos vemos allá.» · Algoritmo → «En el próximo video: el si esto, entonces aquello, la frase con la que todas las apps toman decisiones. Te espero en ese.» · Transistor → «¿Y cómo decide algo que solo sabe prender y apagar? En el próximo video: el si esto, entonces aquello. Síguenos para verlo.»
 
 Zen Travel · Primer crucero → «En el próximo video: la maleta de mano perfecta para tu vuelo. Síguenos, y si ya quieres tu crucero, escríbenos por WhatsApp.»
 
-Frases de venta ya usadas: Zen Travel · Primer crucero → «¿Prefieres que alguien lo organice por ti? En Zen Travel Medellín somos especialistas en grupos de Royal Caribbean. Te atiende una persona y te cotiza como tú lo deseas.» · Primer programa → «Y si tu negocio necesita un programa hecho a su medida, para ventas, inventario o citas, en TanoSoft lo creamos por ti.» · Algoritmo → «¿Y en tu negocio repiten los mismos pasos todos los días? Eso se puede volver un programa, y en TanoSoft lo diseñamos a tu medida.»
+Frases de venta ya usadas: Zen Travel · Primer crucero → «¿Prefieres que alguien lo organice por ti? En Zen Travel Medellín somos especialistas en grupos de Royal Caribbean. Te atiende una persona y te cotiza como tú lo deseas.» · Primer programa → «Y si tu negocio necesita un programa hecho a su medida, para ventas, inventario o citas, en TanoSoft lo creamos por ti.» · Algoritmo → «¿Y en tu negocio repiten los mismos pasos todos los días? Eso se puede volver un programa, y en TanoSoft lo diseñamos a tu medida.» · Transistor → «Ellos resolvieron un problema con lo que tenían a la mano. En TanoSoft hacemos eso con tu negocio: creamos el programa que necesita, hecho a su medida.»
 
 ## Ganchos que ya usamos
 
@@ -58,5 +58,6 @@ Frases de venta ya usadas: Zen Travel · Primer crucero → «¿Prefieres que al
 | ¿Qué es mejor para empezar a programar: Python o JavaScript? | TanoSoft · Python o JavaScript |
 | Hoy vas a escribir tu primer programa sin instalar nada. | TanoSoft · Tu primer programa |
 | ¿Sabías que cada vez que haces arepas sigues un algoritmo? | TanoSoft · Algoritmo con arepas |
+| ¿Qué tienen en común un clip de papel y el celular donde ves esto? | TanoSoft · El primer transistor (curiosidades) |
 | ¿Impresora o fotocopiadora? Si elegís mal, terminás pagando de más en cada hoja. | EdayCopy · Impresora |
 | ¿Primer crucero? Antes de empacar, mira esto: seis trucos, y el último te puede dejar en tierra. | Zen Travel · Primer crucero |
