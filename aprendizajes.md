@@ -51,6 +51,8 @@ Lo que se ha aprendido haciendo cada video, para que el próximo salga mejor y m
 ## Estilos
 
 - **C · Tipografía en movimiento** se estrenó con condicionales (kit `src/estilos/tipo.tsx`). Es el más rápido de armar: cada plano es un color plano, 1–3 palabras gigantes y un ícono de línea. Funciona muy bien para explicar código porque el código se escribe solo en pantalla (`CodeBlock`).
+- **Metal en 3D**: sin un mapa de reflejos, `metalness` alto se ve casi negro (el plato del disco salía oscuro). Para metal claro: color gris claro, `metalness` ≈ 0,3 y `roughness` ≈ 0,3.
+- Antes del render completo en 3D (tarda ~6 min), sacar 6–8 fotogramas sueltos con `npx remotion still <Id> archivo.png --gl=angle --frame=N --scale=0.25` y revisarlos juntos: ahorra renders enteros. Los cuadros de inicio de cada escena salen de sumar `ceil(segundos/1.2*30)+6` (+ `hold`).
 - **A · 3D**: un objeto plano (alas, papeles) visto de lado desaparece. Hay que inclinarlo hacia la cámara (la polilla tiene `pitch`) o mirar desde arriba.
 - En 3D casi siempre la primera versión queda con la cámara muy cerca: un objeto de ~1 unidad necesita la cámara a 3–4 unidades; un edificio de 5 unidades, a 11–14. Revisar la hoja de fotogramas antes de dar el video por bueno.
 - Si un plano explica algo con pasos (el mensaje LOGIN que llega solo hasta LO), se dibuja estático y claro: dos pantallas con su texto, no letras volando.

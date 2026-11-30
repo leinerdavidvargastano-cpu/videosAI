@@ -52,6 +52,7 @@ import { MiniCondicionales, TanoCondicionales } from "./tanosoft/serie/condicion
 import { MiniBug, TanoBug } from "./tanosoft/serie/bug";
 import { MiniProcesador, TanoProcesador } from "./tanosoft/serie/procesador";
 import { MiniCuello, TanoCuello } from "./tanosoft/serie/cuello";
+import { MiniSsd, TanoSsd } from "./tanosoft/serie/ssd";
 import { MiniAlgoritmo, MiniApis, MiniFrontBack, MiniGit, MiniHtml, MiniLed, MiniPrimer, MiniPyJs, MiniSql } from "./tanosoft/serie/miniaturas";
 import { withCover } from "./tanosoft/serie/Miniatura";
 
@@ -164,6 +165,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="TanoSoft-Bug" component={withCover(TanoBug.Component, MiniBug)} width={1080} height={1920} fps={30} durationInFrames={TanoBug.total} />
       <Composition id="TanoSoft-Procesador" component={withCover(TanoProcesador.Component, MiniProcesador)} width={1080} height={1920} fps={30} durationInFrames={TanoProcesador.total} />
       <Composition id="TanoSoft-Cuello" component={withCover(TanoCuello.Component, MiniCuello)} width={1080} height={1920} fps={30} durationInFrames={TanoCuello.total} />
+      <Composition id="TanoSoft-Ssd" component={withCover(TanoSsd.Component, MiniSsd)} width={1080} height={1920} fps={30} durationInFrames={TanoSsd.total} />
       <Folder name="Miniaturas-TanoSoft">
         <Still id="Miniatura-GitGitHub" component={MiniGit} width={1080} height={1920} />
         <Still id="Miniatura-LedAzul" component={MiniLed} width={1080} height={1920} />
@@ -179,6 +181,7 @@ export const RemotionRoot: React.FC = () => {
         <Still id="Miniatura-Bug" component={MiniBug} width={1080} height={1920} />
         <Still id="Miniatura-Procesador" component={MiniProcesador} width={1080} height={1920} />
         <Still id="Miniatura-Cuello" component={MiniCuello} width={1080} height={1920} />
+        <Still id="Miniatura-Ssd" component={MiniSsd} width={1080} height={1920} />
       </Folder>
 
       {/* Zen Travel Medellín: TikTok marathon, built from the website recording */}

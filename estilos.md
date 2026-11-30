@@ -39,3 +39,4 @@ Cada video usa uno solo, y la misma marca nunca repite el estilo en dos videos s
 | ¿Por qué le decimos bug? (curiosidades) | TanoSoft | A | historia, sin lista / Edison ya decía «bugs» | palabras útiles (5 palabras de programador) |
 | Cómo leer un procesador (i5/i7, U/H) | TanoSoft | B | 5 / el 5.º (i5 H le gana a i7 U) | checklist para la tienda |
 | Cuello de botella en un PC | TanoSoft | C | 4 / el 3.º (disco mecánico) | herramienta gratis de Windows (Administrador de tareas) |
+| SSD o disco duro | TanoSoft | A | 5 / el 2.º (más de 30 veces más rápido) | truco extra (ver si tienes SSD o HDD) |
