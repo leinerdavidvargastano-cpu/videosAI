@@ -41,3 +41,5 @@ Cada video usa uno solo, y la misma marca nunca repite el estilo en dos videos s
 | Cuello de botella en un PC | TanoSoft | C | 4 / el 3.º (disco mecánico) | herramienta gratis de Windows (Administrador de tareas) |
 | SSD o disco duro | TanoSoft | A | 5 / el 2.º (más de 30 veces más rápido) | truco extra (ver si tienes SSD o HDD) |
 | Logotipo, imagotipo, isotipo e isologo | TanoSoft | B | 4 / el 3.º (las marcas borran su nombre) | comparación en una sola imagen (los 4 tipos) |
+| ¿Cuándo cambiar insumos y repuestos? | EdayCopy | A + textos 3D/2D | 3 / el 2.º (el tambor y la cuchilla también se gastan) | truco + plantilla (contador de copias y bitácora) |
+| 5 errores que dañan tu fotocopiadora | EdayCopy | A + textos 3D/2D (pedido: igual que insumos) | 5 / el 5.º (tijeras o cuchillo rayan el tambor) | lista para revisar (checklist) |

@@ -78,3 +78,14 @@ Lo que se ha aprendido haciendo cada video, para que el próximo salga mejor y m
 - Los planos se cortan **en la palabra de la voz** con `cutsAt` / `shotsOf` (`logos.tsx`): el peso de cada plano sale de los tiempos de las palabras del `voiceover-*.json`, no a ojo. Así cada plano entra justo cuando la voz lo nombra.
 - 1.292 caracteres → 80 s de voz → video de 1:29 (con el regalo de 3 s y el cierre).
 - Miniatura con letra Permanent Marker: un título de 16 letras a 116 px se parte en dos y se monta encima del resto; a 88 px y con `whiteSpace: "nowrap"` cabe en una línea.
+
+## EdayCopy en estilo A con textos 3D (2026-11-30)
+
+- El usuario pidió **más cambios de escena, muñequitos y textos animados en 3D y 2D** también para EdayCopy. El video de insumos tiene 36 planos en 78 s (uno cada ~2 s), cortados en las palabras de la voz con `cutsAt` / `shotsOf` (copiados de `logos.tsx`).
+- **Texto 3D sin librerías** (`Text3D` en `src/edaycopy/insumos.tsx`): letra Anton con 14 sombras apiladas (da el grosor), `perspective` y entradas `swing` (gira en Y), `flip` (gira en X), `spin` (vuelta completa) y `drop` (cae); después flota y se balancea. Texto 2D: `Letters` (cada letra cae y rebota) y `Typed` (máquina de escribir).
+- Props 3D nuevos: `Copier3D` (hoja que sale, hoja fea, pantalla en alerta, atasco), `Toner3D`, `Drum3D` (con la cuchilla y versión gastada), `Rollers3D` (lisos, dos hojas, hoja torcida), `Box3D` y `Shelf`. Personajes: dueño, empleada (fucsia) y técnico de EdayCopy (casco amarillo y llave).
+- **En vertical el ángulo horizontal es de solo ~29°**: un objeto de 2 unidades de ancho necesita la cámara a ~5,5 unidades. Unos rodillos vistos de frente se ven de punta: se giran 90° (`rotY`) para que la hoja venga hacia la cámara.
+- Para revisar sin esperar el render: `npx remotion bundle --out-dir=<carpeta>` una vez y luego `npx remotion still <carpeta> <Id> f.png --frame=N --scale=0.25` en paralelo (6 a la vez) para el fotograma del medio de cada plano.
+- Voz: Brian C. también le queda bien a EdayCopy (latino, sin acento gringo). 1.213 caracteres → 84 s de voz → video de 1:18.
+- **Render en la nube con el Chromium completo: usar `--concurrency=1`.** Con 4 (y también con 2) algunos cuadros salen rotos: subtítulos con el recuadro vacío, la imagen repetida en mosaico o corrida. Con 1 proceso salen limpios (2.356 cuadros en unos 25 min). Revisar siempre unos 30 cuadros seguidos del video final, no solo una hoja cada 2,4 s.
+- Segundo video de EdayCopy con el mismo estilo (pedido del usuario, aunque la regla dice no repetir estilo): «5 errores que dañan tu fotocopiadora». Para que no se vea igual: ambientes distintos, regalo distinto (lista para revisar) y otro orden de transiciones (`cycle` con zoom, whip, flash y drop).

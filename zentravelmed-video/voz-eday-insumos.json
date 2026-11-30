@@ -1,0 +1,54 @@
+{
+  "nota": "EdayCopy Digital · ¿Cuándo cambiar insumos y repuestos? (3 piezas; sorprende la 2.ª: el tambor y la cuchilla también se gastan). Estilo A (juguetes 3D) con textos animados en 3D y 2D. Regalo: truco del contador de copias (bitácora). Ejecuta: npm run voz -- --video eday-insumos",
+  "voz": "uCQe5kObQIjtylU0HL3m",
+  "voz_nombre": "Brian C. - Professional Latin Narrator",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pantalla": {
+    "Edai": "EdayCopy",
+    "Copi": "",
+    "hache pe": "HP"
+  },
+  "verificacion": "Conocimiento general de mantenimiento de fotocopiadoras láser: el tóner se cambia cuando el equipo avisa o la impresión sale clara; el tambor (unidad de imagen / fotoconductor) rinde más páginas que un cartucho de tóner en la mayoría de equipos con tambor separado, y la cuchilla de limpieza se cambia junto con él; un tambor gastado produce fondo gris, rayas finas o marcas que se repiten a intervalos iguales (la circunferencia del tambor); los rodillos de alimentación se desgastan y causan alimentación doble, falta de alimentación o papel torcido. Contador: los equipos de oficina muestran el contador total de copias en el menú (Contador / Counter / Uso). No se dan cifras de vida útil porque dependen del modelo. Datos del negocio (más de 6 años, distribuidores de Ricoh, HP, Epson y Toshiba) dados por el cliente el 2026-11-30.",
+  "escenas": [
+    {
+      "pieza": "Gancho",
+      "texto": "¿Tu fotocopiadora empezó a sacar copias feas? No siempre es el tóner. Te muestro las tres piezas que más se gastan, y al final, un truco para saber cuándo cambiarlas."
+    },
+    {
+      "pieza": "1 · Tóner o tinta",
+      "texto": "Uno: el tóner o la tinta. Cámbialo cuando la máquina te avise o cuando las copias salgan claras. Y ten uno de repuesto: quedarte sin tóner a mitad de un trabajo sale caro."
+    },
+    {
+      "pieza": "2 · Tambor y cuchilla",
+      "texto": "Dos, y casi nadie lo sabe: el tambor y su cuchilla de limpieza también se gastan. El tambor suele durar lo que varios tóneres. Si ves fondo gris, rayas finas o una mancha que se repite, ya toca cambiarlo."
+    },
+    {
+      "pieza": "Seguir",
+      "texto": "Si en tu negocio hay una fotocopiadora, sigue a Edai Copi Digital: aquí te enseñamos a cuidarla."
+    },
+    {
+      "pieza": "3 · Rodillos",
+      "texto": "Tres: los rodillos. Con el uso se ponen lisos y dejan de agarrar el papel. Si toma dos hojas, ninguna, o la mete torcida, son los rodillos."
+    },
+    {
+      "pieza": "Regalo",
+      "texto": "Y el truco: busca el contador de copias en el menú de la máquina. Anota el número cada vez que cambies una pieza, y así sabrás cuánto te dura cada una. Toma captura."
+    },
+    {
+      "pieza": "Venta",
+      "texto": "En Edai Copi Digital llevamos más de seis años prestando servicio, y somos distribuidores de Ricoh, hache pe, Epson, Toshiba y más."
+    },
+    {
+      "pieza": "Productos",
+      "texto": "Tenemos tóner, tintas, repuestos, cuchillas y rodillos para tu máquina."
+    },
+    {
+      "pieza": "Cierre",
+      "texto": "Escríbenos por WhatsApp, y síguenos para más trucos de fotocopiadoras."
+    }
+  ]
+}
