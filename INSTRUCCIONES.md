@@ -80,5 +80,6 @@ Los videos se estaban viendo iguales. Desde ahora:
 ## Dónde se guarda todo
 
 - Código, guiones, voz, miniaturas e instrucciones: en esta carpeta y en GitHub (repo `videosAI`, rama `videos-remotion`).
+- **GitHub es el manual para aprender a hacer estos videos** (2026-11-29): además del código, se sube el cómo (pasos, comandos, recursos) y lo aprendido en cada video, en [aprendizajes.md](aprendizajes.md). Se actualiza con cada video.
 - Los .mp4 renderizados quedan en `zentravelmed-video/out/` (no van a GitHub por su tamaño).
 - Ganchos nuevos del usuario: tal cual en `ganchos.md`, y se suben a GitHub.

@@ -16,6 +16,8 @@ Cada video usa uno solo, y la misma marca nunca repite el estilo en dos videos s
 - Los números se escriben a mano con marcador.
 
 ## C · Tipografía en movimiento
+- Kit: `src/estilos/tipo.tsx` (Flat, Split, Slam, Stretch, Label, CodeBlock, Icon con 21 íconos de línea, CounterNumber, FlatBadge y los cortes cut, flash, zoom y whip). Ejemplo: `src/tanosoft/serie/condicionales.tsx`. En `makeSerieVideo` se pasa `cycle` con esos cortes, `Num: CounterNumber` y `Badge: FlatBadge`.
+- Letra: Anton (palabras gigantes), JetBrains Mono (código), DM Sans (textos pequeños).
 - Fondos planos de un solo color a pantalla completa, que cambian con cada frase.
 - Palabras gigantes que entran golpeando, se estiran o se parten, acompañadas de íconos de línea sencillos.
 - Pantalla dividida en 2 o en 4, mapas y gráficos simples.
@@ -33,3 +35,4 @@ Cada video usa uno solo, y la misma marca nunca repite el estilo en dos videos s
 | Algoritmo | TanoSoft | A | 4 / el 4.º | receta-algoritmo + 2 herramientas |
 | Primer crucero (rehecho 2026-11-29) | Zen | B | 6 / el último (el 6.º) | truco extra secreto (ganchos con imán) |
 | El primer transistor (curiosidades) | TanoSoft | B | historia, sin lista / Bardeen con dos Nobel | comparación en una sola imagen (ENIAC vs celular) |
+| Condicionales (programación) | TanoSoft | C | 3 / el 2.º (Netflix) | reto para hoy (saludo según la hora) |

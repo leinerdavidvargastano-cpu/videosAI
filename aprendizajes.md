@@ -1,0 +1,49 @@
+# Aprendizajes: cómo hacer estos videos
+
+Lo que se ha aprendido haciendo cada video, para que el próximo salga mejor y más rápido. Se actualiza con cada video nuevo. Las reglas están en [INSTRUCCIONES.md](INSTRUCCIONES.md); aquí va el **cómo**.
+
+## El proceso, paso a paso
+
+1. **Elegir el tema** según la rotación: en TanoSoft se alternan *curiosidades* (historia) y *serie de programación*. El tema sale de lo que prometió el video anterior en su cierre.
+2. **Elegir variedad** antes de escribir: estilo de animación (A, B o C, distinto al anterior), cantidad de puntos y cuál sorprende, tipo de regalo. Se mira la tabla de [estilos.md](estilos.md).
+3. **Escribir el guion** en `zentravelmed-video/voz-<nombre>.json`: una escena por pieza (gancho, promesa, puntos, seguir, regalo, venta, próximo video). Comparar las frases con [ganchos.md](ganchos.md) para no repetir.
+4. **Comprobar los datos** en internet y dejar las fuentes en el campo `verificacion`. Si un dato solo lo cuentan algunas fuentes, la voz dice «según cuentan».
+5. **Grabar la voz**: `npm run voz -- --video <nombre>` (ElevenLabs). Para volver a grabar solo algunas escenas: `npm run voz -- --video <nombre> 2 5`.
+6. **Armar el video** en Remotion (`src/tanosoft/serie/<nombre>.tsx`) con `makeSerieVideo`: cada escena tiene sus planos y cada plano su peso (`w`).
+7. **Registrar** la composición y su miniatura en `src/Root.tsx` (con `withCover`, así la miniatura es el fotograma 0).
+8. **Renderizar**: `npx remotion render <Id> out/<nombre>.mp4 --concurrency=4` (los de 3D llevan `--gl=angle`). Miniatura: `npx remotion still Miniatura-<Nombre> ../miniaturas/<nombre>.png`.
+9. **Revisar** una hoja de fotogramas: `ffmpeg -i video.mp4 -vf "fps=1/2.4,scale=270:-1,tile=8x6" -frames:v 1 hoja.png`. Buscar textos tapados por los subtítulos, cosas cortadas y espacios vacíos.
+10. **Normalizar el audio** a -14 LUFS: `ffmpeg -i video.mp4 -af loudnorm=I=-14:TP=-1.5:LRA=11 -c:v copy -c:a aac -b:a 192k video-final.mp4`.
+11. **Subir a GitHub** el código, el guion, la voz, la miniatura y lo aprendido (el .mp4 no, pesa mucho).
+
+## Duración y voz
+
+- Con Brian C. (eleven_v3) a velocidad 1.2, cada carácter del guion dura unos **0,058 s en el video**. Para 75–80 s de video: **unos 1.250–1.350 caracteres** en total. Sumar ~6 s de pausas y ~3 s de cierre.
+- Los **años dichos completos alargan mucho** («mil novecientos cuarenta y siete» = 33 letras). Mejor «en el cuarenta y siete», o el año solo en pantalla.
+- La primera versión del transistor tenía 2.112 caracteres y daba más de 2 minutos: hubo que volver a grabar. Contar caracteres **antes** de grabar ahorra créditos.
+- Nombres en inglés: se escriben como se pronuncian («Shókli», «Bardín», «Sílicon Váli») y el campo `pantalla` los devuelve bien escritos a los subtítulos.
+
+## Imagen
+
+- Los subtítulos ocupan más o menos de **y = 1.400 a 1.650** (en 1080×1920). Nada importante por debajo de y = 1.380.
+- La esquina de arriba a la izquierda tiene el logo y la de arriba a la derecha el número o la nota «al final»: no poner textos ahí.
+- Un fondo dibujado con SVG tiene que llegar hasta abajo (1.920); si no, queda una franja vacía.
+- **Pantalla dividida en 2 (arriba/abajo)**: la mitad de abajo va de y = 960 a 1.920 y los subtítulos la tapan desde ~1.400. Lo de la mitad de abajo se pone en sus primeros 400 px (y del panel entre 60 y 400).
+- Con Anton a 130 px caben unos 20 caracteres por línea; a 100 px, unos 26. Frases más largas se parten en dos `Slam`.
+- La esquina de arriba a la derecha lleva el número de la lista y, debajo (y ≈ 290–420), la nota del regalo: nada de texto ahí mientras haya lista.
+- La hoja del regalo debe caber completa arriba de los subtítulos, con letra de 50 px o más, y quedarse ~3 s extra (`hold: 100`).
+
+## Historias (serie de curiosidades)
+
+- Lo que funcionó: personas con nombre, un problema, un intento que fracasa o un conflicto (el jefe furioso), el logro y un dato final que sorprende.
+- Cada frase de la historia tiene su propio plano y su propio ambiente.
+- Videos hechos: LED azul (3D), primer transistor (papel recortado).
+
+## Estilos
+
+- **C · Tipografía en movimiento** se estrenó con condicionales (kit `src/estilos/tipo.tsx`). Es el más rápido de armar: cada plano es un color plano, 1–3 palabras gigantes y un ícono de línea. Funciona muy bien para explicar código porque el código se escribe solo en pantalla (`CodeBlock`).
+- El regalo tipo «reto para hoy» con código: probar la lógica antes (con Node o en la consola del navegador) y dejarlo completo en pantalla, con letra de 47 px.
+
+## Voz (más datos)
+
+- Condicionales: 1.279 caracteres → 76 s de voz → video de 1:24. La cuenta de ~0,058–0,060 s por carácter se mantiene.

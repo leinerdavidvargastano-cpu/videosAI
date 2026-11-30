@@ -17,6 +17,7 @@ import { Captions, Word } from "../../atascos/Captions";
 import { sans, serif } from "../../fonts";
 import { TanoMark } from "../gitgithub";
 import { drop, page, tear } from "../../estilos/papel";
+import { cut, flash, whip, zoom } from "../../estilos/tipo";
 
 const FPS = 30;
 const W = 1080;
@@ -26,7 +27,7 @@ const TAIL = 4;
 const END_HOLD = 90;
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 
-export type Trans = "cube" | "flip" | "iris" | "clock" | "slide" | "wipe" | "push" | "page" | "tear" | "drop";
+export type Trans = "cube" | "flip" | "iris" | "clock" | "slide" | "wipe" | "push" | "page" | "tear" | "drop" | "cut" | "flash" | "zoom" | "whip";
 export type SerieShot = { C: React.FC; w?: number; t?: Trans };
 export type SerieStep = { name: string; shots: SerieShot[]; n?: number; hold?: number };
 
@@ -56,9 +57,17 @@ const presentation = (t: Trans, k: number): TransitionPresentation<any> => {
       return tear();
     case "drop":
       return drop();
+    case "cut":
+      return cut();
+    case "flash":
+      return flash();
+    case "zoom":
+      return zoom();
+    case "whip":
+      return whip();
   }
 };
-const TLEN: Record<Trans, number> = { cube: 14, flip: 14, iris: 12, clock: 14, slide: 12, wipe: 12, push: 10, page: 14, tear: 12, drop: 10 };
+const TLEN: Record<Trans, number> = { cube: 14, flip: 14, iris: 12, clock: 14, slide: 12, wipe: 12, push: 10, page: 14, tear: 12, drop: 10, cut: 2, flash: 6, zoom: 8, whip: 8 };
 
 const SFX: Record<Trans, string> = {
   push: "sfx/impact_1.wav",
@@ -71,6 +80,10 @@ const SFX: Record<Trans, string> = {
   page: "sfx/swipe_1.wav",
   tear: "sfx/glitch_1.wav",
   drop: "sfx/pop_2.wav",
+  cut: "sfx/click_1.wav",
+  flash: "sfx/impact_1.wav",
+  zoom: "sfx/whoosh_1.wav",
+  whip: "sfx/swipe_1.wav",
 };
 
 // Big number that slams in the middle and then parks in the top-right corner ("3 de 5").
