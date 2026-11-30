@@ -1,0 +1,1219 @@
+{
+  "seconds": [
+    10.88,
+    10.8,
+    12.24,
+    4.8,
+    10.16,
+    11.52,
+    11.2,
+    10.08,
+    8.96
+  ],
+  "words": [
+    [
+      {
+        "w": "¿Tu",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "computador",
+        "start": 0.126,
+        "end": 0.64
+      },
+      {
+        "w": "tiene",
+        "start": 0.68,
+        "end": 0.88
+      },
+      {
+        "w": "buen",
+        "start": 0.928,
+        "end": 1.12
+      },
+      {
+        "w": "procesador",
+        "start": 1.177,
+        "end": 1.84
+      },
+      {
+        "w": "y",
+        "start": 1.92,
+        "end": 2
+      },
+      {
+        "w": "aun",
+        "start": 2.06,
+        "end": 2.24
+      },
+      {
+        "w": "así",
+        "start": 2.32,
+        "end": 2.56
+      },
+      {
+        "w": "va",
+        "start": 2.64,
+        "end": 2.8
+      },
+      {
+        "w": "lento?",
+        "start": 2.88,
+        "end": 3.36
+      },
+      {
+        "w": "Puede",
+        "start": 3.6,
+        "end": 4
+      },
+      {
+        "w": "ser",
+        "start": 4.06,
+        "end": 4.24
+      },
+      {
+        "w": "un",
+        "start": 4.347,
+        "end": 4.56
+      },
+      {
+        "w": "cuello",
+        "start": 4.64,
+        "end": 4.96
+      },
+      {
+        "w": "de",
+        "start": 4.987,
+        "end": 5.04
+      },
+      {
+        "w": "botella.",
+        "start": 5.08,
+        "end": 5.68
+      },
+      {
+        "w": "Te",
+        "start": 5.813,
+        "end": 6.08
+      },
+      {
+        "w": "muestro",
+        "start": 6.12,
+        "end": 6.4
+      },
+      {
+        "w": "los",
+        "start": 6.44,
+        "end": 6.56
+      },
+      {
+        "w": "cuatro",
+        "start": 6.617,
+        "end": 6.96
+      },
+      {
+        "w": "más",
+        "start": 7.04,
+        "end": 7.28
+      },
+      {
+        "w": "comunes",
+        "start": 7.32,
+        "end": 7.84
+      },
+      {
+        "w": "y,",
+        "start": 7.92,
+        "end": 8.04
+      },
+      {
+        "w": "al",
+        "start": 8.053,
+        "end": 8.08
+      },
+      {
+        "w": "final,",
+        "start": 8.16,
+        "end": 8.64
+      },
+      {
+        "w": "cómo",
+        "start": 8.704,
+        "end": 8.96
+      },
+      {
+        "w": "encontrar",
+        "start": 9.016,
+        "end": 9.52
+      },
+      {
+        "w": "el",
+        "start": 9.6,
+        "end": 9.76
+      },
+      {
+        "w": "tuyo",
+        "start": 9.84,
+        "end": 10.16
+      },
+      {
+        "w": "gratis.",
+        "start": 10.251,
+        "end": 10.88
+      }
+    ],
+    [
+      {
+        "w": "Uno:",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "w": "piensa",
+        "start": 0.533,
+        "end": 1.04
+      },
+      {
+        "w": "en",
+        "start": 1.067,
+        "end": 1.12
+      },
+      {
+        "w": "una",
+        "start": 1.18,
+        "end": 1.36
+      },
+      {
+        "w": "botella.",
+        "start": 1.42,
+        "end": 2.24
+      },
+      {
+        "w": "Por",
+        "start": 2.32,
+        "end": 2.56
+      },
+      {
+        "w": "grande",
+        "start": 2.606,
+        "end": 2.88
+      },
+      {
+        "w": "que",
+        "start": 2.92,
+        "end": 3.04
+      },
+      {
+        "w": "sea,",
+        "start": 3.12,
+        "end": 3.6
+      },
+      {
+        "w": "el",
+        "start": 3.653,
+        "end": 3.76
+      },
+      {
+        "w": "agua",
+        "start": 3.808,
+        "end": 4
+      },
+      {
+        "w": "sale",
+        "start": 4.064,
+        "end": 4.32
+      },
+      {
+        "w": "tan",
+        "start": 4.38,
+        "end": 4.56
+      },
+      {
+        "w": "rápido",
+        "start": 4.617,
+        "end": 4.96
+      },
+      {
+        "w": "como",
+        "start": 5.024,
+        "end": 5.28
+      },
+      {
+        "w": "deja",
+        "start": 5.328,
+        "end": 5.52
+      },
+      {
+        "w": "el",
+        "start": 5.547,
+        "end": 5.6
+      },
+      {
+        "w": "cuello.",
+        "start": 5.68,
+        "end": 6.08
+      },
+      {
+        "w": "En",
+        "start": 6.293,
+        "end": 6.72
+      },
+      {
+        "w": "un",
+        "start": 6.747,
+        "end": 6.8
+      },
+      {
+        "w": "computador,",
+        "start": 6.857,
+        "end": 7.6
+      },
+      {
+        "w": "la",
+        "start": 7.653,
+        "end": 7.76
+      },
+      {
+        "w": "pieza",
+        "start": 7.82,
+        "end": 8.16
+      },
+      {
+        "w": "más",
+        "start": 8.24,
+        "end": 8.48
+      },
+      {
+        "w": "lenta",
+        "start": 8.52,
+        "end": 8.96
+      },
+      {
+        "w": "frena",
+        "start": 9.08,
+        "end": 9.52
+      },
+      {
+        "w": "a",
+        "start": 9.56,
+        "end": 9.6
+      },
+      {
+        "w": "todas",
+        "start": 9.667,
+        "end": 10
+      },
+      {
+        "w": "las",
+        "start": 10.04,
+        "end": 10.16
+      },
+      {
+        "w": "demás.",
+        "start": 10.22,
+        "end": 10.8
+      }
+    ],
+    [
+      {
+        "w": "Dos:",
+        "start": 0,
+        "end": 0.56
+      },
+      {
+        "w": "la",
+        "start": 0.613,
+        "end": 0.72
+      },
+      {
+        "w": "memoria",
+        "start": 0.79,
+        "end": 1.28
+      },
+      {
+        "w": "RAM.",
+        "start": 1.38,
+        "end": 2.08
+      },
+      {
+        "w": "Cuando",
+        "start": 2.137,
+        "end": 2.48
+      },
+      {
+        "w": "se",
+        "start": 2.533,
+        "end": 2.64
+      },
+      {
+        "w": "llena,",
+        "start": 2.68,
+        "end": 3.12
+      },
+      {
+        "w": "el",
+        "start": 3.147,
+        "end": 3.2
+      },
+      {
+        "w": "computador",
+        "start": 3.257,
+        "end": 3.84
+      },
+      {
+        "w": "usa",
+        "start": 3.94,
+        "end": 4.24
+      },
+      {
+        "w": "el",
+        "start": 4.267,
+        "end": 4.32
+      },
+      {
+        "w": "disco",
+        "start": 4.373,
+        "end": 4.64
+      },
+      {
+        "w": "como",
+        "start": 4.704,
+        "end": 4.96
+      },
+      {
+        "w": "memoria",
+        "start": 5.01,
+        "end": 5.36
+      },
+      {
+        "w": "de",
+        "start": 5.413,
+        "end": 5.52
+      },
+      {
+        "w": "emergencia,",
+        "start": 5.573,
+        "end": 6.48
+      },
+      {
+        "w": "y",
+        "start": 6.56,
+        "end": 6.64
+      },
+      {
+        "w": "el",
+        "start": 6.667,
+        "end": 6.72
+      },
+      {
+        "w": "disco",
+        "start": 6.8,
+        "end": 7.2
+      },
+      {
+        "w": "es",
+        "start": 7.307,
+        "end": 7.52
+      },
+      {
+        "w": "mucho",
+        "start": 7.613,
+        "end": 8.08
+      },
+      {
+        "w": "más",
+        "start": 8.16,
+        "end": 8.4
+      },
+      {
+        "w": "lento.",
+        "start": 8.44,
+        "end": 8.88
+      },
+      {
+        "w": "Por",
+        "start": 9.02,
+        "end": 9.44
+      },
+      {
+        "w": "eso",
+        "start": 9.48,
+        "end": 9.6
+      },
+      {
+        "w": "se",
+        "start": 9.653,
+        "end": 9.76
+      },
+      {
+        "w": "congela",
+        "start": 9.808,
+        "end": 10.24
+      },
+      {
+        "w": "con",
+        "start": 10.3,
+        "end": 10.48
+      },
+      {
+        "w": "muchas",
+        "start": 10.549,
+        "end": 10.96
+      },
+      {
+        "w": "pestañas",
+        "start": 11,
+        "end": 11.52
+      },
+      {
+        "w": "abiertas.",
+        "start": 11.573,
+        "end": 12.24
+      }
+    ],
+    [
+      {
+        "w": "Si",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "tu",
+        "start": 0.133,
+        "end": 0.24
+      },
+      {
+        "w": "computador",
+        "start": 0.286,
+        "end": 0.8
+      },
+      {
+        "w": "va",
+        "start": 0.853,
+        "end": 0.96
+      },
+      {
+        "w": "lento",
+        "start": 1,
+        "end": 1.28
+      },
+      {
+        "w": "ahora",
+        "start": 1.32,
+        "end": 1.52
+      },
+      {
+        "w": "mismo,",
+        "start": 1.6,
+        "end": 2.16
+      },
+      {
+        "w": "guarda",
+        "start": 2.217,
+        "end": 2.56
+      },
+      {
+        "w": "este",
+        "start": 2.608,
+        "end": 2.8
+      },
+      {
+        "w": "video",
+        "start": 2.893,
+        "end": 3.36
+      },
+      {
+        "w": "y",
+        "start": 3.48,
+        "end": 3.6
+      },
+      {
+        "w": "sigue",
+        "start": 3.653,
+        "end": 3.92
+      },
+      {
+        "w": "a",
+        "start": 3.96,
+        "end": 4
+      },
+      {
+        "w": "TanoSoft.",
+        "start": 4.04,
+        "end": 4.8
+      }
+    ],
+    [
+      {
+        "w": "Tres,",
+        "start": 0,
+        "end": 0.72
+      },
+      {
+        "w": "el",
+        "start": 0.747,
+        "end": 0.8
+      },
+      {
+        "w": "más",
+        "start": 0.86,
+        "end": 1.04
+      },
+      {
+        "w": "común",
+        "start": 1.08,
+        "end": 1.36
+      },
+      {
+        "w": "en",
+        "start": 1.413,
+        "end": 1.52
+      },
+      {
+        "w": "portátiles",
+        "start": 1.568,
+        "end": 2.08
+      },
+      {
+        "w": "baratos:",
+        "start": 2.12,
+        "end": 2.96
+      },
+      {
+        "w": "el",
+        "start": 3.013,
+        "end": 3.12
+      },
+      {
+        "w": "disco",
+        "start": 3.187,
+        "end": 3.52
+      },
+      {
+        "w": "duro",
+        "start": 3.568,
+        "end": 3.76
+      },
+      {
+        "w": "mecánico,",
+        "start": 3.82,
+        "end": 4.56
+      },
+      {
+        "w": "el",
+        "start": 4.613,
+        "end": 4.72
+      },
+      {
+        "w": "que",
+        "start": 4.76,
+        "end": 4.88
+      },
+      {
+        "w": "gira.",
+        "start": 4.96,
+        "end": 5.36
+      },
+      {
+        "w": "Con",
+        "start": 5.5,
+        "end": 5.92
+      },
+      {
+        "w": "él,",
+        "start": 5.973,
+        "end": 6.24
+      },
+      {
+        "w": "hasta",
+        "start": 6.293,
+        "end": 6.56
+      },
+      {
+        "w": "un",
+        "start": 6.587,
+        "end": 6.64
+      },
+      {
+        "w": "procesador",
+        "start": 6.697,
+        "end": 7.28
+      },
+      {
+        "w": "nuevo",
+        "start": 7.333,
+        "end": 7.6
+      },
+      {
+        "w": "tarda",
+        "start": 7.664,
+        "end": 8
+      },
+      {
+        "w": "en",
+        "start": 8.027,
+        "end": 8.08
+      },
+      {
+        "w": "prender",
+        "start": 8.12,
+        "end": 8.48
+      },
+      {
+        "w": "y",
+        "start": 8.6,
+        "end": 8.72
+      },
+      {
+        "w": "en",
+        "start": 8.773,
+        "end": 8.88
+      },
+      {
+        "w": "abrir",
+        "start": 8.933,
+        "end": 9.2
+      },
+      {
+        "w": "programas.",
+        "start": 9.28,
+        "end": 10.16
+      }
+    ],
+    [
+      {
+        "w": "Cuatro,",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "w": "en",
+        "start": 0.507,
+        "end": 0.72
+      },
+      {
+        "w": "juegos:",
+        "start": 0.811,
+        "end": 1.84
+      },
+      {
+        "w": "si",
+        "start": 1.893,
+        "end": 2
+      },
+      {
+        "w": "el",
+        "start": 2.027,
+        "end": 2.08
+      },
+      {
+        "w": "procesador",
+        "start": 2.137,
+        "end": 2.8
+      },
+      {
+        "w": "va",
+        "start": 2.88,
+        "end": 3.04
+      },
+      {
+        "w": "al",
+        "start": 3.093,
+        "end": 3.2
+      },
+      {
+        "w": "cien",
+        "start": 3.28,
+        "end": 3.44
+      },
+      {
+        "w": "por",
+        "start": 3.48,
+        "end": 3.6
+      },
+      {
+        "w": "ciento",
+        "start": 3.68,
+        "end": 4
+      },
+      {
+        "w": "y",
+        "start": 4.12,
+        "end": 4.24
+      },
+      {
+        "w": "la",
+        "start": 4.267,
+        "end": 4.32
+      },
+      {
+        "w": "tarjeta",
+        "start": 4.38,
+        "end": 4.72
+      },
+      {
+        "w": "gráfica",
+        "start": 4.773,
+        "end": 5.28
+      },
+      {
+        "w": "muy",
+        "start": 5.34,
+        "end": 5.52
+      },
+      {
+        "w": "por",
+        "start": 5.58,
+        "end": 5.76
+      },
+      {
+        "w": "debajo,",
+        "start": 5.82,
+        "end": 6.56
+      },
+      {
+        "w": "el",
+        "start": 6.613,
+        "end": 6.72
+      },
+      {
+        "w": "procesador",
+        "start": 6.777,
+        "end": 7.44
+      },
+      {
+        "w": "es",
+        "start": 7.573,
+        "end": 7.84
+      },
+      {
+        "w": "el",
+        "start": 7.867,
+        "end": 7.92
+      },
+      {
+        "w": "que",
+        "start": 7.96,
+        "end": 8.08
+      },
+      {
+        "w": "frena.",
+        "start": 8.12,
+        "end": 8.56
+      },
+      {
+        "w": "Lo",
+        "start": 8.72,
+        "end": 9.04
+      },
+      {
+        "w": "ideal",
+        "start": 9.107,
+        "end": 9.44
+      },
+      {
+        "w": "es",
+        "start": 9.547,
+        "end": 9.76
+      },
+      {
+        "w": "que",
+        "start": 9.8,
+        "end": 9.92
+      },
+      {
+        "w": "trabajen",
+        "start": 9.989,
+        "end": 10.56
+      },
+      {
+        "w": "parejos.",
+        "start": 10.64,
+        "end": 11.52
+      }
+    ],
+    [
+      {
+        "w": "Tu",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "regalo,",
+        "start": 0.14,
+        "end": 0.88
+      },
+      {
+        "w": "para",
+        "start": 0.912,
+        "end": 1.04
+      },
+      {
+        "w": "encontrar",
+        "start": 1.096,
+        "end": 1.6
+      },
+      {
+        "w": "el",
+        "start": 1.627,
+        "end": 1.68
+      },
+      {
+        "w": "tuyo:",
+        "start": 1.72,
+        "end": 2.4
+      },
+      {
+        "w": "presiona",
+        "start": 2.448,
+        "end": 2.8
+      },
+      {
+        "w": "control,",
+        "start": 2.86,
+        "end": 3.36
+      },
+      {
+        "w": "shift",
+        "start": 3.427,
+        "end": 3.76
+      },
+      {
+        "w": "y",
+        "start": 3.84,
+        "end": 3.92
+      },
+      {
+        "w": "escape,",
+        "start": 4,
+        "end": 4.8
+      },
+      {
+        "w": "entra",
+        "start": 4.853,
+        "end": 5.12
+      },
+      {
+        "w": "a",
+        "start": 5.16,
+        "end": 5.2
+      },
+      {
+        "w": "Rendimiento",
+        "start": 5.28,
+        "end": 5.92
+      },
+      {
+        "w": "y",
+        "start": 6.04,
+        "end": 6.16
+      },
+      {
+        "w": "mira",
+        "start": 6.22,
+        "end": 6.48
+      },
+      {
+        "w": "qué",
+        "start": 6.52,
+        "end": 6.64
+      },
+      {
+        "w": "llega",
+        "start": 6.688,
+        "end": 6.96
+      },
+      {
+        "w": "al",
+        "start": 6.987,
+        "end": 7.04
+      },
+      {
+        "w": "cien",
+        "start": 7.12,
+        "end": 7.28
+      },
+      {
+        "w": "por",
+        "start": 7.34,
+        "end": 7.52
+      },
+      {
+        "w": "ciento",
+        "start": 7.6,
+        "end": 7.84
+      },
+      {
+        "w": "mientras",
+        "start": 7.902,
+        "end": 8.4
+      },
+      {
+        "w": "trabajas.",
+        "start": 8.469,
+        "end": 9.44
+      },
+      {
+        "w": "Ahí",
+        "start": 9.52,
+        "end": 9.84
+      },
+      {
+        "w": "está.",
+        "start": 9.872,
+        "end": 10.08
+      },
+      {
+        "w": "Toma",
+        "start": 10.24,
+        "end": 10.56
+      },
+      {
+        "w": "captura.",
+        "start": 10.624,
+        "end": 11.2
+      }
+    ],
+    [
+      {
+        "w": "Los",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "negocios",
+        "start": 0.217,
+        "end": 0.72
+      },
+      {
+        "w": "también",
+        "start": 0.76,
+        "end": 1.04
+      },
+      {
+        "w": "tienen",
+        "start": 1.086,
+        "end": 1.36
+      },
+      {
+        "w": "cuellos",
+        "start": 1.44,
+        "end": 1.84
+      },
+      {
+        "w": "de",
+        "start": 1.867,
+        "end": 1.92
+      },
+      {
+        "w": "botella,",
+        "start": 1.98,
+        "end": 2.64
+      },
+      {
+        "w": "como",
+        "start": 2.672,
+        "end": 2.8
+      },
+      {
+        "w": "el",
+        "start": 2.827,
+        "end": 2.88
+      },
+      {
+        "w": "inventario",
+        "start": 2.937,
+        "end": 3.52
+      },
+      {
+        "w": "en",
+        "start": 3.573,
+        "end": 3.68
+      },
+      {
+        "w": "un",
+        "start": 3.707,
+        "end": 3.76
+      },
+      {
+        "w": "cuaderno.",
+        "start": 3.813,
+        "end": 4.72
+      },
+      {
+        "w": "En",
+        "start": 4.827,
+        "end": 5.04
+      },
+      {
+        "w": "TanoSoft",
+        "start": 5.08,
+        "end": 5.68
+      },
+      {
+        "w": "encontramos",
+        "start": 5.75,
+        "end": 6.56
+      },
+      {
+        "w": "ese",
+        "start": 6.64,
+        "end": 6.88
+      },
+      {
+        "w": "paso",
+        "start": 6.96,
+        "end": 7.28
+      },
+      {
+        "w": "lento",
+        "start": 7.32,
+        "end": 7.68
+      },
+      {
+        "w": "y",
+        "start": 7.84,
+        "end": 8
+      },
+      {
+        "w": "lo",
+        "start": 8.053,
+        "end": 8.16
+      },
+      {
+        "w": "volvemos",
+        "start": 8.2,
+        "end": 8.64
+      },
+      {
+        "w": "un",
+        "start": 8.693,
+        "end": 8.8
+      },
+      {
+        "w": "programa",
+        "start": 8.853,
+        "end": 9.28
+      },
+      {
+        "w": "a",
+        "start": 9.32,
+        "end": 9.36
+      },
+      {
+        "w": "tu",
+        "start": 9.413,
+        "end": 9.52
+      },
+      {
+        "w": "medida.",
+        "start": 9.589,
+        "end": 10.08
+      }
+    ],
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "el",
+        "start": 0.107,
+        "end": 0.16
+      },
+      {
+        "w": "próximo",
+        "start": 0.21,
+        "end": 0.56
+      },
+      {
+        "w": "video:",
+        "start": 0.64,
+        "end": 1.44
+      },
+      {
+        "w": "SSD",
+        "start": 1.54,
+        "end": 2.72
+      },
+      {
+        "w": "o",
+        "start": 2.92,
+        "end": 3.12
+      },
+      {
+        "w": "disco",
+        "start": 3.187,
+        "end": 3.52
+      },
+      {
+        "w": "duro,",
+        "start": 3.6,
+        "end": 4.32
+      },
+      {
+        "w": "cuál",
+        "start": 4.347,
+        "end": 4.48
+      },
+      {
+        "w": "es",
+        "start": 4.507,
+        "end": 4.56
+      },
+      {
+        "w": "la",
+        "start": 4.613,
+        "end": 4.72
+      },
+      {
+        "w": "diferencia",
+        "start": 4.778,
+        "end": 5.36
+      },
+      {
+        "w": "y",
+        "start": 5.52,
+        "end": 5.68
+      },
+      {
+        "w": "cuál",
+        "start": 5.76,
+        "end": 6
+      },
+      {
+        "w": "te",
+        "start": 6.053,
+        "end": 6.16
+      },
+      {
+        "w": "conviene.",
+        "start": 6.208,
+        "end": 6.8
+      },
+      {
+        "w": "Síguenos",
+        "start": 7,
+        "end": 7.6
+      },
+      {
+        "w": "para",
+        "start": 7.664,
+        "end": 7.92
+      },
+      {
+        "w": "no",
+        "start": 8,
+        "end": 8.16
+      },
+      {
+        "w": "perdértelo.",
+        "start": 8.208,
+        "end": 8.96
+      }
+    ]
+  ],
+  "voiceId": "uCQe5kObQIjtylU0HL3m"
+}

@@ -30,12 +30,14 @@ Lo que se ha aprendido haciendo cada video, para que el próximo salga mejor y m
 - Un fondo dibujado con SVG tiene que llegar hasta abajo (1.920); si no, queda una franja vacía.
 - **Pantalla dividida en 2 (arriba/abajo)**: la mitad de abajo va de y = 960 a 1.920 y los subtítulos la tapan desde ~1.400. Lo de la mitad de abajo se pone en sus primeros 400 px (y del panel entre 60 y 400).
 - **La letra Permanent Marker (estilo B) no tiene minúsculas**: «i7» sale como «I7». Nombres que llevan minúscula (i5, i7, iPhone…) van con la letra manuscrita Caveat (`hand`, peso 700).
-- Con Anton a 130 px caben unos 20 caracteres por línea; a 100 px, unos 26. Frases más largas se parten en dos `Slam`.
+- Con Anton a 130 px caben unos 20 caracteres por línea; a 100 px, unos 26; a 80 px, unos 32 (pero mejor partir en dos líneas). Frases más largas se parten en dos `Slam`. `Stretch` crece hasta 1,35 de ancho: solo para palabras cortas (1–6 letras).
+- Lo que se mueve hacia arriba (gotas, flechas) debe tener un tope antes del texto; revisar el último cuadro de su recorrido, no solo el primero.
 - La esquina de arriba a la derecha lleva el número de la lista y, debajo (y ≈ 290–420), la nota del regalo: nada de texto ahí mientras haya lista.
 - La hoja del regalo debe caber completa arriba de los subtítulos, con letra de 50 px o más, y quedarse ~3 s extra (`hold: 100`).
 
 ## Videos de tecnología práctica
 
+- **Serie de hardware encadenada** (2026-11-29): procesador → cuello de botella → SSD o disco duro → RAM. Para elegir el siguiente tema entre dos, gana el que responde la duda que deja la sorpresa del video (si la sorpresa fue «el disco mecánico frena», lo siguiente es «SSD o disco duro»).
 - Un hilo visual que se repite (la etiqueta «i7-12700H» con la parte de cada pista encerrada en su color) hace que una lista de 5 pistas se entienda sin perderse.
 - La sorpresa más fuerte es la que cambia una decisión de compra, con un dato medido (barras con los puntajes y la fuente en pantalla).
 

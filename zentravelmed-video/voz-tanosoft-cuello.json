@@ -1,0 +1,53 @@
+{
+  "nota": "TanoSoft · El cuello de botella en un computador (4 causas; sorprende la 3.ª: el disco mecánico frena hasta un procesador nuevo). Prometido al final del video del procesador; el usuario eligió el tema. Estilo C (tipografía en movimiento). Regalo: herramienta gratis incluida en Windows (Administrador de tareas → Rendimiento). Próximo (elegido por el usuario): SSD o disco duro (HDD). Ejecuta: npm run voz -- --video tanosoft-cuello",
+  "voz": "uCQe5kObQIjtylU0HL3m",
+  "voz_nombre": "Brian C. - Professional Latin Narrator (voz fija de la serie TanoSoft)",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pantalla": {
+    "ese ese de": "SSD",
+    "ram": "RAM"
+  },
+  "verificacion": "Comprobado el 2026-11-29. Cuello de botella: el componente más lento limita el rendimiento del conjunto (definición general). Memoria RAM: cuando Windows necesita espacio en la memoria física, pasa páginas al archivo de paginación en el disco (Microsoft Learn, 'Virtual address space and physical storage'; KB 2267427); leer desde el archivo de paginación es mucho más lento que desde la RAM (Microsoft Q&A). Disco duro mecánico (HDD): tiene platos que giran y un cabezal que se mueve, por eso tarda más en leer que un SSD; un equipo con HDD tarda más en arrancar y abrir programas (conocimiento general; el próximo video lo amplía). Juegos: si el procesador está al 100 % y la tarjeta gráfica muy por debajo, el procesador limita (guía general de rendimiento). Regalo: Ctrl + Shift + Esc abre el Administrador de tareas de Windows (atajos de teclado de Windows, soporte de Microsoft); la pestaña Rendimiento muestra el uso de CPU, memoria, disco y, en algunos equipos, GPU (Microsoft Learn, 'Task Manager').",
+  "escenas": [
+    {
+      "pieza": "Gancho",
+      "texto": "¿Tu computador tiene buen procesador y aun así va lento? Puede ser un cuello de botella. Te muestro los cuatro más comunes y, al final, cómo encontrar el tuyo gratis."
+    },
+    {
+      "pieza": "1 · Botella",
+      "texto": "Uno: piensa en una botella. Por grande que sea, el agua sale tan rápido como deja el cuello. En un computador, la pieza más lenta frena a todas las demás."
+    },
+    {
+      "pieza": "2 · RAM",
+      "texto": "Dos: la memoria ram. Cuando se llena, el computador usa el disco como memoria de emergencia, y el disco es mucho más lento. Por eso se congela con muchas pestañas abiertas."
+    },
+    {
+      "pieza": "Seguir",
+      "texto": "Si tu computador va lento ahora mismo, guarda este video y sigue a TanoSoft."
+    },
+    {
+      "pieza": "3 · Disco",
+      "texto": "Tres, el más común en portátiles baratos: el disco duro mecánico, el que gira. Con él, hasta un procesador nuevo tarda en prender y en abrir programas."
+    },
+    {
+      "pieza": "4 · Juegos",
+      "texto": "Cuatro, en juegos: si el procesador va al cien por ciento y la tarjeta gráfica muy por debajo, el procesador es el que frena. Lo ideal es que trabajen parejos."
+    },
+    {
+      "pieza": "Regalo",
+      "texto": "Tu regalo, para encontrar el tuyo: presiona control, shift y escape, entra a Rendimiento y mira qué llega al cien por ciento mientras trabajas. Ahí está. Toma captura."
+    },
+    {
+      "pieza": "Venta",
+      "texto": "Los negocios también tienen cuellos de botella, como el inventario en un cuaderno. En TanoSoft encontramos ese paso lento y lo volvemos un programa a tu medida."
+    },
+    {
+      "pieza": "Próximo video",
+      "texto": "En el próximo video: ese ese de o disco duro, cuál es la diferencia y cuál te conviene. Síguenos para no perdértelo."
+    }
+  ]
+}

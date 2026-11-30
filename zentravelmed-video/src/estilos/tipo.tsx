@@ -156,7 +156,7 @@ export const CodeBlock: React.FC<{ lines: { t: string; c?: string }[]; x?: numbe
 };
 
 // ---------- Line icons ----------
-export type IconName = "rain" | "umbrella" | "tv" | "moon" | "wifi" | "hand" | "book" | "cart" | "box" | "bell" | "sun" | "sunset" | "braces" | "fork" | "arrow" | "bug" | "tape" | "check" | "cross" | "key" | "gift";
+export type IconName = "rain" | "umbrella" | "tv" | "moon" | "wifi" | "hand" | "book" | "cart" | "box" | "bell" | "sun" | "sunset" | "braces" | "fork" | "arrow" | "bug" | "tape" | "check" | "cross" | "key" | "gift" | "chip" | "bottle" | "ram" | "hdd" | "ssd" | "gamepad" | "browser";
 const ICON: Record<IconName, React.ReactNode> = {
   rain: (
     <>
@@ -249,6 +249,54 @@ const ICON: Record<IconName, React.ReactNode> = {
     <>
       <rect x={18} y={50} width={92} height={64} />
       <path d="M10 34 H118 V50 H10 Z M64 34 V114 M64 34 C50 10 30 16 40 34 M64 34 C78 10 98 16 88 34" />
+    </>
+  ),
+  chip: (
+    <>
+      <rect x={30} y={30} width={68} height={68} rx={6} />
+      <rect x={46} y={46} width={36} height={36} />
+      <path d="M44 30 V14 M64 30 V14 M84 30 V14 M44 98 V114 M64 98 V114 M84 98 V114 M30 44 H14 M30 64 H14 M30 84 H14 M98 44 H114 M98 64 H114 M98 84 H114" />
+    </>
+  ),
+  bottle: (
+    <>
+      <path d="M52 22 H76 V38 Q76 46 88 54 Q102 64 102 82 V112 Q102 118 96 118 H32 Q26 118 26 112 V82 Q26 64 40 54 Q52 46 52 38 Z" />
+      <path d="M48 12 H80 V22 H48 Z" />
+    </>
+  ),
+  ram: (
+    <>
+      <rect x={8} y={40} width={112} height={44} rx={4} />
+      <path d="M22 52 H38 V72 H22 Z M48 52 H64 V72 H48 Z M74 52 H90 V72 H74 Z M100 52 H112 V72 H100 Z" />
+      <path d="M18 84 V94 M30 84 V94 M42 84 V94 M54 84 V94 M74 84 V94 M86 84 V94 M98 84 V94 M110 84 V94" />
+    </>
+  ),
+  hdd: (
+    <>
+      <rect x={16} y={12} width={96} height={104} rx={10} />
+      <circle cx={60} cy={56} r={30} />
+      <circle cx={60} cy={56} r={6} />
+      <path d="M98 104 L74 66" />
+    </>
+  ),
+  ssd: (
+    <>
+      <rect x={14} y={30} width={100} height={68} rx={8} />
+      <path d="M28 46 H58 V82 H28 Z M70 46 H100 M70 58 H100 M70 70 H90" />
+    </>
+  ),
+  gamepad: (
+    <>
+      <path d="M30 44 H98 Q118 44 120 70 L122 92 Q122 106 108 104 Q100 102 92 90 H36 Q28 102 20 104 Q6 106 6 92 L8 70 Q10 44 30 44 Z" />
+      <path d="M34 60 V80 M24 70 H44" />
+      <circle cx={88} cy={64} r={5} />
+      <circle cx={100} cy={76} r={5} />
+    </>
+  ),
+  browser: (
+    <>
+      <rect x={8} y={22} width={112} height={86} rx={6} />
+      <path d="M8 44 H120 M20 22 V44 M42 22 V44 M64 22 V44 M86 22 V44" />
     </>
   ),
 };
