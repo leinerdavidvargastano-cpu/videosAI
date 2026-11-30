@@ -29,9 +29,15 @@ Lo que se ha aprendido haciendo cada video, para que el próximo salga mejor y m
 - La esquina de arriba a la izquierda tiene el logo y la de arriba a la derecha el número o la nota «al final»: no poner textos ahí.
 - Un fondo dibujado con SVG tiene que llegar hasta abajo (1.920); si no, queda una franja vacía.
 - **Pantalla dividida en 2 (arriba/abajo)**: la mitad de abajo va de y = 960 a 1.920 y los subtítulos la tapan desde ~1.400. Lo de la mitad de abajo se pone en sus primeros 400 px (y del panel entre 60 y 400).
+- **La letra Permanent Marker (estilo B) no tiene minúsculas**: «i7» sale como «I7». Nombres que llevan minúscula (i5, i7, iPhone…) van con la letra manuscrita Caveat (`hand`, peso 700).
 - Con Anton a 130 px caben unos 20 caracteres por línea; a 100 px, unos 26. Frases más largas se parten en dos `Slam`.
 - La esquina de arriba a la derecha lleva el número de la lista y, debajo (y ≈ 290–420), la nota del regalo: nada de texto ahí mientras haya lista.
 - La hoja del regalo debe caber completa arriba de los subtítulos, con letra de 50 px o más, y quedarse ~3 s extra (`hold: 100`).
+
+## Videos de tecnología práctica
+
+- Un hilo visual que se repite (la etiqueta «i7-12700H» con la parte de cada pista encerrada en su color) hace que una lista de 5 pistas se entienda sin perderse.
+- La sorpresa más fuerte es la que cambia una decisión de compra, con un dato medido (barras con los puntajes y la fuente en pantalla).
 
 ## Historias (serie de curiosidades)
 
@@ -50,4 +56,5 @@ Lo que se ha aprendido haciendo cada video, para que el próximo salga mejor y m
 
 ## Voz (más datos)
 
-- Condicionales: 1.279 caracteres → 76 s de voz → video de 1:24. La cuenta de ~0,058–0,060 s por carácter se mantiene.
+- Condicionales: 1.279 caracteres → 76 s de voz → video de 1:24. Procesador: 1.440 caracteres → 86 s de voz → 1:34 (se pasó; para ≤ 80 s, quedarse en ~1.250).
+- Para que la voz diga bien los modelos: «i siete doce setecientos H» y en `pantalla` se mapea «i siete» → «i7» y «doce setecientos» → «12700». La cuenta de ~0,058–0,060 s por carácter se mantiene.

@@ -64,7 +64,7 @@ const Clip: React.FC<{ w?: number; color?: string }> = ({ w = 260, color = "#9DA
   </svg>
 );
 
-const Phone: React.FC<{ w?: number; screen?: React.ReactNode }> = ({ w = 260, screen }) => (
+export const Phone: React.FC<{ w?: number; screen?: React.ReactNode }> = ({ w = 260, screen }) => (
   <div style={{ width: w, height: w * 2, background: P.ink, borderRadius: w * 0.16, padding: w * 0.06, boxSizing: "border-box" }}>
     <div style={{ width: "100%", height: "100%", background: "linear-gradient(160deg, #3C7DD9, #7CCFB0)", borderRadius: w * 0.11, overflow: "hidden", position: "relative" }}>{screen}</div>
   </div>
@@ -100,7 +100,7 @@ const Wave: React.FC<{ amp: number; w?: number; color?: string; speed?: number }
   );
 };
 
-const Chip: React.FC<{ w?: number; label?: string }> = ({ w = 300, label }) => (
+export const Chip: React.FC<{ w?: number; label?: string }> = ({ w = 300, label }) => (
   <svg width={w} height={w} viewBox="0 0 200 200">
     {Array.from({ length: 6 }, (_, i) => (
       <g key={i} fill="#C9CED6">
@@ -204,7 +204,7 @@ const Mini: React.FC<{ x: number; y: number; at?: number; shirt: string; mood?: 
   </Sticker>
 );
 
-const WineDesk: React.FC<{ children?: React.ReactNode }> = ({ children }) => (
+export const WineDesk: React.FC<{ children?: React.ReactNode }> = ({ children }) => (
   <AbsoluteFill style={{ background: `radial-gradient(rgba(255,255,255,0.07) 2px, transparent 2.5px) 0 0 / 26px 26px, ${T.wine}` }}>
     <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 45%, rgba(255,255,255,0.08) 0%, rgba(0,0,0,0.3) 100%)" }} />
     {children}
@@ -849,7 +849,7 @@ const FollowEnd: React.FC = () => {
 };
 
 // Corner mark in paper style: the logo as a sticker with the name on a strip.
-const TanoBugPapel: React.FC = () => (
+export const TanoBugPapel: React.FC = () => (
   <div style={{ position: "absolute", left: 36, top: 100, display: "flex", alignItems: "center", gap: 12, pointerEvents: "none" }}>
     <div style={{ filter: "drop-shadow(3px 0 0 #fff) drop-shadow(-3px 0 0 #fff) drop-shadow(0 3px 0 #fff) drop-shadow(0 -3px 0 #fff) drop-shadow(4px 6px 4px rgba(0,0,0,0.3))" }}>
       <TanoMark size={70} />
