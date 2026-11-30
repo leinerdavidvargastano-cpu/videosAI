@@ -1,0 +1,41 @@
+{
+  "nota": "TanoSoft · La historia del LED azul (rojo y verde salieron, el azul fue casi imposible). Animación 3D con muñequitos y muchos cortes. Ejecuta: npm run voz -- --video tanosoft-led",
+  "voz": "cgSgspJ2msm6clMCkdW9",
+  "voz_nombre": "Jessica - Playful, Bright, Warm (gratuita). Para Cristina Campos (plan Starter): CaJslL1xziwefCeTNzHv",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "verificacion": "Hechos conocidos: el LED rojo visible es de 1962 (Nick Holonyak, General Electric); luego llegaron LEDs verdes y amarillos. El azul brillante tardó unos 30 años: muchas empresas grandes lo intentaron (sobre todo con seleniuro de zinc) sin éxito. Sin azul no se puede mezclar luz blanca RGB, y los LEDs blancos usan un LED azul con fósforo. Akasaki y Amano (Universidad de Nagoya) lograron cristales de nitruro de galio de calidad (1986-1989). Shuji Nakamura, ingeniero de Nichia (empresa química relativamente pequeña de Tokushima, Japón), modificó él mismo su reactor de crecimiento de cristales durante años, siguió aunque la empresa le ordenó parar, y presentó el LED azul brillante en 1993. Los tres ganaron el Premio Nobel de Física 2014.",
+  "escenas": [
+    {
+      "pieza": "Gancho",
+      "texto": "¿Sabías que hacer una luz LED azul fue casi imposible? La roja y la verde ya existían, pero la azul se resistió casi treinta años."
+    },
+    {
+      "pieza": "Luz blanca",
+      "texto": "Y sin azul no hay luz blanca: ni pantallas, ni bombillos LED."
+    },
+    {
+      "pieza": "Empresas",
+      "texto": "Empresas gigantes lo intentaron durante años… y fracasaron."
+    },
+    {
+      "pieza": "Nakamura",
+      "texto": "Hasta que Shuji Nakamura, un ingeniero de una pequeña empresa en Japón, arregló su propia máquina a mano, día tras día."
+    },
+    {
+      "pieza": "Jefe",
+      "texto": "Su jefe le pidió que parara. Él no le hizo caso."
+    },
+    {
+      "pieza": "Éxito",
+      "texto": "En 1993 encendió el primer LED azul brillante, y en 2014 ganó el Premio Nobel junto a Akasaki y Amano."
+    },
+    {
+      "pieza": "Cierre",
+      "texto": "Lo difícil es lo que vale. Si no lo sabías, sigue a TanoSoft."
+    }
+  ]
+}

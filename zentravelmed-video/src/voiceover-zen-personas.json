@@ -1,0 +1,387 @@
+{
+  "seconds": [
+    3.44,
+    5.12,
+    4.72,
+    5.28,
+    4.56
+  ],
+  "words": [
+    [
+      {
+        "w": "¿Cansado",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "w": "de",
+        "start": 0.453,
+        "end": 0.56
+      },
+      {
+        "w": "que",
+        "start": 0.58,
+        "end": 0.64
+      },
+      {
+        "w": "te",
+        "start": 0.693,
+        "end": 0.8
+      },
+      {
+        "w": "responda",
+        "start": 0.86,
+        "end": 1.28
+      },
+      {
+        "w": "un",
+        "start": 1.333,
+        "end": 1.44
+      },
+      {
+        "w": "robot",
+        "start": 1.52,
+        "end": 1.92
+      },
+      {
+        "w": "cuando",
+        "start": 1.943,
+        "end": 2.08
+      },
+      {
+        "w": "quieres",
+        "start": 2.12,
+        "end": 2.4
+      },
+      {
+        "w": "planear",
+        "start": 2.448,
+        "end": 2.8
+      },
+      {
+        "w": "un",
+        "start": 2.84,
+        "end": 2.92
+      },
+      {
+        "w": "viaje?",
+        "start": 2.95,
+        "end": 3.44
+      }
+    ],
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "Zen",
+        "start": 0.22,
+        "end": 0.4
+      },
+      {
+        "w": "Travel",
+        "start": 0.453,
+        "end": 0.88
+      },
+      {
+        "w": "Medellín",
+        "start": 0.92,
+        "end": 1.44
+      },
+      {
+        "w": "cada",
+        "start": 1.584,
+        "end": 2.16
+      },
+      {
+        "w": "mensaje",
+        "start": 2.24,
+        "end": 2.8
+      },
+      {
+        "w": "lo",
+        "start": 2.853,
+        "end": 2.96
+      },
+      {
+        "w": "lee",
+        "start": 3.04,
+        "end": 3.28
+      },
+      {
+        "w": "y",
+        "start": 3.36,
+        "end": 3.44
+      },
+      {
+        "w": "lo",
+        "start": 3.467,
+        "end": 3.52
+      },
+      {
+        "w": "responde",
+        "start": 3.58,
+        "end": 4.08
+      },
+      {
+        "w": "una",
+        "start": 4.1,
+        "end": 4.16
+      },
+      {
+        "w": "persona.",
+        "start": 4.23,
+        "end": 5.12
+      }
+    ],
+    [
+      {
+        "w": "Alguien",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "w": "que",
+        "start": 0.34,
+        "end": 0.4
+      },
+      {
+        "w": "conoce",
+        "start": 0.44,
+        "end": 0.8
+      },
+      {
+        "w": "tu",
+        "start": 0.827,
+        "end": 0.88
+      },
+      {
+        "w": "viaje,",
+        "start": 0.96,
+        "end": 1.6
+      },
+      {
+        "w": "te",
+        "start": 1.627,
+        "end": 1.68
+      },
+      {
+        "w": "escucha",
+        "start": 1.74,
+        "end": 2.24
+      },
+      {
+        "w": "y",
+        "start": 2.28,
+        "end": 2.32
+      },
+      {
+        "w": "te",
+        "start": 2.347,
+        "end": 2.4
+      },
+      {
+        "w": "acompaña",
+        "start": 2.453,
+        "end": 2.96
+      },
+      {
+        "w": "de",
+        "start": 2.987,
+        "end": 3.04
+      },
+      {
+        "w": "principio",
+        "start": 3.104,
+        "end": 3.68
+      },
+      {
+        "w": "a",
+        "start": 3.78,
+        "end": 3.88
+      },
+      {
+        "w": "fin.",
+        "start": 3.93,
+        "end": 4.16
+      }
+    ],
+    [
+      {
+        "w": "Le",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "das",
+        "start": 0.2,
+        "end": 0.32
+      },
+      {
+        "w": "a",
+        "start": 0.36,
+        "end": 0.4
+      },
+      {
+        "w": "hablar",
+        "start": 0.434,
+        "end": 0.64
+      },
+      {
+        "w": "con",
+        "start": 0.68,
+        "end": 0.8
+      },
+      {
+        "w": "un",
+        "start": 0.827,
+        "end": 0.88
+      },
+      {
+        "w": "asesor",
+        "start": 0.933,
+        "end": 1.44
+      },
+      {
+        "w": "y",
+        "start": 1.6,
+        "end": 1.76
+      },
+      {
+        "w": "le",
+        "start": 1.813,
+        "end": 1.92
+      },
+      {
+        "w": "cuentas",
+        "start": 1.973,
+        "end": 2.4
+      },
+      {
+        "w": "a",
+        "start": 2.48,
+        "end": 2.56
+      },
+      {
+        "w": "dónde",
+        "start": 2.613,
+        "end": 2.8
+      },
+      {
+        "w": "quieres",
+        "start": 2.85,
+        "end": 3.2
+      },
+      {
+        "w": "ir,",
+        "start": 3.253,
+        "end": 3.84
+      },
+      {
+        "w": "cuándo",
+        "start": 3.893,
+        "end": 4.24
+      },
+      {
+        "w": "y",
+        "start": 4.4,
+        "end": 4.56
+      },
+      {
+        "w": "con",
+        "start": 4.62,
+        "end": 4.8
+      },
+      {
+        "w": "quién.",
+        "start": 4.84,
+        "end": 5.28
+      }
+    ],
+    [
+      {
+        "w": "Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "te",
+        "start": 0.107,
+        "end": 0.16
+      },
+      {
+        "w": "armamos",
+        "start": 0.2,
+        "end": 0.56
+      },
+      {
+        "w": "un",
+        "start": 0.587,
+        "end": 0.64
+      },
+      {
+        "w": "plan",
+        "start": 0.704,
+        "end": 0.96
+      },
+      {
+        "w": "a",
+        "start": 1,
+        "end": 1.04
+      },
+      {
+        "w": "tu",
+        "start": 1.067,
+        "end": 1.12
+      },
+      {
+        "w": "medida.",
+        "start": 1.177,
+        "end": 2
+      },
+      {
+        "w": "Escríbenos",
+        "start": 2.04,
+        "end": 2.48
+      },
+      {
+        "w": "por",
+        "start": 2.5,
+        "end": 2.56
+      },
+      {
+        "w": "WhatsApp,",
+        "start": 2.613,
+        "end": 3.28
+      },
+      {
+        "w": "te",
+        "start": 3.333,
+        "end": 3.44
+      },
+      {
+        "w": "dejo",
+        "start": 3.467,
+        "end": 3.6
+      },
+      {
+        "w": "los",
+        "start": 3.64,
+        "end": 3.76
+      },
+      {
+        "w": "datos",
+        "start": 3.8,
+        "end": 4
+      },
+      {
+        "w": "aquí.",
+        "start": 4.064,
+        "end": 4.56
+      }
+    ]
+  ],
+  "voiceId": "cgSgspJ2msm6clMCkdW9"
+}

@@ -1,0 +1,49 @@
+{
+  "nota": "TanoSoft · Serie de programación: condicionales, el si esto, entonces aquello (3 ejemplos; sorprende el 2.º: el '¿sigues viendo?' de Netflix). Cumple lo prometido en 'Algoritmo' y en 'El primer transistor'. Estilo C (tipografía en movimiento). Regalo: un reto para hoy (saludo según la hora en la consola). Próximo: curiosidades, la polilla de la Harvard Mark II. Ejecuta: npm run voz -- --video tanosoft-condicionales",
+  "voz": "uCQe5kObQIjtylU0HL3m",
+  "voz_nombre": "Brian C. - Professional Latin Narrator (voz fija de la serie TanoSoft)",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pantalla": {
+    "efe doce": "F12",
+    "Nétflix": "Netflix"
+  },
+  "verificacion": "Comprobado el 2026-11-29. Condicional: if (condición) { … } else { … } en JavaScript (MDN, if...else). Netflix, centro de ayuda ('Why Netflix asks, Are you still watching?', help.netflix.com/node/114059): en la mayoría de dispositivos la pregunta sale después de ver 3 episodios seguidos sin usar los controles del reproductor (en televisores, 3 episodios o 90 minutos sin interrupción); sirve para no perder tu lugar ni gastar datos de internet si no estás viendo. Notas en Colombia: escala de 1 a 5, se aprueba con 3,0 (ejemplo, el umbral exacto varía por colegio). Reto: lógica probada con Node para las horas 0, 9, 11, 12, 17, 18 y 23 (días antes de las 12, tardes de 12 a 17, noches desde las 18); new Date().getHours() devuelve la hora 0–23 y alert() es la ventanita del navegador. Próximo video: el 9 de septiembre de 1947 encontraron una polilla atrapada en el relé 70 del panel F de la Harvard Mark II y la pegaron en la bitácora con la nota 'First actual case of bug being found' (Smithsonian, Computer History Museum).",
+  "escenas": [
+    {
+      "pieza": "Gancho",
+      "texto": "¿Cuál es la diferencia entre un programa que solo obedece y uno que decide? Una palabra: si. Te lo muestro con tres ejemplos, y al final te dejo un reto para que lo programes hoy."
+    },
+    {
+      "pieza": "1 · Si",
+      "texto": "Uno: un condicional es un si, entonces. Si llueve, sacas la sombrilla. En código se escribe if, la condición entre paréntesis, y lo que pasa, entre llaves."
+    },
+    {
+      "pieza": "2 · Netflix",
+      "texto": "Dos, y esta casi nadie la sabe: cuando Nétflix te pregunta si sigues viendo, es un si. Si llevas tres capítulos seguidos sin tocar nada, te pregunta. Así no gasta tus datos si te quedaste dormido."
+    },
+    {
+      "pieza": "Seguir",
+      "texto": "¿Te está sirviendo? Sigue a TanoSoft y vas armando, video a video, tu camino para programar."
+    },
+    {
+      "pieza": "3 · Si no",
+      "texto": "Tres: el si no, que en código es else. Si tu nota es tres o más, pasaste; si no, a recuperar. Y los puedes encadenar: si pasa de cuatro y medio, excelente."
+    },
+    {
+      "pieza": "Regalo",
+      "texto": "Tu reto: abre la consola con efe doce y escribe este código. Te saluda según la hora: buenos días, tardes o noches. Después cámbialo para que diga tu nombre. Toma captura."
+    },
+    {
+      "pieza": "Venta",
+      "texto": "Tu negocio también vive de reglas: si un cliente compra al por mayor, descuento; si se acaba un producto, aviso. En TanoSoft convertimos esas reglas en un programa hecho a tu medida."
+    },
+    {
+      "pieza": "Próximo video",
+      "texto": "En el próximo video, otra historia: la polilla que se metió en una computadora, y por qué a los errores les decimos bug. Síguenos para no perdértela."
+    }
+  ]
+}

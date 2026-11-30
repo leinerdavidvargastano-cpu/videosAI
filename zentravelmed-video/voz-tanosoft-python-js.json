@@ -1,0 +1,52 @@
+{
+  "nota": "TanoSoft · ¿Python o JavaScript para empezar? Pelea en 5 rounds (el cuarto: de dónde viene el nombre de Python y que JavaScript no es Java). Misma estructura de la serie con palabras nuevas. Ejecuta: npm run voz -- --video tanosoft-python-js",
+  "voz": "uCQe5kObQIjtylU0HL3m",
+  "voz_nombre": "Brian C. - Professional Latin Narrator (voz fija de la serie TanoSoft)",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pantalla": {
+    "console punto log": "console.log"
+  },
+  "verificacion": "JavaScript es el lenguaje que ejecutan los navegadores (interactividad de las páginas web) y todos los navegadores de escritorio traen una consola para probarlo (F12). Python se usa mucho en análisis de datos, automatización e inteligencia artificial, y su sintaxis usa sangría y palabras simples (print). El nombre de Python viene del grupo de comedia británico Monty Python (lo explica su creador, Guido van Rossum, en la documentación oficial: 'General Python FAQ'). El nombre de JavaScript se eligió por marketing en 1995; es un lenguaje distinto de Java. Regalo comprobado el 2026-11-29 (respondieron 200 y están en español): es.py4e.com (Python para todos), docs.python.org/es/3/tutorial (tutorial oficial de Python), es.javascript.info (El tutorial de JavaScript moderno), developer.mozilla.org/es/docs/Web/JavaScript/Guide (guía de JavaScript de MDN).",
+  "escenas": [
+    {
+      "pieza": "Gancho",
+      "texto": "¿Qué es mejor para empezar a programar: Python o JavaScript? Los pongo a pelear en cinco rounds, y aguanta hasta el final, que te regalo cuatro guías gratis y en español."
+    },
+    {
+      "pieza": "Round 1 · Para qué",
+      "texto": "Round uno, para qué sirven. JavaScript mueve las páginas web: botones, menús, juegos. Python brilla con datos, tareas automáticas e inteligencia artificial."
+    },
+    {
+      "pieza": "Round 2 · Fácil",
+      "texto": "Round dos, cuál se lee más fácil. Para saludar, Python escribe print, y JavaScript, console punto log. Python se lee casi como una frase: punto para Python."
+    },
+    {
+      "pieza": "Round 3 · Probar",
+      "texto": "Round tres, dónde lo pruebas. JavaScript ya viene en tu navegador: abres la consola y escribes, sin instalar nada. Punto para JavaScript."
+    },
+    {
+      "pieza": "Seguir",
+      "texto": "Y si todavía no sigues a TanoSoft, dale ahora, que cada video de la serie se arma sobre el anterior."
+    },
+    {
+      "pieza": "Round 4 · Nombres",
+      "texto": "Round cuatro, el dato que casi nadie sabe: Python no se llama así por la serpiente, sino por un grupo de comedia inglés, Monty Python. Y JavaScript no tiene nada que ver con Java."
+    },
+    {
+      "pieza": "Round 5 · Veredicto",
+      "texto": "Round cinco, el veredicto: si quieres hacer páginas y apps, arranca con JavaScript; si te llaman los datos o la inteligencia artificial, con Python. Y lo que aprendas en uno te sirve para el otro."
+    },
+    {
+      "pieza": "Regalo",
+      "texto": "Tu premio por llegar hasta aquí: cuatro guías gratis, completas y en español. Hazle captura y guárdalo."
+    },
+    {
+      "pieza": "Próximo video",
+      "texto": "En el próximo video escribimos juntos tu primer programa, paso a paso. Activa la campanita de TanoSoft para que no se te pase."
+    }
+  ]
+}

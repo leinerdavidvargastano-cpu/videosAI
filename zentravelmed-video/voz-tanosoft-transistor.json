@@ -1,0 +1,71 @@
+{
+  "nota": "TanoSoft · Curiosidades: la historia del primer transistor (1947) y cómo de ahí nacieron las computadoras. Primer video de la serie de curiosidades contada como historia (sin lista). Regalo: comparación en una sola imagen (ENIAC contra el chip de un celular). Próximo: condicionales (lo que prometió el video del algoritmo). Ejecuta: npm run voz -- --video tanosoft-transistor",
+  "voz": "uCQe5kObQIjtylU0HL3m",
+  "voz_nombre": "Brian C. - Professional Latin Narrator (voz fija de la serie TanoSoft)",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pantalla": {
+    "Bel": "Bell",
+    "Bardín": "Bardeen",
+    "Bráttein": "Brattain",
+    "Shókli": "Shockley",
+    "Sílicon": "Silicon",
+    "Váli": "Valley",
+    "Íntel": "Intel",
+    "Éniac": "ENIAC"
+  },
+  "verificacion": "Comprobado el 2026-11-29. ENIAC (1946): 17.468 tubos de vacío, unas 27 toneladas, ocupaba unos 167 m²; al principio se quemaban tubos casi a diario (Wikipedia ENIAC, radiomuseum.org). Primer transistor de punto de contacto: John Bardeen y Walter Brattain, en Bell Labs, bajo la dirección de William Shockley; funcionó el 16 de diciembre de 1947; germanio, una cuña o triángulo de plástico con una tira de lámina de oro cortada en la punta, apretada con un resorte; amplificaba la señal hasta unas 100 veces (Computer History Museum, IEEE Spectrum, PBS). El resorte hecho con un clip lo cuentan el libro Crystal Fire (Riordan y Hoddeson) y otras crónicas; por eso la voz dice 'según cuentan'. Shockley se sintió por fuera e ideó en las semanas siguientes el transistor de unión (enero de 1948). En 1956 fundó Shockley Semiconductor en California; en 1957 ocho empleados, inconformes con su forma de dirigir, se fueron y fundaron Fairchild Semiconductor; de ahí salieron Robert Noyce y Gordon Moore, que fundaron Intel en 1968 (Computer History Museum, IEEE Computer Society). Nobel de Física 1956 para Shockley, Bardeen y Brattain; Bardeen ganó otro Nobel de Física en 1972 (superconductividad) y es la única persona con dos Nobel de Física (Nobel Prize, IEEE Computer Society). Chip Apple A17 Pro (iPhone 15 Pro, 2023): 19.000 millones de transistores (Apple, Wikipedia, Tom's Hardware).",
+  "escenas": [
+    {
+      "pieza": "Gancho",
+      "texto": "¿Qué tienen en común un clip de papel y el celular donde ves esto? Quédate hasta el final, que te regalo una imagen para guardar."
+    },
+    {
+      "pieza": "Antes",
+      "texto": "Mil novecientos cuarenta y seis. La Éniac, una de las primeras computadoras, tenía diecisiete mil tubos de vidrio, como bombillos, y pesaba veintisiete toneladas."
+    },
+    {
+      "pieza": "Problema",
+      "texto": "Cada tubo era un interruptor: prendido o apagado. Pero se calentaban y se quemaban casi a diario."
+    },
+    {
+      "pieza": "Laboratorio",
+      "texto": "En los laboratorios Bel, tres científicos buscaban un reemplazo: Bardín, Bráttein y su jefe, Shókli."
+    },
+    {
+      "pieza": "Invento",
+      "texto": "En diciembre del cuarenta y siete armaron algo rarísimo: germanio, un triángulo de plástico con oro y un resorte que, según cuentan, salió de un clip. La señal salió casi cien veces más fuerte: había nacido el transistor."
+    },
+    {
+      "pieza": "Seguir",
+      "texto": "Si te gustan estas historias, sigue a TanoSoft: aquí te contamos de dónde salió la tecnología que usas todos los días."
+    },
+    {
+      "pieza": "Jefe",
+      "texto": "Pero Shókli sintió que el invento lo habían hecho sin él. Furioso, se encerró a diseñar uno mejor, y en pocas semanas lo tenía."
+    },
+    {
+      "pieza": "Silicon Valley",
+      "texto": "Luego montó su empresa en California, pero era tan difícil trabajar con él que ocho ingenieros renunciaron y fundaron otra. De ahí salieron los creadores de Íntel, y así empezó Sílicon Váli."
+    },
+    {
+      "pieza": "Nobel",
+      "texto": "Y el final que nadie espera: los tres ganaron el Nobel de Física, y Bardín ganó otro años después. Nadie más tiene dos Nobel de Física."
+    },
+    {
+      "pieza": "Regalo",
+      "texto": "Tu regalo: la Éniac contra tu celular, en una sola imagen. Tómale captura."
+    },
+    {
+      "pieza": "Venta",
+      "texto": "Ellos resolvieron un problema con lo que tenían a la mano. En TanoSoft hacemos eso con tu negocio: creamos el programa que necesita, hecho a su medida."
+    },
+    {
+      "pieza": "Próximo video",
+      "texto": "¿Y cómo decide algo que solo sabe prender y apagar? En el próximo video: el si esto, entonces aquello. Síguenos para verlo."
+    }
+  ]
+}

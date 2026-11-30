@@ -1,0 +1,1443 @@
+{
+  "seconds": [
+    5.92,
+    3.92,
+    8.8,
+    9.6,
+    9.28,
+    5.76,
+    7.84,
+    8.48,
+    10.8,
+    8.16,
+    9.44,
+    8.16
+  ],
+  "words": [
+    [
+      {
+        "w": "¿Primer",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "w": "crucero?",
+        "start": 0.4,
+        "end": 1.12
+      },
+      {
+        "w": "Antes",
+        "start": 1.18,
+        "end": 1.4
+      },
+      {
+        "w": "de",
+        "start": 1.413,
+        "end": 1.44
+      },
+      {
+        "w": "empacar,",
+        "start": 1.5,
+        "end": 2
+      },
+      {
+        "w": "mira",
+        "start": 2.04,
+        "end": 2.32
+      },
+      {
+        "w": "esto:",
+        "start": 2.384,
+        "end": 2.88
+      },
+      {
+        "w": "seis",
+        "start": 2.928,
+        "end": 3.12
+      },
+      {
+        "w": "trucos,",
+        "start": 3.173,
+        "end": 3.68
+      },
+      {
+        "w": "y",
+        "start": 3.72,
+        "end": 3.76
+      },
+      {
+        "w": "el",
+        "start": 3.813,
+        "end": 3.92
+      },
+      {
+        "w": "último",
+        "start": 3.977,
+        "end": 4.32
+      },
+      {
+        "w": "te",
+        "start": 4.373,
+        "end": 4.48
+      },
+      {
+        "w": "puede",
+        "start": 4.547,
+        "end": 4.88
+      },
+      {
+        "w": "dejar",
+        "start": 4.92,
+        "end": 5.12
+      },
+      {
+        "w": "en",
+        "start": 5.173,
+        "end": 5.28
+      },
+      {
+        "w": "tierra.",
+        "start": 5.333,
+        "end": 5.92
+      }
+    ],
+    [
+      {
+        "w": "Quédate",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "w": "hasta",
+        "start": 0.347,
+        "end": 0.48
+      },
+      {
+        "w": "el",
+        "start": 0.507,
+        "end": 0.56
+      },
+      {
+        "w": "final,",
+        "start": 0.613,
+        "end": 0.96
+      },
+      {
+        "w": "que",
+        "start": 0.98,
+        "end": 1.04
+      },
+      {
+        "w": "te",
+        "start": 1.093,
+        "end": 1.2
+      },
+      {
+        "w": "guardé",
+        "start": 1.24,
+        "end": 1.52
+      },
+      {
+        "w": "un",
+        "start": 1.547,
+        "end": 1.6
+      },
+      {
+        "w": "truco",
+        "start": 1.653,
+        "end": 1.92
+      },
+      {
+        "w": "extra",
+        "start": 1.987,
+        "end": 2.32
+      },
+      {
+        "w": "que",
+        "start": 2.36,
+        "end": 2.48
+      },
+      {
+        "w": "casi",
+        "start": 2.576,
+        "end": 2.96
+      },
+      {
+        "w": "nadie",
+        "start": 3,
+        "end": 3.28
+      },
+      {
+        "w": "usa.",
+        "start": 3.36,
+        "end": 3.92
+      }
+    ],
+    [
+      {
+        "w": "Uno:",
+        "start": 0,
+        "end": 0.72
+      },
+      {
+        "w": "lleva",
+        "start": 0.752,
+        "end": 0.96
+      },
+      {
+        "w": "maleta",
+        "start": 1.013,
+        "end": 1.36
+      },
+      {
+        "w": "de",
+        "start": 1.413,
+        "end": 1.52
+      },
+      {
+        "w": "mano.",
+        "start": 1.568,
+        "end": 1.84
+      },
+      {
+        "w": "La",
+        "start": 2.213,
+        "end": 2.96
+      },
+      {
+        "w": "grande",
+        "start": 3.017,
+        "end": 3.36
+      },
+      {
+        "w": "llega",
+        "start": 3.392,
+        "end": 3.56
+      },
+      {
+        "w": "a",
+        "start": 3.58,
+        "end": 3.6
+      },
+      {
+        "w": "tu",
+        "start": 3.653,
+        "end": 3.76
+      },
+      {
+        "w": "camarote",
+        "start": 3.8,
+        "end": 4.32
+      },
+      {
+        "w": "horas",
+        "start": 4.373,
+        "end": 4.64
+      },
+      {
+        "w": "después,",
+        "start": 4.69,
+        "end": 5.44
+      },
+      {
+        "w": "así",
+        "start": 5.5,
+        "end": 5.68
+      },
+      {
+        "w": "que",
+        "start": 5.7,
+        "end": 5.76
+      },
+      {
+        "w": "ahí",
+        "start": 5.787,
+        "end": 5.92
+      },
+      {
+        "w": "van",
+        "start": 5.96,
+        "end": 6.08
+      },
+      {
+        "w": "el",
+        "start": 6.107,
+        "end": 6.16
+      },
+      {
+        "w": "pasaporte,",
+        "start": 6.22,
+        "end": 6.96
+      },
+      {
+        "w": "tus",
+        "start": 7,
+        "end": 7.12
+      },
+      {
+        "w": "remedios",
+        "start": 7.187,
+        "end": 7.68
+      },
+      {
+        "w": "y",
+        "start": 7.72,
+        "end": 7.76
+      },
+      {
+        "w": "el",
+        "start": 7.787,
+        "end": 7.84
+      },
+      {
+        "w": "vestido",
+        "start": 7.888,
+        "end": 8.24
+      },
+      {
+        "w": "de",
+        "start": 8.293,
+        "end": 8.4
+      },
+      {
+        "w": "baño.",
+        "start": 8.48,
+        "end": 8.8
+      }
+    ],
+    [
+      {
+        "w": "Dos:",
+        "start": 0,
+        "end": 0.8
+      },
+      {
+        "w": "el",
+        "start": 0.853,
+        "end": 0.96
+      },
+      {
+        "w": "bufé",
+        "start": 1.04,
+        "end": 1.36
+      },
+      {
+        "w": "y",
+        "start": 1.4,
+        "end": 1.44
+      },
+      {
+        "w": "el",
+        "start": 1.467,
+        "end": 1.52
+      },
+      {
+        "w": "restaurante",
+        "start": 1.57,
+        "end": 2.16
+      },
+      {
+        "w": "principal",
+        "start": 2.216,
+        "end": 2.72
+      },
+      {
+        "w": "están",
+        "start": 2.773,
+        "end": 3.04
+      },
+      {
+        "w": "incluidos,",
+        "start": 3.072,
+        "end": 3.92
+      },
+      {
+        "w": "pero",
+        "start": 3.952,
+        "end": 4.08
+      },
+      {
+        "w": "casi",
+        "start": 4.16,
+        "end": 4.48
+      },
+      {
+        "w": "todas",
+        "start": 4.547,
+        "end": 4.88
+      },
+      {
+        "w": "las",
+        "start": 4.92,
+        "end": 5.04
+      },
+      {
+        "w": "bebidas",
+        "start": 5.08,
+        "end": 5.6
+      },
+      {
+        "w": "y",
+        "start": 5.64,
+        "end": 5.68
+      },
+      {
+        "w": "los",
+        "start": 5.72,
+        "end": 5.84
+      },
+      {
+        "w": "restaurantes",
+        "start": 5.884,
+        "end": 6.4
+      },
+      {
+        "w": "especiales",
+        "start": 6.453,
+        "end": 7.2
+      },
+      {
+        "w": "se",
+        "start": 7.28,
+        "end": 7.44
+      },
+      {
+        "w": "pagan",
+        "start": 7.48,
+        "end": 7.68
+      },
+      {
+        "w": "aparte.",
+        "start": 7.747,
+        "end": 8.24
+      },
+      {
+        "w": "Pregunta",
+        "start": 8.48,
+        "end": 9.04
+      },
+      {
+        "w": "antes.",
+        "start": 9.12,
+        "end": 9.6
+      }
+    ],
+    [
+      {
+        "w": "Tres:",
+        "start": 0,
+        "end": 0.72
+      },
+      {
+        "w": "al",
+        "start": 0.773,
+        "end": 0.88
+      },
+      {
+        "w": "zarpar,",
+        "start": 0.94,
+        "end": 1.6
+      },
+      {
+        "w": "modo",
+        "start": 1.648,
+        "end": 1.84
+      },
+      {
+        "w": "avión.",
+        "start": 1.893,
+        "end": 2.6
+      },
+      {
+        "w": "En",
+        "start": 2.72,
+        "end": 2.96
+      },
+      {
+        "w": "alta",
+        "start": 3.008,
+        "end": 3.2
+      },
+      {
+        "w": "mar",
+        "start": 3.26,
+        "end": 3.44
+      },
+      {
+        "w": "el",
+        "start": 3.467,
+        "end": 3.52
+      },
+      {
+        "w": "celular",
+        "start": 3.58,
+        "end": 4
+      },
+      {
+        "w": "se",
+        "start": 4.053,
+        "end": 4.16
+      },
+      {
+        "w": "pega",
+        "start": 4.2,
+        "end": 4.48
+      },
+      {
+        "w": "a",
+        "start": 4.5,
+        "end": 4.52
+      },
+      {
+        "w": "la",
+        "start": 4.533,
+        "end": 4.56
+      },
+      {
+        "w": "antena",
+        "start": 4.6,
+        "end": 4.88
+      },
+      {
+        "w": "del",
+        "start": 4.92,
+        "end": 5.04
+      },
+      {
+        "w": "barco",
+        "start": 5.08,
+        "end": 5.44
+      },
+      {
+        "w": "y",
+        "start": 5.64,
+        "end": 5.84
+      },
+      {
+        "w": "el",
+        "start": 5.867,
+        "end": 5.92
+      },
+      {
+        "w": "roaming",
+        "start": 5.97,
+        "end": 6.32
+      },
+      {
+        "w": "sale",
+        "start": 6.384,
+        "end": 6.64
+      },
+      {
+        "w": "carísimo.",
+        "start": 6.7,
+        "end": 7.36
+      },
+      {
+        "w": "Usa",
+        "start": 7.56,
+        "end": 8.16
+      },
+      {
+        "w": "el",
+        "start": 8.187,
+        "end": 8.24
+      },
+      {
+        "w": "wifi",
+        "start": 8.32,
+        "end": 8.64
+      },
+      {
+        "w": "de",
+        "start": 8.667,
+        "end": 8.72
+      },
+      {
+        "w": "a",
+        "start": 8.76,
+        "end": 8.8
+      },
+      {
+        "w": "bordo.",
+        "start": 8.848,
+        "end": 9.28
+      }
+    ],
+    [
+      {
+        "w": "¿Te",
+        "start": 0,
+        "end": 0.2
+      },
+      {
+        "w": "está",
+        "start": 0.224,
+        "end": 0.32
+      },
+      {
+        "w": "sirviendo?",
+        "start": 0.38,
+        "end": 1.28
+      },
+      {
+        "w": "Dale",
+        "start": 1.344,
+        "end": 1.6
+      },
+      {
+        "w": "seguir",
+        "start": 1.646,
+        "end": 1.92
+      },
+      {
+        "w": "a",
+        "start": 1.96,
+        "end": 2
+      },
+      {
+        "w": "Zen",
+        "start": 2.04,
+        "end": 2.16
+      },
+      {
+        "w": "Travel",
+        "start": 2.213,
+        "end": 2.56
+      },
+      {
+        "w": "Medellín,",
+        "start": 2.6,
+        "end": 3.2
+      },
+      {
+        "w": "que",
+        "start": 3.22,
+        "end": 3.28
+      },
+      {
+        "w": "aquí",
+        "start": 3.344,
+        "end": 3.6
+      },
+      {
+        "w": "viajamos",
+        "start": 3.64,
+        "end": 4.08
+      },
+      {
+        "w": "contigo",
+        "start": 4.144,
+        "end": 4.48
+      },
+      {
+        "w": "en",
+        "start": 4.56,
+        "end": 4.72
+      },
+      {
+        "w": "cada",
+        "start": 4.768,
+        "end": 4.96
+      },
+      {
+        "w": "video.",
+        "start": 5.04,
+        "end": 5.76
+      }
+    ],
+    [
+      {
+        "w": "Cuatro:",
+        "start": 0,
+        "end": 0.88
+      },
+      {
+        "w": "¿te",
+        "start": 0.9,
+        "end": 0.96
+      },
+      {
+        "w": "mareas?",
+        "start": 1,
+        "end": 1.8
+      },
+      {
+        "w": "Pide",
+        "start": 1.94,
+        "end": 2.24
+      },
+      {
+        "w": "camarote",
+        "start": 2.307,
+        "end": 2.8
+      },
+      {
+        "w": "en",
+        "start": 2.827,
+        "end": 2.88
+      },
+      {
+        "w": "la",
+        "start": 2.907,
+        "end": 2.96
+      },
+      {
+        "w": "mitad",
+        "start": 3,
+        "end": 3.28
+      },
+      {
+        "w": "del",
+        "start": 3.32,
+        "end": 3.44
+      },
+      {
+        "w": "barco",
+        "start": 3.48,
+        "end": 3.84
+      },
+      {
+        "w": "y",
+        "start": 3.92,
+        "end": 4
+      },
+      {
+        "w": "en",
+        "start": 4.027,
+        "end": 4.08
+      },
+      {
+        "w": "una",
+        "start": 4.12,
+        "end": 4.24
+      },
+      {
+        "w": "cubierta",
+        "start": 4.3,
+        "end": 4.72
+      },
+      {
+        "w": "baja.",
+        "start": 4.8,
+        "end": 5.4
+      },
+      {
+        "w": "Ahí",
+        "start": 5.493,
+        "end": 5.76
+      },
+      {
+        "w": "se",
+        "start": 5.813,
+        "end": 5.92
+      },
+      {
+        "w": "siente",
+        "start": 5.96,
+        "end": 6.24
+      },
+      {
+        "w": "menos",
+        "start": 6.293,
+        "end": 6.56
+      },
+      {
+        "w": "el",
+        "start": 6.587,
+        "end": 6.64
+      },
+      {
+        "w": "vaivén.",
+        "start": 6.693,
+        "end": 7.28
+      }
+    ],
+    [
+      {
+        "w": "Cinco:",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "w": "el",
+        "start": 0.64,
+        "end": 0.96
+      },
+      {
+        "w": "primer",
+        "start": 1.017,
+        "end": 1.36
+      },
+      {
+        "w": "día",
+        "start": 1.42,
+        "end": 1.6
+      },
+      {
+        "w": "hay",
+        "start": 1.66,
+        "end": 1.84
+      },
+      {
+        "w": "simulacro",
+        "start": 1.893,
+        "end": 2.48
+      },
+      {
+        "w": "de",
+        "start": 2.507,
+        "end": 2.56
+      },
+      {
+        "w": "seguridad,",
+        "start": 2.624,
+        "end": 3.28
+      },
+      {
+        "w": "y",
+        "start": 3.32,
+        "end": 3.36
+      },
+      {
+        "w": "es",
+        "start": 3.44,
+        "end": 3.6
+      },
+      {
+        "w": "obligatorio.",
+        "start": 3.64,
+        "end": 4.32
+      },
+      {
+        "w": "Te",
+        "start": 4.453,
+        "end": 4.72
+      },
+      {
+        "w": "enseñan",
+        "start": 4.768,
+        "end": 5.12
+      },
+      {
+        "w": "a",
+        "start": 5.16,
+        "end": 5.2
+      },
+      {
+        "w": "dónde",
+        "start": 5.28,
+        "end": 5.6
+      },
+      {
+        "w": "ir",
+        "start": 5.68,
+        "end": 5.84
+      },
+      {
+        "w": "si",
+        "start": 5.867,
+        "end": 5.92
+      },
+      {
+        "w": "pasa",
+        "start": 5.984,
+        "end": 6.24
+      },
+      {
+        "w": "algo,",
+        "start": 6.304,
+        "end": 6.88
+      },
+      {
+        "w": "así",
+        "start": 6.96,
+        "end": 7.2
+      },
+      {
+        "w": "que",
+        "start": 7.24,
+        "end": 7.36
+      },
+      {
+        "w": "no",
+        "start": 7.44,
+        "end": 7.6
+      },
+      {
+        "w": "te",
+        "start": 7.653,
+        "end": 7.76
+      },
+      {
+        "w": "lo",
+        "start": 7.787,
+        "end": 7.84
+      },
+      {
+        "w": "saltes.",
+        "start": 7.9,
+        "end": 8.48
+      }
+    ],
+    [
+      {
+        "w": "Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "el",
+        "start": 0.107,
+        "end": 0.16
+      },
+      {
+        "w": "seis,",
+        "start": 0.224,
+        "end": 0.88
+      },
+      {
+        "w": "el",
+        "start": 0.933,
+        "end": 1.04
+      },
+      {
+        "w": "que",
+        "start": 1.06,
+        "end": 1.12
+      },
+      {
+        "w": "te",
+        "start": 1.173,
+        "end": 1.28
+      },
+      {
+        "w": "puede",
+        "start": 1.333,
+        "end": 1.6
+      },
+      {
+        "w": "dejar",
+        "start": 1.64,
+        "end": 1.84
+      },
+      {
+        "w": "en",
+        "start": 1.867,
+        "end": 1.92
+      },
+      {
+        "w": "tierra:",
+        "start": 1.973,
+        "end": 2.8
+      },
+      {
+        "w": "en",
+        "start": 2.827,
+        "end": 2.88
+      },
+      {
+        "w": "cada",
+        "start": 2.944,
+        "end": 3.2
+      },
+      {
+        "w": "puerto,",
+        "start": 3.269,
+        "end": 3.76
+      },
+      {
+        "w": "si",
+        "start": 3.813,
+        "end": 3.92
+      },
+      {
+        "w": "no",
+        "start": 3.973,
+        "end": 4.08
+      },
+      {
+        "w": "vuelves",
+        "start": 4.128,
+        "end": 4.48
+      },
+      {
+        "w": "a",
+        "start": 4.52,
+        "end": 4.56
+      },
+      {
+        "w": "tiempo,",
+        "start": 4.617,
+        "end": 5.28
+      },
+      {
+        "w": "el",
+        "start": 5.333,
+        "end": 5.44
+      },
+      {
+        "w": "barco",
+        "start": 5.5,
+        "end": 5.76
+      },
+      {
+        "w": "zarpa",
+        "start": 5.82,
+        "end": 6.16
+      },
+      {
+        "w": "sin",
+        "start": 6.2,
+        "end": 6.32
+      },
+      {
+        "w": "ti.",
+        "start": 6.4,
+        "end": 6.64
+      },
+      {
+        "w": "Y",
+        "start": 7.04,
+        "end": 7.44
+      },
+      {
+        "w": "la",
+        "start": 7.493,
+        "end": 7.6
+      },
+      {
+        "w": "hora",
+        "start": 7.648,
+        "end": 7.84
+      },
+      {
+        "w": "que",
+        "start": 7.86,
+        "end": 7.92
+      },
+      {
+        "w": "cuenta",
+        "start": 7.989,
+        "end": 8.4
+      },
+      {
+        "w": "es",
+        "start": 8.48,
+        "end": 8.64
+      },
+      {
+        "w": "la",
+        "start": 8.693,
+        "end": 8.8
+      },
+      {
+        "w": "del",
+        "start": 8.84,
+        "end": 8.96
+      },
+      {
+        "w": "barco,",
+        "start": 9.02,
+        "end": 9.6
+      },
+      {
+        "w": "no",
+        "start": 9.653,
+        "end": 9.76
+      },
+      {
+        "w": "la",
+        "start": 9.813,
+        "end": 9.92
+      },
+      {
+        "w": "de",
+        "start": 9.947,
+        "end": 10
+      },
+      {
+        "w": "tu",
+        "start": 10.053,
+        "end": 10.16
+      },
+      {
+        "w": "celular.",
+        "start": 10.22,
+        "end": 10.8
+      }
+    ],
+    [
+      {
+        "w": "Tu",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "truco",
+        "start": 0.133,
+        "end": 0.48
+      },
+      {
+        "w": "extra:",
+        "start": 0.56,
+        "end": 1.6
+      },
+      {
+        "w": "casi",
+        "start": 1.664,
+        "end": 1.92
+      },
+      {
+        "w": "todas",
+        "start": 1.973,
+        "end": 2.24
+      },
+      {
+        "w": "las",
+        "start": 2.28,
+        "end": 2.4
+      },
+      {
+        "w": "paredes",
+        "start": 2.453,
+        "end": 2.8
+      },
+      {
+        "w": "del",
+        "start": 2.82,
+        "end": 2.88
+      },
+      {
+        "w": "camarote",
+        "start": 2.933,
+        "end": 3.44
+      },
+      {
+        "w": "son",
+        "start": 3.48,
+        "end": 3.6
+      },
+      {
+        "w": "de",
+        "start": 3.627,
+        "end": 3.68
+      },
+      {
+        "w": "metal.",
+        "start": 3.747,
+        "end": 4.16
+      },
+      {
+        "w": "Lleva",
+        "start": 4.52,
+        "end": 5.2
+      },
+      {
+        "w": "unos",
+        "start": 5.232,
+        "end": 5.36
+      },
+      {
+        "w": "ganchos",
+        "start": 5.4,
+        "end": 5.68
+      },
+      {
+        "w": "con",
+        "start": 5.72,
+        "end": 5.84
+      },
+      {
+        "w": "imán",
+        "start": 5.893,
+        "end": 6.16
+      },
+      {
+        "w": "y",
+        "start": 6.28,
+        "end": 6.4
+      },
+      {
+        "w": "tendrás",
+        "start": 6.467,
+        "end": 6.96
+      },
+      {
+        "w": "dónde",
+        "start": 7.013,
+        "end": 7.28
+      },
+      {
+        "w": "colgar",
+        "start": 7.34,
+        "end": 7.68
+      },
+      {
+        "w": "todo.",
+        "start": 7.76,
+        "end": 8.16
+      }
+    ],
+    [
+      {
+        "w": "¿Prefieres",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "w": "que",
+        "start": 0.52,
+        "end": 0.64
+      },
+      {
+        "w": "alguien",
+        "start": 0.67,
+        "end": 0.88
+      },
+      {
+        "w": "lo",
+        "start": 0.907,
+        "end": 0.96
+      },
+      {
+        "w": "organice",
+        "start": 1.013,
+        "end": 1.52
+      },
+      {
+        "w": "por",
+        "start": 1.54,
+        "end": 1.6
+      },
+      {
+        "w": "ti?",
+        "start": 1.707,
+        "end": 2.24
+      },
+      {
+        "w": "En",
+        "start": 2.293,
+        "end": 2.4
+      },
+      {
+        "w": "Zen",
+        "start": 2.48,
+        "end": 2.72
+      },
+      {
+        "w": "Travel",
+        "start": 2.747,
+        "end": 3.04
+      },
+      {
+        "w": "Medellín",
+        "start": 3.08,
+        "end": 3.52
+      },
+      {
+        "w": "somos",
+        "start": 3.58,
+        "end": 3.84
+      },
+      {
+        "w": "especialistas",
+        "start": 3.893,
+        "end": 4.64
+      },
+      {
+        "w": "en",
+        "start": 4.667,
+        "end": 4.72
+      },
+      {
+        "w": "grupos",
+        "start": 4.789,
+        "end": 5.2
+      },
+      {
+        "w": "de",
+        "start": 5.227,
+        "end": 5.28
+      },
+      {
+        "w": "Royal",
+        "start": 5.347,
+        "end": 5.68
+      },
+      {
+        "w": "Caribbean.",
+        "start": 5.744,
+        "end": 6.56
+      },
+      {
+        "w": "Te",
+        "start": 6.587,
+        "end": 6.64
+      },
+      {
+        "w": "atiende",
+        "start": 6.667,
+        "end": 6.96
+      },
+      {
+        "w": "una",
+        "start": 7,
+        "end": 7.12
+      },
+      {
+        "w": "persona",
+        "start": 7.17,
+        "end": 7.52
+      },
+      {
+        "w": "y",
+        "start": 7.56,
+        "end": 7.6
+      },
+      {
+        "w": "te",
+        "start": 7.627,
+        "end": 7.68
+      },
+      {
+        "w": "cotiza",
+        "start": 7.76,
+        "end": 8.16
+      },
+      {
+        "w": "como",
+        "start": 8.208,
+        "end": 8.4
+      },
+      {
+        "w": "tú",
+        "start": 8.453,
+        "end": 8.56
+      },
+      {
+        "w": "lo",
+        "start": 8.613,
+        "end": 8.72
+      },
+      {
+        "w": "deseas.",
+        "start": 8.784,
+        "end": 9.44
+      }
+    ],
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "el",
+        "start": 0.213,
+        "end": 0.32
+      },
+      {
+        "w": "próximo",
+        "start": 0.37,
+        "end": 0.72
+      },
+      {
+        "w": "video:",
+        "start": 0.787,
+        "end": 1.52
+      },
+      {
+        "w": "la",
+        "start": 1.547,
+        "end": 1.6
+      },
+      {
+        "w": "maleta",
+        "start": 1.653,
+        "end": 2.08
+      },
+      {
+        "w": "de",
+        "start": 2.107,
+        "end": 2.16
+      },
+      {
+        "w": "mano",
+        "start": 2.24,
+        "end": 2.56
+      },
+      {
+        "w": "perfecta",
+        "start": 2.62,
+        "end": 3.12
+      },
+      {
+        "w": "para",
+        "start": 3.152,
+        "end": 3.28
+      },
+      {
+        "w": "tu",
+        "start": 3.333,
+        "end": 3.44
+      },
+      {
+        "w": "vuelo.",
+        "start": 3.504,
+        "end": 4.24
+      },
+      {
+        "w": "Síguenos,",
+        "start": 4.28,
+        "end": 5.04
+      },
+      {
+        "w": "y",
+        "start": 5.08,
+        "end": 5.12
+      },
+      {
+        "w": "si",
+        "start": 5.173,
+        "end": 5.28
+      },
+      {
+        "w": "ya",
+        "start": 5.36,
+        "end": 5.52
+      },
+      {
+        "w": "quieres",
+        "start": 5.56,
+        "end": 5.84
+      },
+      {
+        "w": "tu",
+        "start": 5.893,
+        "end": 6
+      },
+      {
+        "w": "crucero,",
+        "start": 6.048,
+        "end": 6.72
+      },
+      {
+        "w": "escríbenos",
+        "start": 6.78,
+        "end": 7.36
+      },
+      {
+        "w": "por",
+        "start": 7.4,
+        "end": 7.52
+      },
+      {
+        "w": "WhatsApp.",
+        "start": 7.573,
+        "end": 8.16
+      }
+    ]
+  ],
+  "voiceId": "yfUfwZTRubVrsUZWqzwp"
+}

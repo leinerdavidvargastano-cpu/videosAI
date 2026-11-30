@@ -1,0 +1,50 @@
+{
+  "nota": "Texto de la voz en off, una entrada por pieza del guion (en orden). Modelo Eleven v3: admite etiquetas de emoción como [whispers], [excited], [sighs]. Edita el texto y vuelve a ejecutar: npm run voz",
+  "voz": "cgSgspJ2msm6clMCkdW9",
+  "voz_nombre": "Jessica - Playful, Bright, Warm (gratuita). Para Cristina Campos (plan Starter): CaJslL1xziwefCeTNzHv",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "escenas": [
+    {
+      "pieza": "1 Gancho",
+      "texto": "[sighs] ¿Otra vez te responde un bot?"
+    },
+    {
+      "pieza": "2 Introducción",
+      "texto": "Planear tu viaje no debería sentirse como hablar con una máquina."
+    },
+    {
+      "pieza": "3 Cuerpo 1",
+      "texto": "Pides ayuda y recibes respuestas copiadas, menús que nunca terminan… [frustrated] y nadie entiende lo que quieres."
+    },
+    {
+      "pieza": "4 Bucle abierto 1",
+      "texto": "[whispers] Pero eso no es lo peor…"
+    },
+    {
+      "pieza": "5 Cuerpo 2",
+      "texto": "Lo peor es terminar con un paquete genérico. Tu viaje no es una plantilla: son tus fechas, tu presupuesto y tu forma de viajar."
+    },
+    {
+      "pieza": "6 Bucle abierto 2",
+      "texto": "[whispers] Por eso existe algo diferente…"
+    },
+    {
+      "pieza": "7 Cuerpo 3",
+      "texto": "[excited] En Sen Trável Medellín te asesora una persona real. Nada de robots. Alguien que te escucha y arma tu viaje a tu medida."
+    },
+    {
+      "pieza": "8 Llamada a la acción",
+      "texto": "¿A ti también te ha respondido un bot? Cuéntanos en los comentarios. Y si quieres hablar con un asesor real, escríbenos: el link está en el perfil."
+    }
+  ],
+  "pronunciacion": "Los nombres se escriben como se pronuncian en español para que la voz no los lea en inglés: 'Sen Trável Medellín' = Zen Travel Medellín, 'Edai Copi Digital' = EdayCopy Digital. En pantalla y en los subtítulos se muestra el nombre real.",
+  "pantalla": {
+    "Sen": "Zen",
+    "Trável": "Travel",
+    "Edai": "EdayCopy",
+    "Copi": ""
+  }
+}

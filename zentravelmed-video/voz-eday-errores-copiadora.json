@@ -1,0 +1,57 @@
+{
+  "nota": "EdayCopy Digital · 5 errores que dañan tu fotocopiadora (sorprende el 5.º y último: sacar la hoja atascada con tijeras o un cuchillo puede rayar el tambor). Estilo A (juguetes 3D) con textos animados en 3D y 2D. Regalo: lista para revisar (checklist). Ejecuta: npm run voz -- --video eday-errores-copiadora",
+  "voz": "uCQe5kObQIjtylU0HL3m",
+  "voz_nombre": "Brian C. - Professional Latin Narrator",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pantalla": {
+    "Edai": "EdayCopy",
+    "Copi": ""
+  },
+  "verificacion": "Recomendaciones generales de los manuales de fotocopiadoras e impresoras láser de oficina: guardar el papel en su empaque, en un lugar seco y plano (el papel húmedo o arrugado causa atascos); quitar grapas y clips de los originales antes de copiar (pueden caer en el alimentador o rayar el vidrio de exposición, y la marca sale en las copias); no rociar limpiadores directamente sobre el vidrio: aplicarlo en un paño suave (el líquido puede filtrarse); no tapar las rejillas de ventilación, dejar espacio alrededor y evitar la luz solar directa y las fuentes de calor (la unidad de fusión trabaja con calor); al retirar papel atascado no usar herramientas ni objetos metálicos, porque pueden dañar piezas internas como el tambor (fotoconductor), cuya superficie se raya con facilidad. Datos del negocio: reparación y mantenimiento (eslogan confirmado por el cliente).",
+  "escenas": [
+    {
+      "pieza": "Gancho",
+      "texto": "Hay cinco errores que dañan tu fotocopiadora, y seguro cometes alguno. El último le pasa a casi todos. Quédate, que al final te dejo una lista para revisar."
+    },
+    {
+      "pieza": "1 · Papel húmedo",
+      "texto": "Uno: usar papel húmedo o arrugado. Se pega, entra doblado y se atasca. Guarda las resmas cerradas, lejos del baño y del piso."
+    },
+    {
+      "pieza": "2 · Grapas y clips",
+      "texto": "Dos: dejar grapas o clips en las hojas. Caen dentro del alimentador o rayan el vidrio, y esa raya sale en todas tus copias."
+    },
+    {
+      "pieza": "Seguir",
+      "texto": "Si esto te está sirviendo, sigue a Edai Copi Digital para más trucos."
+    },
+    {
+      "pieza": "3 · Limpiavidrios",
+      "texto": "Tres: echarle limpiavidrios directo al vidrio. El líquido se mete por los bordes y moja por dentro. Échalo en un paño, nunca en la máquina."
+    },
+    {
+      "pieza": "4 · Rejillas tapadas",
+      "texto": "Cuatro: taparle las rejillas o ponerla al sol. Por dentro trabaja con calor, y si no respira, se recalienta. Déjale espacio a los lados."
+    },
+    {
+      "pieza": "5 · Tijeras (sorpresa)",
+      "texto": "Y cinco, el que casi todos hacen: sacar una hoja atascada con tijeras o con un cuchillo. Puedes rayar el tambor, y esa reparación sale mucho más cara que la hoja."
+    },
+    {
+      "pieza": "Regalo",
+      "texto": "Tu lista: sin grapas, papel seco, el líquido en el paño, rejillas libres y nada de metal adentro. Tómale captura."
+    },
+    {
+      "pieza": "Venta",
+      "texto": "Y si ya se dañó, en Edai Copi Digital la reparamos y le hacemos mantenimiento."
+    },
+    {
+      "pieza": "Cierre",
+      "texto": "Escríbenos por WhatsApp, y síguenos para el próximo truco."
+    }
+  ]
+}

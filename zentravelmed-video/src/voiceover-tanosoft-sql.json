@@ -1,0 +1,1101 @@
+{
+  "seconds": [
+    13.84,
+    10.4,
+    9.84,
+    14.24,
+    5.84,
+    12.08,
+    10.32,
+    8.32
+  ],
+  "words": [
+    [
+      {
+        "w": "SQL",
+        "start": 0,
+        "end": 1.04
+      },
+      {
+        "w": "y",
+        "start": 1.2,
+        "end": 1.36
+      },
+      {
+        "w": "MySQL",
+        "start": 1.46,
+        "end": 2.88
+      },
+      {
+        "w": "no",
+        "start": 3.04,
+        "end": 3.36
+      },
+      {
+        "w": "son",
+        "start": 3.42,
+        "end": 3.6
+      },
+      {
+        "w": "lo",
+        "start": 3.653,
+        "end": 3.76
+      },
+      {
+        "w": "mismo,",
+        "start": 3.813,
+        "end": 4.4
+      },
+      {
+        "w": "y",
+        "start": 4.44,
+        "end": 4.48
+      },
+      {
+        "w": "casi",
+        "start": 4.56,
+        "end": 4.88
+      },
+      {
+        "w": "todo",
+        "start": 4.944,
+        "end": 5.2
+      },
+      {
+        "w": "el",
+        "start": 5.227,
+        "end": 5.28
+      },
+      {
+        "w": "que",
+        "start": 5.32,
+        "end": 5.44
+      },
+      {
+        "w": "empieza",
+        "start": 5.48,
+        "end": 5.92
+      },
+      {
+        "w": "los",
+        "start": 6,
+        "end": 6.24
+      },
+      {
+        "w": "confunde.",
+        "start": 6.304,
+        "end": 6.96
+      },
+      {
+        "w": "Te",
+        "start": 7.093,
+        "end": 7.36
+      },
+      {
+        "w": "lo",
+        "start": 7.387,
+        "end": 7.44
+      },
+      {
+        "w": "aclaro",
+        "start": 7.48,
+        "end": 7.84
+      },
+      {
+        "w": "en",
+        "start": 7.92,
+        "end": 8.08
+      },
+      {
+        "w": "cuatro",
+        "start": 8.149,
+        "end": 8.56
+      },
+      {
+        "w": "pasos,",
+        "start": 8.64,
+        "end": 9.28
+      },
+      {
+        "w": "y",
+        "start": 9.32,
+        "end": 9.36
+      },
+      {
+        "w": "no",
+        "start": 9.413,
+        "end": 9.52
+      },
+      {
+        "w": "te",
+        "start": 9.547,
+        "end": 9.6
+      },
+      {
+        "w": "vayas",
+        "start": 9.64,
+        "end": 10
+      },
+      {
+        "w": "antes",
+        "start": 10.067,
+        "end": 10.4
+      },
+      {
+        "w": "del",
+        "start": 10.44,
+        "end": 10.56
+      },
+      {
+        "w": "final,",
+        "start": 10.613,
+        "end": 11.04
+      },
+      {
+        "w": "que",
+        "start": 11.06,
+        "end": 11.12
+      },
+      {
+        "w": "te",
+        "start": 11.173,
+        "end": 11.28
+      },
+      {
+        "w": "dejo",
+        "start": 11.333,
+        "end": 11.6
+      },
+      {
+        "w": "un",
+        "start": 11.707,
+        "end": 11.92
+      },
+      {
+        "w": "juego",
+        "start": 11.987,
+        "end": 12.32
+      },
+      {
+        "w": "gratis",
+        "start": 12.4,
+        "end": 12.88
+      },
+      {
+        "w": "para",
+        "start": 12.928,
+        "end": 13.12
+      },
+      {
+        "w": "practicar.",
+        "start": 13.173,
+        "end": 13.84
+      }
+    ],
+    [
+      {
+        "w": "Uno:",
+        "start": 0,
+        "end": 0.64
+      },
+      {
+        "w": "una",
+        "start": 0.68,
+        "end": 0.8
+      },
+      {
+        "w": "base",
+        "start": 0.864,
+        "end": 1.12
+      },
+      {
+        "w": "de",
+        "start": 1.147,
+        "end": 1.2
+      },
+      {
+        "w": "datos",
+        "start": 1.267,
+        "end": 1.6
+      },
+      {
+        "w": "es",
+        "start": 1.707,
+        "end": 1.92
+      },
+      {
+        "w": "la",
+        "start": 1.947,
+        "end": 2
+      },
+      {
+        "w": "bodega",
+        "start": 2.04,
+        "end": 2.4
+      },
+      {
+        "w": "donde",
+        "start": 2.44,
+        "end": 2.64
+      },
+      {
+        "w": "una",
+        "start": 2.72,
+        "end": 2.96
+      },
+      {
+        "w": "app",
+        "start": 3.02,
+        "end": 3.2
+      },
+      {
+        "w": "guarda",
+        "start": 3.269,
+        "end": 3.68
+      },
+      {
+        "w": "todo:",
+        "start": 3.76,
+        "end": 4.32
+      },
+      {
+        "w": "usuarios,",
+        "start": 4.4,
+        "end": 5.12
+      },
+      {
+        "w": "pedidos,",
+        "start": 5.16,
+        "end": 5.84
+      },
+      {
+        "w": "mensajes.",
+        "start": 5.911,
+        "end": 6.72
+      },
+      {
+        "w": "Por",
+        "start": 6.78,
+        "end": 6.96
+      },
+      {
+        "w": "dentro",
+        "start": 7.017,
+        "end": 7.36
+      },
+      {
+        "w": "parece",
+        "start": 7.406,
+        "end": 7.68
+      },
+      {
+        "w": "una",
+        "start": 7.72,
+        "end": 7.84
+      },
+      {
+        "w": "hoja",
+        "start": 7.893,
+        "end": 8.08
+      },
+      {
+        "w": "de",
+        "start": 8.107,
+        "end": 8.16
+      },
+      {
+        "w": "cálculo,",
+        "start": 8.24,
+        "end": 8.8
+      },
+      {
+        "w": "con",
+        "start": 8.86,
+        "end": 9.04
+      },
+      {
+        "w": "filas",
+        "start": 9.1,
+        "end": 9.52
+      },
+      {
+        "w": "y",
+        "start": 9.6,
+        "end": 9.68
+      },
+      {
+        "w": "columnas.",
+        "start": 9.749,
+        "end": 10.4
+      }
+    ],
+    [
+      {
+        "w": "Dos:",
+        "start": 0,
+        "end": 0.8
+      },
+      {
+        "w": "SQL",
+        "start": 0.88,
+        "end": 1.52
+      },
+      {
+        "w": "es",
+        "start": 1.653,
+        "end": 1.92
+      },
+      {
+        "w": "el",
+        "start": 1.947,
+        "end": 2
+      },
+      {
+        "w": "idioma",
+        "start": 2.06,
+        "end": 2.4
+      },
+      {
+        "w": "con",
+        "start": 2.44,
+        "end": 2.56
+      },
+      {
+        "w": "el",
+        "start": 2.587,
+        "end": 2.64
+      },
+      {
+        "w": "que",
+        "start": 2.68,
+        "end": 2.8
+      },
+      {
+        "w": "le",
+        "start": 2.827,
+        "end": 2.88
+      },
+      {
+        "w": "pides",
+        "start": 2.96,
+        "end": 3.28
+      },
+      {
+        "w": "cosas",
+        "start": 3.387,
+        "end": 3.92
+      },
+      {
+        "w": "a",
+        "start": 4,
+        "end": 4.08
+      },
+      {
+        "w": "esa",
+        "start": 4.16,
+        "end": 4.4
+      },
+      {
+        "w": "bodega.",
+        "start": 4.44,
+        "end": 5.12
+      },
+      {
+        "w": "Escribes:",
+        "start": 5.2,
+        "end": 5.92
+      },
+      {
+        "w": "selecciona",
+        "start": 6.008,
+        "end": 6.88
+      },
+      {
+        "w": "los",
+        "start": 6.9,
+        "end": 6.96
+      },
+      {
+        "w": "clientes",
+        "start": 7.013,
+        "end": 7.44
+      },
+      {
+        "w": "de",
+        "start": 7.467,
+        "end": 7.52
+      },
+      {
+        "w": "Medellín,",
+        "start": 7.56,
+        "end": 8.081
+      },
+      {
+        "w": "y",
+        "start": 8.28,
+        "end": 8.48
+      },
+      {
+        "w": "ella",
+        "start": 8.56,
+        "end": 8.88
+      },
+      {
+        "w": "te",
+        "start": 8.933,
+        "end": 9.04
+      },
+      {
+        "w": "los",
+        "start": 9.08,
+        "end": 9.2
+      },
+      {
+        "w": "entrega.",
+        "start": 9.27,
+        "end": 9.84
+      }
+    ],
+    [
+      {
+        "w": "Tres:",
+        "start": 0,
+        "end": 0.96
+      },
+      {
+        "w": "MySQL",
+        "start": 1.06,
+        "end": 2.32
+      },
+      {
+        "w": "no",
+        "start": 2.453,
+        "end": 2.72
+      },
+      {
+        "w": "es",
+        "start": 2.773,
+        "end": 2.88
+      },
+      {
+        "w": "un",
+        "start": 2.933,
+        "end": 3.04
+      },
+      {
+        "w": "idioma,",
+        "start": 3.1,
+        "end": 3.92
+      },
+      {
+        "w": "es",
+        "start": 3.973,
+        "end": 4.08
+      },
+      {
+        "w": "un",
+        "start": 4.107,
+        "end": 4.16
+      },
+      {
+        "w": "programa",
+        "start": 4.213,
+        "end": 4.64
+      },
+      {
+        "w": "que",
+        "start": 4.7,
+        "end": 4.88
+      },
+      {
+        "w": "habla",
+        "start": 4.98,
+        "end": 5.36
+      },
+      {
+        "w": "SQL.",
+        "start": 5.42,
+        "end": 6.16
+      },
+      {
+        "w": "Piensa",
+        "start": 6.32,
+        "end": 6.8
+      },
+      {
+        "w": "en",
+        "start": 6.827,
+        "end": 6.88
+      },
+      {
+        "w": "el",
+        "start": 6.907,
+        "end": 6.96
+      },
+      {
+        "w": "español",
+        "start": 7.04,
+        "end": 7.6
+      },
+      {
+        "w": "y",
+        "start": 7.64,
+        "end": 7.68
+      },
+      {
+        "w": "en",
+        "start": 7.707,
+        "end": 7.76
+      },
+      {
+        "w": "las",
+        "start": 7.8,
+        "end": 7.92
+      },
+      {
+        "w": "personas",
+        "start": 7.973,
+        "end": 8.4
+      },
+      {
+        "w": "que",
+        "start": 8.42,
+        "end": 8.48
+      },
+      {
+        "w": "lo",
+        "start": 8.533,
+        "end": 8.64
+      },
+      {
+        "w": "hablan:",
+        "start": 8.68,
+        "end": 9.44
+      },
+      {
+        "w": "PostgreSQL",
+        "start": 9.504,
+        "end": 10
+      },
+      {
+        "w": "y",
+        "start": 10.12,
+        "end": 10.24
+      },
+      {
+        "w": "SQLite",
+        "start": 10.32,
+        "end": 11.04
+      },
+      {
+        "w": "también",
+        "start": 11.12,
+        "end": 11.68
+      },
+      {
+        "w": "lo",
+        "start": 11.733,
+        "end": 11.84
+      },
+      {
+        "w": "hablan,",
+        "start": 11.9,
+        "end": 12.72
+      },
+      {
+        "w": "cada",
+        "start": 12.768,
+        "end": 12.96
+      },
+      {
+        "w": "uno",
+        "start": 13.04,
+        "end": 13.28
+      },
+      {
+        "w": "con",
+        "start": 13.34,
+        "end": 13.52
+      },
+      {
+        "w": "su",
+        "start": 13.547,
+        "end": 13.6
+      },
+      {
+        "w": "acento.",
+        "start": 13.64,
+        "end": 14.24
+      }
+    ],
+    [
+      {
+        "w": "Si",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "llegaste",
+        "start": 0.112,
+        "end": 0.56
+      },
+      {
+        "w": "hasta",
+        "start": 0.587,
+        "end": 0.72
+      },
+      {
+        "w": "aquí,",
+        "start": 0.784,
+        "end": 1.28
+      },
+      {
+        "w": "ya",
+        "start": 1.333,
+        "end": 1.44
+      },
+      {
+        "w": "vas",
+        "start": 1.5,
+        "end": 1.68
+      },
+      {
+        "w": "un",
+        "start": 1.733,
+        "end": 1.84
+      },
+      {
+        "w": "paso",
+        "start": 1.888,
+        "end": 2.08
+      },
+      {
+        "w": "adelante.",
+        "start": 2.128,
+        "end": 3.04
+      },
+      {
+        "w": "Síguenos,",
+        "start": 3.08,
+        "end": 3.68
+      },
+      {
+        "w": "que",
+        "start": 3.72,
+        "end": 3.84
+      },
+      {
+        "w": "esta",
+        "start": 3.904,
+        "end": 4.16
+      },
+      {
+        "w": "serie",
+        "start": 4.227,
+        "end": 4.56
+      },
+      {
+        "w": "apenas",
+        "start": 4.663,
+        "end": 5.28
+      },
+      {
+        "w": "arranca.",
+        "start": 5.34,
+        "end": 5.84
+      }
+    ],
+    [
+      {
+        "w": "Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "el",
+        "start": 0.133,
+        "end": 0.24
+      },
+      {
+        "w": "cuatro",
+        "start": 0.297,
+        "end": 0.64
+      },
+      {
+        "w": "es",
+        "start": 0.827,
+        "end": 1.2
+      },
+      {
+        "w": "el",
+        "start": 1.227,
+        "end": 1.28
+      },
+      {
+        "w": "que",
+        "start": 1.34,
+        "end": 1.52
+      },
+      {
+        "w": "más",
+        "start": 1.58,
+        "end": 1.76
+      },
+      {
+        "w": "sorprende:",
+        "start": 1.82,
+        "end": 2.72
+      },
+      {
+        "w": "tu",
+        "start": 2.747,
+        "end": 2.8
+      },
+      {
+        "w": "celular",
+        "start": 2.87,
+        "end": 3.36
+      },
+      {
+        "w": "está",
+        "start": 3.456,
+        "end": 3.84
+      },
+      {
+        "w": "lleno",
+        "start": 3.904,
+        "end": 4.24
+      },
+      {
+        "w": "de",
+        "start": 4.293,
+        "end": 4.4
+      },
+      {
+        "w": "bases",
+        "start": 4.453,
+        "end": 4.72
+      },
+      {
+        "w": "de",
+        "start": 4.747,
+        "end": 4.8
+      },
+      {
+        "w": "datos.",
+        "start": 4.907,
+        "end": 5.88
+      },
+      {
+        "w": "WhatsApp,",
+        "start": 5.929,
+        "end": 6.4
+      },
+      {
+        "w": "por",
+        "start": 6.44,
+        "end": 6.56
+      },
+      {
+        "w": "ejemplo,",
+        "start": 6.61,
+        "end": 7.28
+      },
+      {
+        "w": "guarda",
+        "start": 7.326,
+        "end": 7.6
+      },
+      {
+        "w": "tus",
+        "start": 7.66,
+        "end": 7.84
+      },
+      {
+        "w": "chats",
+        "start": 7.907,
+        "end": 8.24
+      },
+      {
+        "w": "en",
+        "start": 8.32,
+        "end": 8.48
+      },
+      {
+        "w": "una",
+        "start": 8.52,
+        "end": 8.64
+      },
+      {
+        "w": "base",
+        "start": 8.704,
+        "end": 8.96
+      },
+      {
+        "w": "de",
+        "start": 9.013,
+        "end": 9.12
+      },
+      {
+        "w": "datos",
+        "start": 9.187,
+        "end": 9.52
+      },
+      {
+        "w": "SQLite,",
+        "start": 9.64,
+        "end": 10.72
+      },
+      {
+        "w": "ahí",
+        "start": 10.773,
+        "end": 10.96
+      },
+      {
+        "w": "mismo",
+        "start": 11.013,
+        "end": 11.28
+      },
+      {
+        "w": "en",
+        "start": 11.307,
+        "end": 11.36
+      },
+      {
+        "w": "tu",
+        "start": 11.387,
+        "end": 11.44
+      },
+      {
+        "w": "teléfono.",
+        "start": 11.48,
+        "end": 12.08
+      }
+    ],
+    [
+      {
+        "w": "Lo",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "prometido:",
+        "start": 0.208,
+        "end": 0.8
+      },
+      {
+        "w": "un",
+        "start": 0.933,
+        "end": 1.2
+      },
+      {
+        "w": "juego",
+        "start": 1.253,
+        "end": 1.52
+      },
+      {
+        "w": "gratis",
+        "start": 1.589,
+        "end": 2
+      },
+      {
+        "w": "donde",
+        "start": 2.053,
+        "end": 2.32
+      },
+      {
+        "w": "aprendes",
+        "start": 2.377,
+        "end": 2.96
+      },
+      {
+        "w": "SQL",
+        "start": 3.08,
+        "end": 3.76
+      },
+      {
+        "w": "resolviendo",
+        "start": 3.88,
+        "end": 4.64
+      },
+      {
+        "w": "un",
+        "start": 4.667,
+        "end": 4.72
+      },
+      {
+        "w": "crimen,",
+        "start": 4.773,
+        "end": 5.44
+      },
+      {
+        "w": "y",
+        "start": 5.48,
+        "end": 5.52
+      },
+      {
+        "w": "tres",
+        "start": 5.568,
+        "end": 5.76
+      },
+      {
+        "w": "páginas",
+        "start": 5.84,
+        "end": 6.24
+      },
+      {
+        "w": "para",
+        "start": 6.272,
+        "end": 6.4
+      },
+      {
+        "w": "practicar",
+        "start": 6.453,
+        "end": 7.04
+      },
+      {
+        "w": "sin",
+        "start": 7.14,
+        "end": 7.44
+      },
+      {
+        "w": "instalar",
+        "start": 7.504,
+        "end": 8
+      },
+      {
+        "w": "nada.",
+        "start": 8.064,
+        "end": 8.88
+      },
+      {
+        "w": "Guarda",
+        "start": 8.973,
+        "end": 9.52
+      },
+      {
+        "w": "esta",
+        "start": 9.552,
+        "end": 9.68
+      },
+      {
+        "w": "imagen.",
+        "start": 9.749,
+        "end": 10.32
+      }
+    ],
+    [
+      {
+        "w": "Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "en",
+        "start": 0.107,
+        "end": 0.16
+      },
+      {
+        "w": "el",
+        "start": 0.187,
+        "end": 0.24
+      },
+      {
+        "w": "siguiente",
+        "start": 0.28,
+        "end": 0.64
+      },
+      {
+        "w": "video,",
+        "start": 0.707,
+        "end": 1.2
+      },
+      {
+        "w": "la",
+        "start": 1.253,
+        "end": 1.36
+      },
+      {
+        "w": "pregunta",
+        "start": 1.422,
+        "end": 1.92
+      },
+      {
+        "w": "del",
+        "start": 1.96,
+        "end": 2.08
+      },
+      {
+        "w": "millón:",
+        "start": 2.128,
+        "end": 2.68
+      },
+      {
+        "w": "¿con",
+        "start": 2.78,
+        "end": 2.96
+      },
+      {
+        "w": "qué",
+        "start": 3,
+        "end": 3.12
+      },
+      {
+        "w": "empiezo,",
+        "start": 3.18,
+        "end": 4
+      },
+      {
+        "w": "Python",
+        "start": 4.046,
+        "end": 4.32
+      },
+      {
+        "w": "o",
+        "start": 4.4,
+        "end": 4.48
+      },
+      {
+        "w": "JavaScript?",
+        "start": 4.553,
+        "end": 5.36
+      },
+      {
+        "w": "Dale",
+        "start": 5.504,
+        "end": 6.08
+      },
+      {
+        "w": "seguir",
+        "start": 6.126,
+        "end": 6.4
+      },
+      {
+        "w": "a",
+        "start": 6.44,
+        "end": 6.48
+      },
+      {
+        "w": "TanoSoft",
+        "start": 6.52,
+        "end": 7.04
+      },
+      {
+        "w": "y",
+        "start": 7.16,
+        "end": 7.28
+      },
+      {
+        "w": "te",
+        "start": 7.333,
+        "end": 7.44
+      },
+      {
+        "w": "avisamos.",
+        "start": 7.504,
+        "end": 8.32
+      }
+    ]
+  ],
+  "voiceId": "uCQe5kObQIjtylU0HL3m"
+}

@@ -1,0 +1,64 @@
+{
+  "nota": "TanoSoft · Curiosidades: ¿por qué a los errores les decimos bug? La polilla de la Harvard Mark II (1947) y el giro: Edison ya decía 'bugs' en 1878. Historia, sin lista. Estilo A (juguetes 3D). Regalo: 5 palabras que usan los programadores. Próximo (pedido por el usuario: otra curiosidad de informática): el primer mensaje de internet, 'LO'. Ejecuta: npm run voz -- --video tanosoft-bug",
+  "voz": "uCQe5kObQIjtylU0HL3m",
+  "voz_nombre": "Brian C. - Professional Latin Narrator (voz fija de la serie TanoSoft)",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pantalla": {
+    "bog": "bug",
+    "bogs": "bugs",
+    "Járvard": "Harvard",
+    "mark dos": "Mark II",
+    "Smítsonian": "Smithsonian"
+  },
+  "verificacion": "Comprobado el 2026-11-29. El 9 de septiembre de 1947, el equipo que probaba la Harvard Mark II (calculadora de relés, Universidad de Harvard) encontró una polilla atrapada en el relé n.º 70 del panel F; la pegaron en la bitácora con la nota 'First actual case of bug being found' (Smithsonian NMAH, objeto nmah_334663; Computer History Museum, 9 de septiembre). La bitácora con la polilla está en la colección del Museo Nacional de Historia Estadounidense del Smithsonian, en Washington. El chiste de la nota ('actual', de verdad) muestra que la palabra ya se usaba. Thomas Edison llamó 'bugs' a las fallas y dificultades de sus inventos en cartas de 1878 (a Theodore Puskas, noviembre de 1878, Edison Papers de Rutgers; IEEE Spectrum): 69 años antes, 'casi setenta'. Grace Hopper hacía parte del equipo y popularizó la historia, pero según el Smithsonian la bitácora probablemente no era suya; por eso el guion no dice que ella la encontró. Regalo: definiciones generales de bug, debug, crash, deploy y feature. Próximo video: el 29 de octubre de 1969, en ARPANET, Charley Kline (UCLA) intentó escribir LOGIN hacia el Stanford Research Institute y el sistema se cayó después de 'LO' (UCLA, Computer History / NPR / CBS).",
+  "escenas": [
+    {
+      "pieza": "Gancho",
+      "texto": "¿Por qué a los errores de un programa les decimos bog, que en inglés significa bicho? La respuesta tiene alas. Y al final te regalo las palabras que todo programador usa."
+    },
+    {
+      "pieza": "Harvard",
+      "texto": "Septiembre del cuarenta y siete, en la Universidad de Járvard. Una computadora gigante, la Mark Dos, empieza a fallar."
+    },
+    {
+      "pieza": "Relés",
+      "texto": "Por dentro estaba llena de relés: interruptores que se abren y se cierran haciendo clic. El equipo los revisó uno por uno."
+    },
+    {
+      "pieza": "Polilla",
+      "texto": "Y en el relé setenta encontraron al culpable: una polilla atrapada entre los contactos."
+    },
+    {
+      "pieza": "Bitácora",
+      "texto": "La pegaron con cinta en el cuaderno de la máquina y escribieron, en inglés: primer caso de un bicho encontrado de verdad."
+    },
+    {
+      "pieza": "Seguir",
+      "texto": "Si quieres más historias como esta, sigue a TanoSoft."
+    },
+    {
+      "pieza": "Edison",
+      "texto": "Pero fíjate en ese de verdad. Ellos no inventaron la palabra: casi setenta años antes, Thomas Edison ya les decía bogs a las fallas de sus inventos. La polilla solo hizo el chiste perfecto."
+    },
+    {
+      "pieza": "Museo",
+      "texto": "Hoy ese cuaderno, con la polilla pegada, está guardado en el museo Smítsonian, en Washington."
+    },
+    {
+      "pieza": "Regalo",
+      "texto": "Tu regalo: cinco palabras que los programadores usan todos los días, con lo que significan. Guárdalas."
+    },
+    {
+      "pieza": "Venta",
+      "texto": "Y si tu negocio necesita un programa hecho para lo que tú haces, y sin bichos, en TanoSoft lo creamos a tu medida."
+    },
+    {
+      "pieza": "Próximo video",
+      "texto": "En el próximo video, otra curiosidad: el primer mensaje de internet… que se cayó en la segunda letra. Síguenos para verlo."
+    }
+  ]
+}

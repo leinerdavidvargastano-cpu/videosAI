@@ -1,0 +1,447 @@
+{
+  "seconds": [
+    5.04,
+    6.56,
+    5.68,
+    3.52,
+    8.08
+  ],
+  "words": [
+    [
+      {
+        "w": "¿Sabías",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "w": "que",
+        "start": 0.36,
+        "end": 0.48
+      },
+      {
+        "w": "en",
+        "start": 0.507,
+        "end": 0.56
+      },
+      {
+        "w": "Japón,",
+        "start": 0.64,
+        "end": 1.2
+      },
+      {
+        "w": "si",
+        "start": 1.227,
+        "end": 1.28
+      },
+      {
+        "w": "tu",
+        "start": 1.36,
+        "end": 1.52
+      },
+      {
+        "w": "tren",
+        "start": 1.552,
+        "end": 1.68
+      },
+      {
+        "w": "llega",
+        "start": 1.712,
+        "end": 1.92
+      },
+      {
+        "w": "tarde,",
+        "start": 2,
+        "end": 2.72
+      },
+      {
+        "w": "te",
+        "start": 2.747,
+        "end": 2.8
+      },
+      {
+        "w": "dan",
+        "start": 2.84,
+        "end": 2.96
+      },
+      {
+        "w": "un",
+        "start": 2.987,
+        "end": 3.04
+      },
+      {
+        "w": "certificado",
+        "start": 3.088,
+        "end": 3.68
+      },
+      {
+        "w": "para",
+        "start": 3.728,
+        "end": 3.92
+      },
+      {
+        "w": "mostrárselo",
+        "start": 3.96,
+        "end": 4.4
+      },
+      {
+        "w": "a",
+        "start": 4.44,
+        "end": 4.48
+      },
+      {
+        "w": "tu",
+        "start": 4.533,
+        "end": 4.64
+      },
+      {
+        "w": "jefe?",
+        "start": 4.68,
+        "end": 5.04
+      }
+    ],
+    [
+      {
+        "w": "Se",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "llama",
+        "start": 0.213,
+        "end": 0.48
+      },
+      {
+        "w": "certificado",
+        "start": 0.56,
+        "end": 1.36
+      },
+      {
+        "w": "de",
+        "start": 1.387,
+        "end": 1.44
+      },
+      {
+        "w": "retraso,",
+        "start": 1.493,
+        "end": 2.56
+      },
+      {
+        "w": "y",
+        "start": 2.6,
+        "end": 2.64
+      },
+      {
+        "w": "existe",
+        "start": 2.72,
+        "end": 3.2
+      },
+      {
+        "w": "porque",
+        "start": 3.246,
+        "end": 3.52
+      },
+      {
+        "w": "allá",
+        "start": 3.56,
+        "end": 3.92
+      },
+      {
+        "w": "los",
+        "start": 4.06,
+        "end": 4.48
+      },
+      {
+        "w": "trenes",
+        "start": 4.528,
+        "end": 4.88
+      },
+      {
+        "w": "casi",
+        "start": 4.992,
+        "end": 5.44
+      },
+      {
+        "w": "nunca",
+        "start": 5.493,
+        "end": 5.76
+      },
+      {
+        "w": "se",
+        "start": 5.813,
+        "end": 5.92
+      },
+      {
+        "w": "demoran.",
+        "start": 5.98,
+        "end": 6.56
+      }
+    ],
+    [
+      {
+        "w": "Por",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "eso",
+        "start": 0.12,
+        "end": 0.24
+      },
+      {
+        "w": "moverse",
+        "start": 0.28,
+        "end": 0.64
+      },
+      {
+        "w": "por",
+        "start": 0.68,
+        "end": 0.8
+      },
+      {
+        "w": "Japón",
+        "start": 0.86,
+        "end": 1.12
+      },
+      {
+        "w": "es",
+        "start": 1.173,
+        "end": 1.28
+      },
+      {
+        "w": "tan",
+        "start": 1.34,
+        "end": 1.52
+      },
+      {
+        "w": "fácil:",
+        "start": 1.587,
+        "end": 2.32
+      },
+      {
+        "w": "subes",
+        "start": 2.38,
+        "end": 2.64
+      },
+      {
+        "w": "al",
+        "start": 2.667,
+        "end": 2.72
+      },
+      {
+        "w": "tren",
+        "start": 2.784,
+        "end": 3.04
+      },
+      {
+        "w": "bala",
+        "start": 3.1,
+        "end": 3.28
+      },
+      {
+        "w": "y",
+        "start": 3.36,
+        "end": 3.44
+      },
+      {
+        "w": "en",
+        "start": 3.467,
+        "end": 3.52
+      },
+      {
+        "w": "pocas",
+        "start": 3.58,
+        "end": 3.84
+      },
+      {
+        "w": "horas",
+        "start": 3.893,
+        "end": 4.16
+      },
+      {
+        "w": "cruzas",
+        "start": 4.224,
+        "end": 4.56
+      },
+      {
+        "w": "el",
+        "start": 4.587,
+        "end": 4.64
+      },
+      {
+        "w": "país.",
+        "start": 4.736,
+        "end": 5.68
+      }
+    ],
+    [
+      {
+        "w": "Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "si",
+        "start": 0.133,
+        "end": 0.24
+      },
+      {
+        "w": "vas",
+        "start": 0.28,
+        "end": 0.4
+      },
+      {
+        "w": "en",
+        "start": 0.427,
+        "end": 0.48
+      },
+      {
+        "w": "primavera,",
+        "start": 0.544,
+        "end": 1.2
+      },
+      {
+        "w": "te",
+        "start": 1.413,
+        "end": 1.84
+      },
+      {
+        "w": "toca",
+        "start": 1.893,
+        "end": 2.08
+      },
+      {
+        "w": "ver",
+        "start": 2.14,
+        "end": 2.32
+      },
+      {
+        "w": "los",
+        "start": 2.36,
+        "end": 2.48
+      },
+      {
+        "w": "cerezos",
+        "start": 2.544,
+        "end": 2.88
+      },
+      {
+        "w": "en",
+        "start": 2.933,
+        "end": 3.04
+      },
+      {
+        "w": "flor.",
+        "start": 3.12,
+        "end": 3.52
+      }
+    ],
+    [
+      {
+        "w": "¿Quieres",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "w": "conocer",
+        "start": 0.3,
+        "end": 0.72
+      },
+      {
+        "w": "Japón?",
+        "start": 0.78,
+        "end": 1.52
+      },
+      {
+        "w": "En",
+        "start": 1.547,
+        "end": 1.6
+      },
+      {
+        "w": "Zen",
+        "start": 1.64,
+        "end": 1.76
+      },
+      {
+        "w": "Travel",
+        "start": 1.813,
+        "end": 2.08
+      },
+      {
+        "w": "Medellín",
+        "start": 2.12,
+        "end": 2.56
+      },
+      {
+        "w": "te",
+        "start": 2.613,
+        "end": 2.72
+      },
+      {
+        "w": "cotizamos",
+        "start": 2.76,
+        "end": 3.28
+      },
+      {
+        "w": "el",
+        "start": 3.307,
+        "end": 3.36
+      },
+      {
+        "w": "mejor",
+        "start": 3.427,
+        "end": 3.76
+      },
+      {
+        "w": "viaje,",
+        "start": 3.82,
+        "end": 4.64
+      },
+      {
+        "w": "a",
+        "start": 4.68,
+        "end": 4.72
+      },
+      {
+        "w": "tu",
+        "start": 4.747,
+        "end": 4.8
+      },
+      {
+        "w": "comodidad",
+        "start": 4.84,
+        "end": 5.44
+      },
+      {
+        "w": "y",
+        "start": 5.52,
+        "end": 5.6
+      },
+      {
+        "w": "como",
+        "start": 5.648,
+        "end": 5.84
+      },
+      {
+        "w": "tú",
+        "start": 5.92,
+        "end": 6.08
+      },
+      {
+        "w": "lo",
+        "start": 6.107,
+        "end": 6.16
+      },
+      {
+        "w": "deseas.",
+        "start": 6.224,
+        "end": 6.8
+      },
+      {
+        "w": "Escríbenos.",
+        "start": 6.94,
+        "end": 8.08
+      }
+    ]
+  ],
+  "voiceId": "cgSgspJ2msm6clMCkdW9"
+}

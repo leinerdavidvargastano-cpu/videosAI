@@ -1,0 +1,69 @@
+# Ganchos para los videos
+
+Banco de ganchos (la primera frase del video, la que detiene el scroll). Antes de escribir un guion, se elige o se adapta uno de aquí.
+
+Cómo se usan:
+- Se cambia el tema (cliente, producto, dato) y se deja la estructura del gancho.
+- Que dure 2–3 s como máximo y que vaya con el plano más llamativo del video.
+- Desde el 2026-11-29 sí se permiten las listas con número y el «la cuarta te va a volar la cabeza», siempre que ese punto de verdad sorprenda.
+- Todo video cierra con un **gancho al próximo video** (sección de abajo), con la invitación a seguir la página y con el regalo prometido.
+
+## Ganchos del usuario
+
+### 5 ganchos que siempre funcionan (2026-11-28)
+
+| # | Fórmula | Ejemplo del usuario | Cómo lo usaríamos |
+|---|---|---|---|
+| 1 | ¿Qué es mejor: A o B? | ¿Qué es mejor, construir o comprar una casa ya hecha? | EdayCopy: ¿Qué es mejor, comprar o alquilar una fotocopiadora? |
+| 2 | ¿Cuál es la diferencia entre A y B? | ¿Cuál es la diferencia entre un video que funciona y uno que no? | TanoSoft: ¿Cuál es la diferencia entre una app que vende y una que no? |
+| 3 | Si vas a hacer X, primero mira este video. | Si te vas a sacar la muela del juicio, primero mira este video. | Zen Travel: Si vas a viajar a Cartagena, primero mira este video. |
+| 4 | Si tuviera que empezar de cero, estas son las tres primeras cosas que haría. | Si tuviera que empezar de cero, estas son las tres primeras cosas que haría. | TanoSoft: Si tuviera que crear mi app desde cero, estas son las tres primeras cosas que haría. |
+| 5 | ¿Sabías qué…? | ¿Sabías qué le pasa a nuestro cuerpo si dejamos de tomar café durante 90 días? | EdayCopy: ¿Sabías qué le pasa a tu fotocopiadora si nunca le haces mantenimiento? |
+
+Texto original, tal como lo pasó el usuario:
+
+> "5 ganchos que siempre funcionan. ¿Qué es mejor?, ¿Qué es mejor?, ¿construir o comprar una casa ya hecha? ¿Cuál es la diferencia entre, ¿cuál es la diferencia entre un video que funciona y uno que no? Si vas a hacer X, primero mira este video. Si te vas a sacar la muela del juicio, primero mira este video. Si tuviera que empezar de cero, si tuviera que empezar de cero, estas son las tres primeras cosas que haría. ¿Sabías qué? ¿Sabías qué le pasa a nuestro cuerpo si dejamos de tomar café durante 90 días?"
+
+### Gancho de lista (2026-11-29)
+
+| Fórmula | Ejemplo del usuario | Cómo lo usaríamos |
+|---|---|---|
+| Estas son las N cosas más importantes de X, y la número K te va a volar la cabeza. | estos son las 7 cosas mas importantes y la cuarta te va a volar la cabeza y nadie lo hace | TanoSoft: Estas son las 5 cosas que tienes que saber de las APIs, y la cuarta te va a volar la cabeza. |
+
+## Ganchos de cierre (el próximo video)
+
+Van al final de todos los videos para que la gente siga la página y vea el siguiente.
+
+| Fórmula | Ejemplo del usuario |
+|---|---|
+| En el próximo video: [tema siguiente] y por qué es tan importante. Síguenos para no perdértelo. | (después de frontend y backend) «en el próximo video, cómo funcionan las APIs y por qué son tan importantes» |
+
+Cierres ya usados (no repetirlos tal cual): APIs → «En el próximo video: dónde guarda una app todo lo que sabe de ti. Sigue a TanoSoft para no perdértelo.» · SQL → «Y en el siguiente video, la pregunta del millón: ¿con qué empiezo, Python o JavaScript? Dale seguir a TanoSoft y te avisamos.» · Python/JS → «En el próximo video escribimos juntos tu primer programa, paso a paso. Activa la campanita de TanoSoft para que no se te pase.» · Primer programa → «En el próximo video: qué es un algoritmo, explicado con una receta de arepas. Nos vemos allá.» · Algoritmo → «En el próximo video: el si esto, entonces aquello, la frase con la que todas las apps toman decisiones. Te espero en ese.» · Transistor → «¿Y cómo decide algo que solo sabe prender y apagar? En el próximo video: el si esto, entonces aquello. Síguenos para verlo.» · Condicionales → «En el próximo video, otra historia: la polilla que se metió en una computadora, y por qué a los errores les decimos bug. Síguenos para no perdértela.» · Bug → «En el próximo video, otra curiosidad: el primer mensaje de internet… que se cayó en la segunda letra. Síguenos para verlo.» · Procesador → «En el próximo video: el cuello de botella, o por qué un computador con un procesador potente puede ir lento. Síguenos para no perdértelo.» · Cuello de botella → «En el próximo video: SSD o disco duro, cuál es la diferencia y cuál te conviene. Síguenos para no perdértelo.» · SSD → «En el próximo video: ¿cuánta memoria RAM necesitas de verdad: ocho, dieciséis o treinta y dos? Síguenos para verlo.» · Logos → «En el próximo video, la que quedó pendiente: ¿cuánta memoria RAM necesitas de verdad? Sigue a TanoSoft y te llega apenas salga.»
+
+Zen Travel · Primer crucero → «En el próximo video: la maleta de mano perfecta para tu vuelo. Síguenos, y si ya quieres tu crucero, escríbenos por WhatsApp.»
+
+Frases de venta ya usadas: Logos → «El logo es la cara de tu negocio, pero lo que lo mueve por dentro es un buen programa. En TanoSoft lo creamos a tu medida.» · Zen Travel · Primer crucero → «¿Prefieres que alguien lo organice por ti? En Zen Travel Medellín somos especialistas en grupos de Royal Caribbean. Te atiende una persona y te cotiza como tú lo deseas.» · Primer programa → «Y si tu negocio necesita un programa hecho a su medida, para ventas, inventario o citas, en TanoSoft lo creamos por ti.» · Algoritmo → «¿Y en tu negocio repiten los mismos pasos todos los días? Eso se puede volver un programa, y en TanoSoft lo diseñamos a tu medida.» · Transistor → «Ellos resolvieron un problema con lo que tenían a la mano. En TanoSoft hacemos eso con tu negocio: creamos el programa que necesita, hecho a su medida.» · SSD → «Y si la información de tu negocio vive regada en carpetas, en TanoSoft te creamos un programa a tu medida para tenerla en orden.» · Cuello de botella → «Los negocios también tienen cuellos de botella, como el inventario en un cuaderno. En TanoSoft encontramos ese paso lento y lo volvemos un programa a tu medida.» · Procesador → «Y un dato: un buen programa también ahorra máquina. En TanoSoft hacemos software a tu medida, pensado para que corra bien en los equipos de tu negocio.» · Bug → «Y si tu negocio necesita un programa hecho para lo que tú haces, y sin bichos, en TanoSoft lo creamos a tu medida.» · Condicionales → «Tu negocio también vive de reglas: si un cliente compra al por mayor, descuento; si se acaba un producto, aviso. En TanoSoft convertimos esas reglas en un programa hecho a tu medida.»
+
+## Ganchos que ya usamos
+
+| Gancho | Video |
+|---|---|
+| ¿Sabías que un solo error puede borrar meses de código? | TanoSoft · Git y GitHub |
+| ¿Sabías que hacer una luz LED azul fue casi imposible? | TanoSoft · LED azul |
+| ¿Cuál es la diferencia entre frontend y backend? Te lo explico con un restaurante. | TanoSoft · Frontend y backend |
+| ¿Cuál es la diferencia entre el frontend y el backend? | TanoSoft · Frontend y backend (versión 42 s, TanoSoft-FrontBack) |
+| Si vas a crear tu primera página web, primero mira este video. | TanoSoft · HTML, CSS y JavaScript |
+| Estas son las cinco cosas que tienes que saber de las APIs, y la cuarta te va a volar la cabeza. | TanoSoft · APIs |
+| SQL y MySQL no son lo mismo, y casi todo el que empieza los confunde. | TanoSoft · SQL y MySQL |
+| ¿Qué es mejor para empezar a programar: Python o JavaScript? | TanoSoft · Python o JavaScript |
+| Hoy vas a escribir tu primer programa sin instalar nada. | TanoSoft · Tu primer programa |
+| ¿Sabías que cada vez que haces arepas sigues un algoritmo? | TanoSoft · Algoritmo con arepas |
+| ¿Qué tienen en común un clip de papel y el celular donde ves esto? | TanoSoft · El primer transistor (curiosidades) |
+| ¿Cuál es la diferencia entre un programa que solo obedece y uno que decide? Una palabra: si. | TanoSoft · Condicionales |
+| ¿Por qué a los errores de un programa les decimos bug, que en inglés significa bicho? La respuesta tiene alas. | TanoSoft · Bug (curiosidades) |
+| ¿Vas a comprar computador? Primero aprende a leer el nombre del procesador. | TanoSoft · Procesador i5/i7 |
+| ¿Tu computador tiene buen procesador y aun así va lento? Puede ser un cuello de botella. | TanoSoft · Cuello de botella |
+| ¿Qué cambia entre un SSD y un disco duro? Más de lo que crees. | TanoSoft · SSD o disco duro |
+| ¿Logotipo, isotipo, imagotipo o isologo? No son lo mismo, aunque casi todos les dicen logo a los cuatro. | TanoSoft · Tipos de logo |
+| ¿Impresora o fotocopiadora? Si elegís mal, terminás pagando de más en cada hoja. | EdayCopy · Impresora |
+| ¿Primer crucero? Antes de empacar, mira esto: seis trucos, y el último te puede dejar en tierra. | Zen Travel · Primer crucero |

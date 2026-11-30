@@ -1,0 +1,1064 @@
+{
+  "seconds": [
+    9.04,
+    8.72,
+    6.64,
+    10.8,
+    4.56,
+    14.24,
+    9.36,
+    5.84,
+    6.88
+  ],
+  "words": [
+    [
+      {
+        "w": "Estas",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "w": "son",
+        "start": 0.28,
+        "end": 0.4
+      },
+      {
+        "w": "las",
+        "start": 0.44,
+        "end": 0.56
+      },
+      {
+        "w": "cinco",
+        "start": 0.6,
+        "end": 0.8
+      },
+      {
+        "w": "cosas",
+        "start": 0.867,
+        "end": 1.2
+      },
+      {
+        "w": "que",
+        "start": 1.22,
+        "end": 1.28
+      },
+      {
+        "w": "tienes",
+        "start": 1.326,
+        "end": 1.6
+      },
+      {
+        "w": "que",
+        "start": 1.62,
+        "end": 1.68
+      },
+      {
+        "w": "saber",
+        "start": 1.76,
+        "end": 2.16
+      },
+      {
+        "w": "de",
+        "start": 2.293,
+        "end": 2.56
+      },
+      {
+        "w": "las",
+        "start": 2.62,
+        "end": 2.8
+      },
+      {
+        "w": "APIs,",
+        "start": 2.88,
+        "end": 3.6
+      },
+      {
+        "w": "y",
+        "start": 3.64,
+        "end": 3.68
+      },
+      {
+        "w": "la",
+        "start": 3.707,
+        "end": 3.76
+      },
+      {
+        "w": "cuarta",
+        "start": 3.84,
+        "end": 4.32
+      },
+      {
+        "w": "te",
+        "start": 4.453,
+        "end": 4.72
+      },
+      {
+        "w": "va",
+        "start": 4.8,
+        "end": 4.96
+      },
+      {
+        "w": "a",
+        "start": 5,
+        "end": 5.04
+      },
+      {
+        "w": "volar",
+        "start": 5.1,
+        "end": 5.44
+      },
+      {
+        "w": "la",
+        "start": 5.467,
+        "end": 5.52
+      },
+      {
+        "w": "cabeza.",
+        "start": 5.6,
+        "end": 6.28
+      },
+      {
+        "w": "Quédate",
+        "start": 6.33,
+        "end": 6.64
+      },
+      {
+        "w": "hasta",
+        "start": 6.68,
+        "end": 6.88
+      },
+      {
+        "w": "el",
+        "start": 6.907,
+        "end": 6.96
+      },
+      {
+        "w": "final:",
+        "start": 7.013,
+        "end": 7.52
+      },
+      {
+        "w": "te",
+        "start": 7.547,
+        "end": 7.6
+      },
+      {
+        "w": "tengo",
+        "start": 7.707,
+        "end": 8.24
+      },
+      {
+        "w": "un",
+        "start": 8.32,
+        "end": 8.48
+      },
+      {
+        "w": "regalo.",
+        "start": 8.52,
+        "end": 9.04
+      }
+    ],
+    [
+      {
+        "w": "Primera:",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "w": "una",
+        "start": 0.6,
+        "end": 0.96
+      },
+      {
+        "w": "API",
+        "start": 1.06,
+        "end": 1.36
+      },
+      {
+        "w": "es",
+        "start": 1.467,
+        "end": 1.68
+      },
+      {
+        "w": "como",
+        "start": 1.728,
+        "end": 1.92
+      },
+      {
+        "w": "un",
+        "start": 1.973,
+        "end": 2.08
+      },
+      {
+        "w": "mesero.",
+        "start": 2.14,
+        "end": 2.56
+      },
+      {
+        "w": "Tu",
+        "start": 2.72,
+        "end": 3.04
+      },
+      {
+        "w": "app",
+        "start": 3.1,
+        "end": 3.28
+      },
+      {
+        "w": "no",
+        "start": 3.387,
+        "end": 3.6
+      },
+      {
+        "w": "entra",
+        "start": 3.64,
+        "end": 3.84
+      },
+      {
+        "w": "a",
+        "start": 3.88,
+        "end": 3.92
+      },
+      {
+        "w": "la",
+        "start": 3.947,
+        "end": 4
+      },
+      {
+        "w": "cocina",
+        "start": 4.069,
+        "end": 4.48
+      },
+      {
+        "w": "del",
+        "start": 4.5,
+        "end": 4.56
+      },
+      {
+        "w": "servidor;",
+        "start": 4.622,
+        "end": 5.52
+      },
+      {
+        "w": "le",
+        "start": 5.547,
+        "end": 5.6
+      },
+      {
+        "w": "da",
+        "start": 5.653,
+        "end": 5.76
+      },
+      {
+        "w": "el",
+        "start": 5.787,
+        "end": 5.84
+      },
+      {
+        "w": "pedido",
+        "start": 5.897,
+        "end": 6.24
+      },
+      {
+        "w": "al",
+        "start": 6.267,
+        "end": 6.32
+      },
+      {
+        "w": "mesero,",
+        "start": 6.36,
+        "end": 6.8
+      },
+      {
+        "w": "y",
+        "start": 6.92,
+        "end": 7.04
+      },
+      {
+        "w": "él",
+        "start": 7.12,
+        "end": 7.28
+      },
+      {
+        "w": "le",
+        "start": 7.387,
+        "end": 7.6
+      },
+      {
+        "w": "trae",
+        "start": 7.653,
+        "end": 7.92
+      },
+      {
+        "w": "la",
+        "start": 7.947,
+        "end": 8
+      },
+      {
+        "w": "respuesta.",
+        "start": 8.056,
+        "end": 8.72
+      }
+    ],
+    [
+      {
+        "w": "Segunda:",
+        "start": 0,
+        "end": 0.56
+      },
+      {
+        "w": "cada",
+        "start": 0.672,
+        "end": 1.12
+      },
+      {
+        "w": "pedido",
+        "start": 1.189,
+        "end": 1.6
+      },
+      {
+        "w": "va",
+        "start": 1.707,
+        "end": 1.92
+      },
+      {
+        "w": "a",
+        "start": 1.96,
+        "end": 2
+      },
+      {
+        "w": "una",
+        "start": 2.06,
+        "end": 2.24
+      },
+      {
+        "w": "dirección,",
+        "start": 2.296,
+        "end": 3.04
+      },
+      {
+        "w": "como",
+        "start": 3.072,
+        "end": 3.2
+      },
+      {
+        "w": "una",
+        "start": 3.24,
+        "end": 3.36
+      },
+      {
+        "w": "carta.",
+        "start": 3.44,
+        "end": 3.92
+      },
+      {
+        "w": "Por",
+        "start": 4,
+        "end": 4.24
+      },
+      {
+        "w": "ejemplo:",
+        "start": 4.31,
+        "end": 4.96
+      },
+      {
+        "w": "tráeme",
+        "start": 5.013,
+        "end": 5.36
+      },
+      {
+        "w": "el",
+        "start": 5.387,
+        "end": 5.44
+      },
+      {
+        "w": "clima",
+        "start": 5.52,
+        "end": 5.84
+      },
+      {
+        "w": "de",
+        "start": 5.893,
+        "end": 6
+      },
+      {
+        "w": "Medellín.",
+        "start": 6.04,
+        "end": 6.64
+      }
+    ],
+    [
+      {
+        "w": "Tercera:",
+        "start": 0,
+        "end": 0.56
+      },
+      {
+        "w": "la",
+        "start": 0.667,
+        "end": 0.88
+      },
+      {
+        "w": "respuesta",
+        "start": 0.936,
+        "end": 1.44
+      },
+      {
+        "w": "llega",
+        "start": 1.504,
+        "end": 1.8
+      },
+      {
+        "w": "en",
+        "start": 1.813,
+        "end": 1.84
+      },
+      {
+        "w": "JSON,",
+        "start": 1.893,
+        "end": 2.56
+      },
+      {
+        "w": "datos",
+        "start": 2.667,
+        "end": 3.2
+      },
+      {
+        "w": "en",
+        "start": 3.227,
+        "end": 3.28
+      },
+      {
+        "w": "orden:",
+        "start": 3.347,
+        "end": 4
+      },
+      {
+        "w": "ciudad,",
+        "start": 4.057,
+        "end": 4.56
+      },
+      {
+        "w": "Medellín;",
+        "start": 4.6,
+        "end": 5.6
+      },
+      {
+        "w": "temperatura,",
+        "start": 5.64,
+        "end": 6.24
+      },
+      {
+        "w": "veinticuatro",
+        "start": 6.293,
+        "end": 6.96
+      },
+      {
+        "w": "grados.",
+        "start": 7.04,
+        "end": 7.6
+      },
+      {
+        "w": "Y",
+        "start": 7.8,
+        "end": 8
+      },
+      {
+        "w": "la",
+        "start": 8.053,
+        "end": 8.16
+      },
+      {
+        "w": "app",
+        "start": 8.22,
+        "end": 8.4
+      },
+      {
+        "w": "los",
+        "start": 8.48,
+        "end": 8.72
+      },
+      {
+        "w": "pinta",
+        "start": 8.76,
+        "end": 9.04
+      },
+      {
+        "w": "bonitos",
+        "start": 9.1,
+        "end": 9.6
+      },
+      {
+        "w": "en",
+        "start": 9.707,
+        "end": 9.92
+      },
+      {
+        "w": "tu",
+        "start": 9.973,
+        "end": 10.08
+      },
+      {
+        "w": "pantalla.",
+        "start": 10.142,
+        "end": 10.8
+      }
+    ],
+    [
+      {
+        "w": "Si",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "esto",
+        "start": 0.144,
+        "end": 0.4
+      },
+      {
+        "w": "te",
+        "start": 0.427,
+        "end": 0.48
+      },
+      {
+        "w": "sirve,",
+        "start": 0.54,
+        "end": 1.12
+      },
+      {
+        "w": "sigue",
+        "start": 1.16,
+        "end": 1.36
+      },
+      {
+        "w": "la",
+        "start": 1.387,
+        "end": 1.44
+      },
+      {
+        "w": "página:",
+        "start": 1.509,
+        "end": 2.16
+      },
+      {
+        "w": "aquí",
+        "start": 2.224,
+        "end": 2.48
+      },
+      {
+        "w": "aprendes",
+        "start": 2.526,
+        "end": 2.96
+      },
+      {
+        "w": "programación",
+        "start": 3.01,
+        "end": 3.76
+      },
+      {
+        "w": "desde",
+        "start": 3.813,
+        "end": 4.08
+      },
+      {
+        "w": "cero.",
+        "start": 4.16,
+        "end": 4.56
+      }
+    ],
+    [
+      {
+        "w": "Cuarta,",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "w": "y",
+        "start": 0.6,
+        "end": 0.8
+      },
+      {
+        "w": "casi",
+        "start": 0.896,
+        "end": 1.28
+      },
+      {
+        "w": "nadie",
+        "start": 1.36,
+        "end": 1.68
+      },
+      {
+        "w": "lo",
+        "start": 1.707,
+        "end": 1.76
+      },
+      {
+        "w": "sabe:",
+        "start": 1.84,
+        "end": 2.72
+      },
+      {
+        "w": "cuando",
+        "start": 2.754,
+        "end": 2.96
+      },
+      {
+        "w": "entras",
+        "start": 2.992,
+        "end": 3.28
+      },
+      {
+        "w": "a",
+        "start": 3.32,
+        "end": 3.36
+      },
+      {
+        "w": "una",
+        "start": 3.42,
+        "end": 3.6
+      },
+      {
+        "w": "app",
+        "start": 3.68,
+        "end": 3.92
+      },
+      {
+        "w": "con",
+        "start": 4,
+        "end": 4.24
+      },
+      {
+        "w": "«Continuar",
+        "start": 4.28,
+        "end": 4.88
+      },
+      {
+        "w": "con",
+        "start": 4.92,
+        "end": 5.04
+      },
+      {
+        "w": "Google»,",
+        "start": 5.097,
+        "end": 5.84
+      },
+      {
+        "w": "esa",
+        "start": 5.92,
+        "end": 6.16
+      },
+      {
+        "w": "app",
+        "start": 6.22,
+        "end": 6.4
+      },
+      {
+        "w": "nunca",
+        "start": 6.507,
+        "end": 7.04
+      },
+      {
+        "w": "ve",
+        "start": 7.093,
+        "end": 7.2
+      },
+      {
+        "w": "tu",
+        "start": 7.253,
+        "end": 7.36
+      },
+      {
+        "w": "contraseña.",
+        "start": 7.425,
+        "end": 8.44
+      },
+      {
+        "w": "Google",
+        "start": 8.491,
+        "end": 8.8
+      },
+      {
+        "w": "comprueba",
+        "start": 8.853,
+        "end": 9.36
+      },
+      {
+        "w": "que",
+        "start": 9.4,
+        "end": 9.52
+      },
+      {
+        "w": "eres",
+        "start": 9.573,
+        "end": 9.76
+      },
+      {
+        "w": "tú",
+        "start": 9.84,
+        "end": 10
+      },
+      {
+        "w": "y",
+        "start": 10.16,
+        "end": 10.32
+      },
+      {
+        "w": "le",
+        "start": 10.373,
+        "end": 10.48
+      },
+      {
+        "w": "da",
+        "start": 10.533,
+        "end": 10.64
+      },
+      {
+        "w": "a",
+        "start": 10.68,
+        "end": 10.72
+      },
+      {
+        "w": "la",
+        "start": 10.773,
+        "end": 10.88
+      },
+      {
+        "w": "app",
+        "start": 10.96,
+        "end": 11.2
+      },
+      {
+        "w": "un",
+        "start": 11.28,
+        "end": 11.44
+      },
+      {
+        "w": "permiso,",
+        "start": 11.504,
+        "end": 12.32
+      },
+      {
+        "w": "como",
+        "start": 12.368,
+        "end": 12.56
+      },
+      {
+        "w": "la",
+        "start": 12.587,
+        "end": 12.64
+      },
+      {
+        "w": "manilla",
+        "start": 12.7,
+        "end": 13.12
+      },
+      {
+        "w": "de",
+        "start": 13.147,
+        "end": 13.2
+      },
+      {
+        "w": "una",
+        "start": 13.26,
+        "end": 13.44
+      },
+      {
+        "w": "discoteca.",
+        "start": 13.488,
+        "end": 14.24
+      }
+    ],
+    [
+      {
+        "w": "Quinta:",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "w": "muchas",
+        "start": 0.583,
+        "end": 1.2
+      },
+      {
+        "w": "APIs",
+        "start": 1.28,
+        "end": 1.6
+      },
+      {
+        "w": "piden",
+        "start": 1.68,
+        "end": 2
+      },
+      {
+        "w": "una",
+        "start": 2.04,
+        "end": 2.16
+      },
+      {
+        "w": "llave",
+        "start": 2.213,
+        "end": 2.48
+      },
+      {
+        "w": "secreta",
+        "start": 2.533,
+        "end": 2.96
+      },
+      {
+        "w": "para",
+        "start": 2.992,
+        "end": 3.12
+      },
+      {
+        "w": "saber",
+        "start": 3.2,
+        "end": 3.6
+      },
+      {
+        "w": "quién",
+        "start": 3.64,
+        "end": 3.92
+      },
+      {
+        "w": "está",
+        "start": 3.968,
+        "end": 4.16
+      },
+      {
+        "w": "pidiendo.",
+        "start": 4.2,
+        "end": 4.8
+      },
+      {
+        "w": "Esa",
+        "start": 5,
+        "end": 5.28
+      },
+      {
+        "w": "llave",
+        "start": 5.333,
+        "end": 5.68
+      },
+      {
+        "w": "nunca",
+        "start": 5.773,
+        "end": 6.24
+      },
+      {
+        "w": "se",
+        "start": 6.293,
+        "end": 6.4
+      },
+      {
+        "w": "publica,",
+        "start": 6.457,
+        "end": 7.16
+      },
+      {
+        "w": "porque",
+        "start": 7.189,
+        "end": 7.36
+      },
+      {
+        "w": "otros",
+        "start": 7.453,
+        "end": 7.92
+      },
+      {
+        "w": "la",
+        "start": 7.973,
+        "end": 8.08
+      },
+      {
+        "w": "usarían",
+        "start": 8.144,
+        "end": 8.56
+      },
+      {
+        "w": "a",
+        "start": 8.6,
+        "end": 8.64
+      },
+      {
+        "w": "tu",
+        "start": 8.693,
+        "end": 8.8
+      },
+      {
+        "w": "nombre.",
+        "start": 8.857,
+        "end": 9.36
+      }
+    ],
+    [
+      {
+        "w": "Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "tu",
+        "start": 0.133,
+        "end": 0.24
+      },
+      {
+        "w": "regalo:",
+        "start": 0.28,
+        "end": 0.8
+      },
+      {
+        "w": "cuatro",
+        "start": 0.891,
+        "end": 1.44
+      },
+      {
+        "w": "APIs",
+        "start": 1.547,
+        "end": 1.84
+      },
+      {
+        "w": "gratis",
+        "start": 1.92,
+        "end": 2.4
+      },
+      {
+        "w": "para",
+        "start": 2.464,
+        "end": 2.72
+      },
+      {
+        "w": "practicar",
+        "start": 2.773,
+        "end": 3.28
+      },
+      {
+        "w": "hoy,",
+        "start": 3.34,
+        "end": 3.68
+      },
+      {
+        "w": "sin",
+        "start": 3.74,
+        "end": 3.92
+      },
+      {
+        "w": "registrarte.",
+        "start": 3.98,
+        "end": 4.8
+      },
+      {
+        "w": "Toma",
+        "start": 4.92,
+        "end": 5.2
+      },
+      {
+        "w": "captura.",
+        "start": 5.264,
+        "end": 5.84
+      }
+    ],
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "el",
+        "start": 0.187,
+        "end": 0.24
+      },
+      {
+        "w": "próximo",
+        "start": 0.29,
+        "end": 0.64
+      },
+      {
+        "w": "video:",
+        "start": 0.707,
+        "end": 1.12
+      },
+      {
+        "w": "dónde",
+        "start": 1.28,
+        "end": 1.76
+      },
+      {
+        "w": "guarda",
+        "start": 1.806,
+        "end": 2.08
+      },
+      {
+        "w": "una",
+        "start": 2.14,
+        "end": 2.32
+      },
+      {
+        "w": "app",
+        "start": 2.4,
+        "end": 2.64
+      },
+      {
+        "w": "todo",
+        "start": 2.752,
+        "end": 3.2
+      },
+      {
+        "w": "lo",
+        "start": 3.227,
+        "end": 3.28
+      },
+      {
+        "w": "que",
+        "start": 3.34,
+        "end": 3.52
+      },
+      {
+        "w": "sabe",
+        "start": 3.584,
+        "end": 3.84
+      },
+      {
+        "w": "de",
+        "start": 3.893,
+        "end": 4
+      },
+      {
+        "w": "ti.",
+        "start": 4.08,
+        "end": 4.4
+      },
+      {
+        "w": "Sigue",
+        "start": 4.6,
+        "end": 4.96
+      },
+      {
+        "w": "a",
+        "start": 5,
+        "end": 5.04
+      },
+      {
+        "w": "TanoSoft",
+        "start": 5.08,
+        "end": 5.76
+      },
+      {
+        "w": "para",
+        "start": 5.792,
+        "end": 5.92
+      },
+      {
+        "w": "no",
+        "start": 5.973,
+        "end": 6.08
+      },
+      {
+        "w": "perdértelo.",
+        "start": 6.128,
+        "end": 6.88
+      }
+    ]
+  ],
+  "voiceId": "uCQe5kObQIjtylU0HL3m"
+}

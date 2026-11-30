@@ -8,6 +8,8 @@ Plantillas y prompts para crear guiones de videos cortos (Reels, TikTok, Shorts)
 |---------|--------|
 | [plantilla-8-piezas.md](plantilla-8-piezas.md) | Estructura de las 8 piezas, prompt reutilizable y guion en blanco. |
 | [efectos.md](efectos.md) | 10 efectos de video (orbit, frame break, UI world, chart grow, glass type…) con prompts para IA. |
+| [INSTRUCCIONES.md](INSTRUCCIONES.md) | Todas las reglas de los videos. |
+| [aprendizajes.md](aprendizajes.md) | Cómo se hacen los videos paso a paso y lo aprendido en cada uno. |
 | [recursos.md](recursos.md) | Bibliotecas y herramientas gratuitas (sonidos, música…) y guía de licencias. |
 
 ## Videos

@@ -1,0 +1,42 @@
+{
+  "nota": "EdayCopy Digital · ¿Impresora o fotocopiadora? Estilo tutorial (voseo paisa, como el de atascos). Ejecuta: npm run voz -- --video eday-impresora",
+  "voz": "cgSgspJ2msm6clMCkdW9",
+  "voz_nombre": "Jessica - Playful, Bright, Warm (gratuita). Para Cristina Campos (plan Starter): CaJslL1xziwefCeTNzHv",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pronunciacion": "'Edai Copi Digital' = EdayCopy Digital (escrito así para que la voz lo diga en español).",
+  "pantalla": {
+    "Edai": "EdayCopy",
+    "Copi": ""
+  },
+  "verificacion": "Comparación general, sin precios: las impresoras domésticas o de tinta cuestan poco al comprarlas pero tienen un costo por página más alto; las fotocopiadoras multifuncionales de oficina están hechas para volúmenes altos, tienen menor costo por página con tóner de alto rendimiento y suelen imprimir, copiar y escanear. EdayCopy alquila y repara fotocopiadoras (dato del cliente).",
+  "escenas": [
+    {
+      "pieza": "Gancho",
+      "texto": "¿Impresora o fotocopiadora? Si elegís mal, terminás pagando de más en cada hoja."
+    },
+    {
+      "pieza": "Impresora",
+      "texto": "La impresora sirve si imprimís poquito: es barata de comprar, pero cada hoja te sale más cara."
+    },
+    {
+      "pieza": "Fotocopiadora",
+      "texto": "La fotocopiadora es para la oficina que imprime y copia todos los días: aguanta mucho más trabajo y cada hoja sale más barata."
+    },
+    {
+      "pieza": "Multifunción",
+      "texto": "Además escanea, copia e imprime en una sola máquina."
+    },
+    {
+      "pieza": "Alquiler",
+      "texto": "¿Y si no querés gastar en comprarla? La podés alquilar, y si se daña, te la reparamos."
+    },
+    {
+      "pieza": "Cierre",
+      "texto": "Si no lo sabías, seguí a Edai Copi Digital para más trucos."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "nota": "TanoSoft · SSD o disco duro (5 diferencias; sorprende la 2.ª: más de 30 veces más rápido). Prometido al final del video del cuello de botella. Estilo A (juguetes 3D). Regalo: truco extra (saber si tu PC tiene SSD o HDD en el Administrador de tareas). Próximo: ¿cuánta RAM necesitas? Ejecuta: npm run voz -- --video tanosoft-ssd",
+  "voz": "uCQe5kObQIjtylU0HL3m",
+  "voz_nombre": "Brian C. - Professional Latin Narrator (voz fija de la serie TanoSoft)",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pantalla": {
+    "ese ese de": "SSD",
+    "hache de de": "HDD",
+    "ram": "RAM"
+  },
+  "verificacion": "Comprobado el 2026-11-29. Disco duro (HDD): platos magnéticos que giran (5.400 o 7.200 rpm en discos comunes) y un brazo con cabezales que lee y escribe; SSD: memoria flash en chips, sin partes móviles (conocimiento general). Velocidad: Seagate BarraCuda 2 TB (ST2000DM008, 7.200 rpm) hasta 220 MB/s de transferencia sostenida (hoja de datos / distribuidores); Samsung 990 PRO (SSD NVMe PCIe 4.0) hasta 7.450 MB/s de lectura secuencial (Samsung; TechRadar midió 7.465 MB/s). 7.450 / 220 = 33,9 veces: 'más de treinta veces', comparando máximos de fábrica en lectura secuencial; un SSD SATA llega a unos 550 MB/s. Golpes: las piezas móviles del HDD lo hacen sensible a golpes mientras trabaja; el SSD no tiene piezas móviles y es silencioso. Precio por gigabyte: el HDD es más barato por la misma capacidad (comparación general de mercado). Regalo: Ctrl + Shift + Esc → Rendimiento → al elegir el disco, Windows 10 y 11 muestran el tipo (SSD o HDD) (Windows Report, Winaero, ElevenForum); también en Configuración > Sistema > Almacenamiento.",
+  "escenas": [
+    {
+      "pieza": "Gancho",
+      "texto": "¿Qué cambia entre un ese ese de y un disco duro? Más de lo que crees. Te muestro cinco diferencias, y al final, un truco para saber cuál tienes."
+    },
+    {
+      "pieza": "1 · Cómo guarda",
+      "texto": "Uno: el disco duro guarda en platos que giran hasta siete mil doscientas vueltas por minuto, con un brazo que lee. El ese ese de guarda en chips, sin nada que se mueva."
+    },
+    {
+      "pieza": "2 · Velocidad",
+      "texto": "Dos, y te va a sorprender: un ese ese de rápido lee más de treinta veces más rápido que un disco duro. Por eso Windows prende y los programas abren mucho más rápido."
+    },
+    {
+      "pieza": "Seguir",
+      "texto": "Si estás pensando en mejorar tu computador, sigue a TanoSoft, que esta serie es para ti."
+    },
+    {
+      "pieza": "3 · Golpes",
+      "texto": "Tres: como el disco duro tiene piezas que se mueven, un golpe mientras trabaja lo puede dañar. El ese ese de aguanta más y no hace ruido."
+    },
+    {
+      "pieza": "4 · Precio",
+      "texto": "Cuatro: el precio. Por la misma plata, el disco duro te da mucho más espacio. Sirve para guardar fotos, videos y copias de seguridad."
+    },
+    {
+      "pieza": "5 · Los dos",
+      "texto": "Y cinco, la jugada inteligente: usa los dos. Windows y tus programas en el ese ese de, y tus archivos grandes en el disco duro."
+    },
+    {
+      "pieza": "Regalo",
+      "texto": "Tu regalo, el truco: presiona control, shift y escape, entra a Rendimiento, toca el disco y mira si dice ese ese de o hache de de. Toma captura."
+    },
+    {
+      "pieza": "Venta",
+      "texto": "Y si la información de tu negocio vive regada en carpetas, en TanoSoft te creamos un programa a tu medida para tenerla en orden."
+    },
+    {
+      "pieza": "Próximo video",
+      "texto": "En el próximo video: ¿cuánta memoria ram necesitas de verdad: ocho, dieciséis o treinta y dos? Síguenos para verlo."
+    }
+  ]
+}

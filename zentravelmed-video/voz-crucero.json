@@ -1,0 +1,50 @@
+{
+  "nota": "Voz del video de curiosidades de cruceros (modelo Eleven v3: admite etiquetas de emoción como [whispers], [excited], [curious]). Edita y ejecuta: npm run voz -- --video crucero",
+  "voz": "cgSgspJ2msm6clMCkdW9",
+  "voz_nombre": "Jessica - Playful, Bright, Warm (gratuita). Para Cristina Campos (plan Starter): CaJslL1xziwefCeTNzHv",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "escenas": [
+    {
+      "pieza": "1 Gancho",
+      "texto": "[curious] ¿Sabías que muchos cruceros no tienen piso trece?"
+    },
+    {
+      "pieza": "2 Introducción",
+      "texto": "Es por superstición, y es solo la curiosidad número uno. Quédate, porque la número cuatro… [whispers] ni te la vas a imaginar."
+    },
+    {
+      "pieza": "3 Cuerpo 1",
+      "texto": "Número dos: el agua que bebes a bordo viene del mar. El barco le quita la sal y la vuelve potable."
+    },
+    {
+      "pieza": "4 Bucle abierto 1",
+      "texto": "Pero espera… [excited] la tres es todavía más loca."
+    },
+    {
+      "pieza": "5 Cuerpo 2",
+      "texto": "Número tres: los cruceros más grandes llevan a más de cinco mil pasajeros. ¡Son una ciudad flotante, con teatros, parques y hasta toboganes!"
+    },
+    {
+      "pieza": "6 Bucle abierto 2",
+      "texto": "[whispers] Y ahora sí… la número cuatro."
+    },
+    {
+      "pieza": "7 Cuerpo 3",
+      "texto": "La mayoría de los grandes cruceros tienen… una pequeña morgue a bordo. Casi nunca se usa, pero un barco tiene que estar preparado para todo."
+    },
+    {
+      "pieza": "8 Llamada a la acción",
+      "texto": "¿Cuál te sorprendió más? [excited] Déjalo en los comentarios. Y si quieres vivir tu primer crucero, en Sen Trável Medellín un asesor real te ayuda. El link está en el perfil."
+    }
+  ],
+  "pronunciacion": "Los nombres se escriben como se pronuncian en español para que la voz no los lea en inglés: 'Sen Trável Medellín' = Zen Travel Medellín, 'Edai Copi Digital' = EdayCopy Digital. En pantalla y en los subtítulos se muestra el nombre real.",
+  "pantalla": {
+    "Sen": "Zen",
+    "Trável": "Travel",
+    "Edai": "EdayCopy",
+    "Copi": ""
+  }
+}

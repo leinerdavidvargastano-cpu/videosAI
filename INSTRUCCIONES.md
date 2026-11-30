@@ -1,0 +1,85 @@
+# Instrucciones para hacer los videos
+
+Todo lo que el usuario ha pedido, en un solo lugar. Se aplica a **todos** los videos. Si una regla nueva contradice una vieja, gana la más reciente (la fecha va entre paréntesis).
+
+## Meta
+
+- Crecer una cuenta que empezó con 0 seguidores. Cada video tiene que enganchar, retener hasta el final y convertir en seguidores. (2026-11-29)
+- **Vender**: TanoSoft es una empresa que crea **software a tu medida**. Cada video, además de enseñar, deja claro que hacemos programas a la medida de cada negocio. (2026-11-29)
+- **Dos series en TanoSoft, alternadas** (2026-11-29): los videos que cuentan una historia funcionaron mejor (el LED azul). Se sube uno de cada una, por turnos:
+  - **Curiosidades**: una historia de la tecnología contada como cuento (personas, un problema, un giro, el resultado). Primera: el primer transistor.
+  - **Serie para aprender programación**: APIs, SQL, algoritmo, condicionales…
+  - El video de curiosidades anuncia al final el próximo tema de la serie de programación, y al revés. Excepción pedida por el usuario (2026-11-29): después del video del bug va otra curiosidad (el primer mensaje de internet). Si el usuario elige el próximo tema, manda su elección. Las historias no van en lista con números, pero sí llevan regalo, llamado a seguir, venta y gancho al próximo video.
+
+## Duración y ritmo
+
+- Mínimo **1 minuto**. Lo normal: 65–80 s. (2026-11-29)
+- Un corte cada ~2 s, con muchos cambios de escena. (2026-11-28)
+- Dejar ~3 s de aire después de la última palabra; nunca cortar en seco. (2026-11-28)
+
+## Estructura de cada video (misma sintaxis, palabras distintas)
+
+1. **Gancho** (2–3 s) del banco `ganchos.md`: lista con número («las 5 cosas… la cuarta te va a volar la cabeza»), «¿cuál es la diferencia…?», «si vas a hacer X, mira este video», etc.
+2. **Promesa del regalo** en los primeros ~8 s («quédate hasta el final, te tengo un regalo»).
+3. **Contenido** en puntos con número, cada ejemplo en su propio ambiente. Uno de los puntos debe sorprender de verdad.
+4. **Llamado a seguir** a mitad del video («sigue la página para aprender más»).
+5. **El regalo**: algo útil y comprobado, para tomar captura (2–3 s extra en pantalla).
+6. **Venta**: una frase corta de que TanoSoft crea software a la medida de tu negocio (cada vez dicha distinto), con su plano propio. Sin inventar precios, clientes ni datos de contacto.
+7. **Gancho al próximo video**: «en el próximo video: [tema siguiente]».
+8. **Cierre**: seguir a la página. Sin tarjetas de contacto.
+
+**No repetir las mismas palabras de un video a otro** (2026-11-29): la estructura es la misma, pero el gancho, la promesa del regalo, el llamado a seguir, la frase de venta, el anuncio del próximo video y el cierre se dicen cada vez de otra forma. Antes de grabar, comparar el guion con los de los videos anteriores (`voz-*.json`) y cambiar cualquier frase repetida.
+
+## Variedad entre videos (2026-11-29)
+
+Los videos se estaban viendo iguales. Desde ahora:
+
+- **Números distintos**: cambiar cuántos puntos tiene la lista (3, 6, 7, 9…) según el tema, y cuál es el punto que sorprende (el segundo, el tercero, el último, el sexto…). **No repetir «el cuarto»** ni la misma cantidad dos videos seguidos. A veces el video no es una lista (comparación, historia, paso a paso).
+- **Regalos distintos**: nunca el mismo tipo de regalo dos videos seguidos. Tipos para rotar:
+  - lista para revisar (checklist)
+  - herramientas o apps gratis, comprobadas
+  - mapa o ruta con lugares
+  - calendario: la mejor época o el mejor día para algo
+  - frases o palabras útiles
+  - un reto o ejercicio para hacer hoy
+  - un truco extra secreto (un punto «de regalo» que no estaba en la lista)
+  - el código o la plantilla lista para copiar
+  - una comparación en una sola imagen
+- **3 estilos de animación**, rotando (nunca el mismo estilo dos videos seguidos de la misma marca). Detalle en `estilos.md`:
+  - **A · Juguetes 3D**
+  - **B · Papel recortado**
+  - **C · Tipografía en movimiento**
+
+## Guion
+
+- Español de Colombia, en tú, tono de tutorial práctico.
+- Explicar con analogías de la vida diaria (restaurante, casa, carta, discoteca…).
+- Sin cifras inventadas: todo dato o regalo se comprueba (fuentes en el campo `verificacion` del `voz-*.json`).
+- Las siglas se escriben como se dicen («Api», «Yeison», «ese cu ele») y el campo `pantalla` las muestra bien en los subtítulos.
+
+## Voz
+
+- ElevenLabs plan Starter. Voz fija de la serie TanoSoft: **Brian C. – Professional Latin Narrator** (`uCQe5kObQIjtylU0HL3m`, modelo `eleven_v3`, velocidad 1.2). (2026-11-29)
+- Voz fija de **Zen Travel Medellín**: **Lina – Colombian Warm & Confident** (`yfUfwZTRubVrsUZWqzwp`, colombiana, `eleven_v3`, velocidad 1.2). Valentina NO le gustó al usuario. En Zen la venta es «te cotiza una persona, a tu comodidad y como tú lo deseas» y el cierre sí lleva el contacto (WhatsApp, web y correo). (2026-11-29)
+- Nada en inglés: ni voz con acento gringo ni texto en pantalla en inglés (salvo nombres de marcas y código).
+
+## Imagen
+
+- **Escenarios variados**: cada ejemplo en un ambiente distinto (estudios de color, calle, restaurante, discoteca de noche, bóveda, archivo…). El vinotinto y el beige de TanoSoft van como acento, no como fondo de todo. (2026-11-29)
+- **Efectos variados**: mezclar al menos 5 tipos de `animaciones.md`; nunca la misma transición dos veces seguidas.
+- Animación 3D con muñequitos (`src/tanosoft/led/kit3d.tsx`); en vertical, cámara a ≥ 6 unidades (≥ 8,5 si sale una casa entera).
+- Evitar las 19 señales de «hecho con IA»: píldoras encima de títulos, puntos « · » entre palabras, fondos crema, ✨, todo dentro de tarjetas, la palabra «silencioso», brillos detrás del título, la fuente Instrument Serif, bordes de color a la izquierda, tres tarjetas con íconos, la palabra «real», estadísticas inventadas, frases de dos palabras, apariciones al hacer scroll.
+
+## Miniatura (2026-11-29)
+
+- **Cada video se entrega con su miniatura** (PNG 1080×1920) para subirla como portada. Solo se manda la del video nuevo: una por video. (2026-11-29)
+- La miniatura también va como **primer fotograma del video**, así la plataforma no muestra una pantalla blanca aunque no se cambie la portada.
+- Diseño: título enorme de 2–5 palabras, un muñequito con emoción o el objeto del tema, el logo con «Software a tu medida» y alto contraste. Todo lo importante en el centro (las cuadrículas de perfil recortan arriba y abajo).
+- Se guardan en `miniaturas/` (en esta carpeta y en GitHub) y salen de las composiciones `Miniatura-*` de Remotion.
+
+## Dónde se guarda todo
+
+- Código, guiones, voz, miniaturas e instrucciones: en esta carpeta y en GitHub (repo `videosAI`, rama `videos-remotion`).
+- **GitHub es el manual para aprender a hacer estos videos** (2026-11-29): además del código, se sube el cómo (pasos, comandos, recursos) y lo aprendido en cada video, en [aprendizajes.md](aprendizajes.md). Se actualiza con cada video.
+- Los .mp4 renderizados quedan en `zentravelmed-video/out/` (no van a GitHub por su tamaño).
+- Ganchos nuevos del usuario: tal cual en `ganchos.md`, y se suben a GitHub.

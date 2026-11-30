@@ -1,0 +1,55 @@
+{
+  "nota": "TanoSoft · 5 cosas que tienes que saber de las APIs (la cuarta: «Continuar con Google»). Estilo nuevo: ambientes distintos, transiciones variadas, regalo al final y gancho al próximo video (bases de datos). Ejecuta: npm run voz -- --video tanosoft-apis",
+  "voz": "uCQe5kObQIjtylU0HL3m",
+  "voz_nombre": "Brian C. - Professional Latin Narrator (biblioteca de ElevenLabs, plan Starter). Elegida por el usuario el 2026-11-29 como voz de la serie TanoSoft.",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pronunciacion": "'Api' / 'Apis' se leen como palabra (como se dice en Colombia) y en pantalla salen API / APIs. 'Yeison' = JSON.",
+  "pantalla": {
+    "Api": "API",
+    "Apis": "APIs",
+    "Yeison": "JSON"
+  },
+  "verificacion": "Conceptos generales: una API es la interfaz por la que una app le pide datos o acciones a un servidor; cada petición va a una dirección (URL / endpoint); la respuesta suele venir en JSON. Con «Continuar con Google» (OAuth 2.0 / OpenID Connect) la app no recibe la contraseña: Google autentica al usuario y le entrega a la app un token con permisos limitados. Muchas APIs piden una clave (API key) para identificar quién hace las peticiones; si se publica, otros pueden usarla a nombre del dueño. Regalo comprobado el 2026-11-29 con peticiones reales (respondieron 200 sin clave): pokeapi.co, api.open-meteo.com, jsonplaceholder.typicode.com, dog.ceo/api. Los 24 grados de Medellín son un ejemplo de respuesta, no un dato.",
+  "escenas": [
+    {
+      "pieza": "Gancho",
+      "texto": "Estas son las cinco cosas que tienes que saber de las Apis, y la cuarta te va a volar la cabeza. Quédate hasta el final: te tengo un regalo."
+    },
+    {
+      "pieza": "Uno · Mesero",
+      "texto": "Primera: una Api es como un mesero. Tu app no entra a la cocina del servidor; le da el pedido al mesero, y él le trae la respuesta."
+    },
+    {
+      "pieza": "Dos · Dirección",
+      "texto": "Segunda: cada pedido va a una dirección, como una carta. Por ejemplo: tráeme el clima de Medellín."
+    },
+    {
+      "pieza": "Tres · JSON",
+      "texto": "Tercera: la respuesta llega en Yeison, datos en orden: ciudad, Medellín; temperatura, veinticuatro grados. Y la app los pinta bonitos en tu pantalla."
+    },
+    {
+      "pieza": "Seguir",
+      "texto": "Si esto te sirve, sigue la página: aquí aprendes programación desde cero."
+    },
+    {
+      "pieza": "Cuatro · Google",
+      "texto": "Cuarta, y casi nadie lo sabe: cuando entras a una app con «Continuar con Google», esa app nunca ve tu contraseña. Google comprueba que eres tú y le da a la app un permiso, como la manilla de una discoteca."
+    },
+    {
+      "pieza": "Cinco · Llave",
+      "texto": "Quinta: muchas Apis piden una llave secreta para saber quién está pidiendo. Esa llave nunca se publica, porque otros la usarían a tu nombre."
+    },
+    {
+      "pieza": "Regalo",
+      "texto": "Y tu regalo: cuatro Apis gratis para practicar hoy, sin registrarte. Toma captura."
+    },
+    {
+      "pieza": "Próximo video",
+      "texto": "En el próximo video: dónde guarda una app todo lo que sabe de ti. Sigue a TanoSoft para no perdértelo."
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "nota": "TanoSoft · Cómo leer el nombre de un procesador (i5, i7, generación, modelo y la letra U/H), en 5 pistas; sorprende la 5.ª: un i5 H le gana a un i7 U. Pedido por el usuario el 2026-11-29. Estilo B (papel recortado). Regalo: lista para llevar a la tienda (checklist). Próximo: el cuello de botella en un PC. Ejecuta: npm run voz -- --video tanosoft-procesador",
+  "voz": "uCQe5kObQIjtylU0HL3m",
+  "voz_nombre": "Brian C. - Professional Latin Narrator (voz fija de la serie TanoSoft)",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pantalla": {
+    "i tres": "i3",
+    "i cinco": "i5",
+    "i siete": "i7",
+    "i nueve": "i9",
+    "doce setecientos": "12700",
+    "doce quinientos": "12500",
+    "doce cincuenta y cinco": "1255"
+  },
+  "verificacion": "Comprobado el 2026-11-29. Intel, 'Processor numbers' y artículos de soporte 000058567 / 000097596: el número del procesador tiene marca (Intel Core), modificador de gama (i3, i5, i7, i9), generación (primeros dígitos: 12 = 12.ª generación), número de modelo (SKU) y sufijo. Sufijos móviles: H = máximo rendimiento, HX = máximo rendimiento desbloqueado, P = rendimiento para portátiles delgados, U = eficiencia energética (ahorro de batería). Escritorio: K = desbloqueado (se puede acelerar, overclock), F = necesita tarjeta gráfica aparte (sin gráficos integrados), T = bajo consumo. Desde 2023 Intel cambió la marca a Core 3/5/7 y Core Ultra 5/7/9 (sin la 'i'); los sufijos conservan su significado (Intel, AnandTech, Tom's Hardware). Prueba Cinebench R23 multinúcleo, promedios de Notebookcheck: i5-12500H 13.325 puntos, i7-1255U 7.970 puntos (67 % más el i5 H); el i5-12500H tiene 12 núcleos y el i7-1255U 10. Los resultados cambian según el portátil (refrigeración y límites de energía). 'Un número de modelo más alto suele ser mejor dentro de la misma generación y gama' es la regla general que da Intel (los números más altos indican más funciones).",
+  "escenas": [
+    {
+      "pieza": "Gancho",
+      "texto": "¿Vas a comprar computador? Primero aprende a leer el nombre del procesador, como el i cinco o el i siete. Son cinco pistas, y al final te dejo una lista para llevar a la tienda."
+    },
+    {
+      "pieza": "1 · Gama",
+      "texto": "Pista uno: el i tres, i cinco, i siete o i nueve es la gama, como en los carros: básico, medio, alto y tope de gama. Entre más alto, más potencia."
+    },
+    {
+      "pieza": "2 · Generación",
+      "texto": "Dos: los primeros números son la generación. En un i siete doce setecientos H, el doce dice que es de la generación doce. Es como el año del modelo."
+    },
+    {
+      "pieza": "3 · Modelo",
+      "texto": "Tres: los otros números son el modelo. En la misma generación y la misma gama, un número más alto suele ser mejor."
+    },
+    {
+      "pieza": "Seguir",
+      "texto": "Si esto te ahorra plata, sigue a TanoSoft y compártelo con quien esté por comprar."
+    },
+    {
+      "pieza": "4 · Letra",
+      "texto": "Cuatro, la letra del final: la U ahorra batería y es para portátiles livianos; la H es de alto rendimiento. En escritorio, la K se deja acelerar y la F no trae gráficos."
+    },
+    {
+      "pieza": "5 · Sorpresa",
+      "texto": "Y la cinco cambia tu compra: un i cinco con H le puede ganar a un i siete con U. En pruebas de varios núcleos, el i cinco doce quinientos H supera por más de un sesenta por ciento al i siete doce cincuenta y cinco U."
+    },
+    {
+      "pieza": "Regalo",
+      "texto": "Tu regalo: la lista de lo que tienes que mirar antes de pagar. Tómale captura y llévala a la tienda."
+    },
+    {
+      "pieza": "Venta",
+      "texto": "Y un dato: un buen programa también ahorra máquina. En TanoSoft hacemos software a tu medida, pensado para que corra bien en los equipos de tu negocio."
+    },
+    {
+      "pieza": "Próximo video",
+      "texto": "En el próximo video: el cuello de botella, o por qué un computador con un procesador potente puede ir lento. Síguenos para no perdértelo."
+    }
+  ]
+}

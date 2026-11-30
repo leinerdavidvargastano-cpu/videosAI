@@ -1,0 +1,37 @@
+{
+  "nota": "TanoSoft · Diferencia entre frontend y backend, explicada con un restaurante (salón = frontend, cocina = backend). Animación 3D con muñequitos y muchos cortes. Ejecuta: npm run voz -- --video tanosoft-front-back",
+  "voz": "cgSgspJ2msm6clMCkdW9",
+  "voz_nombre": "Jessica - Playful, Bright, Warm (gratuita). Para Cristina Campos (plan Starter): CaJslL1xziwefCeTNzHv",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "verificacion": "Conceptos generales, sin cifras: el frontend es la parte de una aplicación que el usuario ve y con la que interactúa (pantallas, botones, colores; HTML, CSS y JavaScript en la web). El backend corre en el servidor: recibe las peticiones del frontend, aplica la lógica del negocio, consulta y guarda datos en la base de datos y devuelve una respuesta. La analogía del restaurante (salón y mesero = frontend, cocina y despensa = backend y base de datos) es la explicación clásica.",
+  "escenas": [
+    {
+      "pieza": "Gancho",
+      "texto": "¿Cuál es la diferencia entre el frontend y el backend? Imagina un restaurante."
+    },
+    {
+      "pieza": "Frontend",
+      "texto": "El frontend es el salón: las mesas, el menú y el mesero. En una app, es todo lo que ves y tocas."
+    },
+    {
+      "pieza": "Backend",
+      "texto": "El backend es la cocina: no la ves, pero ahí se preparan los pedidos y se guardan los ingredientes."
+    },
+    {
+      "pieza": "Pedido",
+      "texto": "Cuando tocas «comprar», el frontend lleva el pedido a la cocina, el backend lo revisa en la base de datos y te responde en segundos."
+    },
+    {
+      "pieza": "Los dos",
+      "texto": "Un salón bonito con una cocina lenta deja a todos con hambre. Y la mejor cocina, sin salón, no tiene clientes."
+    },
+    {
+      "pieza": "Cierre",
+      "texto": "Una buena app necesita las dos. Si no lo sabías, sigue a TanoSoft."
+    }
+  ]
+}

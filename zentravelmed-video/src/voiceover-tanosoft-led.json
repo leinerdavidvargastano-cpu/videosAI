@@ -1,0 +1,578 @@
+{
+  "seconds": [
+    8.96,
+    5.2,
+    4.48,
+    7.84,
+    3.52,
+    10.64,
+    5.36
+  ],
+  "words": [
+    [
+      {
+        "w": "¿Sabías",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "w": "que",
+        "start": 0.42,
+        "end": 0.48
+      },
+      {
+        "w": "hacer",
+        "start": 0.52,
+        "end": 0.72
+      },
+      {
+        "w": "una",
+        "start": 0.76,
+        "end": 0.88
+      },
+      {
+        "w": "luz",
+        "start": 0.94,
+        "end": 1.12
+      },
+      {
+        "w": "LED",
+        "start": 1.22,
+        "end": 1.52
+      },
+      {
+        "w": "azul",
+        "start": 1.6,
+        "end": 2
+      },
+      {
+        "w": "fue",
+        "start": 2.1,
+        "end": 2.4
+      },
+      {
+        "w": "casi",
+        "start": 2.48,
+        "end": 2.8
+      },
+      {
+        "w": "imposible?",
+        "start": 2.853,
+        "end": 3.52
+      },
+      {
+        "w": "La",
+        "start": 3.787,
+        "end": 4.32
+      },
+      {
+        "w": "roja",
+        "start": 4.373,
+        "end": 4.56
+      },
+      {
+        "w": "y",
+        "start": 4.6,
+        "end": 4.64
+      },
+      {
+        "w": "la",
+        "start": 4.667,
+        "end": 4.72
+      },
+      {
+        "w": "verde",
+        "start": 4.773,
+        "end": 5.04
+      },
+      {
+        "w": "ya",
+        "start": 5.067,
+        "end": 5.12
+      },
+      {
+        "w": "existían,",
+        "start": 5.173,
+        "end": 6.16
+      },
+      {
+        "w": "pero",
+        "start": 6.192,
+        "end": 6.32
+      },
+      {
+        "w": "la",
+        "start": 6.347,
+        "end": 6.4
+      },
+      {
+        "w": "azul",
+        "start": 6.48,
+        "end": 6.8
+      },
+      {
+        "w": "se",
+        "start": 6.853,
+        "end": 6.96
+      },
+      {
+        "w": "resistió",
+        "start": 7.017,
+        "end": 7.52
+      },
+      {
+        "w": "casi",
+        "start": 7.568,
+        "end": 7.76
+      },
+      {
+        "w": "treinta",
+        "start": 7.84,
+        "end": 8.24
+      },
+      {
+        "w": "años.",
+        "start": 8.368,
+        "end": 8.96
+      }
+    ],
+    [
+      {
+        "w": "Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "sin",
+        "start": 0.12,
+        "end": 0.24
+      },
+      {
+        "w": "azul",
+        "start": 0.32,
+        "end": 0.72
+      },
+      {
+        "w": "no",
+        "start": 0.987,
+        "end": 1.52
+      },
+      {
+        "w": "hay",
+        "start": 1.56,
+        "end": 1.68
+      },
+      {
+        "w": "luz",
+        "start": 1.72,
+        "end": 1.84
+      },
+      {
+        "w": "blanca:",
+        "start": 1.893,
+        "end": 2.96
+      },
+      {
+        "w": "ni",
+        "start": 3.013,
+        "end": 3.12
+      },
+      {
+        "w": "pantallas,",
+        "start": 3.184,
+        "end": 4.16
+      },
+      {
+        "w": "ni",
+        "start": 4.187,
+        "end": 4.24
+      },
+      {
+        "w": "bombillos",
+        "start": 4.288,
+        "end": 4.8
+      },
+      {
+        "w": "LED.",
+        "start": 4.88,
+        "end": 5.2
+      }
+    ],
+    [
+      {
+        "w": "Empresas",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "w": "gigantes",
+        "start": 0.54,
+        "end": 1.04
+      },
+      {
+        "w": "lo",
+        "start": 1.067,
+        "end": 1.12
+      },
+      {
+        "w": "intentaron",
+        "start": 1.177,
+        "end": 1.76
+      },
+      {
+        "w": "durante",
+        "start": 1.81,
+        "end": 2.16
+      },
+      {
+        "w": "años…",
+        "start": 2.288,
+        "end": 3.52
+      },
+      {
+        "w": "y",
+        "start": 3.56,
+        "end": 3.6
+      },
+      {
+        "w": "fracasaron.",
+        "start": 3.648,
+        "end": 4.48
+      }
+    ],
+    [
+      {
+        "w": "Hasta",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "w": "que",
+        "start": 0.28,
+        "end": 0.4
+      },
+      {
+        "w": "Shuji",
+        "start": 0.453,
+        "end": 0.8
+      },
+      {
+        "w": "Nakamura,",
+        "start": 0.86,
+        "end": 1.84
+      },
+      {
+        "w": "un",
+        "start": 1.867,
+        "end": 1.92
+      },
+      {
+        "w": "ingeniero",
+        "start": 1.973,
+        "end": 2.48
+      },
+      {
+        "w": "de",
+        "start": 2.507,
+        "end": 2.56
+      },
+      {
+        "w": "una",
+        "start": 2.58,
+        "end": 2.64
+      },
+      {
+        "w": "pequeña",
+        "start": 2.693,
+        "end": 3.04
+      },
+      {
+        "w": "empresa",
+        "start": 3.08,
+        "end": 3.36
+      },
+      {
+        "w": "en",
+        "start": 3.387,
+        "end": 3.44
+      },
+      {
+        "w": "Japón,",
+        "start": 3.52,
+        "end": 4.4
+      },
+      {
+        "w": "arregló",
+        "start": 4.453,
+        "end": 4.8
+      },
+      {
+        "w": "su",
+        "start": 4.853,
+        "end": 4.96
+      },
+      {
+        "w": "propia",
+        "start": 5.006,
+        "end": 5.28
+      },
+      {
+        "w": "máquina",
+        "start": 5.36,
+        "end": 5.76
+      },
+      {
+        "w": "a",
+        "start": 5.84,
+        "end": 5.92
+      },
+      {
+        "w": "mano,",
+        "start": 5.984,
+        "end": 6.72
+      },
+      {
+        "w": "día",
+        "start": 6.8,
+        "end": 7.04
+      },
+      {
+        "w": "tras",
+        "start": 7.104,
+        "end": 7.36
+      },
+      {
+        "w": "día.",
+        "start": 7.44,
+        "end": 7.84
+      }
+    ],
+    [
+      {
+        "w": "Su",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "jefe",
+        "start": 0.16,
+        "end": 0.48
+      },
+      {
+        "w": "le",
+        "start": 0.507,
+        "end": 0.56
+      },
+      {
+        "w": "pidió",
+        "start": 0.6,
+        "end": 0.88
+      },
+      {
+        "w": "que",
+        "start": 0.92,
+        "end": 1.04
+      },
+      {
+        "w": "parara.",
+        "start": 1.08,
+        "end": 2
+      },
+      {
+        "w": "Él",
+        "start": 2.24,
+        "end": 2.56
+      },
+      {
+        "w": "no",
+        "start": 2.587,
+        "end": 2.64
+      },
+      {
+        "w": "le",
+        "start": 2.693,
+        "end": 2.8
+      },
+      {
+        "w": "hizo",
+        "start": 2.848,
+        "end": 3.04
+      },
+      {
+        "w": "caso.",
+        "start": 3.104,
+        "end": 3.52
+      }
+    ],
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "1993",
+        "start": 0.16,
+        "end": 1.68
+      },
+      {
+        "w": "encendió",
+        "start": 1.86,
+        "end": 2.88
+      },
+      {
+        "w": "el",
+        "start": 2.907,
+        "end": 2.96
+      },
+      {
+        "w": "primer",
+        "start": 3.04,
+        "end": 3.52
+      },
+      {
+        "w": "LED",
+        "start": 3.64,
+        "end": 4
+      },
+      {
+        "w": "azul",
+        "start": 4.133,
+        "end": 4.56
+      },
+      {
+        "w": "brillante,",
+        "start": 4.613,
+        "end": 5.92
+      },
+      {
+        "w": "y",
+        "start": 5.96,
+        "end": 6
+      },
+      {
+        "w": "en",
+        "start": 6.027,
+        "end": 6.08
+      },
+      {
+        "w": "2014",
+        "start": 6.16,
+        "end": 6.96
+      },
+      {
+        "w": "ganó",
+        "start": 7.12,
+        "end": 7.68
+      },
+      {
+        "w": "el",
+        "start": 7.707,
+        "end": 7.76
+      },
+      {
+        "w": "Premio",
+        "start": 7.808,
+        "end": 8.08
+      },
+      {
+        "w": "Nobel",
+        "start": 8.147,
+        "end": 8.48
+      },
+      {
+        "w": "junto",
+        "start": 8.56,
+        "end": 8.96
+      },
+      {
+        "w": "a",
+        "start": 9,
+        "end": 9.04
+      },
+      {
+        "w": "Akasaki",
+        "start": 9.12,
+        "end": 9.76
+      },
+      {
+        "w": "y",
+        "start": 9.88,
+        "end": 10
+      },
+      {
+        "w": "Amano.",
+        "start": 10.08,
+        "end": 10.64
+      }
+    ],
+    [
+      {
+        "w": "Lo",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "difícil",
+        "start": 0.16,
+        "end": 0.72
+      },
+      {
+        "w": "es",
+        "start": 0.853,
+        "end": 1.12
+      },
+      {
+        "w": "lo",
+        "start": 1.147,
+        "end": 1.2
+      },
+      {
+        "w": "que",
+        "start": 1.24,
+        "end": 1.36
+      },
+      {
+        "w": "vale.",
+        "start": 1.44,
+        "end": 2.48
+      },
+      {
+        "w": "Si",
+        "start": 2.533,
+        "end": 2.64
+      },
+      {
+        "w": "no",
+        "start": 2.667,
+        "end": 2.72
+      },
+      {
+        "w": "lo",
+        "start": 2.773,
+        "end": 2.88
+      },
+      {
+        "w": "sabías,",
+        "start": 2.92,
+        "end": 3.84
+      },
+      {
+        "w": "sigue",
+        "start": 3.907,
+        "end": 4.24
+      },
+      {
+        "w": "a",
+        "start": 4.36,
+        "end": 4.48
+      },
+      {
+        "w": "TanoSoft.",
+        "start": 4.52,
+        "end": 5.36
+      }
+    ]
+  ],
+  "voiceId": "cgSgspJ2msm6clMCkdW9"
+}

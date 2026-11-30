@@ -1,0 +1,58 @@
+{
+  "nota": "TanoSoft · Frontend y backend: qué es cada uno, explicado con un restaurante. Estilo tutorial (tú). Ejecuta: npm run voz -- --video tanosoft-frontend",
+  "voz": "cgSgspJ2msm6clMCkdW9",
+  "voz_nombre": "Jessica - Playful, Bright, Warm (gratuita). Para Cristina Campos (plan Starter): CaJslL1xziwefCeTNzHv",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pronunciacion": "'HTML' y 'CSS' van como suenan ('hache te eme ele', 'ce ese ese') para que la voz no los lea en inglés; 'pantalla' los vuelve a mostrar bien (acepta frases de varias palabras). Si 'frontend', 'backend', 'API' o 'JavaScript' suenan raro, escríbelos como suenan y agrega el mapa aquí.",
+  "pantalla": {
+    "hache te eme ele": "HTML",
+    "ce ese ese": "CSS"
+  },
+  "verificacion": "Datos generales: el frontend es la parte de una app o web que ve y usa la persona; en la web se construye con HTML (estructura), CSS (estilo) y JavaScript (interacción). El backend corre en el servidor: guarda datos, verifica usuarios y procesa operaciones como pagos; se escribe en lenguajes como Python o JavaScript (con Node.js) y usa una base de datos. Frontend y backend se comunican mediante una API, que recibe pedidos y devuelve respuestas. La analogía del restaurante (salón, cocina, despensa y mesero) es una explicación común, no un dato técnico exacto.",
+  "escenas": [
+    {
+      "pieza": "Gancho",
+      "texto": "¿Cuál es la diferencia entre frontend y backend? Si vas a crear una app, primero tienes que entender esto. Te lo explico con un restaurante."
+    },
+    {
+      "pieza": "Frontend",
+      "texto": "El frontend es el salón: todo lo que ves y tocas. Los botones, los colores, las letras y el menú de la app. Tiene que verse bonito, pero sobre todo ser fácil de usar."
+    },
+    {
+      "pieza": "Herramientas frontend",
+      "texto": "Se construye con tres cosas: hache te eme ele, que arma la estructura; ce ese ese, que le pone el estilo; y JavaScript, que hace que reaccione cuando lo tocas."
+    },
+    {
+      "pieza": "Backend",
+      "texto": "El backend es la cocina: no la ves, pero ahí se prepara todo. Guarda tus datos, revisa tu clave y procesa los pagos."
+    },
+    {
+      "pieza": "Herramientas backend",
+      "texto": "Ahí se programa con lenguajes como Python o JavaScript, y se usa una base de datos, que es como la despensa: ahí se guarda todo lo que la app necesita recordar."
+    },
+    {
+      "pieza": "API",
+      "texto": "Y entre los dos va el mesero, que se llama API: lleva tu pedido a la cocina y te trae la respuesta."
+    },
+    {
+      "pieza": "Ejemplo",
+      "texto": "Por ejemplo, cuando tocas pagar, el frontend envía el pedido, el backend revisa tu tarjeta, lo guarda en la base de datos, y en un segundo ves: pago aprobado."
+    },
+    {
+      "pieza": "Si falla",
+      "texto": "Si el salón es feo y confuso, el cliente se va. Pero si la cocina falla, la comida nunca llega. Por eso los dos importan."
+    },
+    {
+      "pieza": "TanoSoft",
+      "texto": "En TanoSoft hacemos los dos: un frontend bonito y fácil de usar, y un backend rápido y seguro."
+    },
+    {
+      "pieza": "Cierre",
+      "texto": "Si no lo sabías, sigue a TanoSoft para más trucos de software."
+    }
+  ]
+}

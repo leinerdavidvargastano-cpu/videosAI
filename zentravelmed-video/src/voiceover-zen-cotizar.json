@@ -1,0 +1,465 @@
+{
+  "seconds": [
+    6.4,
+    5.04,
+    5.84,
+    5.52,
+    5.68,
+    4.08
+  ],
+  "words": [
+    [
+      {
+        "w": "¿Sabías",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "w": "que",
+        "start": 0.42,
+        "end": 0.48
+      },
+      {
+        "w": "puedes",
+        "start": 0.526,
+        "end": 0.8
+      },
+      {
+        "w": "cotizar",
+        "start": 0.84,
+        "end": 1.2
+      },
+      {
+        "w": "tu",
+        "start": 1.253,
+        "end": 1.36
+      },
+      {
+        "w": "viaje",
+        "start": 1.4,
+        "end": 1.84
+      },
+      {
+        "w": "sin",
+        "start": 1.94,
+        "end": 2.24
+      },
+      {
+        "w": "hablar",
+        "start": 2.274,
+        "end": 2.48
+      },
+      {
+        "w": "con",
+        "start": 2.54,
+        "end": 2.72
+      },
+      {
+        "w": "un",
+        "start": 2.747,
+        "end": 2.8
+      },
+      {
+        "w": "robot?",
+        "start": 2.867,
+        "end": 3.84
+      },
+      {
+        "w": "Te",
+        "start": 3.893,
+        "end": 4
+      },
+      {
+        "w": "muestro",
+        "start": 4.04,
+        "end": 4.32
+      },
+      {
+        "w": "cómo",
+        "start": 4.352,
+        "end": 4.48
+      },
+      {
+        "w": "hacerlo",
+        "start": 4.533,
+        "end": 4.88
+      },
+      {
+        "w": "en",
+        "start": 4.933,
+        "end": 5.04
+      },
+      {
+        "w": "Zen",
+        "start": 5.14,
+        "end": 5.44
+      },
+      {
+        "w": "Travel",
+        "start": 5.467,
+        "end": 5.76
+      },
+      {
+        "w": "Medellín.",
+        "start": 5.8,
+        "end": 6.4
+      }
+    ],
+    [
+      {
+        "w": "Entras",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "w": "a",
+        "start": 0.36,
+        "end": 0.4
+      },
+      {
+        "w": "la",
+        "start": 0.453,
+        "end": 0.56
+      },
+      {
+        "w": "página",
+        "start": 0.617,
+        "end": 0.96
+      },
+      {
+        "w": "y",
+        "start": 1.08,
+        "end": 1.2
+      },
+      {
+        "w": "escribes",
+        "start": 1.253,
+        "end": 1.68
+      },
+      {
+        "w": "a",
+        "start": 1.76,
+        "end": 1.84
+      },
+      {
+        "w": "dónde",
+        "start": 1.893,
+        "end": 2.08
+      },
+      {
+        "w": "quieres",
+        "start": 2.12,
+        "end": 2.4
+      },
+      {
+        "w": "ir.",
+        "start": 2.453,
+        "end": 2.72
+      },
+      {
+        "w": "Por",
+        "start": 2.86,
+        "end": 3.28
+      },
+      {
+        "w": "ejemplo,",
+        "start": 3.33,
+        "end": 3.76
+      },
+      {
+        "w": "Cartagena.",
+        "start": 3.824,
+        "end": 4.56
+      }
+    ],
+    [
+      {
+        "w": "Te",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "aparece",
+        "start": 0.12,
+        "end": 0.4
+      },
+      {
+        "w": "el",
+        "start": 0.427,
+        "end": 0.48
+      },
+      {
+        "w": "destino",
+        "start": 0.56,
+        "end": 1.12
+      },
+      {
+        "w": "con",
+        "start": 1.16,
+        "end": 1.28
+      },
+      {
+        "w": "todo",
+        "start": 1.392,
+        "end": 1.84
+      },
+      {
+        "w": "lo",
+        "start": 1.867,
+        "end": 1.92
+      },
+      {
+        "w": "imperdible:",
+        "start": 1.987,
+        "end": 2.96
+      },
+      {
+        "w": "el",
+        "start": 2.987,
+        "end": 3.04
+      },
+      {
+        "w": "castillo,",
+        "start": 3.104,
+        "end": 3.76
+      },
+      {
+        "w": "las",
+        "start": 3.8,
+        "end": 3.92
+      },
+      {
+        "w": "playas",
+        "start": 3.984,
+        "end": 4.56
+      },
+      {
+        "w": "y",
+        "start": 4.64,
+        "end": 4.72
+      },
+      {
+        "w": "la",
+        "start": 4.747,
+        "end": 4.8
+      },
+      {
+        "w": "comida.",
+        "start": 4.88,
+        "end": 5.84
+      }
+    ],
+    [
+      {
+        "w": "Le",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "das",
+        "start": 0.12,
+        "end": 0.24
+      },
+      {
+        "w": "a",
+        "start": 0.28,
+        "end": 0.32
+      },
+      {
+        "w": "cotizar",
+        "start": 0.38,
+        "end": 0.88
+      },
+      {
+        "w": "y",
+        "start": 1,
+        "end": 1.12
+      },
+      {
+        "w": "llenas",
+        "start": 1.168,
+        "end": 1.44
+      },
+      {
+        "w": "el",
+        "start": 1.493,
+        "end": 1.6
+      },
+      {
+        "w": "formulario:",
+        "start": 1.651,
+        "end": 2.72
+      },
+      {
+        "w": "fechas,",
+        "start": 2.8,
+        "end": 3.52
+      },
+      {
+        "w": "cuántos",
+        "start": 3.547,
+        "end": 3.84
+      },
+      {
+        "w": "viajan",
+        "start": 3.9,
+        "end": 4.32
+      },
+      {
+        "w": "y",
+        "start": 4.44,
+        "end": 4.56
+      },
+      {
+        "w": "tu",
+        "start": 4.613,
+        "end": 4.72
+      },
+      {
+        "w": "presupuesto.",
+        "start": 4.777,
+        "end": 5.52
+      }
+    ],
+    [
+      {
+        "w": "Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "listo:",
+        "start": 0.144,
+        "end": 1.04
+      },
+      {
+        "w": "una",
+        "start": 1.1,
+        "end": 1.28
+      },
+      {
+        "w": "persona",
+        "start": 1.33,
+        "end": 1.68
+      },
+      {
+        "w": "real",
+        "start": 1.744,
+        "end": 2
+      },
+      {
+        "w": "lee",
+        "start": 2.12,
+        "end": 2.48
+      },
+      {
+        "w": "tu",
+        "start": 2.533,
+        "end": 2.64
+      },
+      {
+        "w": "solicitud",
+        "start": 2.696,
+        "end": 3.2
+      },
+      {
+        "w": "y",
+        "start": 3.44,
+        "end": 3.68
+      },
+      {
+        "w": "te",
+        "start": 3.733,
+        "end": 3.84
+      },
+      {
+        "w": "arma",
+        "start": 3.872,
+        "end": 4
+      },
+      {
+        "w": "una",
+        "start": 4.04,
+        "end": 4.16
+      },
+      {
+        "w": "propuesta",
+        "start": 4.208,
+        "end": 4.8
+      },
+      {
+        "w": "a",
+        "start": 4.88,
+        "end": 4.96
+      },
+      {
+        "w": "tu",
+        "start": 5.013,
+        "end": 5.12
+      },
+      {
+        "w": "medida.",
+        "start": 5.177,
+        "end": 5.68
+      }
+    ],
+    [
+      {
+        "w": "Si",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "prefieres,",
+        "start": 0.112,
+        "end": 0.72
+      },
+      {
+        "w": "escríbenos",
+        "start": 0.78,
+        "end": 1.2
+      },
+      {
+        "w": "directo",
+        "start": 1.246,
+        "end": 1.6
+      },
+      {
+        "w": "por",
+        "start": 1.62,
+        "end": 1.68
+      },
+      {
+        "w": "WhatsApp.",
+        "start": 1.742,
+        "end": 2.72
+      },
+      {
+        "w": "Te",
+        "start": 2.747,
+        "end": 2.8
+      },
+      {
+        "w": "dejo",
+        "start": 2.853,
+        "end": 3.04
+      },
+      {
+        "w": "los",
+        "start": 3.08,
+        "end": 3.2
+      },
+      {
+        "w": "datos",
+        "start": 3.253,
+        "end": 3.52
+      },
+      {
+        "w": "aquí.",
+        "start": 3.568,
+        "end": 4.08
+      }
+    ]
+  ],
+  "voiceId": "cgSgspJ2msm6clMCkdW9"
+}

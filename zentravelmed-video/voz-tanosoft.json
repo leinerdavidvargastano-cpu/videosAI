@@ -1,0 +1,46 @@
+{
+  "nota": "TanoSoft · Git y GitHub: qué son, en qué se diferencian y por qué los usamos. Estilo tutorial (tú). Ejecuta: npm run voz -- --video tanosoft",
+  "voz": "cgSgspJ2msm6clMCkdW9",
+  "voz_nombre": "Jessica - Playful, Bright, Warm (gratuita). Para Cristina Campos (plan Starter): CaJslL1xziwefCeTNzHv",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pronunciacion": "'Guit' = Git y 'Guitjab' = GitHub (escritos así para que la voz no los diga raro). En pantalla se ven bien gracias a 'pantalla'.",
+  "pantalla": {
+    "Guit": "Git",
+    "Guitjab": "GitHub"
+  },
+  "verificacion": "Datos generales: Git es un sistema de control de versiones que guarda en el computador el historial de cambios (quién, qué y cuándo) y permite volver a versiones anteriores y trabajar en ramas. GitHub es un servicio en internet que aloja repositorios Git para compartirlos, revisarlos (pull requests) y colaborar. Que TanoSoft trabaja así lo dice el usuario (es su empresa).",
+  "escenas": [
+    {
+      "pieza": "Gancho",
+      "texto": "¿Sabías que un solo error puede borrar meses de código? En TanoSoft lo evitamos con Guit y Guitjab."
+    },
+    {
+      "pieza": "Git",
+      "texto": "Guit es una máquina del tiempo para el código: guarda cada cambio, quién lo hizo y cuándo. Si algo se rompe, volvemos a la versión que funcionaba."
+    },
+    {
+      "pieza": "GitHub",
+      "texto": "Guitjab es la nube donde vive ese historial: ahí el equipo comparte y revisa el código desde cualquier lugar."
+    },
+    {
+      "pieza": "Diferencia",
+      "texto": "La diferencia: Guit guarda la historia en tu computador; Guitjab la comparte en internet."
+    },
+    {
+      "pieza": "TanoSoft",
+      "texto": "Por eso, cada programador trabaja en su propia rama, sin pisar a nadie, y otro revisa el cambio antes de unirlo."
+    },
+    {
+      "pieza": "Beneficio",
+      "texto": "Así tu software llega con menos errores, y si algo falla, sabemos exactamente qué cambió."
+    },
+    {
+      "pieza": "Cierre",
+      "texto": "Si no lo sabías, sigue a TanoSoft para más trucos de software."
+    }
+  ]
+}

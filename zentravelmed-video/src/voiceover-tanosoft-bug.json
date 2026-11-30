@@ -1,0 +1,1165 @@
+{
+  "seconds": [
+    10.72,
+    8,
+    8.08,
+    6.48,
+    8.24,
+    3.6,
+    14.4,
+    6.24,
+    6.48,
+    6.96,
+    8.4
+  ],
+  "words": [
+    [
+      {
+        "w": "¿Por",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "qué",
+        "start": 0.12,
+        "end": 0.24
+      },
+      {
+        "w": "a",
+        "start": 0.28,
+        "end": 0.32
+      },
+      {
+        "w": "los",
+        "start": 0.36,
+        "end": 0.48
+      },
+      {
+        "w": "errores",
+        "start": 0.53,
+        "end": 0.88
+      },
+      {
+        "w": "de",
+        "start": 0.907,
+        "end": 0.96
+      },
+      {
+        "w": "un",
+        "start": 0.987,
+        "end": 1.04
+      },
+      {
+        "w": "programa",
+        "start": 1.093,
+        "end": 1.52
+      },
+      {
+        "w": "les",
+        "start": 1.54,
+        "end": 1.6
+      },
+      {
+        "w": "decimos",
+        "start": 1.66,
+        "end": 2.24
+      },
+      {
+        "w": "bug,",
+        "start": 2.36,
+        "end": 2.8
+      },
+      {
+        "w": "que",
+        "start": 2.86,
+        "end": 3.04
+      },
+      {
+        "w": "en",
+        "start": 3.067,
+        "end": 3.12
+      },
+      {
+        "w": "inglés",
+        "start": 3.168,
+        "end": 3.44
+      },
+      {
+        "w": "significa",
+        "start": 3.504,
+        "end": 4.08
+      },
+      {
+        "w": "bicho?",
+        "start": 4.2,
+        "end": 4.72
+      },
+      {
+        "w": "La",
+        "start": 4.933,
+        "end": 5.36
+      },
+      {
+        "w": "respuesta",
+        "start": 5.416,
+        "end": 5.92
+      },
+      {
+        "w": "tiene",
+        "start": 5.987,
+        "end": 6.32
+      },
+      {
+        "w": "alas.",
+        "start": 6.432,
+        "end": 6.96
+      },
+      {
+        "w": "Y",
+        "start": 7.16,
+        "end": 7.36
+      },
+      {
+        "w": "al",
+        "start": 7.387,
+        "end": 7.44
+      },
+      {
+        "w": "final",
+        "start": 7.493,
+        "end": 7.76
+      },
+      {
+        "w": "te",
+        "start": 7.813,
+        "end": 7.92
+      },
+      {
+        "w": "regalo",
+        "start": 7.96,
+        "end": 8.32
+      },
+      {
+        "w": "las",
+        "start": 8.36,
+        "end": 8.48
+      },
+      {
+        "w": "palabras",
+        "start": 8.542,
+        "end": 9.04
+      },
+      {
+        "w": "que",
+        "start": 9.08,
+        "end": 9.2
+      },
+      {
+        "w": "todo",
+        "start": 9.264,
+        "end": 9.52
+      },
+      {
+        "w": "programador",
+        "start": 9.58,
+        "end": 10.32
+      },
+      {
+        "w": "usa.",
+        "start": 10.4,
+        "end": 10.72
+      }
+    ],
+    [
+      {
+        "w": "Septiembre",
+        "start": 0,
+        "end": 0.56
+      },
+      {
+        "w": "del",
+        "start": 0.6,
+        "end": 0.72
+      },
+      {
+        "w": "cuarenta",
+        "start": 0.747,
+        "end": 1.12
+      },
+      {
+        "w": "y",
+        "start": 1.16,
+        "end": 1.2
+      },
+      {
+        "w": "siete,",
+        "start": 1.26,
+        "end": 1.84
+      },
+      {
+        "w": "en",
+        "start": 1.867,
+        "end": 1.92
+      },
+      {
+        "w": "la",
+        "start": 1.947,
+        "end": 2
+      },
+      {
+        "w": "Universidad",
+        "start": 2.06,
+        "end": 2.72
+      },
+      {
+        "w": "de",
+        "start": 2.747,
+        "end": 2.8
+      },
+      {
+        "w": "Harvard.",
+        "start": 2.88,
+        "end": 3.68
+      },
+      {
+        "w": "Una",
+        "start": 3.72,
+        "end": 3.84
+      },
+      {
+        "w": "computadora",
+        "start": 3.909,
+        "end": 4.56
+      },
+      {
+        "w": "gigante,",
+        "start": 4.62,
+        "end": 5.44
+      },
+      {
+        "w": "la",
+        "start": 5.467,
+        "end": 5.52
+      },
+      {
+        "w": "Mark II,",
+        "start": 5.6,
+        "end": 6.68
+      },
+      {
+        "w": "empieza",
+        "start": 6.75,
+        "end": 7.28
+      },
+      {
+        "w": "a",
+        "start": 7.32,
+        "end": 7.36
+      },
+      {
+        "w": "fallar.",
+        "start": 7.424,
+        "end": 8
+      }
+    ],
+    [
+      {
+        "w": "Por",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "dentro",
+        "start": 0.206,
+        "end": 0.48
+      },
+      {
+        "w": "estaba",
+        "start": 0.526,
+        "end": 0.8
+      },
+      {
+        "w": "llena",
+        "start": 0.84,
+        "end": 1.2
+      },
+      {
+        "w": "de",
+        "start": 1.227,
+        "end": 1.28
+      },
+      {
+        "w": "relés:",
+        "start": 1.34,
+        "end": 1.84
+      },
+      {
+        "w": "interruptores",
+        "start": 1.928,
+        "end": 2.88
+      },
+      {
+        "w": "que",
+        "start": 2.92,
+        "end": 3.04
+      },
+      {
+        "w": "se",
+        "start": 3.093,
+        "end": 3.2
+      },
+      {
+        "w": "abren",
+        "start": 3.253,
+        "end": 3.68
+      },
+      {
+        "w": "y",
+        "start": 3.72,
+        "end": 3.76
+      },
+      {
+        "w": "se",
+        "start": 3.813,
+        "end": 3.92
+      },
+      {
+        "w": "cierran",
+        "start": 4,
+        "end": 4.4
+      },
+      {
+        "w": "haciendo",
+        "start": 4.444,
+        "end": 4.8
+      },
+      {
+        "w": "clic.",
+        "start": 4.864,
+        "end": 5.2
+      },
+      {
+        "w": "El",
+        "start": 5.387,
+        "end": 5.76
+      },
+      {
+        "w": "equipo",
+        "start": 5.817,
+        "end": 6.16
+      },
+      {
+        "w": "los",
+        "start": 6.22,
+        "end": 6.4
+      },
+      {
+        "w": "revisó",
+        "start": 6.467,
+        "end": 6.96
+      },
+      {
+        "w": "uno",
+        "start": 7.08,
+        "end": 7.44
+      },
+      {
+        "w": "por",
+        "start": 7.5,
+        "end": 7.68
+      },
+      {
+        "w": "uno.",
+        "start": 7.76,
+        "end": 8.08
+      }
+    ],
+    [
+      {
+        "w": "Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "en",
+        "start": 0.133,
+        "end": 0.24
+      },
+      {
+        "w": "el",
+        "start": 0.267,
+        "end": 0.32
+      },
+      {
+        "w": "relé",
+        "start": 0.38,
+        "end": 0.64
+      },
+      {
+        "w": "setenta",
+        "start": 0.68,
+        "end": 1.2
+      },
+      {
+        "w": "encontraron",
+        "start": 1.3,
+        "end": 2.24
+      },
+      {
+        "w": "al",
+        "start": 2.267,
+        "end": 2.32
+      },
+      {
+        "w": "culpable:",
+        "start": 2.384,
+        "end": 3.36
+      },
+      {
+        "w": "una",
+        "start": 3.42,
+        "end": 3.6
+      },
+      {
+        "w": "polilla",
+        "start": 3.68,
+        "end": 4.32
+      },
+      {
+        "w": "atrapada",
+        "start": 4.44,
+        "end": 5.12
+      },
+      {
+        "w": "entre",
+        "start": 5.173,
+        "end": 5.44
+      },
+      {
+        "w": "los",
+        "start": 5.48,
+        "end": 5.6
+      },
+      {
+        "w": "contactos.",
+        "start": 5.66,
+        "end": 6.48
+      }
+    ],
+    [
+      {
+        "w": "La",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "pegaron",
+        "start": 0.2,
+        "end": 0.56
+      },
+      {
+        "w": "con",
+        "start": 0.6,
+        "end": 0.72
+      },
+      {
+        "w": "cinta",
+        "start": 0.8,
+        "end": 1.12
+      },
+      {
+        "w": "en",
+        "start": 1.147,
+        "end": 1.2
+      },
+      {
+        "w": "el",
+        "start": 1.227,
+        "end": 1.28
+      },
+      {
+        "w": "cuaderno",
+        "start": 1.307,
+        "end": 1.76
+      },
+      {
+        "w": "de",
+        "start": 1.787,
+        "end": 1.84
+      },
+      {
+        "w": "la",
+        "start": 1.867,
+        "end": 1.92
+      },
+      {
+        "w": "máquina",
+        "start": 1.973,
+        "end": 2.4
+      },
+      {
+        "w": "y",
+        "start": 2.52,
+        "end": 2.64
+      },
+      {
+        "w": "escribieron,",
+        "start": 2.707,
+        "end": 3.6
+      },
+      {
+        "w": "en",
+        "start": 3.653,
+        "end": 3.76
+      },
+      {
+        "w": "inglés:",
+        "start": 3.824,
+        "end": 4.4
+      },
+      {
+        "w": "primer",
+        "start": 4.526,
+        "end": 5.28
+      },
+      {
+        "w": "caso",
+        "start": 5.36,
+        "end": 5.68
+      },
+      {
+        "w": "de",
+        "start": 5.733,
+        "end": 5.84
+      },
+      {
+        "w": "un",
+        "start": 5.867,
+        "end": 5.92
+      },
+      {
+        "w": "bicho",
+        "start": 6,
+        "end": 6.24
+      },
+      {
+        "w": "encontrado",
+        "start": 6.32,
+        "end": 7.12
+      },
+      {
+        "w": "de",
+        "start": 7.253,
+        "end": 7.52
+      },
+      {
+        "w": "verdad.",
+        "start": 7.611,
+        "end": 8.24
+      }
+    ],
+    [
+      {
+        "w": "Si",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "quieres",
+        "start": 0.13,
+        "end": 0.48
+      },
+      {
+        "w": "más",
+        "start": 0.56,
+        "end": 0.8
+      },
+      {
+        "w": "historias",
+        "start": 0.846,
+        "end": 1.28
+      },
+      {
+        "w": "como",
+        "start": 1.328,
+        "end": 1.52
+      },
+      {
+        "w": "esta,",
+        "start": 1.6,
+        "end": 2.08
+      },
+      {
+        "w": "sigue",
+        "start": 2.16,
+        "end": 2.56
+      },
+      {
+        "w": "a",
+        "start": 2.68,
+        "end": 2.8
+      },
+      {
+        "w": "TanoSoft.",
+        "start": 2.88,
+        "end": 3.6
+      }
+    ],
+    [
+      {
+        "w": "Pero",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "fíjate",
+        "start": 0.24,
+        "end": 0.72
+      },
+      {
+        "w": "en",
+        "start": 0.853,
+        "end": 1.12
+      },
+      {
+        "w": "ese",
+        "start": 1.2,
+        "end": 1.44
+      },
+      {
+        "w": "de",
+        "start": 1.467,
+        "end": 1.52
+      },
+      {
+        "w": "verdad.",
+        "start": 1.589,
+        "end": 2.16
+      },
+      {
+        "w": "Ellos",
+        "start": 2.267,
+        "end": 2.72
+      },
+      {
+        "w": "no",
+        "start": 2.8,
+        "end": 2.96
+      },
+      {
+        "w": "inventaron",
+        "start": 3.006,
+        "end": 3.44
+      },
+      {
+        "w": "la",
+        "start": 3.493,
+        "end": 3.6
+      },
+      {
+        "w": "palabra:",
+        "start": 3.65,
+        "end": 4.4
+      },
+      {
+        "w": "casi",
+        "start": 4.464,
+        "end": 4.72
+      },
+      {
+        "w": "setenta",
+        "start": 4.8,
+        "end": 5.28
+      },
+      {
+        "w": "años",
+        "start": 5.36,
+        "end": 5.68
+      },
+      {
+        "w": "antes,",
+        "start": 5.747,
+        "end": 6.48
+      },
+      {
+        "w": "Thomas",
+        "start": 6.537,
+        "end": 6.88
+      },
+      {
+        "w": "Edison",
+        "start": 6.949,
+        "end": 7.36
+      },
+      {
+        "w": "ya",
+        "start": 7.467,
+        "end": 7.68
+      },
+      {
+        "w": "les",
+        "start": 7.72,
+        "end": 7.84
+      },
+      {
+        "w": "decía",
+        "start": 7.9,
+        "end": 8.4
+      },
+      {
+        "w": "bugs",
+        "start": 8.56,
+        "end": 9.2
+      },
+      {
+        "w": "a",
+        "start": 9.32,
+        "end": 9.44
+      },
+      {
+        "w": "las",
+        "start": 9.5,
+        "end": 9.68
+      },
+      {
+        "w": "fallas",
+        "start": 9.728,
+        "end": 10
+      },
+      {
+        "w": "de",
+        "start": 10.027,
+        "end": 10.08
+      },
+      {
+        "w": "sus",
+        "start": 10.14,
+        "end": 10.32
+      },
+      {
+        "w": "inventos.",
+        "start": 10.389,
+        "end": 11.12
+      },
+      {
+        "w": "La",
+        "start": 11.253,
+        "end": 11.52
+      },
+      {
+        "w": "polilla",
+        "start": 11.58,
+        "end": 12.08
+      },
+      {
+        "w": "solo",
+        "start": 12.176,
+        "end": 12.56
+      },
+      {
+        "w": "hizo",
+        "start": 12.64,
+        "end": 12.96
+      },
+      {
+        "w": "el",
+        "start": 13.093,
+        "end": 13.36
+      },
+      {
+        "w": "chiste",
+        "start": 13.413,
+        "end": 13.76
+      },
+      {
+        "w": "perfecto.",
+        "start": 13.82,
+        "end": 14.4
+      }
+    ],
+    [
+      {
+        "w": "Hoy",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "w": "ese",
+        "start": 0.34,
+        "end": 0.64
+      },
+      {
+        "w": "cuaderno,",
+        "start": 0.693,
+        "end": 1.28
+      },
+      {
+        "w": "con",
+        "start": 1.32,
+        "end": 1.44
+      },
+      {
+        "w": "la",
+        "start": 1.467,
+        "end": 1.52
+      },
+      {
+        "w": "polilla",
+        "start": 1.6,
+        "end": 2.08
+      },
+      {
+        "w": "pegada,",
+        "start": 2.14,
+        "end": 2.88
+      },
+      {
+        "w": "está",
+        "start": 2.944,
+        "end": 3.2
+      },
+      {
+        "w": "guardado",
+        "start": 3.24,
+        "end": 3.6
+      },
+      {
+        "w": "en",
+        "start": 3.627,
+        "end": 3.68
+      },
+      {
+        "w": "el",
+        "start": 3.707,
+        "end": 3.76
+      },
+      {
+        "w": "museo",
+        "start": 3.84,
+        "end": 4.24
+      },
+      {
+        "w": "Smithsonian,",
+        "start": 4.347,
+        "end": 5.36
+      },
+      {
+        "w": "en",
+        "start": 5.413,
+        "end": 5.52
+      },
+      {
+        "w": "Washington.",
+        "start": 5.578,
+        "end": 6.24
+      }
+    ],
+    [
+      {
+        "w": "Tu",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "regalo:",
+        "start": 0.14,
+        "end": 1.04
+      },
+      {
+        "w": "cinco",
+        "start": 1.08,
+        "end": 1.28
+      },
+      {
+        "w": "palabras",
+        "start": 1.333,
+        "end": 1.76
+      },
+      {
+        "w": "que",
+        "start": 1.8,
+        "end": 1.92
+      },
+      {
+        "w": "los",
+        "start": 1.96,
+        "end": 2.08
+      },
+      {
+        "w": "programadores",
+        "start": 2.12,
+        "end": 2.8
+      },
+      {
+        "w": "usan",
+        "start": 2.853,
+        "end": 3.12
+      },
+      {
+        "w": "todos",
+        "start": 3.187,
+        "end": 3.52
+      },
+      {
+        "w": "los",
+        "start": 3.56,
+        "end": 3.68
+      },
+      {
+        "w": "días,",
+        "start": 3.76,
+        "end": 4.32
+      },
+      {
+        "w": "con",
+        "start": 4.36,
+        "end": 4.48
+      },
+      {
+        "w": "lo",
+        "start": 4.507,
+        "end": 4.56
+      },
+      {
+        "w": "que",
+        "start": 4.6,
+        "end": 4.72
+      },
+      {
+        "w": "significan.",
+        "start": 4.782,
+        "end": 5.441
+      },
+      {
+        "w": "Guárdalas.",
+        "start": 5.627,
+        "end": 6.64
+      }
+    ],
+    [
+      {
+        "w": "Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "si",
+        "start": 0.133,
+        "end": 0.24
+      },
+      {
+        "w": "tu",
+        "start": 0.293,
+        "end": 0.4
+      },
+      {
+        "w": "negocio",
+        "start": 0.45,
+        "end": 0.8
+      },
+      {
+        "w": "necesita",
+        "start": 0.853,
+        "end": 1.28
+      },
+      {
+        "w": "un",
+        "start": 1.307,
+        "end": 1.36
+      },
+      {
+        "w": "programa",
+        "start": 1.431,
+        "end": 2
+      },
+      {
+        "w": "hecho",
+        "start": 2.053,
+        "end": 2.32
+      },
+      {
+        "w": "para",
+        "start": 2.368,
+        "end": 2.56
+      },
+      {
+        "w": "lo",
+        "start": 2.587,
+        "end": 2.64
+      },
+      {
+        "w": "que",
+        "start": 2.68,
+        "end": 2.8
+      },
+      {
+        "w": "tú",
+        "start": 2.853,
+        "end": 2.96
+      },
+      {
+        "w": "haces,",
+        "start": 3,
+        "end": 3.52
+      },
+      {
+        "w": "y",
+        "start": 3.56,
+        "end": 3.6
+      },
+      {
+        "w": "sin",
+        "start": 3.66,
+        "end": 3.84
+      },
+      {
+        "w": "bichos,",
+        "start": 3.88,
+        "end": 4.4
+      },
+      {
+        "w": "en",
+        "start": 4.533,
+        "end": 4.8
+      },
+      {
+        "w": "TanoSoft",
+        "start": 4.84,
+        "end": 5.44
+      },
+      {
+        "w": "lo",
+        "start": 5.52,
+        "end": 5.68
+      },
+      {
+        "w": "creamos",
+        "start": 5.747,
+        "end": 6.16
+      },
+      {
+        "w": "a",
+        "start": 6.2,
+        "end": 6.24
+      },
+      {
+        "w": "tu",
+        "start": 6.293,
+        "end": 6.4
+      },
+      {
+        "w": "medida.",
+        "start": 6.469,
+        "end": 6.96
+      }
+    ],
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "el",
+        "start": 0.133,
+        "end": 0.24
+      },
+      {
+        "w": "próximo",
+        "start": 0.3,
+        "end": 0.72
+      },
+      {
+        "w": "video,",
+        "start": 0.787,
+        "end": 1.36
+      },
+      {
+        "w": "otra",
+        "start": 1.408,
+        "end": 1.6
+      },
+      {
+        "w": "curiosidad:",
+        "start": 1.66,
+        "end": 2.4
+      },
+      {
+        "w": "el",
+        "start": 2.533,
+        "end": 2.8
+      },
+      {
+        "w": "primer",
+        "start": 2.869,
+        "end": 3.28
+      },
+      {
+        "w": "mensaje",
+        "start": 3.35,
+        "end": 3.84
+      },
+      {
+        "w": "de",
+        "start": 3.867,
+        "end": 3.92
+      },
+      {
+        "w": "internet…",
+        "start": 3.991,
+        "end": 4.64
+      },
+      {
+        "w": "que",
+        "start": 4.76,
+        "end": 5.12
+      },
+      {
+        "w": "se",
+        "start": 5.173,
+        "end": 5.28
+      },
+      {
+        "w": "cayó",
+        "start": 5.32,
+        "end": 5.68
+      },
+      {
+        "w": "en",
+        "start": 5.787,
+        "end": 6
+      },
+      {
+        "w": "la",
+        "start": 6.027,
+        "end": 6.08
+      },
+      {
+        "w": "segunda",
+        "start": 6.13,
+        "end": 6.48
+      },
+      {
+        "w": "letra.",
+        "start": 6.547,
+        "end": 7.16
+      },
+      {
+        "w": "Síguenos",
+        "start": 7.3,
+        "end": 7.76
+      },
+      {
+        "w": "para",
+        "start": 7.792,
+        "end": 7.92
+      },
+      {
+        "w": "verlo.",
+        "start": 7.96,
+        "end": 8.4
+      }
+    ]
+  ],
+  "voiceId": "uCQe5kObQIjtylU0HL3m"
+}

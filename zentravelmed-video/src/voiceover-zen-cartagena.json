@@ -1,0 +1,450 @@
+{
+  "seconds": [
+    3.76,
+    7.76,
+    6.48,
+    5.52,
+    4.24,
+    4.32
+  ],
+  "words": [
+    [
+      {
+        "w": "¿Vas",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "a",
+        "start": 0.22,
+        "end": 0.28
+      },
+      {
+        "w": "Cartagena",
+        "start": 0.304,
+        "end": 0.8
+      },
+      {
+        "w": "y",
+        "start": 0.88,
+        "end": 0.96
+      },
+      {
+        "w": "no",
+        "start": 1.013,
+        "end": 1.12
+      },
+      {
+        "w": "sabes",
+        "start": 1.18,
+        "end": 1.44
+      },
+      {
+        "w": "qué",
+        "start": 1.46,
+        "end": 1.52
+      },
+      {
+        "w": "hacer?",
+        "start": 1.587,
+        "end": 2.4
+      },
+      {
+        "w": "Te",
+        "start": 2.427,
+        "end": 2.48
+      },
+      {
+        "w": "muestro",
+        "start": 2.52,
+        "end": 2.88
+      },
+      {
+        "w": "lo",
+        "start": 2.933,
+        "end": 3.04
+      },
+      {
+        "w": "imperdible.",
+        "start": 3.093,
+        "end": 3.76
+      }
+    ],
+    [
+      {
+        "w": "Primero,",
+        "start": 0,
+        "end": 0.88
+      },
+      {
+        "w": "el",
+        "start": 0.907,
+        "end": 0.96
+      },
+      {
+        "w": "Castillo",
+        "start": 1.031,
+        "end": 1.6
+      },
+      {
+        "w": "San",
+        "start": 1.66,
+        "end": 1.84
+      },
+      {
+        "w": "Felipe",
+        "start": 1.909,
+        "end": 2.32
+      },
+      {
+        "w": "de",
+        "start": 2.373,
+        "end": 2.48
+      },
+      {
+        "w": "Barajas:",
+        "start": 2.52,
+        "end": 3.68
+      },
+      {
+        "w": "la",
+        "start": 3.707,
+        "end": 3.76
+      },
+      {
+        "w": "fortaleza",
+        "start": 3.808,
+        "end": 4.24
+      },
+      {
+        "w": "española",
+        "start": 4.293,
+        "end": 4.8
+      },
+      {
+        "w": "más",
+        "start": 4.86,
+        "end": 5.04
+      },
+      {
+        "w": "grande",
+        "start": 5.086,
+        "end": 5.36
+      },
+      {
+        "w": "de",
+        "start": 5.387,
+        "end": 5.44
+      },
+      {
+        "w": "América,",
+        "start": 5.51,
+        "end": 6.48
+      },
+      {
+        "w": "con",
+        "start": 6.52,
+        "end": 6.64
+      },
+      {
+        "w": "túneles",
+        "start": 6.693,
+        "end": 6.96
+      },
+      {
+        "w": "secretos.",
+        "start": 7.017,
+        "end": 7.76
+      }
+    ],
+    [
+      {
+        "w": "Después,",
+        "start": 0,
+        "end": 0.72
+      },
+      {
+        "w": "las",
+        "start": 0.76,
+        "end": 0.88
+      },
+      {
+        "w": "playas",
+        "start": 0.96,
+        "end": 1.44
+      },
+      {
+        "w": "e",
+        "start": 1.56,
+        "end": 1.68
+      },
+      {
+        "w": "islas:",
+        "start": 1.76,
+        "end": 2.88
+      },
+      {
+        "w": "Barú",
+        "start": 2.94,
+        "end": 3.28
+      },
+      {
+        "w": "y",
+        "start": 3.4,
+        "end": 3.52
+      },
+      {
+        "w": "las",
+        "start": 3.56,
+        "end": 3.68
+      },
+      {
+        "w": "Islas",
+        "start": 3.74,
+        "end": 4
+      },
+      {
+        "w": "del",
+        "start": 4.02,
+        "end": 4.08
+      },
+      {
+        "w": "Rosario,",
+        "start": 4.16,
+        "end": 5.12
+      },
+      {
+        "w": "a",
+        "start": 5.16,
+        "end": 5.2
+      },
+      {
+        "w": "pocos",
+        "start": 5.24,
+        "end": 5.44
+      },
+      {
+        "w": "minutos",
+        "start": 5.49,
+        "end": 5.84
+      },
+      {
+        "w": "en",
+        "start": 5.867,
+        "end": 5.92
+      },
+      {
+        "w": "lancha.",
+        "start": 5.96,
+        "end": 6.48
+      }
+    ],
+    [
+      {
+        "w": "Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "no",
+        "start": 0.107,
+        "end": 0.16
+      },
+      {
+        "w": "te",
+        "start": 0.213,
+        "end": 0.32
+      },
+      {
+        "w": "vayas",
+        "start": 0.36,
+        "end": 0.72
+      },
+      {
+        "w": "sin",
+        "start": 0.8,
+        "end": 1.04
+      },
+      {
+        "w": "probar",
+        "start": 1.1,
+        "end": 1.44
+      },
+      {
+        "w": "la",
+        "start": 1.467,
+        "end": 1.52
+      },
+      {
+        "w": "comida",
+        "start": 1.577,
+        "end": 1.92
+      },
+      {
+        "w": "caribeña:",
+        "start": 1.98,
+        "end": 3.2
+      },
+      {
+        "w": "arroz",
+        "start": 3.28,
+        "end": 3.6
+      },
+      {
+        "w": "con",
+        "start": 3.66,
+        "end": 3.84
+      },
+      {
+        "w": "coco",
+        "start": 3.92,
+        "end": 4.24
+      },
+      {
+        "w": "y",
+        "start": 4.36,
+        "end": 4.48
+      },
+      {
+        "w": "pescado",
+        "start": 4.52,
+        "end": 4.96
+      },
+      {
+        "w": "frito.",
+        "start": 5,
+        "end": 5.52
+      }
+    ],
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "Zen",
+        "start": 0.12,
+        "end": 0.24
+      },
+      {
+        "w": "Travel",
+        "start": 0.293,
+        "end": 0.64
+      },
+      {
+        "w": "Medellín",
+        "start": 0.68,
+        "end": 1.12
+      },
+      {
+        "w": "te",
+        "start": 1.2,
+        "end": 1.36
+      },
+      {
+        "w": "armamos",
+        "start": 1.4,
+        "end": 1.76
+      },
+      {
+        "w": "el",
+        "start": 1.813,
+        "end": 1.92
+      },
+      {
+        "w": "plan",
+        "start": 1.968,
+        "end": 2.16
+      },
+      {
+        "w": "con",
+        "start": 2.2,
+        "end": 2.32
+      },
+      {
+        "w": "hotel,",
+        "start": 2.387,
+        "end": 2.88
+      },
+      {
+        "w": "traslados",
+        "start": 2.928,
+        "end": 3.52
+      },
+      {
+        "w": "y",
+        "start": 3.6,
+        "end": 3.68
+      },
+      {
+        "w": "tours.",
+        "start": 3.76,
+        "end": 4.24
+      }
+    ],
+    [
+      {
+        "w": "Cotiza",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "w": "este",
+        "start": 0.528,
+        "end": 0.72
+      },
+      {
+        "w": "destino",
+        "start": 0.8,
+        "end": 1.36
+      },
+      {
+        "w": "o",
+        "start": 1.48,
+        "end": 1.6
+      },
+      {
+        "w": "escríbenos",
+        "start": 1.66,
+        "end": 2.16
+      },
+      {
+        "w": "por",
+        "start": 2.18,
+        "end": 2.24
+      },
+      {
+        "w": "WhatsApp.",
+        "start": 2.284,
+        "end": 3.12
+      },
+      {
+        "w": "Te",
+        "start": 3.147,
+        "end": 3.2
+      },
+      {
+        "w": "dejo",
+        "start": 3.253,
+        "end": 3.44
+      },
+      {
+        "w": "los",
+        "start": 3.48,
+        "end": 3.6
+      },
+      {
+        "w": "datos",
+        "start": 3.64,
+        "end": 3.84
+      },
+      {
+        "w": "aquí.",
+        "start": 3.904,
+        "end": 4.32
+      }
+    ]
+  ],
+  "voiceId": "cgSgspJ2msm6clMCkdW9"
+}

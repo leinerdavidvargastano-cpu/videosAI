@@ -1,0 +1,45 @@
+# Los 3 estilos de animación
+
+Cada video usa uno solo, y la misma marca nunca repite el estilo en dos videos seguidos. Llevar la cuenta en la tabla de abajo.
+
+## A · Juguetes 3D
+- Muñequitos y objetos 3D (`src/tanosoft/led/kit3d.tsx`, `escenarios.tsx`, barco 3D en `src/marathon/primerCrucero.tsx`).
+- Cada ejemplo pasa en un ambiente de color o en un lugar (mar, puerto, cocina…), con la cámara girando.
+- Transiciones: cubo, iris, voltear, reloj, empujón. El número gigante cae golpeando y se queda en la esquina.
+
+## B · Papel recortado (scrapbook)
+- Kit: `src/estilos/papel.tsx` (Desk, Sticker, Emoji, Paper, Tape, Hand, Strip, Note, Stamp, Doodle, PaperNumber, NoteBadge y las transiciones page, tear y drop). Ejemplo: `src/marathon/primerCruceroPapel.tsx`. En `makeSerieVideo` se pasa `cycle`, `Num: PaperNumber` y `Badge: NoteBadge`.
+- Todo en 2D, como recortes de papel, postales y fotos pegadas con cinta sobre un cuaderno o una mesa.
+- Movimiento tipo stop-motion: las piezas tiemblan y se mueven a 12 cuadros por segundo, con sombras de papel.
+- Garabatos a mano: flechas, círculos con marcador, sellos y notas adhesivas.
+- Transiciones: pasar la página, papel que se rasga, foto que cae encima.
+- Los números se escriben a mano con marcador.
+
+## C · Tipografía en movimiento
+- Kit: `src/estilos/tipo.tsx` (Flat, Split, Slam, Stretch, Label, CodeBlock, Icon con 21 íconos de línea, CounterNumber, FlatBadge y los cortes cut, flash, zoom y whip). Ejemplo: `src/tanosoft/serie/condicionales.tsx`. En `makeSerieVideo` se pasa `cycle` con esos cortes, `Num: CounterNumber` y `Badge: FlatBadge`.
+- Letra: Anton (palabras gigantes), JetBrains Mono (código), DM Sans (textos pequeños).
+- Fondos planos de un solo color a pantalla completa, que cambian con cada frase.
+- Palabras gigantes que entran golpeando, se estiran o se parten, acompañadas de íconos de línea sencillos.
+- Pantalla dividida en 2 o en 4, mapas y gráficos simples.
+- Cortes secos al ritmo de la voz, con zoom rápido o un destello de color.
+- El número sale en un contador que sube hasta el punto en que vamos.
+
+## Registro
+
+| Video | Marca | Estilo | Puntos / sorpresa | Regalo |
+|---|---|---|---|---|
+| APIs | TanoSoft | A | 5 / el 4.º | APIs gratis |
+| SQL y MySQL | TanoSoft | A | 4 pasos | juego + páginas gratis |
+| Python o JavaScript | TanoSoft | A | 5 rounds | guías gratis |
+| Tu primer programa | TanoSoft | A | paso a paso | código completo |
+| Algoritmo | TanoSoft | A | 4 / el 4.º | receta-algoritmo + 2 herramientas |
+| Primer crucero (rehecho 2026-11-29) | Zen | B | 6 / el último (el 6.º) | truco extra secreto (ganchos con imán) |
+| El primer transistor (curiosidades) | TanoSoft | B | historia, sin lista / Bardeen con dos Nobel | comparación en una sola imagen (ENIAC vs celular) |
+| Condicionales (programación) | TanoSoft | C | 3 / el 2.º (Netflix) | reto para hoy (saludo según la hora) |
+| ¿Por qué le decimos bug? (curiosidades) | TanoSoft | A | historia, sin lista / Edison ya decía «bugs» | palabras útiles (5 palabras de programador) |
+| Cómo leer un procesador (i5/i7, U/H) | TanoSoft | B | 5 / el 5.º (i5 H le gana a i7 U) | checklist para la tienda |
+| Cuello de botella en un PC | TanoSoft | C | 4 / el 3.º (disco mecánico) | herramienta gratis de Windows (Administrador de tareas) |
+| SSD o disco duro | TanoSoft | A | 5 / el 2.º (más de 30 veces más rápido) | truco extra (ver si tienes SSD o HDD) |
+| Logotipo, imagotipo, isotipo e isologo | TanoSoft | B | 4 / el 3.º (las marcas borran su nombre) | comparación en una sola imagen (los 4 tipos) |
+| ¿Cuándo cambiar insumos y repuestos? | EdayCopy | A + textos 3D/2D | 3 / el 2.º (el tambor y la cuchilla también se gastan) | truco + plantilla (contador de copias y bitácora) |
+| 5 errores que dañan tu fotocopiadora | EdayCopy | A + textos 3D/2D (pedido: igual que insumos) | 5 / el 5.º (tijeras o cuchillo rayan el tambor) | lista para revisar (checklist) |
