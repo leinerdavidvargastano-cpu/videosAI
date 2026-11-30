@@ -37,11 +37,15 @@ Lo que se ha aprendido haciendo cada video, para que el próximo salga mejor y m
 
 - Lo que funcionó: personas con nombre, un problema, un intento que fracasa o un conflicto (el jefe furioso), el logro y un dato final que sorprende.
 - Cada frase de la historia tiene su propio plano y su propio ambiente.
-- Videos hechos: LED azul (3D), primer transistor (papel recortado).
+- Videos hechos: LED azul (3D), primer transistor (papel recortado), por qué le decimos bug (3D).
+- El giro final funciona mejor si contradice lo que el video acaba de contar (la polilla «inventó» la palabra → no, Edison ya la usaba).
 
 ## Estilos
 
 - **C · Tipografía en movimiento** se estrenó con condicionales (kit `src/estilos/tipo.tsx`). Es el más rápido de armar: cada plano es un color plano, 1–3 palabras gigantes y un ícono de línea. Funciona muy bien para explicar código porque el código se escribe solo en pantalla (`CodeBlock`).
+- **A · 3D**: un objeto plano (alas, papeles) visto de lado desaparece. Hay que inclinarlo hacia la cámara (la polilla tiene `pitch`) o mirar desde arriba.
+- En 3D casi siempre la primera versión queda con la cámara muy cerca: un objeto de ~1 unidad necesita la cámara a 3–4 unidades; un edificio de 5 unidades, a 11–14. Revisar la hoja de fotogramas antes de dar el video por bueno.
+- Si un plano explica algo con pasos (el mensaje LOGIN que llega solo hasta LO), se dibuja estático y claro: dos pantallas con su texto, no letras volando.
 - El regalo tipo «reto para hoy» con código: probar la lógica antes (con Node o en la consola del navegador) y dejarlo completo en pantalla, con letra de 47 px.
 
 ## Voz (más datos)

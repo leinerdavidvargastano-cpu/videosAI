@@ -36,3 +36,4 @@ Cada video usa uno solo, y la misma marca nunca repite el estilo en dos videos s
 | Primer crucero (rehecho 2026-11-29) | Zen | B | 6 / el último (el 6.º) | truco extra secreto (ganchos con imán) |
 | El primer transistor (curiosidades) | TanoSoft | B | historia, sin lista / Bardeen con dos Nobel | comparación en una sola imagen (ENIAC vs celular) |
 | Condicionales (programación) | TanoSoft | C | 3 / el 2.º (Netflix) | reto para hoy (saludo según la hora) |
+| ¿Por qué le decimos bug? (curiosidades) | TanoSoft | A | historia, sin lista / Edison ya decía «bugs» | palabras útiles (5 palabras de programador) |

@@ -9,7 +9,7 @@ Todo lo que el usuario ha pedido, en un solo lugar. Se aplica a **todos** los vi
 - **Dos series en TanoSoft, alternadas** (2026-11-29): los videos que cuentan una historia funcionaron mejor (el LED azul). Se sube uno de cada una, por turnos:
   - **Curiosidades**: una historia de la tecnología contada como cuento (personas, un problema, un giro, el resultado). Primera: el primer transistor.
   - **Serie para aprender programación**: APIs, SQL, algoritmo, condicionales…
-  - El video de curiosidades anuncia al final el próximo tema de la serie de programación, y al revés. Las historias no van en lista con números, pero sí llevan regalo, llamado a seguir, venta y gancho al próximo video.
+  - El video de curiosidades anuncia al final el próximo tema de la serie de programación, y al revés. Excepción pedida por el usuario (2026-11-29): después del video del bug va otra curiosidad (el primer mensaje de internet). Si el usuario elige el próximo tema, manda su elección. Las historias no van en lista con números, pero sí llevan regalo, llamado a seguir, venta y gancho al próximo video.
 
 ## Duración y ritmo
 

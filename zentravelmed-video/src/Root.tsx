@@ -49,6 +49,7 @@ import { TanoPrimerPrograma } from "./tanosoft/serie/primer";
 import { TanoAlgoritmo } from "./tanosoft/serie/algoritmo";
 import { MiniTransistor, TanoTransistor } from "./tanosoft/serie/transistor";
 import { MiniCondicionales, TanoCondicionales } from "./tanosoft/serie/condicionales";
+import { MiniBug, TanoBug } from "./tanosoft/serie/bug";
 import { MiniAlgoritmo, MiniApis, MiniFrontBack, MiniGit, MiniHtml, MiniLed, MiniPrimer, MiniPyJs, MiniSql } from "./tanosoft/serie/miniaturas";
 import { withCover } from "./tanosoft/serie/Miniatura";
 
@@ -158,6 +159,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="TanoSoft-Algoritmo" component={withCover(TanoAlgoritmo.Component, MiniAlgoritmo)} width={1080} height={1920} fps={30} durationInFrames={TanoAlgoritmo.total} />
       <Composition id="TanoSoft-Transistor" component={withCover(TanoTransistor.Component, MiniTransistor)} width={1080} height={1920} fps={30} durationInFrames={TanoTransistor.total} />
       <Composition id="TanoSoft-Condicionales" component={withCover(TanoCondicionales.Component, MiniCondicionales)} width={1080} height={1920} fps={30} durationInFrames={TanoCondicionales.total} />
+      <Composition id="TanoSoft-Bug" component={withCover(TanoBug.Component, MiniBug)} width={1080} height={1920} fps={30} durationInFrames={TanoBug.total} />
       <Folder name="Miniaturas-TanoSoft">
         <Still id="Miniatura-GitGitHub" component={MiniGit} width={1080} height={1920} />
         <Still id="Miniatura-LedAzul" component={MiniLed} width={1080} height={1920} />
@@ -170,6 +172,7 @@ export const RemotionRoot: React.FC = () => {
         <Still id="Miniatura-Algoritmo" component={MiniAlgoritmo} width={1080} height={1920} />
         <Still id="Miniatura-Transistor" component={MiniTransistor} width={1080} height={1920} />
         <Still id="Miniatura-Condicionales" component={MiniCondicionales} width={1080} height={1920} />
+        <Still id="Miniatura-Bug" component={MiniBug} width={1080} height={1920} />
       </Folder>
 
       {/* Zen Travel Medellín: TikTok marathon, built from the website recording */}
