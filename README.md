@@ -10,6 +10,12 @@ Plantillas y prompts para crear guiones de videos cortos (Reels, TikTok, Shorts)
 | [efectos.md](efectos.md) | 10 efectos de video (orbit, frame break, UI world, chart grow, glass type…) con prompts para IA. |
 | [recursos.md](recursos.md) | Bibliotecas y herramientas gratuitas (sonidos, música…) y guía de licencias. |
 
+## Videos
+
+| Video | Cliente | Qué es |
+|-------|---------|--------|
+| [eday-copy-fotocopiadoras](videos/eday-copy-fotocopiadoras/guion.md) | Eday Copy Digital | Curiosidades: 3 fallas comunes de fotocopiadoras, su solución y venta del servicio (50 s, 9:16). |
+
 ## La estructura de las 8 piezas
 
 1. **Gancho:** detiene el scroll.
