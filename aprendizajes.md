@@ -62,3 +62,19 @@ Lo que se ha aprendido haciendo cada video, para que el próximo salga mejor y m
 
 - Condicionales: 1.279 caracteres → 76 s de voz → video de 1:24. Procesador: 1.440 caracteres → 86 s de voz → 1:34 (se pasó; para ≤ 80 s, quedarse en ~1.250).
 - Para que la voz diga bien los modelos: «i siete doce setecientos H» y en `pantalla` se mapea «i siete» → «i7» y «doce setecientos» → «12700». La cuenta de ~0,058–0,060 s por carácter se mantiene.
+
+## Hacer los videos en la nube (Claude Code en la web) (2026-11-30)
+
+- La clave de ElevenLabs se guarda una sola vez como secreto del entorno `videosAI` (formulario seguro, nunca en el chat). Debe ser la clave que empieza por `sk_`: el «ID» que sale en la lista de claves no sirve (ElevenLabs responde `api_key_id_used_as_api_key`). La clave solo se ve al crearla.
+- El proxy pone la clave solo: el script se corre con una clave de mentira y con el proxy activado para `fetch` de Node:
+  `NODE_USE_ENV_PROXY=1 NODE_EXTRA_CA_CERTS=/root/.ccr/ca-bundle.crt ELEVENLABS_API_KEY=proxy-injected npm run voz -- --video <nombre>`
+- Remotion no puede descargar su navegador ni cargar las fuentes de Google con el navegador «headless shell». Se renderiza con el Chromium completo que ya viene instalado:
+  `--chrome-mode=chrome-for-testing --browser-executable=/opt/pw-browsers/chromium-1243/chrome-linux64/chrome`
+- Render 2D (papel) de 1:29 con `--concurrency=4`: unos 6 minutos.
+
+## Tipos de logo (2026-11-30)
+
+- Para explicar tipos de algo visual, una **marca inventada** (Tintico) en sus 4 versiones es más clara que mostrar logos reales, y evita dibujar marcas ajenas. Las marcas reales solo se nombran o se escriben a mano.
+- Los planos se cortan **en la palabra de la voz** con `cutsAt` / `shotsOf` (`logos.tsx`): el peso de cada plano sale de los tiempos de las palabras del `voiceover-*.json`, no a ojo. Así cada plano entra justo cuando la voz lo nombra.
+- 1.292 caracteres → 80 s de voz → video de 1:29 (con el regalo de 3 s y el cierre).
+- Miniatura con letra Permanent Marker: un título de 16 letras a 116 px se parte en dos y se monta encima del resto; a 88 px y con `whiteSpace: "nowrap"` cabe en una línea.

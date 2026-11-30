@@ -80,7 +80,7 @@ const PartLabel: React.FC<{ text: string; color: string; x: number; y: number; a
 );
 
 // A paper laptop.
-const Laptop: React.FC<{ w?: number; screen?: string; children?: React.ReactNode }> = ({ w = 360, screen = "#3C7DD9", children }) => (
+export const Laptop: React.FC<{ w?: number; screen?: string; children?: React.ReactNode }> = ({ w = 360, screen = "#3C7DD9", children }) => (
   <div style={{ width: w, display: "flex", flexDirection: "column", alignItems: "center" }}>
     <div style={{ width: w * 0.86, height: w * 0.56, background: P.ink, borderRadius: 14, padding: 12, boxSizing: "border-box" }}>
       <div style={{ width: "100%", height: "100%", background: screen, borderRadius: 6, display: "flex", alignItems: "center", justifyContent: "center", overflow: "hidden" }}>{children}</div>

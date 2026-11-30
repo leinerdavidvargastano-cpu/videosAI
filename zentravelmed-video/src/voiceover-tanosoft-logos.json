@@ -1,0 +1,1217 @@
+{
+  "seconds": [
+    8.52,
+    6.77,
+    10.76,
+    9.72,
+    3.97,
+    21.08,
+    11.55,
+    6.43,
+    8.59,
+    8.91
+  ],
+  "words": [
+    [
+      {
+        "w": "¿Logotipo,",
+        "start": 0,
+        "end": 0.96
+      },
+      {
+        "w": "isotipo,",
+        "start": 1.056,
+        "end": 2.04
+      },
+      {
+        "w": "imagotipo",
+        "start": 2.096,
+        "end": 2.8
+      },
+      {
+        "w": "o",
+        "start": 2.92,
+        "end": 3.04
+      },
+      {
+        "w": "isologo?",
+        "start": 3.147,
+        "end": 3.92
+      },
+      {
+        "w": "No",
+        "start": 4.107,
+        "end": 4.48
+      },
+      {
+        "w": "son",
+        "start": 4.54,
+        "end": 4.72
+      },
+      {
+        "w": "lo",
+        "start": 4.773,
+        "end": 4.88
+      },
+      {
+        "w": "mismo,",
+        "start": 4.933,
+        "end": 5.28
+      },
+      {
+        "w": "aunque",
+        "start": 5.326,
+        "end": 5.6
+      },
+      {
+        "w": "casi",
+        "start": 5.68,
+        "end": 6
+      },
+      {
+        "w": "todos",
+        "start": 6.08,
+        "end": 6.48
+      },
+      {
+        "w": "les",
+        "start": 6.54,
+        "end": 6.72
+      },
+      {
+        "w": "dicen",
+        "start": 6.76,
+        "end": 7.04
+      },
+      {
+        "w": "logo",
+        "start": 7.152,
+        "end": 7.6
+      },
+      {
+        "w": "a",
+        "start": 7.64,
+        "end": 7.68
+      },
+      {
+        "w": "los",
+        "start": 7.74,
+        "end": 7.92
+      },
+      {
+        "w": "cuatro.",
+        "start": 7.989,
+        "end": 8.48
+      }
+    ],
+    [
+      {
+        "w": "Te",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "los",
+        "start": 0.12,
+        "end": 0.24
+      },
+      {
+        "w": "explico",
+        "start": 0.3,
+        "end": 0.72
+      },
+      {
+        "w": "con",
+        "start": 0.78,
+        "end": 0.96
+      },
+      {
+        "w": "Tintico,",
+        "start": 1,
+        "end": 1.84
+      },
+      {
+        "w": "una",
+        "start": 1.88,
+        "end": 2
+      },
+      {
+        "w": "marca",
+        "start": 2.067,
+        "end": 2.4
+      },
+      {
+        "w": "de",
+        "start": 2.427,
+        "end": 2.48
+      },
+      {
+        "w": "café",
+        "start": 2.544,
+        "end": 2.8
+      },
+      {
+        "w": "inventada,",
+        "start": 2.846,
+        "end": 3.68
+      },
+      {
+        "w": "y",
+        "start": 3.72,
+        "end": 3.76
+      },
+      {
+        "w": "al",
+        "start": 3.787,
+        "end": 3.84
+      },
+      {
+        "w": "final",
+        "start": 3.893,
+        "end": 4.16
+      },
+      {
+        "w": "te",
+        "start": 4.187,
+        "end": 4.24
+      },
+      {
+        "w": "regalo",
+        "start": 4.3,
+        "end": 4.72
+      },
+      {
+        "w": "una",
+        "start": 4.8,
+        "end": 5.04
+      },
+      {
+        "w": "imagen",
+        "start": 5.109,
+        "end": 5.52
+      },
+      {
+        "w": "para",
+        "start": 5.552,
+        "end": 5.68
+      },
+      {
+        "w": "escoger",
+        "start": 5.74,
+        "end": 6.16
+      },
+      {
+        "w": "el",
+        "start": 6.187,
+        "end": 6.24
+      },
+      {
+        "w": "tuyo.",
+        "start": 6.32,
+        "end": 6.72
+      }
+    ],
+    [
+      {
+        "w": "Uno,",
+        "start": 0,
+        "end": 0.64
+      },
+      {
+        "w": "el",
+        "start": 0.667,
+        "end": 0.72
+      },
+      {
+        "w": "logotipo:",
+        "start": 0.78,
+        "end": 1.52
+      },
+      {
+        "w": "solo",
+        "start": 1.648,
+        "end": 2.16
+      },
+      {
+        "w": "letras.",
+        "start": 2.24,
+        "end": 2.88
+      },
+      {
+        "w": "Logos,",
+        "start": 3.12,
+        "end": 4.24
+      },
+      {
+        "w": "en",
+        "start": 4.293,
+        "end": 4.4
+      },
+      {
+        "w": "griego,",
+        "start": 4.44,
+        "end": 4.88
+      },
+      {
+        "w": "significa",
+        "start": 4.96,
+        "end": 5.68
+      },
+      {
+        "w": "palabra.",
+        "start": 5.75,
+        "end": 6.56
+      },
+      {
+        "w": "Como",
+        "start": 6.624,
+        "end": 6.88
+      },
+      {
+        "w": "Coca-Cola",
+        "start": 6.976,
+        "end": 8
+      },
+      {
+        "w": "o",
+        "start": 8.04,
+        "end": 8.08
+      },
+      {
+        "w": "Google:",
+        "start": 8.2,
+        "end": 8.72
+      },
+      {
+        "w": "el",
+        "start": 8.853,
+        "end": 9.12
+      },
+      {
+        "w": "nombre",
+        "start": 9.189,
+        "end": 9.6
+      },
+      {
+        "w": "y",
+        "start": 9.72,
+        "end": 9.84
+      },
+      {
+        "w": "nada",
+        "start": 9.904,
+        "end": 10.16
+      },
+      {
+        "w": "más.",
+        "start": 10.28,
+        "end": 10.72
+      }
+    ],
+    [
+      {
+        "w": "Dos,",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "w": "el",
+        "start": 0.533,
+        "end": 0.8
+      },
+      {
+        "w": "imagotipo:",
+        "start": 0.864,
+        "end": 1.84
+      },
+      {
+        "w": "dibujo",
+        "start": 1.9,
+        "end": 2.48
+      },
+      {
+        "w": "y",
+        "start": 2.6,
+        "end": 2.72
+      },
+      {
+        "w": "letras,",
+        "start": 2.8,
+        "end": 3.36
+      },
+      {
+        "w": "uno",
+        "start": 3.48,
+        "end": 3.84
+      },
+      {
+        "w": "al",
+        "start": 3.92,
+        "end": 4.08
+      },
+      {
+        "w": "lado",
+        "start": 4.128,
+        "end": 4.32
+      },
+      {
+        "w": "del",
+        "start": 4.38,
+        "end": 4.56
+      },
+      {
+        "w": "otro.",
+        "start": 4.608,
+        "end": 4.88
+      },
+      {
+        "w": "Se",
+        "start": 5.013,
+        "end": 5.28
+      },
+      {
+        "w": "pueden",
+        "start": 5.326,
+        "end": 5.6
+      },
+      {
+        "w": "separar",
+        "start": 5.653,
+        "end": 6.08
+      },
+      {
+        "w": "y",
+        "start": 6.16,
+        "end": 6.24
+      },
+      {
+        "w": "cada",
+        "start": 6.32,
+        "end": 6.64
+      },
+      {
+        "w": "parte",
+        "start": 6.707,
+        "end": 7.04
+      },
+      {
+        "w": "funciona",
+        "start": 7.093,
+        "end": 7.52
+      },
+      {
+        "w": "sola,",
+        "start": 7.6,
+        "end": 8.16
+      },
+      {
+        "w": "como",
+        "start": 8.224,
+        "end": 8.48
+      },
+      {
+        "w": "el",
+        "start": 8.533,
+        "end": 8.64
+      },
+      {
+        "w": "gato",
+        "start": 8.68,
+        "end": 9.04
+      },
+      {
+        "w": "de",
+        "start": 9.093,
+        "end": 9.2
+      },
+      {
+        "w": "Puma.",
+        "start": 9.28,
+        "end": 9.68
+      }
+    ],
+    [
+      {
+        "w": "Si",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "ya",
+        "start": 0.133,
+        "end": 0.24
+      },
+      {
+        "w": "te",
+        "start": 0.293,
+        "end": 0.4
+      },
+      {
+        "w": "quedó",
+        "start": 0.432,
+        "end": 0.64
+      },
+      {
+        "w": "más",
+        "start": 0.68,
+        "end": 0.8
+      },
+      {
+        "w": "claro,",
+        "start": 0.853,
+        "end": 1.44
+      },
+      {
+        "w": "sigue",
+        "start": 1.493,
+        "end": 1.76
+      },
+      {
+        "w": "a",
+        "start": 1.8,
+        "end": 1.84
+      },
+      {
+        "w": "TanoSoft",
+        "start": 1.88,
+        "end": 2.64
+      },
+      {
+        "w": "y",
+        "start": 2.68,
+        "end": 2.72
+      },
+      {
+        "w": "guarda",
+        "start": 2.789,
+        "end": 3.2
+      },
+      {
+        "w": "este",
+        "start": 3.232,
+        "end": 3.36
+      },
+      {
+        "w": "video.",
+        "start": 3.44,
+        "end": 3.92
+      }
+    ],
+    [
+      {
+        "w": "Tres,",
+        "start": 0,
+        "end": 0.56
+      },
+      {
+        "w": "el",
+        "start": 0.613,
+        "end": 0.72
+      },
+      {
+        "w": "isotipo:",
+        "start": 0.8,
+        "end": 1.92
+      },
+      {
+        "w": "solo",
+        "start": 1.968,
+        "end": 2.16
+      },
+      {
+        "w": "el",
+        "start": 2.187,
+        "end": 2.24
+      },
+      {
+        "w": "dibujo,",
+        "start": 2.3,
+        "end": 2.8
+      },
+      {
+        "w": "sin",
+        "start": 2.9,
+        "end": 3.2
+      },
+      {
+        "w": "una",
+        "start": 3.26,
+        "end": 3.44
+      },
+      {
+        "w": "letra.",
+        "start": 3.507,
+        "end": 3.92
+      },
+      {
+        "w": "Y",
+        "start": 4.16,
+        "end": 4.4
+      },
+      {
+        "w": "lo",
+        "start": 4.427,
+        "end": 4.48
+      },
+      {
+        "w": "curioso:",
+        "start": 4.54,
+        "end": 5.12
+      },
+      {
+        "w": "las",
+        "start": 5.26,
+        "end": 5.68
+      },
+      {
+        "w": "marcas",
+        "start": 5.74,
+        "end": 6.16
+      },
+      {
+        "w": "gigantes",
+        "start": 6.22,
+        "end": 6.8
+      },
+      {
+        "w": "borran",
+        "start": 6.9,
+        "end": 7.36
+      },
+      {
+        "w": "su",
+        "start": 7.413,
+        "end": 7.52
+      },
+      {
+        "w": "nombre",
+        "start": 7.566,
+        "end": 7.84
+      },
+      {
+        "w": "a",
+        "start": 7.88,
+        "end": 7.92
+      },
+      {
+        "w": "propósito.",
+        "start": 7.968,
+        "end": 8.8
+      },
+      {
+        "w": "Starbucks",
+        "start": 8.987,
+        "end": 9.76
+      },
+      {
+        "w": "lo",
+        "start": 9.813,
+        "end": 9.92
+      },
+      {
+        "w": "hizo",
+        "start": 9.952,
+        "end": 10.08
+      },
+      {
+        "w": "en",
+        "start": 10.107,
+        "end": 10.16
+      },
+      {
+        "w": "el",
+        "start": 10.213,
+        "end": 10.32
+      },
+      {
+        "w": "2011",
+        "start": 10.36,
+        "end": 10.96
+      },
+      {
+        "w": "y",
+        "start": 11.2,
+        "end": 11.44
+      },
+      {
+        "w": "Mastercard",
+        "start": 11.52,
+        "end": 12.32
+      },
+      {
+        "w": "en",
+        "start": 12.373,
+        "end": 12.48
+      },
+      {
+        "w": "el",
+        "start": 12.507,
+        "end": 12.56
+      },
+      {
+        "w": "2019.",
+        "start": 12.62,
+        "end": 13.28
+      },
+      {
+        "w": "Cuando",
+        "start": 13.383,
+        "end": 14
+      },
+      {
+        "w": "todos",
+        "start": 14.067,
+        "end": 14.4
+      },
+      {
+        "w": "te",
+        "start": 14.427,
+        "end": 14.48
+      },
+      {
+        "w": "reconocen,",
+        "start": 14.55,
+        "end": 15.36
+      },
+      {
+        "w": "el",
+        "start": 15.413,
+        "end": 15.52
+      },
+      {
+        "w": "dibujo",
+        "start": 15.6,
+        "end": 16.08
+      },
+      {
+        "w": "basta.",
+        "start": 16.2,
+        "end": 16.72
+      },
+      {
+        "w": "Ah,",
+        "start": 16.907,
+        "end": 17.44
+      },
+      {
+        "w": "y",
+        "start": 17.52,
+        "end": 17.6
+      },
+      {
+        "w": "el",
+        "start": 17.627,
+        "end": 17.68
+      },
+      {
+        "w": "chulito",
+        "start": 17.733,
+        "end": 18.16
+      },
+      {
+        "w": "de",
+        "start": 18.187,
+        "end": 18.24
+      },
+      {
+        "w": "Nike",
+        "start": 18.32,
+        "end": 18.64
+      },
+      {
+        "w": "costó",
+        "start": 18.752,
+        "end": 19.28
+      },
+      {
+        "w": "treinta",
+        "start": 19.34,
+        "end": 19.76
+      },
+      {
+        "w": "y",
+        "start": 19.8,
+        "end": 19.84
+      },
+      {
+        "w": "cinco",
+        "start": 19.92,
+        "end": 20.32
+      },
+      {
+        "w": "dólares.",
+        "start": 20.373,
+        "end": 21.04
+      }
+    ],
+    [
+      {
+        "w": "Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "cuatro,",
+        "start": 0.137,
+        "end": 0.56
+      },
+      {
+        "w": "el",
+        "start": 0.773,
+        "end": 1.2
+      },
+      {
+        "w": "isologo:",
+        "start": 1.253,
+        "end": 2.16
+      },
+      {
+        "w": "letras",
+        "start": 2.217,
+        "end": 2.56
+      },
+      {
+        "w": "y",
+        "start": 2.6,
+        "end": 2.64
+      },
+      {
+        "w": "dibujo",
+        "start": 2.7,
+        "end": 3.12
+      },
+      {
+        "w": "fundidos",
+        "start": 3.184,
+        "end": 3.84
+      },
+      {
+        "w": "en",
+        "start": 3.893,
+        "end": 4
+      },
+      {
+        "w": "una",
+        "start": 4.06,
+        "end": 4.24
+      },
+      {
+        "w": "sola",
+        "start": 4.288,
+        "end": 4.48
+      },
+      {
+        "w": "pieza.",
+        "start": 4.54,
+        "end": 5.04
+      },
+      {
+        "w": "Si",
+        "start": 5.147,
+        "end": 5.36
+      },
+      {
+        "w": "los",
+        "start": 5.4,
+        "end": 5.52
+      },
+      {
+        "w": "separas,",
+        "start": 5.573,
+        "end": 6.24
+      },
+      {
+        "w": "se",
+        "start": 6.293,
+        "end": 6.4
+      },
+      {
+        "w": "rompe.",
+        "start": 6.46,
+        "end": 6.96
+      },
+      {
+        "w": "Como",
+        "start": 7.072,
+        "end": 7.52
+      },
+      {
+        "w": "Burger King,",
+        "start": 7.6,
+        "end": 8.64
+      },
+      {
+        "w": "con",
+        "start": 8.68,
+        "end": 8.8
+      },
+      {
+        "w": "el",
+        "start": 8.827,
+        "end": 8.88
+      },
+      {
+        "w": "nombre",
+        "start": 8.937,
+        "end": 9.28
+      },
+      {
+        "w": "metido",
+        "start": 9.36,
+        "end": 9.84
+      },
+      {
+        "w": "entre",
+        "start": 9.92,
+        "end": 10.32
+      },
+      {
+        "w": "los",
+        "start": 10.38,
+        "end": 10.56
+      },
+      {
+        "w": "dos",
+        "start": 10.62,
+        "end": 10.8
+      },
+      {
+        "w": "panes.",
+        "start": 10.88,
+        "end": 11.52
+      }
+    ],
+    [
+      {
+        "w": "Tu",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "regalo:",
+        "start": 0.14,
+        "end": 0.72
+      },
+      {
+        "w": "los",
+        "start": 0.86,
+        "end": 1.28
+      },
+      {
+        "w": "cuatro",
+        "start": 1.337,
+        "end": 1.68
+      },
+      {
+        "w": "en",
+        "start": 1.787,
+        "end": 2
+      },
+      {
+        "w": "una",
+        "start": 2.06,
+        "end": 2.24
+      },
+      {
+        "w": "sola",
+        "start": 2.304,
+        "end": 2.56
+      },
+      {
+        "w": "imagen,",
+        "start": 2.629,
+        "end": 3.36
+      },
+      {
+        "w": "con",
+        "start": 3.4,
+        "end": 3.52
+      },
+      {
+        "w": "la",
+        "start": 3.547,
+        "end": 3.6
+      },
+      {
+        "w": "pregunta",
+        "start": 3.653,
+        "end": 4.08
+      },
+      {
+        "w": "para",
+        "start": 4.112,
+        "end": 4.24
+      },
+      {
+        "w": "escoger",
+        "start": 4.3,
+        "end": 4.72
+      },
+      {
+        "w": "el",
+        "start": 4.747,
+        "end": 4.8
+      },
+      {
+        "w": "tuyo.",
+        "start": 4.88,
+        "end": 5.44
+      },
+      {
+        "w": "Tómale",
+        "start": 5.52,
+        "end": 5.84
+      },
+      {
+        "w": "captura.",
+        "start": 5.904,
+        "end": 6.4
+      }
+    ],
+    [
+      {
+        "w": "El",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "logo",
+        "start": 0.16,
+        "end": 0.48
+      },
+      {
+        "w": "es",
+        "start": 0.56,
+        "end": 0.72
+      },
+      {
+        "w": "la",
+        "start": 0.773,
+        "end": 0.88
+      },
+      {
+        "w": "cara",
+        "start": 0.944,
+        "end": 1.2
+      },
+      {
+        "w": "de",
+        "start": 1.227,
+        "end": 1.28
+      },
+      {
+        "w": "tu",
+        "start": 1.333,
+        "end": 1.44
+      },
+      {
+        "w": "negocio,",
+        "start": 1.51,
+        "end": 2.4
+      },
+      {
+        "w": "pero",
+        "start": 2.448,
+        "end": 2.64
+      },
+      {
+        "w": "lo",
+        "start": 2.72,
+        "end": 2.88
+      },
+      {
+        "w": "que",
+        "start": 2.9,
+        "end": 2.96
+      },
+      {
+        "w": "lo",
+        "start": 3.013,
+        "end": 3.12
+      },
+      {
+        "w": "mueve",
+        "start": 3.16,
+        "end": 3.44
+      },
+      {
+        "w": "por",
+        "start": 3.48,
+        "end": 3.6
+      },
+      {
+        "w": "dentro",
+        "start": 3.669,
+        "end": 4.08
+      },
+      {
+        "w": "es",
+        "start": 4.187,
+        "end": 4.4
+      },
+      {
+        "w": "un",
+        "start": 4.427,
+        "end": 4.48
+      },
+      {
+        "w": "buen",
+        "start": 4.528,
+        "end": 4.72
+      },
+      {
+        "w": "programa.",
+        "start": 4.791,
+        "end": 5.44
+      },
+      {
+        "w": "En",
+        "start": 5.653,
+        "end": 6.08
+      },
+      {
+        "w": "TanoSoft",
+        "start": 6.12,
+        "end": 6.8
+      },
+      {
+        "w": "lo",
+        "start": 6.853,
+        "end": 6.96
+      },
+      {
+        "w": "creamos",
+        "start": 7.04,
+        "end": 7.52
+      },
+      {
+        "w": "a",
+        "start": 7.56,
+        "end": 7.6
+      },
+      {
+        "w": "tu",
+        "start": 7.653,
+        "end": 7.76
+      },
+      {
+        "w": "medida.",
+        "start": 7.829,
+        "end": 8.56
+      }
+    ],
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "el",
+        "start": 0.133,
+        "end": 0.24
+      },
+      {
+        "w": "próximo",
+        "start": 0.29,
+        "end": 0.64
+      },
+      {
+        "w": "video,",
+        "start": 0.693,
+        "end": 1.04
+      },
+      {
+        "w": "la",
+        "start": 1.067,
+        "end": 1.12
+      },
+      {
+        "w": "que",
+        "start": 1.16,
+        "end": 1.28
+      },
+      {
+        "w": "quedó",
+        "start": 1.328,
+        "end": 1.6
+      },
+      {
+        "w": "pendiente:",
+        "start": 1.648,
+        "end": 2.32
+      },
+      {
+        "w": "¿cuánta",
+        "start": 2.56,
+        "end": 3.12
+      },
+      {
+        "w": "memoria",
+        "start": 3.17,
+        "end": 3.52
+      },
+      {
+        "w": "RAM",
+        "start": 3.58,
+        "end": 3.76
+      },
+      {
+        "w": "necesitas",
+        "start": 3.813,
+        "end": 4.4
+      },
+      {
+        "w": "de",
+        "start": 4.427,
+        "end": 4.48
+      },
+      {
+        "w": "verdad?",
+        "start": 4.549,
+        "end": 5.12
+      },
+      {
+        "w": "Sigue",
+        "start": 5.4,
+        "end": 5.84
+      },
+      {
+        "w": "a",
+        "start": 5.88,
+        "end": 5.92
+      },
+      {
+        "w": "TanoSoft",
+        "start": 5.96,
+        "end": 6.72
+      },
+      {
+        "w": "y",
+        "start": 6.76,
+        "end": 6.8
+      },
+      {
+        "w": "te",
+        "start": 6.88,
+        "end": 7.04
+      },
+      {
+        "w": "llega",
+        "start": 7.104,
+        "end": 7.52
+      },
+      {
+        "w": "apenas",
+        "start": 7.623,
+        "end": 8.24
+      },
+      {
+        "w": "salga.",
+        "start": 8.32,
+        "end": 8.88
+      }
+    ]
+  ],
+  "voiceId": "uCQe5kObQIjtylU0HL3m"
+}
