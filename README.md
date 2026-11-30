@@ -14,7 +14,7 @@ Plantillas y prompts para crear guiones de videos cortos (Reels, TikTok, Shorts)
 
 | Video | Cliente | Qué es |
 |-------|---------|--------|
-| [eday-copy-fotocopiadoras](videos/eday-copy-fotocopiadoras/guion.md) | Eday Copy Digital | Curiosidades: 3 fallas comunes de fotocopiadoras, su solución y venta del servicio (50 s, 9:16). |
+| [eday-copy-fotocopiadoras](videos/eday-copy-fotocopiadoras/guion.md) | Eday Copy Digital | Curiosidades: 3 fallas comunes de fotocopiadoras, su solución y venta del servicio (69 s, 9:16, con voz). |
 
 ## La estructura de las 8 piezas
 

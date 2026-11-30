@@ -21,7 +21,6 @@ SND = os.path.join(ROOT, "sonidos")
 OUT = os.path.join(HERE, "eday-copy-fotocopiadoras.mp4")
 
 W, H, FPS = 1080, 1920, 30
-DUR = 50.0
 
 # Marca: colores del tóner (CMYK)
 BG = (12, 14, 22)
@@ -51,8 +50,27 @@ for f in (F_BLACK, F_BOLD, F_SEMI):
         F_BLACK = F_BOLD = F_SEMI = "DejaVuSans-Bold.ttf"
         break
 
-# Escenas (inicio, fin) en segundos: las 8 piezas
-SC = [(0, 3), (3, 7), (7, 15), (15, 18), (18, 27), (27, 30), (30, 39), (39, 50)]
+# Línea de tiempo de diseño (s): las animaciones de cada escena están escritas para estas duraciones
+ORIG_SC = [(0, 3), (3, 7), (7, 15), (15, 18), (18, 27), (27, 30), (30, 39), (39, 50)]
+
+# Voz en off (Higgsfield, Seed Audio, voz "Juan"). Cortes = inicio de cada pieza dentro de voz.wav,
+# ubicados por las pausas del audio. La voz se acelera con VOZ_SPEED y las escenas se estiran para seguirla.
+VOZ = os.path.join(HERE, "voz.wav")
+VOZ_SPEED = 1.15
+VOZ_CORTES = [0, 4.95, 10.34, 23.1, 27.3, 42.95, 46.5, 62.35, 77.0]
+COLA = 2.0  # segundos extra al final para la llamada a la acción
+_c = [x / VOZ_SPEED for x in VOZ_CORTES]
+_c[-1] += COLA
+SC = [(_c[i], _c[i + 1]) for i in range(8)]
+DUR = SC[-1][1]
+
+
+def remap(t_old):
+    """Pasa un tiempo de la línea de diseño a la línea final (sincronizada con la voz)."""
+    for (oa, ob), (a, b) in zip(ORIG_SC, SC):
+        if oa <= t_old < ob:
+            return a + (t_old - oa) * (b - a) / (ob - oa)
+    return t_old
 
 
 # ---------- utilidades ----------
@@ -410,7 +428,7 @@ def s8_cta(c, t):
 SCENES = [s1_gancho, s2_intro, s3_cuerpo1, s4_bucle1, s5_cuerpo2, s6_bucle2, s7_cuerpo3, s8_cta]
 
 # Digital zoom (golpes de zoom) y sacudidas: (tiempo, intensidad)
-PUNCH = [(0.45, 0.10), (3.15, 0.05), (15.0, 0.08), (16.4, 0.06), (27.8, 0.10), (28.2, 0.08), (39.0, 0.06)]
+PUNCH = [(remap(t), k) for t, k in [(0.45, 0.10), (3.15, 0.05), (15.0, 0.08), (16.4, 0.06), (27.8, 0.10), (28.2, 0.08), (39.0, 0.06)]]
 
 
 def camera(frame, t):
@@ -424,8 +442,9 @@ def camera(frame, t):
             z += 0.12 * (1 - ease_out((t - a) / 0.3))
     if t < 1.0:
         sx, sy = math.sin(t * 55) * 12 * (1 - t), math.cos(t * 47) * 12 * (1 - t)
-    if 27.8 <= t < 28.6:
-        k = 1 - (t - 27.8) / 0.8
+    t_sh = remap(27.8)
+    if t_sh <= t < t_sh + 0.8:
+        k = 1 - (t - t_sh) / 0.8
         sx, sy = math.sin(t * 60) * 10 * k, math.cos(t * 50) * 10 * k
     if z == 1.0 and sx == 0 and sy == 0:
         return frame
@@ -465,7 +484,8 @@ def render_frame(t):
     c.alpha_composite(halftone())
     for i, (a, b) in enumerate(SC):
         if a <= t < b:
-            SCENES[i](c, t - a)
+            oa, ob = ORIG_SC[i]
+            SCENES[i](c, (t - a) * (ob - oa) / (b - a))
             break
     flash(c, t)
     c = camera(c, t)
@@ -507,7 +527,7 @@ def make_beat(path):
     tt = 0.0
     while tt < DUR:
         s = int(tt * sr)
-        quiet = 27.0 <= tt < 30.0 or 15.0 <= tt < 18.0  # bucles abiertos: solo tensión
+        quiet = SC[5][0] <= tt < SC[5][1] or SC[3][0] <= tt < SC[3][1]  # bucles abiertos: solo tensión
         if not quiet or i % 2 == 0:
             e = min(n, s + len(kick))
             out[s:e] += 0.55 * kick[: e - s]
@@ -558,13 +578,18 @@ def main():
     ff.wait()
 
     make_beat(beat)
-    cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", silent, "-i", beat]
+    cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", silent, "-i", beat, "-i", VOZ]
     for _, fn, _ in SFX:
         cmd += ["-i", os.path.join(SND, fn)]
-    parts, labels = ["[1:a]volume=0.8[b]"], ["[b]"]
+    parts = [
+        "[1:a]volume=0.35[b]",
+        f"[2:a]aresample=48000,aformat=channel_layouts=stereo,atempo={VOZ_SPEED},"
+        "highpass=f=80,acompressor=threshold=0.1:ratio=3:attack=5:release=80,volume=1.6[v]",
+    ]
+    labels = ["[b]", "[v]"]
     for k, (t0, _, vol) in enumerate(SFX):
-        ms = int(t0 * 1000)
-        parts.append(f"[{k + 2}:a]aresample=48000,aformat=channel_layouts=stereo,adelay={ms}|{ms},volume={vol}[s{k}]")
+        ms = int(remap(t0) * 1000)
+        parts.append(f"[{k + 3}:a]aresample=48000,aformat=channel_layouts=stereo,adelay={ms}|{ms},volume={vol * 0.6:.2f}[s{k}]")
         labels.append(f"[s{k}]")
     parts.append("".join(labels) + f"amix=inputs={len(labels)}:normalize=0:duration=first,alimiter=limit=0.9[a]")
     cmd += ["-filter_complex", ";".join(parts), "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
