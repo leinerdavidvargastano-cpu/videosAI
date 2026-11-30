@@ -1,0 +1,17 @@
+{
+  "proveedor": "ElevenLabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "modelo": "eleven_multilingual_v2",
+  "velocidad": 1.0,
+  "cortes": [
+    0.0,
+    3.705,
+    8.586,
+    23.429,
+    28.374,
+    46.437,
+    49.969,
+    70.491,
+    85.27
+  ]
+}

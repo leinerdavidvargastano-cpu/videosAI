@@ -58,6 +58,13 @@ ORIG_SC = [(0, 3), (3, 7), (7, 15), (15, 18), (18, 27), (27, 30), (30, 39), (39,
 VOZ = os.path.join(HERE, "voz.wav")
 VOZ_SPEED = 1.15
 VOZ_CORTES = [0, 4.95, 10.34, 23.1, 27.3, 42.95, 46.5, 62.35, 77.0]
+# Si existe voz_cortes.json (lo crea voz_elevenlabs.py, un audio por escena), se usan sus cortes exactos.
+_json = os.path.join(HERE, "voz_cortes.json")
+if os.path.exists(_json):
+    import json
+
+    VOZ_CORTES = json.load(open(_json))["cortes"]
+    VOZ_SPEED = 1.12
 COLA = 2.0  # segundos extra al final para la llamada a la acción
 _c = [x / VOZ_SPEED for x in VOZ_CORTES]
 _c[-1] += COLA
