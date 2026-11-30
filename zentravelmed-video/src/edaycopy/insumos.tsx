@@ -153,7 +153,7 @@ export const M: React.FC<{ c: string; r?: number; m?: number; e?: string; ei?: n
 
 // Office copier: body, document feeder, control panel with a screen, two paper drawers and an output
 // tray. `paper` (0–1) slides a sheet out; `ugly` prints it grey and streaky; `alert` blinks the screen red.
-export const Copier3D: React.FC<{ position?: V3; rotY?: number; scale?: number; paper?: number; ugly?: boolean; alert?: boolean; jam?: boolean }> = ({
+export const Copier3D: React.FC<{ position?: V3; rotY?: number; scale?: number; paper?: number; ugly?: boolean; alert?: boolean; jam?: boolean; body?: string; shake?: number }> = ({
   position = [0, 0, 0],
   rotY = 0,
   scale = 1,
@@ -161,18 +161,21 @@ export const Copier3D: React.FC<{ position?: V3; rotY?: number; scale?: number; 
   ugly,
   alert,
   jam,
+  body = "#ECEFF3",
+  shake = 0,
 }) => {
   const f = useCurrentFrame();
+  const sx = shake ? Math.sin(f * 2.3) * 0.03 * shake : 0;
   const screen = alert ? (Math.floor(f / 6) % 2 ? "#FF3B30" : "#5A0E0A") : "#3BD3FF";
   return (
-    <group position={position} rotation={[0, rotY, 0]} scale={scale}>
+    <group position={[position[0] + sx, position[1], position[2]]} rotation={[0, rotY + sx, 0]} scale={scale}>
       <mesh position={[0, 0.06, 0]}>
         <boxGeometry args={[1.5, 0.12, 1.15]} />
         <M c="#3A3F4E" />
       </mesh>
       <mesh position={[0, 0.65, 0]}>
         <boxGeometry args={[1.4, 1.05, 1.1]} />
-        <M c="#ECEFF3" r={0.45} />
+        <M c={body} r={0.45} />
       </mesh>
       {[0.32, 0.62].map((y) => (
         <group key={y}>

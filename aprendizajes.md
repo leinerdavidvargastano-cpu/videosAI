@@ -89,3 +89,14 @@ Lo que se ha aprendido haciendo cada video, para que el próximo salga mejor y m
 - Voz: Brian C. también le queda bien a EdayCopy (latino, sin acento gringo). 1.213 caracteres → 84 s de voz → video de 1:18.
 - **Render en la nube con el Chromium completo: usar `--concurrency=1`.** Con 4 (y también con 2) algunos cuadros salen rotos: subtítulos con el recuadro vacío, la imagen repetida en mosaico o corrida. Con 1 proceso salen limpios (2.356 cuadros en unos 25 min). Revisar siempre unos 30 cuadros seguidos del video final, no solo una hoja cada 2,4 s.
 - Segundo video de EdayCopy con el mismo estilo (pedido del usuario, aunque la regla dice no repetir estilo): «5 errores que dañan tu fotocopiadora». Para que no se vea igual: ambientes distintos, regalo distinto (lista para revisar) y otro orden de transiciones (`cycle` con zoom, whip, flash y drop).
+- **Curiosidades de EdayCopy** (2026-11-30): se buscaron 3 historias en internet y se eligió la «más loca» (la Xerox 914 traía un extintor). Las otras dos quedan como próximos videos: «xerox» viene del griego «escritura seca» y la 914 se alquilaba porque casi nadie la podía comprar. Para que la época se note: copiadora en beige (`body` en `Copier3D`), personajes con corbata y gafas, filtro sepia con rayas de película (`OldFilm`) y un contador de años 2026 → 1959.
+- Fuego 3D sin texturas: 5 conos con `emissive` naranja/amarillo que cambian de alto cada cuadro + una `pointLight` naranja. Espuma del extintor: esferas blancas semitransparentes que salen de la boquilla.
+
+## Historia tipo película (Zen · Hiroshima, 2026-11-30)
+
+- Primera vez con la estructura del ejemplo 1 de [ejemplos-de-video.md](ejemplos-de-video.md). Recursos de cine: `Letterbox` (barras negras de 90 px), `PlaceCard` (lugar y fecha que se escriben como subtítulo de película), `Sepia` para el pasado y colores vivos para el presente.
+- Cámara en movimiento en todos los planos con `path(f, desde, hasta, cuadros)` (travelling con easing). Persecución: la cámara se mueve con el mismo `x` del objeto (tranvía, avión).
+- Simulación de explosión en una maqueta: `City` (manzanas en cuadrícula, ríos en T y el puente) con `ruin`/`topple` (las manzanas cercanas se derrumban según la distancia al hipocentro), bola de fuego (esfera emisiva que crece), onda (`ringGeometry` que se abre) con anillos fijos de 1 y 2 km, y `Mushroom` (tronco + esferas que crecen).
+- Tema trágico: los muñequitos nunca aparecen heridos; las víctimas se cuentan con faroles flotando y una cifra, y el tono pasa a esperanza en «hoy».
+- 1.383 caracteres con Lina a 1.2 → 89 s de voz → video de ~1:19.
+- **El tiempo extra del final (`END_HOLD`, 90 cuadros) se reparte entre todos los planos del último paso según su peso.** Si el último plano es el contacto, hay que darle a mano el peso del cierre (en Hiroshima: `ZEN_STEP_S - …`), si no la tarjeta de contacto sale menos de 1 s. Revisar siempre que el contacto quede ≥ 4 s.

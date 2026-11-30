@@ -55,6 +55,8 @@ import { MiniCuello, TanoCuello } from "./tanosoft/serie/cuello";
 import { MiniSsd, TanoSsd } from "./tanosoft/serie/ssd";
 import { EdayInsumos, MiniEdayInsumos } from "./edaycopy/insumos";
 import { EdayErrores, MiniEdayErrores } from "./edaycopy/errores";
+import { EdayExtintor, MiniEdayExtintor } from "./edaycopy/extintor";
+import { MiniZenHiroshima, ZenHiroshima } from "./marathon/hiroshima";
 import { MiniLogos, TanoLogos } from "./tanosoft/serie/logos";
 import { MiniAlgoritmo, MiniApis, MiniFrontBack, MiniGit, MiniHtml, MiniLed, MiniPrimer, MiniPyJs, MiniSql } from "./tanosoft/serie/miniaturas";
 import { withCover } from "./tanosoft/serie/Miniatura";
@@ -171,11 +173,15 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="TanoSoft-Ssd" component={withCover(TanoSsd.Component, MiniSsd)} width={1080} height={1920} fps={30} durationInFrames={TanoSsd.total} />
       <Composition id="EdayCopy-Insumos" component={withCover(EdayInsumos.Component, MiniEdayInsumos)} width={1080} height={1920} fps={30} durationInFrames={EdayInsumos.total} />
       <Composition id="EdayCopy-Errores" component={withCover(EdayErrores.Component, MiniEdayErrores)} width={1080} height={1920} fps={30} durationInFrames={EdayErrores.total} />
+      <Composition id="EdayCopy-Extintor" component={withCover(EdayExtintor.Component, MiniEdayExtintor)} width={1080} height={1920} fps={30} durationInFrames={EdayExtintor.total} />
+      <Composition id="Zen-Hiroshima" component={withCover(ZenHiroshima.Component, MiniZenHiroshima)} width={1080} height={1920} fps={30} durationInFrames={ZenHiroshima.total} />
       <Composition id="TanoSoft-Logos" component={withCover(TanoLogos.Component, MiniLogos)} width={1080} height={1920} fps={30} durationInFrames={TanoLogos.total} />
       <Folder name="Miniaturas-TanoSoft">
         <Still id="Miniatura-GitGitHub" component={MiniGit} width={1080} height={1920} />
         <Still id="Miniatura-EdayInsumos" component={MiniEdayInsumos} width={1080} height={1920} />
         <Still id="Miniatura-EdayErrores" component={MiniEdayErrores} width={1080} height={1920} />
+        <Still id="Miniatura-EdayExtintor" component={MiniEdayExtintor} width={1080} height={1920} />
+        <Still id="Miniatura-ZenHiroshima" component={MiniZenHiroshima} width={1080} height={1920} />
         <Still id="Miniatura-LedAzul" component={MiniLed} width={1080} height={1920} />
         <Still id="Miniatura-FrontBack" component={MiniFrontBack} width={1080} height={1920} />
         <Still id="Miniatura-HtmlCssJs" component={MiniHtml} width={1080} height={1920} />
