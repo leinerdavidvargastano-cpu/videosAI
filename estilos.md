@@ -43,3 +43,5 @@ Cada video usa uno solo, y la misma marca nunca repite el estilo en dos videos s
 | Logotipo, imagotipo, isotipo e isologo | TanoSoft | B | 4 / el 3.º (las marcas borran su nombre) | comparación en una sola imagen (los 4 tipos) |
 | ¿Cuándo cambiar insumos y repuestos? | EdayCopy | A + textos 3D/2D | 3 / el 2.º (el tambor y la cuchilla también se gastan) | truco + plantilla (contador de copias y bitácora) |
 | 5 errores que dañan tu fotocopiadora | EdayCopy | A + textos 3D/2D (pedido: igual que insumos) | 5 / el 5.º (tijeras o cuchillo rayan el tambor) | lista para revisar (checklist) |
+| Curiosidades: la fotocopiadora con extintor (Xerox 914) | EdayCopy | A + textos 3D/2D + filtro de película vieja | historia, sin lista / se prendía con ceros y letras O | truco (que no se recaliente) |
+| Hiroshima (historia tipo película, ejemplo 1) | Zen | A con look de cine (barras, letreros, sepia) | historia sin lista + 3 datos / el tranvía que volvió a los 3 días | sin regalo (pedido: historia sin cortes) |
