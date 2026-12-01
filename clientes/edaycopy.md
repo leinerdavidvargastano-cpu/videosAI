@@ -58,3 +58,10 @@ Transcripción tal cual (audio del cliente):
 3. Una clienta que compró en 2020 volvió con la factura: la máquina que compró después en otra parte salió mala.
 4. Una empresa les ha comprado máquinas durante varios años y los recomienda a otras empresas.
 5. Reciben máquinas «desahuciadas» y las dejan funcionando; hay máquinas que reparan y el cliente vuelve a aparecer a los 4 años.
+
+## Enseñanzas del cliente: color, componentes y cómo escoger (2026-12-01)
+- **Blanco y negro que escanea a color:** muchas fotocopiadoras imprimen y copian solo en blanco y negro, pero escanean a color, porque el escáner no gasta tinta ni tóner (solo lee con luz). Ejemplo: la Ricoh MP 3055 escanea a color y en B/N a la misma velocidad. Error a no repetir: nunca decir que una máquina B/N "escanea en blanco y negro".
+- **Enseñar qué significa cada componente:** escáner, alimentador de originales (ARDF / SPDF de una pasada), bandejas y bypass, dúplex, fusor, tambor, revelador, tóner, disco duro y panel. Explicar para qué sirve cada uno.
+- **Cómo escoger la máquina para tu negocio:** no es lo mismo una impresora que una fotocopiadora (multifuncional). Hay muchas gamas: oficina básica, oficina de alto volumen, color y producción.
+- **La línea Pro** es para publicidad y producción: papel grueso, alto volumen y calidad de color (ver "tipos de máquina" arriba: Pro y Fiery).
+- **Ideas de video:** "¿qué significa cada parte de tu fotocopiadora?"; "¿impresora o fotocopiadora? cómo escoger para tu negocio"; "la Pro, la máquina de la publicidad". Cada máquina de la serie debe decir para qué negocio sirve y para cuál no.

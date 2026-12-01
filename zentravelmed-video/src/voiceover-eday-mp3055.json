@@ -1,7 +1,7 @@
 {
   "seconds": [
     7.24,
-    14.29,
+    17.55,
     11.96,
     7.71,
     9.87,
@@ -99,177 +99,222 @@
       {
         "w": "¿Entonces",
         "start": 0,
-        "end": 0.64
+        "end": 0.72
       },
       {
         "w": "para",
-        "start": 0.72,
-        "end": 1.04
+        "start": 0.8,
+        "end": 1.12
       },
       {
         "w": "qué",
-        "start": 1.08,
-        "end": 1.2
+        "start": 1.18,
+        "end": 1.36
       },
       {
         "w": "es?",
-        "start": 1.333,
-        "end": 1.68
+        "start": 1.467,
+        "end": 1.76
       },
       {
         "w": "La",
-        "start": 1.92,
+        "start": 1.973,
         "end": 2.4
       },
       {
         "w": "Ricoh",
-        "start": 2.48,
-        "end": 2.8
+        "start": 2.46,
+        "end": 2.72
       },
       {
         "w": "MP",
-        "start": 2.933,
-        "end": 3.2
+        "start": 2.853,
+        "end": 3.12
       },
       {
         "w": "tres",
-        "start": 3.248,
-        "end": 3.44
+        "start": 3.152,
+        "end": 3.28
       },
       {
         "w": "mil",
-        "start": 3.5,
-        "end": 3.68
+        "start": 3.32,
+        "end": 3.44
       },
       {
         "w": "cincuenta",
-        "start": 3.72,
-        "end": 4.08
+        "start": 3.48,
+        "end": 3.84
       },
       {
         "w": "y",
-        "start": 4.16,
-        "end": 4.24
+        "start": 3.88,
+        "end": 3.92
       },
       {
         "w": "cinco",
-        "start": 4.28,
-        "end": 4.48
+        "start": 3.973,
+        "end": 4.24
       },
       {
         "w": "está",
-        "start": 4.64,
-        "end": 5.28
+        "start": 4.384,
+        "end": 4.96
       },
       {
         "w": "hecha",
-        "start": 5.333,
-        "end": 5.6
+        "start": 5.013,
+        "end": 5.2
       },
       {
         "w": "para",
-        "start": 5.632,
-        "end": 5.76
+        "start": 5.264,
+        "end": 5.52
       },
       {
         "w": "la",
-        "start": 5.787,
-        "end": 5.84
+        "start": 5.547,
+        "end": 5.6
       },
       {
         "w": "oficina:",
-        "start": 5.893,
-        "end": 6.8
+        "start": 5.653,
+        "end": 6.64
       },
       {
-        "w": "imprime,",
-        "start": 6.88,
-        "end": 7.68
+        "w": "imprime",
+        "start": 6.688,
+        "end": 7.12
+      },
+      {
+        "w": "y",
+        "start": 7.16,
+        "end": 7.2
       },
       {
         "w": "copia",
-        "start": 7.74,
-        "end": 8.08
-      },
-      {
-        "w": "y",
-        "start": 8.12,
-        "end": 8.16
-      },
-      {
-        "w": "escanea",
-        "start": 8.22,
-        "end": 8.72
+        "start": 7.26,
+        "end": 7.52
       },
       {
         "w": "en",
-        "start": 8.827,
-        "end": 9.04
+        "start": 7.547,
+        "end": 7.6
       },
       {
         "w": "blanco",
-        "start": 9.086,
-        "end": 9.36
+        "start": 7.646,
+        "end": 7.92
       },
       {
         "w": "y",
-        "start": 9.4,
-        "end": 9.44
+        "start": 7.96,
+        "end": 8
       },
       {
         "w": "negro…",
-        "start": 9.507,
-        "end": 10.24
+        "start": 8.067,
+        "end": 8.8
       },
       {
-        "w": "y",
-        "start": 10.28,
-        "end": 10.32
+        "w": "pero",
+        "start": 8.864,
+        "end": 9.12
       },
       {
-        "w": "su",
-        "start": 10.373,
-        "end": 10.48
+        "w": "escanea",
+        "start": 9.24,
+        "end": 10
       },
       {
-        "w": "superpoder",
-        "start": 10.547,
-        "end": 11.2
+        "w": "a",
+        "start": 10.04,
+        "end": 10.08
       },
       {
-        "w": "es",
+        "w": "color,",
+        "start": 10.16,
+        "end": 10.96
+      },
+      {
+        "w": "porque",
+        "start": 11.006,
+        "end": 11.28
+      },
+      {
+        "w": "el",
         "start": 11.307,
-        "end": 11.52
+        "end": 11.36
       },
       {
-        "w": "pasar",
-        "start": 11.587,
+        "w": "escáner",
+        "start": 11.42,
         "end": 11.92
       },
       {
+        "w": "no",
+        "start": 12.053,
+        "end": 12.32
+      },
+      {
+        "w": "gasta",
+        "start": 12.36,
+        "end": 12.72
+      },
+      {
+        "w": "tóner.",
+        "start": 12.8,
+        "end": 13.28
+      },
+      {
+        "w": "Y",
+        "start": 13.48,
+        "end": 13.68
+      },
+      {
+        "w": "su",
+        "start": 13.733,
+        "end": 13.84
+      },
+      {
+        "w": "superpoder",
+        "start": 13.893,
+        "end": 14.48
+      },
+      {
+        "w": "es",
+        "start": 14.613,
+        "end": 14.88
+      },
+      {
+        "w": "pasar",
+        "start": 14.933,
+        "end": 15.2
+      },
+      {
         "w": "montañas",
-        "start": 12,
-        "end": 12.56
+        "start": 15.264,
+        "end": 15.76
       },
       {
         "w": "de",
-        "start": 12.587,
-        "end": 12.64
+        "start": 15.787,
+        "end": 15.84
       },
       {
         "w": "papel",
-        "start": 12.72,
-        "end": 13.12
+        "start": 15.92,
+        "end": 16.32
       },
       {
         "w": "al",
-        "start": 13.227,
-        "end": 13.44
+        "start": 16.427,
+        "end": 16.64
       },
       {
         "w": "computador.",
-        "start": 13.497,
-        "end": 14.24
+        "start": 16.697,
+        "end": 17.52
       }
     ],
     [
