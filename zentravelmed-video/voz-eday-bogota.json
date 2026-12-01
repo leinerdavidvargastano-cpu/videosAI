@@ -1,0 +1,41 @@
+{
+  "nota": "EdayCopy Digital · Historia real: la fotocopiadora que nadie pudo arreglar en Bogotá. Volteado: la explosión primero y preguntas en cadena. Historias contadas por el cliente el 2026-12-01; el técnico Eduardo Vargas se nombra con permiso; los clientes van sin nombre; la reseña de Google solo se menciona (no se muestra un texto inventado). Ejecuta: npm run voz -- --video eday-bogota",
+  "voz": "uCQe5kObQIjtylU0HL3m",
+  "voz_nombre": "Brian C. - Professional Latin Narrator",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pantalla": {
+    "Edai": "EdayCopy",
+    "Copi": ""
+  },
+  "verificacion": "Historias y datos dados por el cliente (dueño de EdayCopy) el 2026-12-01: una máquina grande llegó desde Bogotá porque allá nadie la pudo reparar y el técnico Eduardo Vargas la dejó funcionando (hay una reseña en Google que lo cuenta); en otra máquina, otros técnicos decían que había que cambiar muchas piezas y actualizar el firmware, y él cambió una pieza pequeña y la dejó funcionando; una clienta que compró en 2020 volvió con la factura porque la máquina que compró después en otra parte salió mala; política de no vender lo barato y de que la máquina dure ('entre menos me llame el cliente, mejor'); servicio técnico en Medellín, Bogotá, Cali, Barranquilla, Cartagena y Montería.",
+  "escenas": [
+    {
+      "pieza": "Explosión",
+      "texto": "En Bogotá nadie pudo arreglar esta fotocopiadora… así que nos la mandaron hasta Medellín."
+    },
+    {
+      "pieza": "¿Quién la arregló?",
+      "texto": "¿Y quién la arregló? Eduardo Vargas, nuestro técnico. La dejó funcionando, y el cliente hasta nos dejó una reseña en Google contándolo."
+    },
+    {
+      "pieza": "Una sola pieza",
+      "texto": "Y no es la única. A otra máquina le iban a cambiar medio equipo y actualizarle el sistema. Eduardo le cambió una sola pieza… y quedó funcionando."
+    },
+    {
+      "pieza": "¿Por qué vuelven?",
+      "texto": "¿Y por qué la gente vuelve? Una clienta que nos compró en el dos mil veinte volvió con la factura en la mano: la máquina que compró en otra parte le salió mala."
+    },
+    {
+      "pieza": "La filosofía",
+      "texto": "Porque no vendemos cualquier cosa barata: preferimos que tu máquina dure. Entre menos nos llames, mejor. Quiere decir que funciona."
+    },
+    {
+      "pieza": "Cierre",
+      "texto": "Alquilamos, vendemos y reparamos fotocopiadoras en Medellín, Bogotá, Cali y la costa. Escríbenos por WhatsApp."
+    }
+  ]
+}
