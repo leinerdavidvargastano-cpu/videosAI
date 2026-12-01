@@ -11,6 +11,11 @@ Todo lo que el usuario ha pedido, en un solo lugar. Se aplica a **todos** los vi
   - **Serie para aprender programación**: APIs, SQL, algoritmo, condicionales…
   - El video de curiosidades anuncia al final el próximo tema de la serie de programación, y al revés. Excepción pedida por el usuario (2026-11-29): después del video del bug va otra curiosidad (el primer mensaje de internet). Si el usuario elige el próximo tema, manda su elección. Las historias no van en lista con números, pero sí llevan regalo, llamado a seguir, venta y gancho al próximo video.
 
+## Cuando el usuario manda información (2026-12-01)
+
+- Si el usuario manda un audio, una transcripción o datos de un cliente **sin pedir un video**, solo se **guardan** (en `clientes/<marca>.md`) y se le cuenta qué se guardó. **No se hace un video** a menos que lo pida. («No quería que me hicieras un video, solo que guardaras en memoria esos datos.»)
+- El repo es **público**: de los audios se guarda lo técnico y lo de marca; precios, márgenes, nombres de clientes, de empleados (salvo los autorizados) y finanzas no se suben.
+
 ## Aprender a hacer mejores videos (2026-12-01)
 
 - El usuario dijo que los videos están «muy sencillos». Antes de cada video, leer [aprendiendo-a-hacer-mejores-videos.md](aprendiendo-a-hacer-mejores-videos.md): ahí está todo lo que manda para mejorar (empezando por los 16 efectos) y la regla de usar al menos 6 efectos distintos por video.
