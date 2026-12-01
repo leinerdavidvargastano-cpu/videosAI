@@ -47,3 +47,4 @@ Cada video usa uno solo, y la misma marca nunca repite el estilo en dos videos s
 | Hiroshima (historia tipo película, ejemplo 1) | Zen | A con look de cine (barras, letreros, sepia) | historia sin lista + 3 datos / el tranvía que volvió a los 3 días | sin regalo (pedido: historia sin cortes) |
 | Galeón San José (historia completa tipo película, ejemplo 1) | Zen | A con look de cine + filtro bajo el agua | historia sin lista / los delfines tallados en los cañones | sin regalo (historia sin cortes) |
 | Publicidad (alquiler, venta, mantenimiento) | EdayCopy | A + 10 de los 16 efectos (primer video volteado) | cadena de 3 preguntas en comentarios | sin regalo (anuncio) |
+| ¿Qué tóner comprar? (genéricos) | EdayCopy | A + efectos (volteado) | 4 preguntas frecuentes en comentarios / no todos los genéricos son malos | lista para comprar bien |

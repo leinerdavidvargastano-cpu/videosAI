@@ -1,0 +1,45 @@
+{
+  "nota": "EdayCopy Digital · ¿Qué tóner comprar? ¿Los genéricos son buenos? Las preguntas más frecuentes, volteado: la explosión primero (el tóner barato te sale caro) y cada pregunta como comentario. Regalo: lista para comprar bien. Ejecuta: npm run voz -- --video eday-toner",
+  "voz": "uCQe5kObQIjtylU0HL3m",
+  "voz_nombre": "Brian C. - Professional Latin Narrator",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pantalla": {
+    "Edai": "EdayCopy",
+    "Copi": ""
+  },
+  "verificacion": "Comprobado el 2026-12-01. El tóner compatible puede dar problemas por variaciones en tamaño de partícula, punto de fusión, carga electrostática y pigmentos: puede no fundirse y pegarse bien al papel o quemarse si el fusor no está ajustado para ese polvo (TonerBuzz; OKI; Wikipedia 'Toner'). Recargas: el polvo de recarga varía más en tamaño, aspereza y punto de fusión; si no se cambian el tambor y la cuchilla gastados, el exceso de tóner queda en el tambor, pasa al papel y se hornea en el fusor (TonerBuzz). Fugas y mal ajuste pueden dañar la máquina (TonerBuzz, OKI). Garantía: usar un genérico no anula automáticamente la garantía, pero los daños que cause no están cubiertos (HP Perú/Colombia; TonerBuzz). Hay compatibles buenos: elegir marcas con garantía, rendimiento según la norma ISO/IEC 19752 y buenas reseñas (fuentes de proveedores; se dice 'no todos los genéricos son malos'). El código del cartucho está en el cartucho viejo, en el manual o en la máquina. Las cifras de fabricantes ('1 de cada 7 impresoras…') no se usan porque vienen de marcas con interés comercial.",
+  "escenas": [
+    {
+      "pieza": "Explosión",
+      "texto": "Ese tóner barato que le pusiste a tu fotocopiadora puede salirte carísimo. Y casi nadie sabe por qué."
+    },
+    {
+      "pieza": "Pregunta 1: ¿cuál le pongo?",
+      "texto": "La pregunta que más nos hacen: ¿qué tóner le pongo a mi máquina? El que tenga el código exacto de tu modelo. Lo ves en el cartucho viejo o en el manual."
+    },
+    {
+      "pieza": "Pregunta 2: ¿genéricos?",
+      "texto": "¿Y los genéricos son malos? No todos. Hay genéricos buenos. El problema es el polvo barato: granos de todos los tamaños, que se derriten a otra temperatura. No se pegan bien al papel, manchan y van ensuciando el fusor."
+    },
+    {
+      "pieza": "Pregunta 3: ¿recargar?",
+      "texto": "¿Y recargarlo? Si solo le echan polvo y dejan el tambor y la cuchilla gastados, el daño se va acumulando por dentro, como una enfermedad que no avisa, hasta que un día la máquina no da más."
+    },
+    {
+      "pieza": "Pregunta 4: ¿garantía?",
+      "texto": "¿Y pierdo la garantía? Usar un genérico no la anula, pero si ese tóner daña la máquina, esa reparación no te la cubren."
+    },
+    {
+      "pieza": "Regalo: cómo comprar",
+      "texto": "Entonces, para comprar bien: busca el código exacto, elige original o un compatible con garantía, desconfía de lo demasiado barato y cómpralo donde conozcan tu máquina. Tómale captura."
+    },
+    {
+      "pieza": "Venta",
+      "texto": "En Edai Copi Digital tenemos tóner para tu máquina, y te decimos cuál es el correcto. Escríbenos por WhatsApp."
+    }
+  ]
+}
