@@ -54,6 +54,7 @@ import { MiniProcesador, TanoProcesador } from "./tanosoft/serie/procesador";
 import { MiniCuello, TanoCuello } from "./tanosoft/serie/cuello";
 import { MiniSsd, TanoSsd } from "./tanosoft/serie/ssd";
 import { MiniSeo, TanoSeo } from "./tanosoft/serie/seo";
+import { MiniRam, TanoRam } from "./tanosoft/serie/ram";
 import { MiniAlgoritmo, MiniApis, MiniFrontBack, MiniGit, MiniHtml, MiniLed, MiniPrimer, MiniPyJs, MiniSql } from "./tanosoft/serie/miniaturas";
 import { withCover } from "./tanosoft/serie/Miniatura";
 
@@ -168,6 +169,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="TanoSoft-Cuello" component={withCover(TanoCuello.Component, MiniCuello)} width={1080} height={1920} fps={30} durationInFrames={TanoCuello.total} />
       <Composition id="TanoSoft-Ssd" component={withCover(TanoSsd.Component, MiniSsd)} width={1080} height={1920} fps={30} durationInFrames={TanoSsd.total} />
       <Composition id="TanoSoft-Seo" component={withCover(TanoSeo.Component, MiniSeo)} width={1080} height={1920} fps={30} durationInFrames={TanoSeo.total} />
+      <Composition id="TanoSoft-Ram" component={withCover(TanoRam.Component, MiniRam)} width={1080} height={1920} fps={30} durationInFrames={TanoRam.total} />
       <Folder name="Miniaturas-TanoSoft">
         <Still id="Miniatura-GitGitHub" component={MiniGit} width={1080} height={1920} />
         <Still id="Miniatura-LedAzul" component={MiniLed} width={1080} height={1920} />
@@ -185,6 +187,7 @@ export const RemotionRoot: React.FC = () => {
         <Still id="Miniatura-Cuello" component={MiniCuello} width={1080} height={1920} />
         <Still id="Miniatura-Ssd" component={MiniSsd} width={1080} height={1920} />
         <Still id="Miniatura-Seo" component={MiniSeo} width={1080} height={1920} />
+        <Still id="Miniatura-Ram" component={MiniRam} width={1080} height={1920} />
       </Folder>
 
       {/* Zen Travel Medellín: TikTok marathon, built from the website recording */}

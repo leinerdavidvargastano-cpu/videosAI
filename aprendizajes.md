@@ -41,6 +41,10 @@ Lo que se ha aprendido haciendo cada video, para que el próximo salga mejor y m
 - Un hilo visual que se repite (la etiqueta «i7-12700H» con la parte de cada pista encerrada en su color) hace que una lista de 5 pistas se entienda sin perderse.
 - La sorpresa más fuerte es la que cambia una decisión de compra, con un dato medido (barras con los puntajes y la fuente en pantalla).
 
+- **Tipos de RAM** (2026-12-01, estilo C): el hilo visual fue una memoria dibujada a escala con su muesca (`Stick` en `ram.tsx`). Con la muesca en otro lugar que la llave de la ranura, se entiende sin palabras por qué DDR4 y DDR5 no se mezclan. Cerró la serie de hardware: procesador → cuello de botella → SSD → RAM → Intel o Ryzen (pedido por el usuario).
+- Cuando el usuario cambia el tema prometido (se prometió «cuánta RAM» y pidió «tipos de RAM»), lo prometido puede ir como regalo (la tabla de cuánta RAM), así no queda deuda con quien vio el video anterior.
+- En estilo C, los textos de los paneles divididos se ponen en y ≥ 480: más arriba chocan con el contador de la esquina y la nota «al final».
+
 ## Temas de negocio (posicionamiento web, 2026-12-01)
 
 - Un tema que le sirve al dueño de un negocio (que Google lo encuentre) deja la venta casi hecha: el regalo y la venta hablan del mismo problema (página que nadie visita → TanoSoft la hace a tu medida).

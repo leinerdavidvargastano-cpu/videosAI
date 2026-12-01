@@ -1,0 +1,64 @@
+{
+  "nota": "TanoSoft · Tipos de memoria RAM (5 cosas; sorprende la 3.ª: dos de 8 en doble canal suelen rendir más que una de 16). Pedido por el usuario el 2026-12-01 (prometido en el video de posicionamiento web). Estilo C (tipografía en movimiento). Regalo: comparación en una sola imagen (cuánta RAM según lo que haces). Próximo: Intel o Ryzen (pedido por el usuario). Ejecuta: npm run voz -- --video tanosoft-ram",
+  "voz": "uCQe5kObQIjtylU0HL3m",
+  "voz_nombre": "Brian C. - Professional Latin Narrator (voz fija de la serie TanoSoft)",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pantalla": {
+    "so dim": "SO-DIMM",
+    "Dim": "DIMM",
+    "de de erre tres": "DDR3",
+    "de de erre cuatro": "DDR4",
+    "de de erre cinco": "DDR5",
+    "tres mil doscientos": "3200",
+    "cinco mil seiscientos": "5600",
+    "ram": "RAM",
+    "Ráizen": "Ryzen"
+  },
+  "verificacion": "Comprobado el 2026-12-01. Formato: DIMM es el módulo largo de los computadores de escritorio; SO-DIMM (small outline DIMM) es el corto de los portátiles (Wikipedia 'DIMM' y 'SO-DIMM'; Kingston/Crucial). Generaciones: DDR3, DDR4 y DDR5 tienen distinto número de pines y/o la muesca en otro lugar, y ninguna es compatible con otra (Wikipedia 'DIMM'; Corsair 'Is DDR5 backwards compatible?': la muesca de DDR5 está más a la izquierda que la de DDR4 y no se debe forzar). Voltaje: DDR3 1,5 V, DDR4 1,2 V, DDR5 1,1 V (JEDEC; Wikipedia); cada generación es más rápida y gasta menos. Doble canal: Micro Center recomienda casi siempre un kit de dos módulos para usar doble canal, que casi todas las placas modernas soportan; dos módulos en doble canal duplican el ancho de banda frente a uno solo (Crucial/Kingston); la ganancia depende del uso y es mayor con gráficos integrados, por eso la voz dice 'suelen rendir más'. Soldada: muchos portátiles delgados traen memoria LPDDR soldada a la placa, que no se puede cambiar ni ampliar (conocimiento general; fichas de fabricantes). Velocidad: Crucial ('Understanding CPU limitations with memory', 'Memory speeds and compatibility'): si la memoria es más rápida de lo que soporta el procesador o la placa, baja y trabaja a la velocidad máxima que ellos permiten; con módulos mezclados, todos van a la del más lento. Regalo (orientación general, Corsair 'How much RAM does my computer need?' y Micro Center): 8 GB alcanza para navegar, correo y estudiar con pocas apps abiertas; 16 GB es lo recomendado para jugar y trabajar con varios programas; 32 GB para edición de video y trabajos pesados.",
+  "escenas": [
+    {
+      "pieza": "Gancho",
+      "texto": "No toda la memoria ram es igual: si compras la equivocada, ni siquiera entra. Te explico cinco cosas, la tercera cambia cómo compras, y al final te dejo la tabla de cuánta necesitas."
+    },
+    {
+      "pieza": "1 · Forma",
+      "texto": "Uno, la forma. La larga se llama Dim y es para computador de escritorio. La corta, so dim, es para portátil."
+    },
+    {
+      "pieza": "2 · Generación",
+      "texto": "Dos, la generación: de de erre tres, cuatro y cinco. Cada una es más rápida y gasta menos energía, pero no se mezclan: la muesca está en otro lugar y no entra."
+    },
+    {
+      "pieza": "3 · Doble canal (sorpresa)",
+      "texto": "Tres, la que cambia tu compra: dos memorias de ocho suelen rendir más que una sola de dieciséis. Trabajan en doble canal, como una carretera de dos carriles."
+    },
+    {
+      "pieza": "Seguir",
+      "texto": "Si esto te salvó de una mala compra, dale seguir a TanoSoft."
+    },
+    {
+      "pieza": "4 · Soldada",
+      "texto": "Cuatro: en muchos portátiles delgados la ram viene soldada a la placa. No se puede ampliar, así que mira cuánta trae antes de pagar."
+    },
+    {
+      "pieza": "5 · Velocidad",
+      "texto": "Cinco, la velocidad: el número como tres mil doscientos o cinco mil seiscientos. Pero si tu equipo no la soporta, la memoria baja a la velocidad que él permite."
+    },
+    {
+      "pieza": "Regalo",
+      "texto": "Tu regalo, la tabla: ocho gigas para estudiar y navegar; dieciséis para jugar y trabajar con varios programas; treinta y dos para editar video. Guárdala."
+    },
+    {
+      "pieza": "Venta",
+      "texto": "¿Tu negocio trabaja con diez hojas de cálculo abiertas al tiempo? En TanoSoft lo juntamos todo en un programa hecho a tu medida."
+    },
+    {
+      "pieza": "Próximo video",
+      "texto": "Y en el próximo video, la pelea de siempre: Intel o Ráizen, ¿cuál te conviene? Síguenos y no te la pierdas."
+    }
+  ]
+}
