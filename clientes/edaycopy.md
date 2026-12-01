@@ -7,6 +7,9 @@ Información que da el cliente con sus propias palabras. Se guarda tal cual, con
 - Alquilan, venden y hacen mantenimiento y reparación de fotocopiadoras en Medellín.
 - Más de 6 años prestando servicio. Distribuidores de Ricoh, HP, Epson, Toshiba y más.
 - WhatsApp 315 541 8973 y 301 552 6062 · www.edaycopydigital.com.co · «Líderes en reparación y servicio técnico en Medellín».
+- Hacen servicio técnico en Medellín, Bogotá, Cali, Barranquilla, Cartagena y Montería (2026-12-01).
+- Técnico: **Eduardo Vargas** (se puede nombrar en los videos, 2026-12-01).
+- Política: venden cartucho (con su chip) y casi no venden polvo de recarga; le enseñan al cliente a no recargar. «Entre menos me llame el cliente, mejor: quiere decir que su máquina funciona.» No venden «cualquier cosa barata»: prefieren que la máquina dure (2026-12-01).
 
 ## Explicación del cliente: tipos de máquina (2026-12-01)
 
@@ -32,3 +35,26 @@ Transcripción tal cual (audio del cliente):
 - **«¿Qué fotocopiadora necesitas? No compres la equivocada»:** explosión primero («mucha gente compra una máquina de oficina para hacer publicidad… y en meses la daña»), preguntas en cadena: ¿qué es una multifuncional? ¿escanea oficio y doble cara? ¿y si quiero publicidad? (las Pro y el Fiery) ¿por qué no meterle papel de 300 g? → venta: «te asesoramos y te alquilamos o vendemos la indicada».
 - **«¿Por qué una máquina usada de Estados Unidos?»:** una generación atrás, mucho más barata, revisada por EdayCopy.
 - **«MP, IM, C… cómo leer el nombre de una Ricoh»** (como el video del procesador de TanoSoft).
+
+## Explicación del cliente: recarga, chip y revelador (2026-12-01, resumen técnico)
+
+(El audio completo tiene precios, márgenes y datos internos del negocio: no se guardan en este repo porque es público.)
+
+1. La máquina siempre avisa antes de quedarse sin tóner; la mayoría de la gente no le hace caso.
+2. El cartucho trae un chip: la máquina lo detecta como nuevo y cuenta las páginas.
+3. Para recargar, muchos desactivan el chip o el aviso de tóner (sobre todo en Ricoh): la máquina deja de avisar.
+4. Sin tóner y sin aviso, la máquina sigue trabajando y gasta el **revelador**; se daña el revelador, luego la unidad de imagen y todas las piezas de la imagen. Las de color son las que más sufren.
+5. El polvo de mala calidad suelta mucho y contamina la máquina por dentro.
+6. Comparaciones del cliente: «como un cáncer, va dañando todo», «como echarle agua a la gasolina», «como no cambiarle las pastillas de freno a la moto: llega un día en que, por más arreglos, falla una cosa y luego otra».
+7. La recarga es un «desvare» provisional que se hace porque es más barata.
+8. Recarga con chip nuevo: el rendimiento es impredecible (el chip y el polvo no se acaban al mismo tiempo); nadie puede decir cuántas páginas saca un kilo.
+9. El tanque no se puede llenar entero: el tóner tiene volumen y al moverlo se vuelve casi como agua y sube.
+10. Lo mejor: cartucho con su chip, que arranca el conteo desde cero.
+
+## Historias del cliente (2026-12-01, sin nombres de clientes)
+
+1. Una máquina grande llegó desde Bogotá porque allá nadie la pudo reparar; Eduardo Vargas la dejó funcionando. Hay una reseña en Google que lo cuenta.
+2. En otra máquina, otros técnicos decían que había que cambiar muchas piezas y actualizar el firmware; Eduardo cambió una pieza pequeña y quedó funcionando.
+3. Una clienta que compró en 2020 volvió con la factura: la máquina que compró después en otra parte salió mala.
+4. Una empresa les ha comprado máquinas durante varios años y los recomienda a otras empresas.
+5. Reciben máquinas «desahuciadas» y las dejan funcionando; hay máquinas que reparan y el cliente vuelve a aparecer a los 4 años.
