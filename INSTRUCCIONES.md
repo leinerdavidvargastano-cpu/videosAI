@@ -11,6 +11,10 @@ Todo lo que el usuario ha pedido, en un solo lugar. Se aplica a **todos** los vi
   - **Serie para aprender programación**: APIs, SQL, algoritmo, condicionales…
   - El video de curiosidades anuncia al final el próximo tema de la serie de programación, y al revés. Excepción pedida por el usuario (2026-11-29): después del video del bug va otra curiosidad (el primer mensaje de internet). Si el usuario elige el próximo tema, manda su elección. Las historias no van en lista con números, pero sí llevan regalo, llamado a seguir, venta y gancho al próximo video.
 
+## Aprender a hacer mejores videos (2026-12-01)
+
+- El usuario dijo que los videos están «muy sencillos». Antes de cada video, leer [aprendiendo-a-hacer-mejores-videos.md](aprendiendo-a-hacer-mejores-videos.md): ahí está todo lo que manda para mejorar (empezando por los 16 efectos) y la regla de usar al menos 6 efectos distintos por video.
+
 ## Ejemplos del usuario (2026-11-30)
 
 - Antes de escribir un guion, leer [ejemplos-de-video.md](ejemplos-de-video.md): ahí están los ejemplos que el usuario manda para copiar. **Los videos no pueden seguir todos la misma plantilla** ni verse estáticos: cada plano con movimiento de cámara y escenas como de película cuando hay historia.
