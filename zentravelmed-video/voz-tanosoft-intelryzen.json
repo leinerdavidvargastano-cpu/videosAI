@@ -1,0 +1,60 @@
+{
+  "nota": "TanoSoft · Intel o Ryzen (4 rounds; sorprende el 2.º: un Ryzen X3D de 8 núcleos le gana en juegos a un Intel de 24). Prometido al final del video de la RAM; pedido por el usuario el 2026-12-01. Estilo A (juguetes 3D). Regalo: frases útiles (3 preguntas para el vendedor). Próximo: el mejor PC calidad precio con 2 millones de pesos (pedido por el usuario). Ejecuta: npm run voz -- --video tanosoft-intelryzen",
+  "voz": "uCQe5kObQIjtylU0HL3m",
+  "voz_nombre": "Brian C. - Professional Latin Narrator (voz fija de la serie TanoSoft)",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pantalla": {
+    "Ráizen": "Ryzen",
+    "equis tres de": "X3D",
+    "a eme cinco": "AM5",
+    "dos mil veintinueve": "2029",
+    "efe": "F"
+  },
+  "verificacion": "Comprobado el 2026-12-01. Round 1 (día a día): en tareas de oficina, estudio e internet los procesadores de la misma gama y generación de Intel y AMD rinden parecido; lo que más cambia el resultado es la gama (5 contra 5, 7 contra 7) y la generación (comparativas generales de Tom's Hardware y PC Gamer, 'Best CPU 2026'). Round 2 (sorpresa): el Ryzen 7 9800X3D tiene 8 núcleos y es el procesador recomendado para juegos por Tom's Hardware ('The Best CPU for Gaming in 2026', donde el 9850X3D es técnicamente el más rápido) y PC Gamer ('Best CPU for gaming in 2026'); en juegos supera al Intel Core Ultra 9 285K, que tiene 24 núcleos (Tom's Hardware, 'AMD Ryzen 7 9800X3D Review: Devastating Gaming Performance'). La ventaja viene de la 3D V-Cache: memoria caché extra apilada en el chip (AMD). Round 3: AMD confirmó en Computex 2026 que el conector AM5 recibirá procesadores nuevos hasta 2029 (Tom's Hardware 'AMD confirms AM5 support through 2029'; PCGamesN); su conector anterior, AM4, recibió más de 145 procesadores (TweakTown, 10 años de AM4). Intel normalmente mantiene un conector por una o dos generaciones y cambia de conector con Nova Lake (PCGamesN). Round 4: Intel: 'los procesadores Intel Core que terminan en F (desde la 9.ª generación) no tienen gráficos de procesador' y necesitan una tarjeta de video (intel.com, artículo 000027144). AMD: el Ryzen 5 5600 y el 5600X no traen gráficos integrados (Windows Central; AMD, ficha del 5600F). Regalo: preguntas que se desprenden de los rounds 3 y 4 (video integrado, compatibilidad de la placa, generación). No se dicen precios.",
+  "escenas": [
+    {
+      "pieza": "Gancho",
+      "texto": "Intel o Ráizen: la pelea de siempre. Son cuatro rounds, el segundo deja a más de uno callado, y al final te regalo tres preguntas que debes hacer en la tienda."
+    },
+    {
+      "pieza": "1 · Día a día",
+      "texto": "Round uno, el día a día: estudiar, oficina, internet. Aquí van empatados. Lo que manda no es la marca, sino la gama y qué tan nuevo es."
+    },
+    {
+      "pieza": "2 · Juegos (sorpresa)",
+      "texto": "Round dos, juegos, y aquí viene lo inesperado: un Ráizen equis tres de, con solo ocho núcleos, le gana en juegos a un Intel de veinticuatro. El secreto es una memoria extra apilada en el chip."
+    },
+    {
+      "pieza": "Seguir",
+      "texto": "¿Eres del equipo azul o del rojo? Déjalo en los comentarios y sigue a TanoSoft para ver cómo termina."
+    },
+    {
+      "pieza": "3 · Futuro",
+      "texto": "Round tres, el futuro: AMD promete procesadores nuevos para su conector a eme cinco hasta dos mil veintinueve. Intel suele cambiarlo cada una o dos generaciones. Con AMD mejoras sin cambiar la placa."
+    },
+    {
+      "pieza": "4 · Video integrado",
+      "texto": "Round cuatro, la trampa: los Intel que terminan en efe no traen video, y algunos Ráizen tampoco. Si no compras tarjeta de video, la pantalla se queda negra."
+    },
+    {
+      "pieza": "Veredicto",
+      "texto": "¿Quién gana? El que encaje con lo que haces y con tu bolsillo."
+    },
+    {
+      "pieza": "Regalo",
+      "texto": "Tu regalo, tres preguntas para el vendedor: ¿trae video integrado?, ¿mi placa lo recibe?, y ¿de qué generación es? Llévalas anotadas."
+    },
+    {
+      "pieza": "Venta",
+      "texto": "Un procesador no le sirve igual a todo el mundo, y un programa tampoco. En TanoSoft lo hacemos a la medida de tu negocio."
+    },
+    {
+      "pieza": "Próximo video",
+      "texto": "Y en el próximo video, armamos el mejor PC calidad precio con dos millones de pesos. Dale seguir y te lo dejo pieza por pieza."
+    }
+  ]
+}

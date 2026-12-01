@@ -44,6 +44,10 @@ Lo que se ha aprendido haciendo cada video, para que el próximo salga mejor y m
 - **Tipos de RAM** (2026-12-01, estilo C): el hilo visual fue una memoria dibujada a escala con su muesca (`Stick` en `ram.tsx`). Con la muesca en otro lugar que la llave de la ranura, se entiende sin palabras por qué DDR4 y DDR5 no se mezclan. Cerró la serie de hardware: procesador → cuello de botella → SSD → RAM → Intel o Ryzen (pedido por el usuario).
 - Cuando el usuario cambia el tema prometido (se prometió «cuánta RAM» y pidió «tipos de RAM»), lo prometido puede ir como regalo (la tabla de cuánta RAM), así no queda deuda con quien vio el video anterior.
 - En estilo C, los textos de los paneles divididos se ponen en y ≥ 480: más arriba chocan con el contador de la esquina y la nota «al final».
+- **Intel o Ryzen** (2026-12-01, estilo A): una comparación entre dos marcas funciona como pelea de boxeo en rounds (ring, muñeco azul y rojo con guantes, tarjeta «ROUND n» al empezar cada punto). El llamado a seguir se volvió pregunta: «¿equipo azul o rojo?», que además invita a comentar.
+- En comparaciones de marcas no se dibujan logos: solo los colores y el nombre escrito. Y los datos que cambian rápido (cuál es el procesador más rápido) se buscan el mismo día, porque cada pocos meses sale una generación nueva.
+- La tarjeta «ROUND n» comparte pantalla con el número grande de la plantilla, que entra golpeando por el centro (y ≈ 700–1.030): el título va en y ≈ 420 y el subtítulo en y ≈ 585, y la cámara del ring a 8,6 unidades mirando a y = 2,6 para que los muñecos queden abajo.
+- 1.384 caracteres → 100 s de voz → video de 1:32. Para que la serie quede cerca de 1:20, quedarse en ~1.200 caracteres.
 
 ## Temas de negocio (posicionamiento web, 2026-12-01)
 

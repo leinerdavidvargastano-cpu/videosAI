@@ -42,3 +42,4 @@ Cada video usa uno solo, y la misma marca nunca repite el estilo en dos videos s
 | SSD o disco duro | TanoSoft | A | 5 / el 2.º (más de 30 veces más rápido) | truco extra (ver si tienes SSD o HDD) |
 | Posicionamiento web (SEO) | TanoSoft | B | 6 / el 6.º (Google califica la versión de celular) | herramientas gratis (Search Console, PageSpeed Insights, Google Trends) |
 | Tipos de RAM | TanoSoft | C | 5 / el 3.º (2 × 8 GB en doble canal suele rendir más que 1 × 16) | comparación en una sola imagen (cuánta RAM según lo que haces) |
+| Intel o Ryzen | TanoSoft | A | 4 rounds / el 2.º (Ryzen X3D de 8 núcleos le gana en juegos a un Intel de 24) | frases útiles (3 preguntas para el vendedor) |
