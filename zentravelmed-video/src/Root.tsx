@@ -61,6 +61,7 @@ import { MiniZenGaleon, ZenGaleon } from "./marathon/galeon";
 import { EdayAnuncio, MiniEdayAnuncio } from "./edaycopy/anuncio";
 import { EdayToner, MiniEdayToner } from "./edaycopy/toner";
 import { EdayBogota, MiniEdayBogota } from "./edaycopy/bogota";
+import { EdayMP3055, MiniEdayMP3055 } from "./edaycopy/mp3055";
 import { MiniLogos, TanoLogos } from "./tanosoft/serie/logos";
 import { MiniAlgoritmo, MiniApis, MiniFrontBack, MiniGit, MiniHtml, MiniLed, MiniPrimer, MiniPyJs, MiniSql } from "./tanosoft/serie/miniaturas";
 import { withCover } from "./tanosoft/serie/Miniatura";
@@ -183,6 +184,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="EdayCopy-Anuncio" component={withCover(EdayAnuncio.Component, MiniEdayAnuncio)} width={1080} height={1920} fps={30} durationInFrames={EdayAnuncio.total} />
       <Composition id="EdayCopy-Toner" component={withCover(EdayToner.Component, MiniEdayToner)} width={1080} height={1920} fps={30} durationInFrames={EdayToner.total} />
       <Composition id="EdayCopy-Bogota" component={withCover(EdayBogota.Component, MiniEdayBogota)} width={1080} height={1920} fps={30} durationInFrames={EdayBogota.total} />
+      <Composition id="EdayCopy-MP3055" component={withCover(EdayMP3055.Component, MiniEdayMP3055)} width={1080} height={1920} fps={30} durationInFrames={EdayMP3055.total} />
       <Composition id="TanoSoft-Logos" component={withCover(TanoLogos.Component, MiniLogos)} width={1080} height={1920} fps={30} durationInFrames={TanoLogos.total} />
       <Folder name="Miniaturas-TanoSoft">
         <Still id="Miniatura-GitGitHub" component={MiniGit} width={1080} height={1920} />
@@ -194,6 +196,7 @@ export const RemotionRoot: React.FC = () => {
         <Still id="Miniatura-EdayAnuncio" component={MiniEdayAnuncio} width={1080} height={1920} />
         <Still id="Miniatura-EdayToner" component={MiniEdayToner} width={1080} height={1920} />
         <Still id="Miniatura-EdayBogota" component={MiniEdayBogota} width={1080} height={1920} />
+        <Still id="Miniatura-EdayMP3055" component={MiniEdayMP3055} width={1080} height={1920} />
         <Still id="Miniatura-LedAzul" component={MiniLed} width={1080} height={1920} />
         <Still id="Miniatura-FrontBack" component={MiniFrontBack} width={1080} height={1920} />
         <Still id="Miniatura-HtmlCssJs" component={MiniHtml} width={1080} height={1920} />
