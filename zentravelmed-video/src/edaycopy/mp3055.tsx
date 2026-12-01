@@ -183,29 +183,29 @@ const Reveal: React.FC = () => {
   );
 };
 const FUNCS = [
-  { t: "IMPRIME", e: "🖨️", w: "imprime", c: "#E5412D" },
-  { t: "COPIA", e: "📄", w: "copia", c: "#1B6FD1" },
-  { t: "ESCANEA", e: "🔍", w: "escanea", c: "#1E9E5A" },
+  { t: "IMPRIME", e: "🖨️", w: "imprime", bg: "#1A1A1A", tag: "B/N" },
+  { t: "COPIA", e: "📄", w: "copia", bg: "#1A1A1A", tag: "B/N" },
+  { t: "ESCANEA", e: "🔍", w: "escanea", bg: "linear-gradient(90deg, #E5412D, #F2A900, #1E9E5A, #1B6FD1, #8E44AD)", tag: "A COLOR" },
 ];
 const Funciones: React.FC = () => {
   const f = useCurrentFrame();
-  const bw = wordIn(1, "blanco", "imprime");
+  const colorAt = wordIn(1, "color", "imprime");
+  const tonerAt = wordIn(1, "escáner", "imprime");
   return (
-    <AbsoluteFill style={{ background: "#111318" }}>
+    <AbsoluteFill style={{ background: "#F4F1E8" }}>
       {FUNCS.map((x, k) => {
         const p = pop(f, wordIn(1, x.w, "imprime"), 10);
+        const tp = pop(f, k < 2 ? wordIn(1, "blanco", "imprime") : colorAt, 9);
         return (
-          <div key={x.t} style={{ position: "absolute", left: 540, top: 430 + k * 330, translate: "-50% -50%", scale: String(p), rotate: `${(1 - p) * (k % 2 ? 20 : -20)}deg`, width: 760, height: 260, borderRadius: 36, background: x.c, border: `8px solid ${INK}`, boxShadow: `0 16px 0 ${INK}`, display: "flex", alignItems: "center", gap: 40, padding: "0 50px" }}>
-            <div style={{ fontSize: 140 }}>{x.e}</div>
-            <div style={label(110)}>{x.t}</div>
+          <div key={x.t} style={{ position: "absolute", left: 540, top: 380 + k * 300, translate: "-50% -50%", scale: String(p), rotate: `${(1 - p) * (k % 2 ? 20 : -20)}deg`, width: 800, height: 230, borderRadius: 36, background: x.bg, border: `8px solid ${INK}`, boxShadow: `0 16px 0 ${INK}`, display: "flex", alignItems: "center", gap: 34, padding: "0 44px" }}>
+            <div style={{ fontSize: 120, filter: k < 2 ? "grayscale(1)" : "none" }}>{x.e}</div>
+            <div style={label(100)}>{x.t}</div>
+            <div style={{ position: "absolute", right: -30, top: -40, scale: String(tp), rotate: "8deg", background: k < 2 ? "#FFFFFF" : CMYK.y, border: `6px solid ${INK}`, borderRadius: 16, padding: "6px 18px", ...label(48, INK) }}>{x.tag}</div>
           </div>
         );
       })}
-      <div style={{ position: "absolute", left: 0, right: 0, top: 1220, display: "flex", justifyContent: "center", opacity: pop(f, bw, 8) }}>
-        <div style={{ display: "flex", border: `6px solid #FFFFFF`, borderRadius: 20, overflow: "hidden" }}>
-          <div style={{ background: "#000", ...label(64), padding: "14px 30px" }}>BLANCO</div>
-          <div style={{ background: "#FFF", ...label(64, "#000"), padding: "14px 30px" }}>Y NEGRO</div>
-        </div>
+      <div style={{ position: "absolute", left: 0, right: 0, top: 1170, display: "flex", justifyContent: "center", scale: String(pop(f, tonerAt, 10)) }}>
+        <div style={{ background: "#1E9E5A", border: `6px solid ${INK}`, borderRadius: 22, padding: "14px 30px", ...label(56) }}>el escáner no gasta tóner ✓</div>
       </div>
     </AbsoluteFill>
   );
