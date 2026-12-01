@@ -48,6 +48,45 @@ Imagen guardada en [referencias/16-efectos-claude.png](referencias/16-efectos-cl
 
 ---
 
+## Material 2 · «Tu video no era aburrido: su explosión llegaba tarde» (2026-12-01)
+
+Texto del usuario, tal cual:
+
+> ¿Por qué tus videos no captan la atención de las personas? Porque guardas la explosión para el final y para entonces ya no hay nadie. Imagina una plaza llena y cada persona viendo su celular. Prendes tu cohete con un «hola, bienvenidos, hoy les voy a hablar de...» y la mecha apenas avanza. En tres segundos, la gente ya se fue. Y sí, tu cohete explota y está increíble, pero en una plaza vacía. Por eso, voltea tu video: lo mejor que ibas a decir al final, dilo primero. Pero un estallido solo dura un segundo y la gente vuelve a bajar la mirada. Así que deja otra mecha prendida: una pregunta que solo se contesta si se quedan. Cada respuesta prende el siguiente cohete y nadie se va hasta el último. Tu video no era aburrido: su explosión llegaba tarde.
+
+### Las reglas que salen de aquí
+
+1. **Voltear el video.** El dato más fuerte, la imagen más impactante o el resultado va en el **primer segundo**, no al final. Nada de «hola», «bienvenidos», «hoy te voy a contar», ni de arrancar con fecha y lugar.
+2. **Primer cuadro = la explosión también en imagen.** El plano 1 es el más espectacular del video (el barco explotando, la nube en hongo, el tesoro), no un paisaje tranquilo.
+3. **Dejar otra mecha prendida enseguida.** Justo después del estallido, una pregunta que solo se responde si se quedan («¿y sabes por qué todavía nadie lo ha sacado?»).
+4. **Cadena de cohetes.** Cada respuesta prende la siguiente pregunta: el video es una cadena de pregunta → respuesta → pregunta nueva, cada 8–12 s. Nunca un tramo largo de explicación sin una pregunta abierta.
+5. **El último cohete también explota.** El cierre (la venta) llega como respuesta a la última pregunta, no como un anuncio pegado.
+
+### Así fallaban nuestros videos
+
+| Video | Cómo arrancaba (mecha lenta) | Dónde estaba la explosión |
+|---|---|---|
+| Hiroshima | «Hiroshima, 6 de agosto del 45. Son las 8:14…» | La explosión en el segundo ~25 y los datos sorprendentes después del minuto |
+| Galeón San José | «Mar Caribe, 8 de junio de 1708. Frente a Barú…» | Los 20.000 millones y la pelea por el tesoro en el medio; el hallazgo con el robot al minuto |
+| EdayCopy (insumos, errores, extintor) | Pregunta tipo «¿sabías que…?» (mejor), pero el dato fuerte llegaba después | El extintor sí iba en el gancho; los demás guardaban la sorpresa para el punto 2 o 5 |
+
+### Ejemplo: el galeón volteado
+
+- **0–2 s (explosión):** «Hay 20.000 millones de dólares hundidos frente a Cartagena… y cuatro países se pelean por ellos.» (Imagen: el cofre de oro en el fondo del mar, con las 4 banderas.)
+- **Mecha 1:** «¿Cómo llegó ese tesoro ahí?» → la batalla de 1708 y el hundimiento.
+- **Mecha 2:** «Pasaron 300 años… ¿y cómo lo encontraron?» → el robot y los delfines de los cañones.
+- **Mecha 3:** «¿Y por qué todavía no lo han sacado?» → la pelea en La Haya y las primeras piezas.
+- **Último cohete:** «¿Y tú puedes ir a verlo?» → «el galeón no, pero sí la ciudad que lo esperaba: Cartagena» → venta de Zen.
+
+### Ejemplo: Hiroshima volteado
+
+- **0–2 s:** «Esta bomba explotó a 600 metros del suelo… y tres días después, un tranvía volvió a andar por esa ciudad.»
+- **Mecha 1:** «¿Cómo sobrevive una ciudad a esto?» → la historia de esa mañana.
+- **Mecha 2:** «Pero lo más increíble fue un hombre que sobrevivió a dos bombas…» → Yamaguchi.
+- **Último cohete:** «¿Y qué hay hoy donde cayó?» → la Cúpula, la Llama, Miyajima → venta de Zen.
+
+---
+
 ## Próximo material del usuario
 
 (Pegar aquí, con fecha, cada texto o imagen que mande, y debajo cómo se aplica.)
