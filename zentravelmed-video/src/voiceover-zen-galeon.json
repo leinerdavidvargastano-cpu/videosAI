@@ -1,0 +1,1297 @@
+{
+  "seconds": [
+    10.45,
+    9.72,
+    6.43,
+    10.92,
+    6.77,
+    10.37,
+    10.53,
+    7.63,
+    7.47,
+    14.76
+  ],
+  "words": [
+    [
+      {
+        "w": "Mar",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "Caribe,",
+        "start": 0.22,
+        "end": 1.04
+      },
+      {
+        "w": "ocho",
+        "start": 1.08,
+        "end": 1.2
+      },
+      {
+        "w": "de",
+        "start": 1.253,
+        "end": 1.36
+      },
+      {
+        "w": "junio",
+        "start": 1.44,
+        "end": 1.76
+      },
+      {
+        "w": "de",
+        "start": 1.787,
+        "end": 1.84
+      },
+      {
+        "w": "1708.",
+        "start": 1.9,
+        "end": 3.2
+      },
+      {
+        "w": "Frente",
+        "start": 3.38,
+        "end": 4
+      },
+      {
+        "w": "a",
+        "start": 4.04,
+        "end": 4.08
+      },
+      {
+        "w": "Barú,",
+        "start": 4.14,
+        "end": 4.64
+      },
+      {
+        "w": "muy",
+        "start": 4.68,
+        "end": 4.8
+      },
+      {
+        "w": "cerca",
+        "start": 4.853,
+        "end": 5.12
+      },
+      {
+        "w": "de",
+        "start": 5.147,
+        "end": 5.2
+      },
+      {
+        "w": "Cartagena,",
+        "start": 5.248,
+        "end": 6.08
+      },
+      {
+        "w": "navega",
+        "start": 6.144,
+        "end": 6.56
+      },
+      {
+        "w": "el",
+        "start": 6.587,
+        "end": 6.64
+      },
+      {
+        "w": "galeón",
+        "start": 6.68,
+        "end": 7.04
+      },
+      {
+        "w": "San",
+        "start": 7.08,
+        "end": 7.2
+      },
+      {
+        "w": "José:",
+        "start": 7.28,
+        "end": 8.32
+      },
+      {
+        "w": "el",
+        "start": 8.347,
+        "end": 8.4
+      },
+      {
+        "w": "barco",
+        "start": 8.46,
+        "end": 8.8
+      },
+      {
+        "w": "más",
+        "start": 8.88,
+        "end": 9.12
+      },
+      {
+        "w": "rico",
+        "start": 9.216,
+        "end": 9.6
+      },
+      {
+        "w": "de",
+        "start": 9.627,
+        "end": 9.68
+      },
+      {
+        "w": "su",
+        "start": 9.707,
+        "end": 9.76
+      },
+      {
+        "w": "tiempo.",
+        "start": 9.84,
+        "end": 10.4
+      }
+    ],
+    [
+      {
+        "w": "Viene",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "w": "de",
+        "start": 0.293,
+        "end": 0.4
+      },
+      {
+        "w": "Portobelo,",
+        "start": 0.448,
+        "end": 1
+      },
+      {
+        "w": "en",
+        "start": 1.013,
+        "end": 1.04
+      },
+      {
+        "w": "Panamá,",
+        "start": 1.08,
+        "end": 1.84
+      },
+      {
+        "w": "cargado",
+        "start": 1.888,
+        "end": 2.24
+      },
+      {
+        "w": "de",
+        "start": 2.293,
+        "end": 2.4
+      },
+      {
+        "w": "oro,",
+        "start": 2.48,
+        "end": 2.88
+      },
+      {
+        "w": "plata",
+        "start": 2.947,
+        "end": 3.28
+      },
+      {
+        "w": "y",
+        "start": 3.32,
+        "end": 3.36
+      },
+      {
+        "w": "esmeraldas",
+        "start": 3.44,
+        "end": 4
+      },
+      {
+        "w": "para",
+        "start": 4.048,
+        "end": 4.24
+      },
+      {
+        "w": "pagar",
+        "start": 4.293,
+        "end": 4.56
+      },
+      {
+        "w": "la",
+        "start": 4.587,
+        "end": 4.64
+      },
+      {
+        "w": "guerra",
+        "start": 4.674,
+        "end": 4.88
+      },
+      {
+        "w": "de",
+        "start": 4.907,
+        "end": 4.96
+      },
+      {
+        "w": "España.",
+        "start": 5.017,
+        "end": 5.44
+      },
+      {
+        "w": "Hoy",
+        "start": 5.64,
+        "end": 6.24
+      },
+      {
+        "w": "algunos",
+        "start": 6.28,
+        "end": 6.56
+      },
+      {
+        "w": "calculan",
+        "start": 6.617,
+        "end": 7.04
+      },
+      {
+        "w": "que",
+        "start": 7.08,
+        "end": 7.2
+      },
+      {
+        "w": "valdría",
+        "start": 7.24,
+        "end": 7.6
+      },
+      {
+        "w": "hasta",
+        "start": 7.64,
+        "end": 7.84
+      },
+      {
+        "w": "20.000 millones",
+        "start": 7.893,
+        "end": 8.96
+      },
+      {
+        "w": "de",
+        "start": 8.987,
+        "end": 9.04
+      },
+      {
+        "w": "dólares.",
+        "start": 9.093,
+        "end": 9.68
+      }
+    ],
+    [
+      {
+        "w": "Pero",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "lo",
+        "start": 0.213,
+        "end": 0.32
+      },
+      {
+        "w": "están",
+        "start": 0.36,
+        "end": 0.56
+      },
+      {
+        "w": "esperando.",
+        "start": 0.613,
+        "end": 1.2
+      },
+      {
+        "w": "Barcos",
+        "start": 1.4,
+        "end": 2.16
+      },
+      {
+        "w": "ingleses,",
+        "start": 2.2,
+        "end": 2.96
+      },
+      {
+        "w": "al",
+        "start": 3.013,
+        "end": 3.12
+      },
+      {
+        "w": "mando",
+        "start": 3.16,
+        "end": 3.44
+      },
+      {
+        "w": "de",
+        "start": 3.467,
+        "end": 3.52
+      },
+      {
+        "w": "Charles",
+        "start": 3.6,
+        "end": 3.92
+      },
+      {
+        "w": "Wager,",
+        "start": 4,
+        "end": 4.64
+      },
+      {
+        "w": "quieren",
+        "start": 4.667,
+        "end": 4.96
+      },
+      {
+        "w": "quedarse",
+        "start": 4.992,
+        "end": 5.44
+      },
+      {
+        "w": "con",
+        "start": 5.48,
+        "end": 5.6
+      },
+      {
+        "w": "ese",
+        "start": 5.66,
+        "end": 5.84
+      },
+      {
+        "w": "tesoro.",
+        "start": 5.9,
+        "end": 6.4
+      }
+    ],
+    [
+      {
+        "w": "Al",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "atardecer",
+        "start": 0.213,
+        "end": 0.72
+      },
+      {
+        "w": "empieza",
+        "start": 0.78,
+        "end": 1.12
+      },
+      {
+        "w": "el",
+        "start": 1.147,
+        "end": 1.2
+      },
+      {
+        "w": "combate.",
+        "start": 1.248,
+        "end": 2.08
+      },
+      {
+        "w": "Cañonazos",
+        "start": 2.187,
+        "end": 2.96
+      },
+      {
+        "w": "durante",
+        "start": 3.01,
+        "end": 3.36
+      },
+      {
+        "w": "horas,",
+        "start": 3.44,
+        "end": 4.32
+      },
+      {
+        "w": "hasta",
+        "start": 4.36,
+        "end": 4.56
+      },
+      {
+        "w": "que,",
+        "start": 4.6,
+        "end": 4.8
+      },
+      {
+        "w": "ya",
+        "start": 4.827,
+        "end": 4.88
+      },
+      {
+        "w": "de",
+        "start": 4.933,
+        "end": 5.04
+      },
+      {
+        "w": "noche,",
+        "start": 5.107,
+        "end": 5.6
+      },
+      {
+        "w": "según",
+        "start": 5.653,
+        "end": 5.92
+      },
+      {
+        "w": "la",
+        "start": 5.947,
+        "end": 6
+      },
+      {
+        "w": "versión",
+        "start": 6.04,
+        "end": 6.32
+      },
+      {
+        "w": "de",
+        "start": 6.373,
+        "end": 6.48
+      },
+      {
+        "w": "la",
+        "start": 6.507,
+        "end": 6.56
+      },
+      {
+        "w": "época,",
+        "start": 6.64,
+        "end": 7.44
+      },
+      {
+        "w": "el",
+        "start": 7.467,
+        "end": 7.52
+      },
+      {
+        "w": "San",
+        "start": 7.58,
+        "end": 7.76
+      },
+      {
+        "w": "José",
+        "start": 7.824,
+        "end": 8.08
+      },
+      {
+        "w": "explota…",
+        "start": 8.144,
+        "end": 9.28
+      },
+      {
+        "w": "y",
+        "start": 9.32,
+        "end": 9.36
+      },
+      {
+        "w": "se",
+        "start": 9.44,
+        "end": 9.6
+      },
+      {
+        "w": "hunde",
+        "start": 9.64,
+        "end": 9.92
+      },
+      {
+        "w": "en",
+        "start": 9.973,
+        "end": 10.08
+      },
+      {
+        "w": "minutos.",
+        "start": 10.16,
+        "end": 10.88
+      }
+    ],
+    [
+      {
+        "w": "De",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "unas",
+        "start": 0.128,
+        "end": 0.32
+      },
+      {
+        "w": "600",
+        "start": 0.373,
+        "end": 0.88
+      },
+      {
+        "w": "personas",
+        "start": 0.942,
+        "end": 1.44
+      },
+      {
+        "w": "a",
+        "start": 1.52,
+        "end": 1.6
+      },
+      {
+        "w": "bordo,",
+        "start": 1.632,
+        "end": 2.32
+      },
+      {
+        "w": "solo",
+        "start": 2.368,
+        "end": 2.56
+      },
+      {
+        "w": "sobrevivieron",
+        "start": 2.62,
+        "end": 3.28
+      },
+      {
+        "w": "once.",
+        "start": 3.36,
+        "end": 3.76
+      },
+      {
+        "w": "Y",
+        "start": 4.12,
+        "end": 4.48
+      },
+      {
+        "w": "el",
+        "start": 4.507,
+        "end": 4.56
+      },
+      {
+        "w": "tesoro",
+        "start": 4.62,
+        "end": 5.12
+      },
+      {
+        "w": "se",
+        "start": 5.253,
+        "end": 5.52
+      },
+      {
+        "w": "fue",
+        "start": 5.58,
+        "end": 5.76
+      },
+      {
+        "w": "al",
+        "start": 5.813,
+        "end": 5.92
+      },
+      {
+        "w": "fondo",
+        "start": 5.973,
+        "end": 6.24
+      },
+      {
+        "w": "del",
+        "start": 6.26,
+        "end": 6.32
+      },
+      {
+        "w": "mar.",
+        "start": 6.4,
+        "end": 6.72
+      }
+    ],
+    [
+      {
+        "w": "Por",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "más",
+        "start": 0.22,
+        "end": 0.4
+      },
+      {
+        "w": "de",
+        "start": 0.427,
+        "end": 0.48
+      },
+      {
+        "w": "300",
+        "start": 0.544,
+        "end": 1.2
+      },
+      {
+        "w": "años",
+        "start": 1.28,
+        "end": 1.6
+      },
+      {
+        "w": "todos",
+        "start": 1.68,
+        "end": 2.08
+      },
+      {
+        "w": "lo",
+        "start": 2.107,
+        "end": 2.16
+      },
+      {
+        "w": "buscaron.",
+        "start": 2.217,
+        "end": 2.88
+      },
+      {
+        "w": "Una",
+        "start": 2.98,
+        "end": 3.28
+      },
+      {
+        "w": "empresa",
+        "start": 3.34,
+        "end": 3.76
+      },
+      {
+        "w": "de",
+        "start": 3.787,
+        "end": 3.84
+      },
+      {
+        "w": "Estados",
+        "start": 3.88,
+        "end": 4.16
+      },
+      {
+        "w": "Unidos",
+        "start": 4.217,
+        "end": 4.56
+      },
+      {
+        "w": "dijo",
+        "start": 4.624,
+        "end": 4.88
+      },
+      {
+        "w": "haberlo",
+        "start": 4.933,
+        "end": 5.28
+      },
+      {
+        "w": "encontrado",
+        "start": 5.324,
+        "end": 5.76
+      },
+      {
+        "w": "en",
+        "start": 5.813,
+        "end": 5.92
+      },
+      {
+        "w": "los",
+        "start": 5.94,
+        "end": 6
+      },
+      {
+        "w": "ochenta…",
+        "start": 6.06,
+        "end": 7.04
+      },
+      {
+        "w": "y",
+        "start": 7.08,
+        "end": 7.12
+      },
+      {
+        "w": "empezó",
+        "start": 7.187,
+        "end": 7.64
+      },
+      {
+        "w": "una",
+        "start": 7.67,
+        "end": 7.76
+      },
+      {
+        "w": "pelea",
+        "start": 7.84,
+        "end": 8.24
+      },
+      {
+        "w": "por",
+        "start": 8.28,
+        "end": 8.4
+      },
+      {
+        "w": "el",
+        "start": 8.453,
+        "end": 8.56
+      },
+      {
+        "w": "tesoro",
+        "start": 8.62,
+        "end": 9.04
+      },
+      {
+        "w": "que",
+        "start": 9.08,
+        "end": 9.2
+      },
+      {
+        "w": "todavía",
+        "start": 9.28,
+        "end": 9.76
+      },
+      {
+        "w": "sigue.",
+        "start": 9.827,
+        "end": 10.32
+      }
+    ],
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "el",
+        "start": 0.107,
+        "end": 0.16
+      },
+      {
+        "w": "2015,",
+        "start": 0.2,
+        "end": 1.2
+      },
+      {
+        "w": "un",
+        "start": 1.227,
+        "end": 1.28
+      },
+      {
+        "w": "robot",
+        "start": 1.333,
+        "end": 1.6
+      },
+      {
+        "w": "submarino",
+        "start": 1.646,
+        "end": 2.08
+      },
+      {
+        "w": "llamado",
+        "start": 2.112,
+        "end": 2.4
+      },
+      {
+        "w": "REMUS",
+        "start": 2.48,
+        "end": 2.96
+      },
+      {
+        "w": "lo",
+        "start": 3.013,
+        "end": 3.12
+      },
+      {
+        "w": "encontró",
+        "start": 3.17,
+        "end": 3.6
+      },
+      {
+        "w": "a",
+        "start": 3.64,
+        "end": 3.68
+      },
+      {
+        "w": "600",
+        "start": 3.707,
+        "end": 4.4
+      },
+      {
+        "w": "metros",
+        "start": 4.446,
+        "end": 4.72
+      },
+      {
+        "w": "de",
+        "start": 4.747,
+        "end": 4.8
+      },
+      {
+        "w": "profundidad.",
+        "start": 4.85,
+        "end": 5.6
+      },
+      {
+        "w": "¿Cómo",
+        "start": 5.88,
+        "end": 6.24
+      },
+      {
+        "w": "supieron",
+        "start": 6.3,
+        "end": 6.72
+      },
+      {
+        "w": "que",
+        "start": 6.76,
+        "end": 6.88
+      },
+      {
+        "w": "era",
+        "start": 6.94,
+        "end": 7.12
+      },
+      {
+        "w": "él?",
+        "start": 7.2,
+        "end": 7.64
+      },
+      {
+        "w": "Por",
+        "start": 7.71,
+        "end": 7.92
+      },
+      {
+        "w": "los",
+        "start": 7.98,
+        "end": 8.16
+      },
+      {
+        "w": "delfines",
+        "start": 8.2,
+        "end": 8.56
+      },
+      {
+        "w": "tallados",
+        "start": 8.608,
+        "end": 9.04
+      },
+      {
+        "w": "en",
+        "start": 9.093,
+        "end": 9.2
+      },
+      {
+        "w": "sus",
+        "start": 9.24,
+        "end": 9.36
+      },
+      {
+        "w": "cañones",
+        "start": 9.413,
+        "end": 9.76
+      },
+      {
+        "w": "de",
+        "start": 9.787,
+        "end": 9.84
+      },
+      {
+        "w": "bronce.",
+        "start": 9.893,
+        "end": 10.48
+      }
+    ],
+    [
+      {
+        "w": "Hoy",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "lo",
+        "start": 0.213,
+        "end": 0.32
+      },
+      {
+        "w": "reclaman",
+        "start": 0.368,
+        "end": 0.8
+      },
+      {
+        "w": "Colombia,",
+        "start": 0.853,
+        "end": 1.44
+      },
+      {
+        "w": "España,",
+        "start": 1.52,
+        "end": 2.32
+      },
+      {
+        "w": "esa",
+        "start": 2.36,
+        "end": 2.48
+      },
+      {
+        "w": "empresa",
+        "start": 2.55,
+        "end": 3.04
+      },
+      {
+        "w": "y",
+        "start": 3.2,
+        "end": 3.36
+      },
+      {
+        "w": "comunidades",
+        "start": 3.427,
+        "end": 4.08
+      },
+      {
+        "w": "indígenas",
+        "start": 4.14,
+        "end": 4.64
+      },
+      {
+        "w": "de",
+        "start": 4.667,
+        "end": 4.72
+      },
+      {
+        "w": "Bolivia,",
+        "start": 4.78,
+        "end": 5.6
+      },
+      {
+        "w": "y",
+        "start": 5.64,
+        "end": 5.68
+      },
+      {
+        "w": "el",
+        "start": 5.707,
+        "end": 5.76
+      },
+      {
+        "w": "caso",
+        "start": 5.824,
+        "end": 6.08
+      },
+      {
+        "w": "está",
+        "start": 6.128,
+        "end": 6.32
+      },
+      {
+        "w": "en",
+        "start": 6.347,
+        "end": 6.4
+      },
+      {
+        "w": "una",
+        "start": 6.44,
+        "end": 6.56
+      },
+      {
+        "w": "corte",
+        "start": 6.6,
+        "end": 6.88
+      },
+      {
+        "w": "de",
+        "start": 6.907,
+        "end": 6.96
+      },
+      {
+        "w": "La",
+        "start": 7.013,
+        "end": 7.12
+      },
+      {
+        "w": "Haya.",
+        "start": 7.16,
+        "end": 7.6
+      }
+    ],
+    [
+      {
+        "w": "Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "en",
+        "start": 0.107,
+        "end": 0.16
+      },
+      {
+        "w": "el",
+        "start": 0.213,
+        "end": 0.32
+      },
+      {
+        "w": "2025,",
+        "start": 0.36,
+        "end": 1.68
+      },
+      {
+        "w": "Colombia",
+        "start": 1.724,
+        "end": 2.08
+      },
+      {
+        "w": "sacó",
+        "start": 2.14,
+        "end": 2.44
+      },
+      {
+        "w": "las",
+        "start": 2.47,
+        "end": 2.56
+      },
+      {
+        "w": "primeras",
+        "start": 2.606,
+        "end": 3.04
+      },
+      {
+        "w": "piezas:",
+        "start": 3.1,
+        "end": 4
+      },
+      {
+        "w": "un",
+        "start": 4.027,
+        "end": 4.08
+      },
+      {
+        "w": "cañón,",
+        "start": 4.16,
+        "end": 4.96
+      },
+      {
+        "w": "una",
+        "start": 5.02,
+        "end": 5.2
+      },
+      {
+        "w": "taza",
+        "start": 5.24,
+        "end": 5.52
+      },
+      {
+        "w": "de",
+        "start": 5.547,
+        "end": 5.6
+      },
+      {
+        "w": "porcelana",
+        "start": 5.66,
+        "end": 6.24
+      },
+      {
+        "w": "y",
+        "start": 6.36,
+        "end": 6.48
+      },
+      {
+        "w": "tres",
+        "start": 6.544,
+        "end": 6.8
+      },
+      {
+        "w": "monedas.",
+        "start": 6.86,
+        "end": 7.44
+      }
+    ],
+    [
+      {
+        "w": "El",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "galeón",
+        "start": 0.12,
+        "end": 0.48
+      },
+      {
+        "w": "sigue",
+        "start": 0.533,
+        "end": 0.8
+      },
+      {
+        "w": "bajo",
+        "start": 0.848,
+        "end": 1.04
+      },
+      {
+        "w": "el",
+        "start": 1.067,
+        "end": 1.12
+      },
+      {
+        "w": "mar,",
+        "start": 1.2,
+        "end": 1.92
+      },
+      {
+        "w": "pero",
+        "start": 1.952,
+        "end": 2.08
+      },
+      {
+        "w": "tú",
+        "start": 2.133,
+        "end": 2.24
+      },
+      {
+        "w": "puedes",
+        "start": 2.286,
+        "end": 2.56
+      },
+      {
+        "w": "conocer",
+        "start": 2.61,
+        "end": 2.96
+      },
+      {
+        "w": "la",
+        "start": 2.987,
+        "end": 3.04
+      },
+      {
+        "w": "ciudad",
+        "start": 3.097,
+        "end": 3.44
+      },
+      {
+        "w": "que",
+        "start": 3.46,
+        "end": 3.52
+      },
+      {
+        "w": "lo",
+        "start": 3.573,
+        "end": 3.68
+      },
+      {
+        "w": "esperaba:",
+        "start": 3.72,
+        "end": 4.56
+      },
+      {
+        "w": "Cartagena,",
+        "start": 4.608,
+        "end": 5.52
+      },
+      {
+        "w": "sus",
+        "start": 5.56,
+        "end": 5.68
+      },
+      {
+        "w": "murallas,",
+        "start": 5.74,
+        "end": 6.32
+      },
+      {
+        "w": "y",
+        "start": 6.52,
+        "end": 6.72
+      },
+      {
+        "w": "las",
+        "start": 6.78,
+        "end": 6.96
+      },
+      {
+        "w": "islas",
+        "start": 7.013,
+        "end": 7.28
+      },
+      {
+        "w": "de",
+        "start": 7.307,
+        "end": 7.36
+      },
+      {
+        "w": "Barú",
+        "start": 7.4,
+        "end": 7.68
+      },
+      {
+        "w": "y",
+        "start": 7.76,
+        "end": 7.84
+      },
+      {
+        "w": "el",
+        "start": 7.867,
+        "end": 7.92
+      },
+      {
+        "w": "Rosario.",
+        "start": 7.98,
+        "end": 8.56
+      },
+      {
+        "w": "En",
+        "start": 8.8,
+        "end": 9.28
+      },
+      {
+        "w": "Zen",
+        "start": 9.32,
+        "end": 9.44
+      },
+      {
+        "w": "Travel",
+        "start": 9.493,
+        "end": 9.84
+      },
+      {
+        "w": "Medellín",
+        "start": 9.88,
+        "end": 10.4
+      },
+      {
+        "w": "tenemos",
+        "start": 10.48,
+        "end": 11.04
+      },
+      {
+        "w": "los",
+        "start": 11.08,
+        "end": 11.2
+      },
+      {
+        "w": "mejores",
+        "start": 11.26,
+        "end": 11.68
+      },
+      {
+        "w": "planes,",
+        "start": 11.737,
+        "end": 12.16
+      },
+      {
+        "w": "y",
+        "start": 12.32,
+        "end": 12.48
+      },
+      {
+        "w": "te",
+        "start": 12.507,
+        "end": 12.56
+      },
+      {
+        "w": "cotiza",
+        "start": 12.62,
+        "end": 12.96
+      },
+      {
+        "w": "una",
+        "start": 13,
+        "end": 13.12
+      },
+      {
+        "w": "persona.",
+        "start": 13.18,
+        "end": 13.68
+      },
+      {
+        "w": "Escríbenos.",
+        "start": 13.8,
+        "end": 14.72
+      }
+    ]
+  ],
+  "voiceId": "yfUfwZTRubVrsUZWqzwp"
+}
