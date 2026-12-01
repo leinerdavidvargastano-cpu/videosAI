@@ -114,3 +114,13 @@ Lista de un reel que plantea que "Claude sin skills no rinde". **Ninguna está r
 - **En Windows:** la guía usa un enlace simbólico (`ln -s`); en su lugar se copia la carpeta entera (con `helpers/` junto a `SKILL.md`) en `C:\Users\<tu-usuario>\.claude\skills\video-use`.
 - **Con tus otras herramientas:** Video Use corta, pone color, subtítulos y animaciones. Después, Real SFX pone los sonidos de `sonidos/`.
 - **Estado:** revisada, sin instalar.
+
+## Instalación en la nube (Claude Code en la web, 2026-12-01)
+
+Pedido por el usuario: «instala esto» (Openverse, Real SFX y Earshot), para usarlos al hacer los videos en la nube.
+
+- **Entorno `videosAI`** (personal, solo para este repo): deja entrar a `api.openverse.org` y a las fuentes de sus sonidos (`cdn.freesound.org`, `freesound.org`, `prod-1.storage.jamendo.com`, `upload.wikimedia.org`), además de Higgsfield. La clave de ElevenLabs quedó guardada también en este entorno.
+- **Openverse:** se usa por su API, sin instalar nada: `https://api.openverse.org/v1/audio/?q=cannon&license_type=commercial`. Las vistas previas de Freesound (`cdn.freesound.org/previews/…-hq.mp3`) se descargan directo; revisar siempre la licencia de cada resultado.
+- **Real SFX:** copiado en el repo, en `.claude/skills/real-sfx` (versión revisada `edbefcb`), con `sonidos/` como biblioteca principal (`python scripts/setup.py check`: 25 sonidos indexados, uisfx ok). Por estar en el repo, cualquier sesión en la nube lo tiene sin reinstalar.
+- **Earshot:** `pip install "earshot @ git+https://github.com/Leonxlnx/earshot@7a7f7c5"` (versión revisada). Probado: `python -m earshot make "a cannon shot from an old wooden ship"` generó un cañonazo de 4,4 s.
+- **Script de arranque del entorno:** instala Earshot y las dependencias de Remotion (`npm ci` en `zentravelmed-video`) en cada sesión nueva. Todavía no se ha probado en una sesión nueva.
