@@ -1,0 +1,42 @@
+{
+  "nota": "EdayCopy Digital · Publicidad: alquilamos, vendemos y hacemos mantenimiento de fotocopiadoras en Medellín. Estructura volteada (aprendiendo-a-hacer-mejores-videos.md, material 2): la explosión primero y una cadena de preguntas (cada una como burbuja de comentario). Efectos: vertigo, comment bubble, before + after, pull-back reveal, headline wall, depth scatter, zoom-through, sticky text, frame break, phone mockup. Ejecuta: npm run voz -- --video eday-anuncio",
+  "voz": "uCQe5kObQIjtylU0HL3m",
+  "voz_nombre": "Brian C. - Professional Latin Narrator",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pantalla": {
+    "Edai": "EdayCopy",
+    "Copi": "",
+    "hache pe": "HP"
+  },
+  "verificacion": "Datos del negocio dados por el cliente: alquila, vende y hace mantenimiento de fotocopiadoras en Medellín (2026-12-01); más de 6 años prestando servicio y distribuidores de Ricoh, HP, Epson, Toshiba y más (2026-11-30); eslogan 'Líderes en reparación y servicio técnico en Medellín' y los dos WhatsApp confirmados (2026-11-27, EDAY_CONTACT). No se prometen precios, tiempos de entrega ni condiciones del alquiler que el cliente no haya dado.",
+  "escenas": [
+    {
+      "pieza": "Explosión",
+      "texto": "¿Vas a pagar millones por una fotocopiadora? Espera… hay otra forma."
+    },
+    {
+      "pieza": "Respuesta 1 + mecha",
+      "texto": "La alquilas, y no pagas la máquina completa. ¿Pero quién te la alquila… y quién te la arregla si se daña?"
+    },
+    {
+      "pieza": "Quiénes somos",
+      "texto": "Nosotros. En Edai Copi Digital, en Medellín, alquilamos, vendemos y hacemos mantenimiento de fotocopiadoras: Ricoh, hache pe, Epson, Toshiba y más."
+    },
+    {
+      "pieza": "Mecha 2: ¿y si falla?",
+      "texto": "¿Y si ya tienes una y te falla? La revisamos, la reparamos y la dejamos lista, con tóner y repuestos."
+    },
+    {
+      "pieza": "Mecha 3: confianza",
+      "texto": "¿Y por qué confiar? Llevamos más de seis años prestando servicio en Medellín."
+    },
+    {
+      "pieza": "Último cohete",
+      "texto": "Escríbenos por WhatsApp y te cotizamos."
+    }
+  ]
+}
