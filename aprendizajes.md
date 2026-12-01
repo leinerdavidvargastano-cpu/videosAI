@@ -102,3 +102,13 @@ Lo que se ha aprendido haciendo cada video, para que el próximo salga mejor y m
 - **El tiempo extra del final (`END_HOLD`, 90 cuadros) se reparte entre todos los planos del último paso según su peso.** Si el último plano es el contacto, hay que darle a mano el peso del cierre (en Hiroshima: `ZEN_STEP_S - …`), si no la tarjeta de contacto sale menos de 1 s. Revisar siempre que el contacto quede ≥ 4 s.
 - **Galeón San José** (Zen, 2026-12-01): segunda historia tipo película. Props nuevos en `src/marathon/galeon.tsx`: `Galleon3D` (con versión inglesa, cañonazos, `tilt` y `sink` para hundirlo), `Cannon3D` con los delfines, `Chest3D` (se abre con monedas y esmeraldas), `Remus3D` (robot con luz), `Wreck`/`Seabed`, `CaribeMap` (mapa con ruta animada) y `Flag`. Bajo el agua: `env="archivo"`, poca luz ambiente, una `spotLight` y el filtro `Underwater` (degradado azul + partículas que suben).
 - «La historia completa» pedida por el usuario: 1.477 caracteres → 95 s de voz → video de ~1:24, más largo de lo normal pero justificado.
+
+## Primer video con lo aprendido (EdayCopy · anuncio, 2026-12-01)
+
+- Efectos nuevos y reutilizables en `src/efectos/efectos.tsx`: `CommentBubble`, `BeforeAfter`, `DepthScatter`, `Label3D` (texto pegado a un objeto 3D, dibujado en un canvas como sprite), `FovRig` + `vertigo()` (dolly zoom: se aleja la cámara y se cierra el lente), `PhoneMockup` + `ChatBubble` y `HeadlineWall`. El pull-back reveal y el frame break van dentro de cada video.
+- **Vértigo**: solo se nota si hay fondo con profundidad (montañas, edificios); sobre un cielo de noche liso no se ve el efecto.
+- **Zoom-through cut**: la cámara vuela hasta el panel, la pantalla llena el cuadro con su color y el plano siguiente arranca con ese mismo color que se desvanece; la transición entre los dos es `cut`.
+- **Frame break**: la escena va recortada dentro de la foto y el personaje se dibuja otra vez en un `Stage` transparente encima, para que salga del marco.
+- **Antes y después**: cada lado tiene su texto en su propia mitad de la pantalla; si los dos textos van en el mismo sitio, se mezclan en la línea divisoria.
+- Sonidos hechos con Earshot en `public/sfx/<marca>/` y colocados en las palabras de la voz (`wordFrame`), además de los *whoosh* de las transiciones de la plantilla.
+- Un anuncio de 36 s con 537 caracteres de voz.

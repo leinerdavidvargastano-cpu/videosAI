@@ -1,0 +1,475 @@
+{
+  "seconds": [
+    4.75,
+    6.92,
+    10.92,
+    8.36,
+    4.91,
+    2.35
+  ],
+  "words": [
+    [
+      {
+        "w": "¿Vas",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "a",
+        "start": 0.2,
+        "end": 0.24
+      },
+      {
+        "w": "pagar",
+        "start": 0.293,
+        "end": 0.56
+      },
+      {
+        "w": "millones",
+        "start": 0.613,
+        "end": 1.04
+      },
+      {
+        "w": "por",
+        "start": 1.08,
+        "end": 1.2
+      },
+      {
+        "w": "una",
+        "start": 1.26,
+        "end": 1.44
+      },
+      {
+        "w": "fotocopiadora?",
+        "start": 1.5,
+        "end": 2.48
+      },
+      {
+        "w": "Espera…",
+        "start": 2.627,
+        "end": 3.76
+      },
+      {
+        "w": "hay",
+        "start": 3.8,
+        "end": 3.92
+      },
+      {
+        "w": "otra",
+        "start": 3.984,
+        "end": 4.24
+      },
+      {
+        "w": "forma.",
+        "start": 4.307,
+        "end": 4.72
+      }
+    ],
+    [
+      {
+        "w": "La",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "alquilas,",
+        "start": 0.16,
+        "end": 0.8
+      },
+      {
+        "w": "y",
+        "start": 1,
+        "end": 1.2
+      },
+      {
+        "w": "no",
+        "start": 1.253,
+        "end": 1.36
+      },
+      {
+        "w": "pagas",
+        "start": 1.42,
+        "end": 1.84
+      },
+      {
+        "w": "la",
+        "start": 1.893,
+        "end": 2
+      },
+      {
+        "w": "máquina",
+        "start": 2.107,
+        "end": 2.48
+      },
+      {
+        "w": "completa.",
+        "start": 2.542,
+        "end": 3.2
+      },
+      {
+        "w": "¿Pero",
+        "start": 3.4,
+        "end": 3.76
+      },
+      {
+        "w": "quién",
+        "start": 3.82,
+        "end": 4.08
+      },
+      {
+        "w": "te",
+        "start": 4.107,
+        "end": 4.16
+      },
+      {
+        "w": "la",
+        "start": 4.187,
+        "end": 4.24
+      },
+      {
+        "w": "alquila…",
+        "start": 4.293,
+        "end": 5.12
+      },
+      {
+        "w": "y",
+        "start": 5.16,
+        "end": 5.2
+      },
+      {
+        "w": "quién",
+        "start": 5.24,
+        "end": 5.44
+      },
+      {
+        "w": "te",
+        "start": 5.493,
+        "end": 5.6
+      },
+      {
+        "w": "la",
+        "start": 5.627,
+        "end": 5.68
+      },
+      {
+        "w": "arregla",
+        "start": 5.707,
+        "end": 6.08
+      },
+      {
+        "w": "si",
+        "start": 6.107,
+        "end": 6.16
+      },
+      {
+        "w": "se",
+        "start": 6.24,
+        "end": 6.4
+      },
+      {
+        "w": "daña?",
+        "start": 6.453,
+        "end": 6.88
+      }
+    ],
+    [
+      {
+        "w": "Nosotros.",
+        "start": 0,
+        "end": 0.92
+      },
+      {
+        "w": "En",
+        "start": 1.013,
+        "end": 1.2
+      },
+      {
+        "w": "EdayCopy",
+        "start": 1.253,
+        "end": 1.84
+      },
+      {
+        "w": "Digital,",
+        "start": 1.91,
+        "end": 2.56
+      },
+      {
+        "w": "en",
+        "start": 2.587,
+        "end": 2.64
+      },
+      {
+        "w": "Medellín,",
+        "start": 2.7,
+        "end": 3.44
+      },
+      {
+        "w": "alquilamos,",
+        "start": 3.493,
+        "end": 4.32
+      },
+      {
+        "w": "vendemos",
+        "start": 4.368,
+        "end": 4.88
+      },
+      {
+        "w": "y",
+        "start": 4.96,
+        "end": 5.04
+      },
+      {
+        "w": "hacemos",
+        "start": 5.1,
+        "end": 5.52
+      },
+      {
+        "w": "mantenimiento",
+        "start": 5.566,
+        "end": 6.16
+      },
+      {
+        "w": "de",
+        "start": 6.213,
+        "end": 6.32
+      },
+      {
+        "w": "fotocopiadoras:",
+        "start": 6.38,
+        "end": 7.6
+      },
+      {
+        "w": "Ricoh,",
+        "start": 7.68,
+        "end": 8.08
+      },
+      {
+        "w": "HP,",
+        "start": 8.12,
+        "end": 8.64
+      },
+      {
+        "w": "Epson,",
+        "start": 8.8,
+        "end": 9.44
+      },
+      {
+        "w": "Toshiba",
+        "start": 9.52,
+        "end": 10.08
+      },
+      {
+        "w": "y",
+        "start": 10.2,
+        "end": 10.32
+      },
+      {
+        "w": "más.",
+        "start": 10.42,
+        "end": 10.88
+      }
+    ],
+    [
+      {
+        "w": "¿Y",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "si",
+        "start": 0.213,
+        "end": 0.32
+      },
+      {
+        "w": "ya",
+        "start": 0.373,
+        "end": 0.48
+      },
+      {
+        "w": "tienes",
+        "start": 0.537,
+        "end": 0.88
+      },
+      {
+        "w": "una",
+        "start": 0.96,
+        "end": 1.2
+      },
+      {
+        "w": "y",
+        "start": 1.32,
+        "end": 1.44
+      },
+      {
+        "w": "te",
+        "start": 1.52,
+        "end": 1.68
+      },
+      {
+        "w": "falla?",
+        "start": 1.744,
+        "end": 2.24
+      },
+      {
+        "w": "La",
+        "start": 2.453,
+        "end": 2.88
+      },
+      {
+        "w": "revisamos,",
+        "start": 2.947,
+        "end": 4
+      },
+      {
+        "w": "la",
+        "start": 4.027,
+        "end": 4.08
+      },
+      {
+        "w": "reparamos",
+        "start": 4.16,
+        "end": 4.8
+      },
+      {
+        "w": "y",
+        "start": 5,
+        "end": 5.2
+      },
+      {
+        "w": "la",
+        "start": 5.227,
+        "end": 5.28
+      },
+      {
+        "w": "dejamos",
+        "start": 5.34,
+        "end": 5.84
+      },
+      {
+        "w": "lista,",
+        "start": 5.907,
+        "end": 6.56
+      },
+      {
+        "w": "con",
+        "start": 6.6,
+        "end": 6.72
+      },
+      {
+        "w": "tóner",
+        "start": 6.76,
+        "end": 7.28
+      },
+      {
+        "w": "y",
+        "start": 7.36,
+        "end": 7.44
+      },
+      {
+        "w": "repuestos.",
+        "start": 7.5,
+        "end": 8.32
+      }
+    ],
+    [
+      {
+        "w": "¿Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "por",
+        "start": 0.12,
+        "end": 0.24
+      },
+      {
+        "w": "qué",
+        "start": 0.28,
+        "end": 0.4
+      },
+      {
+        "w": "confiar?",
+        "start": 0.448,
+        "end": 1.2
+      },
+      {
+        "w": "Llevamos",
+        "start": 1.32,
+        "end": 1.92
+      },
+      {
+        "w": "más",
+        "start": 1.96,
+        "end": 2.08
+      },
+      {
+        "w": "de",
+        "start": 2.107,
+        "end": 2.16
+      },
+      {
+        "w": "seis",
+        "start": 2.224,
+        "end": 2.48
+      },
+      {
+        "w": "años",
+        "start": 2.544,
+        "end": 2.8
+      },
+      {
+        "w": "prestando",
+        "start": 2.86,
+        "end": 3.36
+      },
+      {
+        "w": "servicio",
+        "start": 3.413,
+        "end": 3.84
+      },
+      {
+        "w": "en",
+        "start": 3.867,
+        "end": 3.92
+      },
+      {
+        "w": "Medellín.",
+        "start": 3.96,
+        "end": 4.88
+      }
+    ],
+    [
+      {
+        "w": "Escríbenos",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "w": "por",
+        "start": 0.52,
+        "end": 0.64
+      },
+      {
+        "w": "WhatsApp",
+        "start": 0.693,
+        "end": 1.12
+      },
+      {
+        "w": "y",
+        "start": 1.2,
+        "end": 1.28
+      },
+      {
+        "w": "te",
+        "start": 1.333,
+        "end": 1.44
+      },
+      {
+        "w": "cotizamos.",
+        "start": 1.5,
+        "end": 2.32
+      }
+    ]
+  ],
+  "voiceId": "uCQe5kObQIjtylU0HL3m"
+}
