@@ -1,0 +1,67 @@
+{
+  "nota": "Zen Travel Medellín · El galeón San José, el santo grial de los naufragios: la historia completa (1708 → hoy). Estructura del ejemplo 1 de ejemplos-de-video.md (historia tipo película). Estilo A (juguetes 3D) con cámara siempre en movimiento. Cierre: Cartagena, Barú y el Rosario. Ejecuta: npm run voz -- --video zen-galeon",
+  "voz": "yfUfwZTRubVrsUZWqzwp",
+  "voz_nombre": "Lina - Colombian Warm & Confident (voz fija de Zen Travel Medellín)",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pantalla": {
+    "Sen": "Zen",
+    "Trável": "Travel",
+    "mil setecientos ocho": "1708",
+    "dos mil quince": "2015",
+    "dos mil veinticinco": "2025",
+    "seiscientas": "600",
+    "seiscientos": "600",
+    "trescientos": "300",
+    "veinte mil millones": "20.000 millones",
+    "Rémus": "REMUS",
+    "Cháls": "Charles",
+    "Uéiyer": "Wager"
+  },
+  "verificacion": "Comprobado el 2026-12-01. 8 de junio de 1708 (28 de mayo en el calendario juliano inglés), Batalla de Barú / Wager's Action: la flota de Tierra Firme, con el San José como capitana, salió de Portobelo hacia Cartagena y fue atacada por el escuadrón del comodoro Charles Wager, en la Guerra de Sucesión Española (Wikipedia 'Spanish galleon San José' y 'Wager's Action'; History.com). Carga de oro, plata y esmeraldas; valor estimado de hasta unos 17.000–20.000 millones de dólares, cifra discutida por historiadores (CBS, National Geographic, Discover). Según la versión tradicional explotó y se hundió; hay estudios que la discuten (ICANH/DIMAR): por eso se dice 'según la versión de la época'. De unas 600 personas a bordo solo sobrevivieron 11 (National Geographic / Yahoo). Yace a unos 600 m de profundidad (Global News, Fox News). Sea Search Armada (EE. UU.) dice haberlo localizado hacia 1981; sus demandas en EE. UU. se desestimaron en 2011 y 2015; hoy hay un arbitraje en la Corte Permanente de Arbitraje de La Haya con Colombia, y lo reclaman también España, Perú y comunidades indígenas de Bolivia (Yahoo/Smithsonian, ExplorersWeb). Hallazgo: noviembre de 2015, con el robot submarino REMUS 6000 (Instituto Oceanográfico Woods Hole), que bajó a unos 9 m del naufragio; se identificó por los delfines tallados en los cañones de bronce (WHOI, Live Science, Smithsonian). Primera extracción (noviembre de 2025, Ministerio de las Culturas, EFE): un cañón, una taza de porcelana, tres macuquinas (monedas), fragmentos de porcelana y sedimento.",
+  "escenas": [
+    {
+      "pieza": "Arranque",
+      "texto": "Mar Caribe, ocho de junio de mil setecientos ocho. Frente a Barú, muy cerca de Cartagena, navega el galeón San José: el barco más rico de su tiempo."
+    },
+    {
+      "pieza": "La carga",
+      "texto": "Viene de Portobelo, en Panamá, cargado de oro, plata y esmeraldas para pagar la guerra de España. Hoy algunos calculan que valdría hasta veinte mil millones de dólares."
+    },
+    {
+      "pieza": "Los ingleses",
+      "texto": "Pero lo están esperando. Barcos ingleses, al mando de Cháls Uéiyer, quieren quedarse con ese tesoro."
+    },
+    {
+      "pieza": "La batalla",
+      "texto": "Al atardecer empieza el combate. Cañonazos durante horas, hasta que, ya de noche, según la versión de la época, el San José explota… y se hunde en minutos."
+    },
+    {
+      "pieza": "El costo",
+      "texto": "De unas seiscientas personas a bordo, solo sobrevivieron once. Y el tesoro se fue al fondo del mar."
+    },
+    {
+      "pieza": "La búsqueda",
+      "texto": "Por más de trescientos años todos lo buscaron. Una empresa de Estados Unidos dijo haberlo encontrado en los ochenta… y empezó una pelea por el tesoro que todavía sigue."
+    },
+    {
+      "pieza": "El hallazgo",
+      "texto": "En el dos mil quince, un robot submarino llamado Rémus lo encontró a seiscientos metros de profundidad. ¿Cómo supieron que era él? Por los delfines tallados en sus cañones de bronce."
+    },
+    {
+      "pieza": "¿De quién es?",
+      "texto": "Hoy lo reclaman Colombia, España, esa empresa y comunidades indígenas de Bolivia, y el caso está en una corte de La Haya."
+    },
+    {
+      "pieza": "Las primeras piezas",
+      "texto": "Y en el dos mil veinticinco, Colombia sacó las primeras piezas: un cañón, una taza de porcelana y tres monedas."
+    },
+    {
+      "pieza": "Zen",
+      "texto": "El galeón sigue bajo el mar, pero tú puedes conocer la ciudad que lo esperaba: Cartagena, sus murallas, y las islas de Barú y el Rosario. En Sen Trável Medellín tenemos los mejores planes, y te cotiza una persona. Escríbenos."
+    }
+  ]
+}

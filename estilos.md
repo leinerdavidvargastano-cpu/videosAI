@@ -45,3 +45,4 @@ Cada video usa uno solo, y la misma marca nunca repite el estilo en dos videos s
 | 5 errores que dañan tu fotocopiadora | EdayCopy | A + textos 3D/2D (pedido: igual que insumos) | 5 / el 5.º (tijeras o cuchillo rayan el tambor) | lista para revisar (checklist) |
 | Curiosidades: la fotocopiadora con extintor (Xerox 914) | EdayCopy | A + textos 3D/2D + filtro de película vieja | historia, sin lista / se prendía con ceros y letras O | truco (que no se recaliente) |
 | Hiroshima (historia tipo película, ejemplo 1) | Zen | A con look de cine (barras, letreros, sepia) | historia sin lista + 3 datos / el tranvía que volvió a los 3 días | sin regalo (pedido: historia sin cortes) |
+| Galeón San José (historia completa tipo película, ejemplo 1) | Zen | A con look de cine + filtro bajo el agua | historia sin lista / los delfines tallados en los cañones | sin regalo (historia sin cortes) |

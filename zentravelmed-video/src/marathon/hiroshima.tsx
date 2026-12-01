@@ -20,12 +20,12 @@ const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 const s = (sec: number) => Math.round(sec * 30);
 const ease = Easing.bezier(0.45, 0, 0.2, 1);
 const INK = "#14141C";
-const big = (size: number, color = "#FFFFFF"): React.CSSProperties => ({ fontFamily: serif, fontWeight: 800, fontSize: size, color, lineHeight: 1, ...outline(Math.round(size / 13)) });
-const Center: React.FC<{ top: number; children: React.ReactNode; style?: React.CSSProperties }> = ({ top, children, style }) => (
+export const big = (size: number, color = "#FFFFFF"): React.CSSProperties => ({ fontFamily: serif, fontWeight: 800, fontSize: size, color, lineHeight: 1, ...outline(Math.round(size / 13)) });
+export const Center: React.FC<{ top: number; children: React.ReactNode; style?: React.CSSProperties }> = ({ top, children, style }) => (
   <div style={{ position: "absolute", top, left: 0, right: 0, textAlign: "center", ...style }}>{children}</div>
 );
 // Camera path between two points over the whole shot (frames), eased.
-const path = (f: number, a: V3, b: V3, d = 90) => lerp3(a, b, interpolate(f, [0, d], [0, 1], { ...clamp, easing: ease }));
+export const path = (f: number, a: V3, b: V3, d = 90) => lerp3(a, b, interpolate(f, [0, d], [0, 1], { ...clamp, easing: ease }));
 
 // People: 1945 (muted colours) and today's travellers (bright).
 const WORKER = { shirt: "#5C6B5A", hair: "#1B1B1F", skin: "#E2B48A" } as const;
@@ -60,20 +60,20 @@ const shotsOf = (i: number, cs: React.FC[], marks: string[]): SerieShot[] => {
 };
 
 // ---------- Film look ----------
-const Letterbox: React.FC = () => (
+export const Letterbox: React.FC = () => (
   <>
     <div style={{ position: "absolute", left: 0, right: 0, top: 0, height: 90, background: "#000000" }} />
     <div style={{ position: "absolute", left: 0, right: 0, bottom: 0, height: 90, background: "#000000" }} />
   </>
 );
-const Sepia: React.FC<{ amount?: number }> = ({ amount = 1 }) => (
+export const Sepia: React.FC<{ amount?: number }> = ({ amount = 1 }) => (
   <AbsoluteFill style={{ pointerEvents: "none" }}>
     <AbsoluteFill style={{ background: `rgba(140,100,50,${0.18 * amount})`, mixBlendMode: "multiply" }} />
     <AbsoluteFill style={{ background: `radial-gradient(circle, rgba(0,0,0,0) 50%, rgba(20,10,0,${0.5 * amount}) 100%)` }} />
   </AbsoluteFill>
 );
 // Location card typed like a film subtitle.
-const PlaceCard: React.FC<{ lines: string[]; at?: number; top?: number }> = ({ lines, at = 0, top = 300 }) => {
+export const PlaceCard: React.FC<{ lines: string[]; at?: number; top?: number }> = ({ lines, at = 0, top = 300 }) => {
   const f = useCurrentFrame();
   let used = 0;
   return (
@@ -230,7 +230,7 @@ const Bomb3D: React.FC<{ position: V3; rot?: V3; scale?: number }> = ({ position
     </mesh>
   </group>
 );
-const Clouds: React.FC<{ y?: number; drift?: number }> = ({ y = 3, drift = 0 }) => (
+export const Clouds: React.FC<{ y?: number; drift?: number }> = ({ y = 3, drift = 0 }) => (
   <group>
     {Array.from({ length: 10 }, (_, k) => (
       <mesh key={k} position={[((random(`cx${k}`) * 16 + drift) % 16) - 8, y + random(`cy${k}`) * 1.5, -4 + random(`cz${k}`) * 6]} scale={[1.6, 0.6, 1]}>
@@ -355,7 +355,7 @@ const Torii3D: React.FC<{ position?: V3; scale?: number }> = ({ position = [0, 0
     </mesh>
   </group>
 );
-const Sea: React.FC<{ color?: string }> = ({ color = "#2F7FB8" }) => {
+export const Sea: React.FC<{ color?: string }> = ({ color = "#2F7FB8" }) => {
   const f = useCurrentFrame();
   return (
     <group>
@@ -886,7 +886,7 @@ const Contacto: React.FC = () => (
   </AbsoluteFill>
 );
 
-const ZenBug: React.FC = () => (
+export const ZenBug: React.FC = () => (
   <div style={{ position: "absolute", left: 36, top: 110, display: "flex", alignItems: "center", gap: 12, pointerEvents: "none" }}>
     <div style={{ borderRadius: "50%", border: "4px solid #FFFFFF" }}>
       <Logo size={70} />
