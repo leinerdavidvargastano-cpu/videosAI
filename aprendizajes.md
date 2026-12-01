@@ -41,6 +41,15 @@ Lo que se ha aprendido haciendo cada video, para que el próximo salga mejor y m
 - Un hilo visual que se repite (la etiqueta «i7-12700H» con la parte de cada pista encerrada en su color) hace que una lista de 5 pistas se entienda sin perderse.
 - La sorpresa más fuerte es la que cambia una decisión de compra, con un dato medido (barras con los puntajes y la fuente en pantalla).
 
+## Temas de negocio (posicionamiento web, 2026-12-01)
+
+- Un tema que le sirve al dueño de un negocio (que Google lo encuentre) deja la venta casi hecha: el regalo y la venta hablan del mismo problema (página que nadie visita → TanoSoft la hace a tu medida).
+- Los datos de SEO se comprueban en la documentación oficial de Google (Search Central y la ayuda de Perfil de Empresa); no prometer «primer lugar», porque Google dice que nadie puede pagar ni pedir un mejor puesto local.
+- Nombres de herramientas en inglés: «Serch Cónsol», «Peich Spid Ínsaits» en la voz, y `pantalla` con frases de varias palabras (`"peich spid ínsaits": "PageSpeed Insights"`) para que los subtítulos salgan bien.
+- Hilo visual del estilo B: una barra de búsqueda de papel donde la frase se escribe sola en stop-motion (`useTyped` en `seo.tsx`), y resultados recortados (dirección verde, título azul). Se entiende sin explicar.
+- 1.393 caracteres → 81 s de voz → video de 1:30 con 6 puntos. Para bajar de 1:25 hay que quedarse en ~1.300.
+- En la hoja de fotogramas, un texto de una línea arriba del todo (y ≈ 330) choca con el número y la nota del regalo: mejor ponerlo abajo del dibujo (y ≈ 1.250).
+
 ## Historias (serie de curiosidades)
 
 - Lo que funcionó: personas con nombre, un problema, un intento que fracasa o un conflicto (el jefe furioso), el logro y un dato final que sorprende.

@@ -1,0 +1,62 @@
+{
+  "nota": "TanoSoft · Posicionamiento web (SEO): 6 cosas que Google revisa; sorprende la 6.ª (Google califica la versión de celular). Pedido por el usuario el 2026-12-01. Estilo B (papel recortado). Regalo: 3 herramientas gratis de Google. Próximo: cuánta RAM necesitas (pendiente desde el video del SSD). Ejecuta: npm run voz -- --video tanosoft-seo",
+  "voz": "uCQe5kObQIjtylU0HL3m",
+  "voz_nombre": "Brian C. - Professional Latin Narrator (voz fija de la serie TanoSoft)",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pantalla": {
+    "serch cónsol": "Search Console",
+    "peich spid ínsaits": "PageSpeed Insights",
+    "ram": "RAM"
+  },
+  "verificacion": "Comprobado el 2026-12-01 en la documentación de Google. (1) Para salir en Google, la página tiene que estar rastreada e indexada; si no está en el índice, no aparece (Google Search Central, 'Cómo funciona la Búsqueda de Google'). (2) Usar las palabras con las que la gente buscaría tu contenido (Google Search Central, guía de SEO para principiantes). (3) Google arma el título azul (title link) sobre todo con el elemento <title>; recomienda un título único y descriptivo por página, sin textos genéricos (developers.google.com/search/docs/appearance/title-link). (4) Core Web Vitals (velocidad de carga, respuesta y estabilidad) son usados por los sistemas de clasificación de Google como parte de la experiencia en la página (Google Search Central, 'Understanding page experience' / Core Web Vitals). (5) Perfil de Empresa en Google es gratis; el ranking local se basa en relevancia, distancia y prominencia, y Google recomienda completar la información del perfil (support.google.com/business/answer/7091). (6) Indexación centrada en dispositivos móviles: 'Google uses the mobile version of a site's content, crawled with the smartphone agent, for indexing and ranking' (developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing); Google recomienda que la versión móvil tenga el mismo contenido que la de escritorio, porque lo que solo está en escritorio no se usa. Regalo: Google Search Console (search.google.com/search-console, gratis: muestra si Google indexó tus páginas y con qué búsquedas te encuentran), PageSpeed Insights (pagespeed.web.dev, gratis: mide la velocidad en celular y computador), Google Trends (trends.google.com, gratis: qué tanto busca la gente cada palabra, por país y ciudad).",
+  "escenas": [
+    {
+      "pieza": "Gancho",
+      "texto": "¿Tienes página web y nadie te encuentra en Google? Son seis cosas que Google revisa, y la sexta casi nadie la sabe. Al final te regalo tres herramientas gratis."
+    },
+    {
+      "pieza": "1 · Que te tenga",
+      "texto": "Uno: que Google te tenga guardado. Es como una biblioteca: si tu libro no está en el estante, nadie lo encuentra."
+    },
+    {
+      "pieza": "2 · Palabras",
+      "texto": "Dos: escribe como busca tu cliente. Nadie busca «soluciones integrales»; busca «arreglo de celulares en Medellín»."
+    },
+    {
+      "pieza": "3 · Título",
+      "texto": "Tres: cada página con su propio título, el que sale en azul. «Inicio» no dice nada; «Panadería en Bello, pan de bono», sí."
+    },
+    {
+      "pieza": "Seguir",
+      "texto": "¿Te está sirviendo? Dale seguir a TanoSoft, que de esto hay mucho más."
+    },
+    {
+      "pieza": "4 · Velocidad",
+      "texto": "Cuatro: velocidad. Google tiene en cuenta si tu página carga rápido. Y la gente también: si se demora, se va."
+    },
+    {
+      "pieza": "5 · Mapa",
+      "texto": "Cinco: si tienes local, crea tu Perfil de Empresa en Google. Es gratis, y es lo que sale en el mapa."
+    },
+    {
+      "pieza": "6 · Celular (sorpresa)",
+      "texto": "Y la seis, la que casi nadie sabe: Google lee y califica tu página como se ve en el celular, no en el computador. Si algo solo aparece en el computador, Google no lo tiene en cuenta."
+    },
+    {
+      "pieza": "Regalo",
+      "texto": "Tu regalo, tres herramientas gratis: Serch Cónsol, para ver si Google te tiene; Peich Spid Ínsaits, para medir la velocidad; y Google Trends, para ver qué busca la gente. Tómale captura."
+    },
+    {
+      "pieza": "Venta",
+      "texto": "¿Tu negocio no tiene página, o tiene una que nadie visita? En TanoSoft la hacemos a tu medida, rápida y cómoda en el celular."
+    },
+    {
+      "pieza": "Próximo video",
+      "texto": "Y te debo uno: en el próximo video, cuánta memoria ram necesitas de verdad. Dale seguir y te llega apenas salga."
+    }
+  ]
+}
