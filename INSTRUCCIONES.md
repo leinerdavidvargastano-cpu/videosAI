@@ -14,6 +14,7 @@ Todo lo que el usuario ha pedido, en un solo lugar. Se aplica a **todos** los vi
 ## Aprender a hacer mejores videos (2026-12-01)
 
 - El usuario dijo que los videos están «muy sencillos». Antes de cada video, leer [aprendiendo-a-hacer-mejores-videos.md](aprendiendo-a-hacer-mejores-videos.md): ahí está todo lo que manda para mejorar (empezando por los 16 efectos) y la regla de usar al menos 6 efectos distintos por video.
+- **Voltear el video** (2026-12-01): lo más explosivo va en el primer segundo (en voz y en imagen) y enseguida una pregunta que solo se responde si se quedan; el video es una cadena de pregunta → respuesta → nueva pregunta. Prohibido arrancar con saludo, fecha o lugar.
 
 ## Ejemplos del usuario (2026-11-30)
 
