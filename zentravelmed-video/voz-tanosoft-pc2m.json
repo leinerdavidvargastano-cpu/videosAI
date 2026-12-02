@@ -1,0 +1,73 @@
+{
+  "nota": "TanoSoft · Armar un PC de cerca de 2 millones (prompt maestro del usuario, 2026-12-02; guion aprobado con «Sí, hazlo»). Prometido al final de Intel o Ryzen. Estilo D (fotos reales de las piezas exactas, animadas) + 3D. Paso a paso de 6 piezas; sorprende que el procesador ya trae video y disipador. Regalo: la lista completa con tienda y precio para pantallazo + truco de la BIOS. Próximo: curiosidad, el primer mensaje de internet. Ejecuta: npm run voz -- --video tanosoft-pc2m",
+  "voz": "uCQe5kObQIjtylU0HL3m",
+  "voz_nombre": "Brian C. - Professional Latin Narrator (voz fija de la serie TanoSoft)",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pantalla": {
+    "Ráizen cinco cinco mil seiscientos ge te": "Ryzen 5 5600GT",
+    "cinco mil seiscientos ge te": "5600GT",
+    "a quinientos veinte eme ka ve dos": "A520M K V2",
+    "a eme cuatro": "AM4",
+    "ene ve tres": "NV3",
+    "ene ve eme e": "NVMe",
+    "pe ce i e": "PCIe",
+    "pe ce": "PC",
+    "ochenta plus bronce": "80 Plus Bronze",
+    "micro a te equis": "micro ATX",
+    "sesenta y seis trece": "6613",
+    "Gigabait": "Gigabyte",
+    "maus": "mouse",
+    "bíos": "BIOS"
+  },
+  "verificacion": "Comprobado el 2026-12-02. Piezas y precios: los da el usuario (no se cambian); suma 670.000 + 357.000 + 400.000 + 340.000 + 195.415 + 89.500 = 2.051.915 (se pasa por 51.915). Ryzen 5 5600GT: 6 núcleos, 12 hilos, AM4, gráficos Radeon integrados, DDR4-3200 (nanoreview; Memory Express; AMD, página de drivers del 5600GT); en caja trae el disipador Wraith Stealth (Micro Center; lista de AMD de procesadores con disipador incluido). Gigabyte A520M K V2: AM4, soporta Ryzen 5000 G; 2 ranuras DDR4 en doble canal hasta 64 GB; 1 M.2 2280 PCIe 3.0 x4; 4 SATA (gigabyte.com, rev 1.0 y 1.1). El 5600GT salió el 8-ene-2024: una placa con BIOS vieja puede no reconocerlo y no encontré Q-Flash Plus → pedirla con BIOS actualizada (últimas: F7d rev 1.0, F2d rev 1.2, 17-nov-2026, soporte Gigabyte). Kingston NV3 500 GB: M.2 2280 NVMe PCIe 4.0 x4, hasta 5000/3000 MB/s (B&H; Tom's Hardware) → en esta placa trabaja a velocidad PCIe 3.0, por eso no se dice su velocidad. Fuente Unitec 550 W: 80 Plus Bronze según la tienda y la caja (The Mark); no encontré ficha oficial → «anunciada como». Gabinete Unitec 6613: micro-ATX/ITX, sin fuente ni ventiladores instalados (publicación de Mercado Libre MCO-872489168). Próximo video: el primer mensaje de ARPANET (29-oct-1969) solo alcanzó a mandar «LO» antes de que el sistema se cayera (Leonard Kleinrock, UCLA).",
+  "escenas": [
+    {
+      "pieza": "Gancho",
+      "texto": "Dos millones cincuenta y un mil pesos: eso cuesta este pe ce completo. ¿Creías que necesitabas cuatro o cinco millones? Aguanta hasta el final: ahí te dejo la lista con tienda y precio para guardarla."
+    },
+    {
+      "pieza": "1 · Procesador",
+      "texto": "Empezamos por el cerebro: el AMD Ráizen cinco cinco mil seiscientos ge te. Seis núcleos, doce hilos y gráficos integrados: arrancas sin comprar tarjeta de video. Y en la caja trae su propio disipador."
+    },
+    {
+      "pieza": "2 · Board",
+      "texto": "Todo se conecta a la Gigabait a quinientos veinte eme ka ve dos, una placa a eme cuatro: el punto donde se une todo el sistema."
+    },
+    {
+      "pieza": "3 · RAM",
+      "texto": "Memoria: dieciséis gigas en dos módulos de ocho, a tres mil doscientos megahercios. Las dos ranuras quedan llenas y trabajan en doble canal, para tener varias aplicaciones abiertas."
+    },
+    {
+      "pieza": "Seguir",
+      "texto": "¿Ya lo vas armando en la cabeza? Sigue a TanoSoft, que faltan tres piezas."
+    },
+    {
+      "pieza": "4 · SSD",
+      "texto": "Para el sistema, los programas y tus archivos: un Kingston ene ve tres de quinientos gigas, ene ve eme e. Es un disco pe ce i e cuatro, pero esta placa lo usa a velocidad pe ce i e tres. Funciona igual, solo que no llega a su tope."
+    },
+    {
+      "pieza": "5 · Fuente y gabinete",
+      "texto": "La energía la da una fuente Unitec de quinientos cincuenta vatios, anunciada como ochenta plus bronce. Y todo va en un gabinete micro a te equis Unitec sesenta y seis trece. Ojo: viene vacío, sin fuente y sin ventiladores."
+    },
+    {
+      "pieza": "Resultado",
+      "texto": "Y así queda: un pe ce por cerca de dos millones, para estudiar, trabajar, programar y el día a día, y que puedes mejorar después. Eso sí: se pasa por cincuenta y un mil pesos, y no incluye monitor, teclado, maus ni Windows."
+    },
+    {
+      "pieza": "Regalo",
+      "texto": "Ahí está la lista con tienda y precio: hazle pantallazo. Y el truco: antes de pagar la placa, pregunta si trae la bíos actualizada para el cinco mil seiscientos ge te."
+    },
+    {
+      "pieza": "Venta",
+      "texto": "Un buen pe ce se arma escogiendo cada pieza para lo que vas a hacer. Así creamos el software en TanoSoft: a la medida, con lo que tu negocio necesita y nada de más."
+    },
+    {
+      "pieza": "Próximo video",
+      "texto": "¿Tú qué le cambiarías? Te leo en los comentarios. En el próximo video, una historia: el primer mensaje de internet, que solo alcanzó a mandar dos letras. Sigue a TanoSoft para verlo."
+    }
+  ]
+}

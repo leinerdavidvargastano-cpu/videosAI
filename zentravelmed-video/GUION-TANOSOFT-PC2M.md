@@ -1,6 +1,6 @@
 # TanoSoft · Armar un PC de ~2 millones (vertical 9:16, estilo D + 3D)
 
-**Estado: BORRADOR para aprobar.** No se genera voz ni se produce nada hasta que el usuario diga «hazlo».
+**Estado: PRODUCIDO (2026-12-02).** Aprobado con «Sí, hazlo». Render: `out/tanosoft-pc2m-final.mp4` · miniatura `miniaturas/pc2m.png`.
 
 Prompt maestro del 2026-12-02 (guardado en `prompts/README.md`). Es el video que se prometió al final de *Intel o Ryzen*. Composición prevista: `TanoSoft-PC2M` (`src/tanosoft/serie/pc2m.tsx`) · voz `voz-tanosoft-pc2m.json` (Brian C., `eleven_v3`, 1.2) · miniatura `Miniatura-PC2M`.
 
@@ -8,7 +8,7 @@ Prompt maestro del 2026-12-02 (guardado en `prompts/README.md`). Es el video que
 - **Tipo:** paso a paso de 6 piezas, sin lista numerada de "sorpresa". El dato que sorprende es que **el procesador ya trae disipador y video**: no hace falta comprar ni tarjeta gráfica ni ventilador para el procesador.
 - **Regalo:** la lista completa (pieza, tienda y precio) en una sola imagen para tomar captura, más un truco de compra. Es de tipo distinto al anterior (frases útiles).
 - **Marca de agua:** «TANOSOFT» arriba a la derecha, ~70 % de opacidad, en todo el video y en las transiciones. Si el usuario manda el logo oficial, se usa sin alterarlo.
-- **Duración estimada:** ~95 s + 3 s de aire al final.
+- **Duración real:** 2:04 (124 s con 3 s de aire al final). Se calculó ~95 s, pero la voz con siglas deletreadas salió más larga.
 
 ## Datos comprobados (2026-12-02)
 
@@ -50,7 +50,7 @@ Prompt maestro del 2026-12-02 (guardado en `prompts/README.md`). Es el video que
 | 7 · 68–82 s · Resultado | «Y así queda: un PC por cerca de dos millones, pensado para estudiar, trabajar, programar y el día a día, y que puedes mejorar después.» | El despiece del cuadro 1 se arma al revés y queda el PC cerrado. Se imprime la tabla como un recibo. Vertigo sobre el total. | Tabla de las 6 piezas · TOTAL $2.051.915 · «Se pasa por $51.915» · «Sin monitor, teclado, mouse ni Windows» · «Precios de dic. 2026» | Vertigo (03) | impresora + golpe |
 | Regalo · 82–88 s | «Ahí está la lista con tienda y precio: hazle pantallazo. Y el truco: antes de pagar la board, pregunta si trae la BIOS actualizada para el 5600GT.» | La tabla queda quieta 3 s para la captura. Sello «PREGUNTA ANTES DE PAGAR». | Lista completa + «¿BIOS actualizada para 5600GT?» | — | cámara de foto |
 | Venta · 88–92 s | «Un buen PC se arma escogiendo cada pieza para lo que vas a hacer. Así creamos el software en TanoSoft: a la medida, con lo que tu negocio necesita y nada de más.» | Las piezas del PC se convierten en ventanas de un programa que se arma. | TanoSoft · Software a tu medida | Transición de la pieza al programa | — |
-| Cierre · 92–98 s | «¿Tú qué le cambiarías? Te leo en los comentarios. En el próximo video: [tema por elegir]. Sigue a TanoSoft.» | PC terminado con luz de cine. Logo TanoSoft en 3D. 3 s de aire. | ¿QUÉ LE CAMBIARÍAS? | Logo 3D | riser + golpe final |
+| Cierre · 92–98 s | «¿Tú qué le cambiarías? Te leo en los comentarios. En el próximo video, una historia: el primer mensaje de internet, que solo alcanzó a mandar dos letras. Sigue a TanoSoft para verlo.» | PC terminado con luz de cine. Logo TanoSoft en 3D. 3 s de aire. | ¿QUÉ LE CAMBIARÍAS? | Logo 3D | riser + golpe final |
 
 **Efectos (9 de los 16):** 02, 03, 06, 10, 11, 12, 14, 15 y 16. Ninguno se repite seguido.
 **Música:** tecnológica instrumental sin derechos, baja cuando habla la voz.
@@ -71,9 +71,8 @@ Prompt maestro del 2026-12-02 (guardado en `prompts/README.md`). Es el video que
 - **Logo:** TanoSoft con «Software a tu medida».
 - **Diseño:** alto contraste, todo lo importante al centro. También va como cuadro 0 del video.
 
-## Falta del usuario
+## Decisiones tomadas sin respuesta del usuario
 
-1. **Fotos y video reales.** Hacen falta fotos reales de las piezas exactas y tomas reales del armado. ¿Tienes las piezas para tomarles fotos o grabar el armado? Si no, se usan las fotos oficiales de los fabricantes, con crédito y fuera del repo.
-2. **Logo oficial de TanoSoft** para la marca de agua y el cierre.
-3. **Tema del próximo video.** Toca una curiosidad, por la alternancia de series. Sugerencia: «el primer mensaje de internet, que se cayó en la segunda letra», que quedó prometido en el video del bug.
-4. **Visto bueno** a los cambios y al guion → «hazlo».
+1. **Fotos:** no llegaron fotos propias. Se usaron fotos de fabricante y de tiendas, con crédito en pantalla y fuera del repo (`public/pc2m/`): Gigabyte (board), publicación de tienda en Amazon y Buyn (procesador), PCH Connect y Visão VIP (RAM), Dynaquest y AAA Wave (SSD), The Mark (fuente), Mercado Libre (gabinete).
+2. **Logo:** no llegó el logo oficial. La marca de agua es el texto «TANOSOFT» (70 %) y el cierre usa el TanoMark de la serie. Si llega el logo oficial, se cambia en `Watermark` de `src/tanosoft/serie/pc2m.tsx`.
+3. **Próximo video:** curiosidad del primer mensaje de internet (ARPANET, 29-oct-1969, solo alcanzó a mandar «LO»).

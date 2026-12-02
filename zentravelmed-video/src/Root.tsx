@@ -56,6 +56,7 @@ import { MiniSsd, TanoSsd } from "./tanosoft/serie/ssd";
 import { MiniSeo, TanoSeo } from "./tanosoft/serie/seo";
 import { MiniRam, TanoRam } from "./tanosoft/serie/ram";
 import { MiniIntelRyzen, TanoIntelRyzen } from "./tanosoft/serie/intelryzen";
+import { MiniPc2m, TanoPc2m } from "./tanosoft/serie/pc2m";
 import { EdayInsumos, MiniEdayInsumos } from "./edaycopy/insumos";
 import { EdayErrores, MiniEdayErrores } from "./edaycopy/errores";
 import { EdayExtintor, MiniEdayExtintor } from "./edaycopy/extintor";
@@ -187,6 +188,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="TanoSoft-Seo" component={withCover(TanoSeo.Component, MiniSeo)} width={1080} height={1920} fps={30} durationInFrames={TanoSeo.total} />
       <Composition id="TanoSoft-Ram" component={withCover(TanoRam.Component, MiniRam)} width={1080} height={1920} fps={30} durationInFrames={TanoRam.total} />
       <Composition id="TanoSoft-IntelRyzen" component={withCover(TanoIntelRyzen.Component, MiniIntelRyzen)} width={1080} height={1920} fps={30} durationInFrames={TanoIntelRyzen.total} />
+      <Composition id="TanoSoft-PC2M" component={withCover(TanoPc2m.Component, MiniPc2m)} width={1080} height={1920} fps={30} durationInFrames={TanoPc2m.total} />
       <Composition id="EdayCopy-Insumos" component={withCover(EdayInsumos.Component, MiniEdayInsumos)} width={1080} height={1920} fps={30} durationInFrames={EdayInsumos.total} />
       <Composition id="EdayCopy-Errores" component={withCover(EdayErrores.Component, MiniEdayErrores)} width={1080} height={1920} fps={30} durationInFrames={EdayErrores.total} />
       <Composition id="EdayCopy-Extintor" component={withCover(EdayExtintor.Component, MiniEdayExtintor)} width={1080} height={1920} fps={30} durationInFrames={EdayExtintor.total} />
@@ -235,6 +237,7 @@ export const RemotionRoot: React.FC = () => {
         <Still id="Miniatura-Seo" component={MiniSeo} width={1080} height={1920} />
         <Still id="Miniatura-Ram" component={MiniRam} width={1080} height={1920} />
         <Still id="Miniatura-IntelRyzen" component={MiniIntelRyzen} width={1080} height={1920} />
+        <Still id="Miniatura-PC2M" component={MiniPc2m} width={1080} height={1920} />
         <Still id="Miniatura-Logos" component={MiniLogos} width={1080} height={1920} />
       </Folder>
 

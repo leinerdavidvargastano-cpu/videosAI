@@ -153,3 +153,14 @@ Lo que se ha aprendido haciendo cada video, para que el próximo salga mejor y m
 - **Wikimedia**: bajar en tamaños estándar de miniatura (`/thumb/a/ab/Archivo/1920px-Archivo`, si falla 1280 o 960); el archivo original da **429**. Dejar 3–4 s entre descargas. **Openverse** limita las búsquedas anónimas (se bloquea ~10 h tras unas 20 búsquedas seguidas): buscar pocas y con términos simples.
 - Fotos panorámicas en vertical: para ver un lugar entero (la caldera de Santorini) usar `contain` sobre un fondo del mismo color, no `cover`.
 - Earshot para sonidos nuevos (`public/sfx/zen/`: agua, volcán, aeropuerto, llave); recortarlos a 4 s con ffmpeg.
+
+## PC de 2 millones (TanoSoft, estilo D + 3D, 2026-12-02)
+
+- **Fotos de la pieza exacta cuando las tiendas bloquean**: Mercado Libre pide inicio de sesión, Newegg muestra un control de Cloudflare (no se salta) y curl recibe 403 en Gigabyte, AMD y Kingston. Lo que sí funcionó: la galería del fabricante en el navegador integrado y **Bing Imágenes** (el atributo `m` de cada `a.iusc` trae `murl`, la URL directa del CDN de la tienda). Revisar en cada foto que diga el modelo exacto (ej. «5600GT», no «5600G»). Las fotos de terceros van en `public/pc2m/` (en `.gitignore`) y con crédito en pantalla.
+- **La foto real como textura 3D**: la board es un plano con la foto de Gigabyte, y la CPU, la RAM y el SSD en 3D caen sobre el socket y las ranuras reales (posiciones medidas con una cuadrícula sobre la foto). Dos trampas:
+  - el `ThreeCanvas` de Remotion **solo repinta cuando cambia el cuadro**: si la textura carga después, el cuadro sale sin la foto. Hay que llamar `advance()` de `useThree` cuando llega la textura y soltar el `delayRender` un cuadro después (`useTex` en `pc2m.tsx`);
+  - con `meshStandardMaterial` las luces lavan la foto: usar `meshBasicMaterial` con `toneMapped={false}`.
+- **Duración**: el cálculo de 0,058 s por carácter dio ~95 s y el video quedó en **2:04** (la voz de este guion, con siglas deletreadas, es más lenta). Medir con la voz generada antes de prometer la duración.
+- **Música**: freesound tiene pistas CC0 que sí pueden ir al repo (`public/music/tech.mp3`, «Free EDM Song» de Seth_Makes_Sounds, recortada los primeros 7,3 s).
+- **Marca de agua del prompt** («TANOSOFT» arriba a la derecha, 70 %): se dibuja fuera de `Serie.Component`, como en Zen, para que no desaparezca en las transiciones.
+- Los títulos de arriba van desde y ≈ 230: más arriba chocan con la marca TanoSoft de la esquina.
