@@ -114,3 +114,28 @@ Lista de un reel que plantea que "Claude sin skills no rinde". **Ninguna está r
 - **En Windows:** la guía usa un enlace simbólico (`ln -s`); en su lugar se copia la carpeta entera (con `helpers/` junto a `SKILL.md`) en `C:\Users\<tu-usuario>\.claude\skills\video-use`.
 - **Con tus otras herramientas:** Video Use corta, pone color, subtítulos y animaciones. Después, Real SFX pone los sonidos de `sonidos/`.
 - **Estado:** revisada, sin instalar.
+
+## Instalación en la nube (Claude Code en la web, 2026-12-01)
+
+Pedido por el usuario: «instala esto» (Openverse, Real SFX y Earshot), para usarlos al hacer los videos en la nube.
+
+- **Entorno `videosAI`** (personal, solo para este repo): deja entrar a `api.openverse.org` y a las fuentes de sus sonidos (`cdn.freesound.org`, `freesound.org`, `prod-1.storage.jamendo.com`, `upload.wikimedia.org`), además de Higgsfield. La clave de ElevenLabs quedó guardada también en este entorno.
+- **Openverse:** se usa por su API, sin instalar nada: `https://api.openverse.org/v1/audio/?q=cannon&license_type=commercial`. Las vistas previas de Freesound (`cdn.freesound.org/previews/…-hq.mp3`) se descargan directo; revisar siempre la licencia de cada resultado.
+- **Real SFX:** copiado en el repo, en `.claude/skills/real-sfx` (versión revisada `edbefcb`), con `sonidos/` como biblioteca principal (`python scripts/setup.py check`: 25 sonidos indexados, uisfx ok). Por estar en el repo, cualquier sesión en la nube lo tiene sin reinstalar.
+- **Earshot:** `pip install "earshot @ git+https://github.com/Leonxlnx/earshot@7a7f7c5"` (versión revisada). Probado: `python -m earshot make "a cannon shot from an old wooden ship"` generó un cañonazo de 4,4 s.
+- **Script de arranque del entorno:** instala Earshot y las dependencias de Remotion (`npm ci` en `zentravelmed-video`) en cada sesión nueva. Todavía no se ha probado en una sesión nueva.
+
+## Estudio de animación: 4 repos gratis (2026-12-01)
+
+Pedido por el usuario («instala esto también», imagen en `referencias/4-repos-estudio-animacion.png` de la rama de Remotion). Revisados antes de instalar: no se encontró nada malicioso. Los scripts solo llaman a herramientas locales (ffmpeg, ffprobe, node) y a las APIs de HeyGen o Gemini cuando se les da una clave.
+
+| Repo | Versión revisada | Licencia | Qué es | Dónde quedó |
+|---|---|---|---|---|
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | `3b86514` | Apache 2.0 | Videos hechos con HTML: escribir la escena como página web y renderizarla. Trae ~450 bloques listos (transiciones, títulos, subtítulos, 3D, cámaras) y estilos de explicativos (collage, ciencia animada, 3D) | 8 skills en `.claude/skills/` (`hyperframes`, `hyperframes-cli`, `hyperframes-registry`, `media-use`, `style-sampling`, `reverse-any-video`, `remotion-to-hyperframes`, `figma`, `slideshow`); el programa con `npx hyperframes` (0.10.4) |
+| [greensock/gsap-skills](https://github.com/greensock/gsap-skills) | `aed9cfd` | MIT | Las skills oficiales de GSAP, la librería de animación web más usada: líneas de tiempo, easing, SplitText, SVG | 8 skills `gsap-*` en `.claude/skills/` |
+| [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | `28c4648` | Apache 2.0 | Videos cinematográficos con **Remotion** (lo mismo que ya usamos): 104 «recetas de plano», una plantilla y diseño de sonido | `.claude/skills/video-shotcraft` (sin fotos del README ni traducciones) |
+| [ahujasid/blender-mcp](https://github.com/ahujasid/blender-mcp) (ahora `mcp-for-blender`) | — | MIT | Conecta Claude con **Blender abierto en tu computador** | En la nube no hay Blender con ventana, así que en vez del MCP se instaló **Blender 5.3 como módulo de Python** (`bpy`), que da el mismo control por código |
+
+- **HyperFrames:** las estadísticas anónimas de uso (PostHog) quedaron desactivadas con `npx hyperframes telemetry disable`; además, la red del entorno no deja pasar a PostHog.
+- **Blender en la nube:** `uv venv /opt/blender-venv --python 3.13 && VIRTUAL_ENV=/opt/blender-venv uv pip install bpy==5.3.0` (~1 GB, no queda entre sesiones). Solo funciona el motor **Cycles** por CPU: EEVEE necesita tarjeta gráfica y aquí no hay. Prueba: imagen de 540×960 con 32 muestras en ~8 s, con reflejos en el agua, sombras suaves y metal. Para un video entero es lento (horas), así que sirve para **planos clave, fondos y miniaturas**, no para renderizar 2.500 cuadros.
+- **Blender MCP en tu computador:** si quieres manejar Blender desde Claude Code en tu PC, se instala el add-on `addon.py` del repo en Blender y el servidor con `uvx blender-mcp` en la configuración de MCP (instrucciones en el README del repo).

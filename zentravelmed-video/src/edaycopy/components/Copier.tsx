@@ -25,7 +25,7 @@ export const EdayLogo: React.FC<{ width: number }> = ({ width }) => (
       display: "flex",
     }}
   >
-    <Img src={staticFile("logo-edaycopy.png")} style={{ width, height: (width * 137) / 191 }} />
+    <Img src={staticFile("logo-edaycopy-hd.png")} style={{ width, height: (width * 1129) / 1400 }} />
   </div>
 );
 

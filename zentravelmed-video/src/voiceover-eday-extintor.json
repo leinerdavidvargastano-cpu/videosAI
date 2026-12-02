@@ -1,0 +1,1122 @@
+{
+  "seconds": [
+    11.31,
+    10.92,
+    7.81,
+    7.47,
+    3.71,
+    12.51,
+    6.53,
+    8.52,
+    7.16,
+    8.28
+  ],
+  "words": [
+    [
+      {
+        "w": "¿Sabías",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "w": "que",
+        "start": 0.5,
+        "end": 0.56
+      },
+      {
+        "w": "la",
+        "start": 0.613,
+        "end": 0.72
+      },
+      {
+        "w": "primera",
+        "start": 0.76,
+        "end": 1.04
+      },
+      {
+        "w": "fotocopiadora",
+        "start": 1.1,
+        "end": 1.92
+      },
+      {
+        "w": "de",
+        "start": 1.947,
+        "end": 2
+      },
+      {
+        "w": "oficina",
+        "start": 2.053,
+        "end": 2.56
+      },
+      {
+        "w": "venía",
+        "start": 2.64,
+        "end": 3.04
+      },
+      {
+        "w": "con",
+        "start": 3.1,
+        "end": 3.28
+      },
+      {
+        "w": "su",
+        "start": 3.36,
+        "end": 3.52
+      },
+      {
+        "w": "propio",
+        "start": 3.577,
+        "end": 3.92
+      },
+      {
+        "w": "extintor?",
+        "start": 4,
+        "end": 5.12
+      },
+      {
+        "w": "Y",
+        "start": 5.28,
+        "end": 5.44
+      },
+      {
+        "w": "no",
+        "start": 5.52,
+        "end": 5.68
+      },
+      {
+        "w": "era",
+        "start": 5.72,
+        "end": 5.84
+      },
+      {
+        "w": "de",
+        "start": 5.867,
+        "end": 5.92
+      },
+      {
+        "w": "adorno.",
+        "start": 5.973,
+        "end": 6.8
+      },
+      {
+        "w": "Quédate,",
+        "start": 6.88,
+        "end": 7.52
+      },
+      {
+        "w": "que",
+        "start": 7.54,
+        "end": 7.6
+      },
+      {
+        "w": "al",
+        "start": 7.627,
+        "end": 7.68
+      },
+      {
+        "w": "final",
+        "start": 7.733,
+        "end": 8
+      },
+      {
+        "w": "te",
+        "start": 8.027,
+        "end": 8.08
+      },
+      {
+        "w": "doy",
+        "start": 8.133,
+        "end": 8.32
+      },
+      {
+        "w": "un",
+        "start": 8.347,
+        "end": 8.4
+      },
+      {
+        "w": "truco",
+        "start": 8.427,
+        "end": 8.8
+      },
+      {
+        "w": "para",
+        "start": 8.848,
+        "end": 9.04
+      },
+      {
+        "w": "que",
+        "start": 9.08,
+        "end": 9.2
+      },
+      {
+        "w": "la",
+        "start": 9.227,
+        "end": 9.28
+      },
+      {
+        "w": "tuya",
+        "start": 9.36,
+        "end": 9.76
+      },
+      {
+        "w": "nunca",
+        "start": 9.84,
+        "end": 10.24
+      },
+      {
+        "w": "se",
+        "start": 10.293,
+        "end": 10.4
+      },
+      {
+        "w": "recaliente.",
+        "start": 10.467,
+        "end": 11.28
+      }
+    ],
+    [
+      {
+        "w": "Era",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "el",
+        "start": 0.187,
+        "end": 0.24
+      },
+      {
+        "w": "1959.",
+        "start": 0.28,
+        "end": 1.04
+      },
+      {
+        "w": "Xerox",
+        "start": 1.24,
+        "end": 1.84
+      },
+      {
+        "w": "lanzó",
+        "start": 1.936,
+        "end": 2.4
+      },
+      {
+        "w": "la",
+        "start": 2.453,
+        "end": 2.56
+      },
+      {
+        "w": "914:",
+        "start": 2.613,
+        "end": 4.16
+      },
+      {
+        "w": "la",
+        "start": 4.187,
+        "end": 4.24
+      },
+      {
+        "w": "primera",
+        "start": 4.29,
+        "end": 4.64
+      },
+      {
+        "w": "que",
+        "start": 4.68,
+        "end": 4.8
+      },
+      {
+        "w": "copiaba",
+        "start": 4.86,
+        "end": 5.2
+      },
+      {
+        "w": "en",
+        "start": 5.227,
+        "end": 5.28
+      },
+      {
+        "w": "papel",
+        "start": 5.347,
+        "end": 5.68
+      },
+      {
+        "w": "normal",
+        "start": 5.749,
+        "end": 6.16
+      },
+      {
+        "w": "con",
+        "start": 6.22,
+        "end": 6.4
+      },
+      {
+        "w": "solo",
+        "start": 6.448,
+        "end": 6.64
+      },
+      {
+        "w": "apretar",
+        "start": 6.693,
+        "end": 7.12
+      },
+      {
+        "w": "un",
+        "start": 7.173,
+        "end": 7.28
+      },
+      {
+        "w": "botón.",
+        "start": 7.34,
+        "end": 7.84
+      },
+      {
+        "w": "Las",
+        "start": 8,
+        "end": 8.48
+      },
+      {
+        "w": "oficinas",
+        "start": 8.533,
+        "end": 9.12
+      },
+      {
+        "w": "se",
+        "start": 9.173,
+        "end": 9.28
+      },
+      {
+        "w": "volvieron",
+        "start": 9.34,
+        "end": 9.84
+      },
+      {
+        "w": "locas",
+        "start": 9.9,
+        "end": 10.24
+      },
+      {
+        "w": "con",
+        "start": 10.28,
+        "end": 10.4
+      },
+      {
+        "w": "ella.",
+        "start": 10.464,
+        "end": 10.88
+      }
+    ],
+    [
+      {
+        "w": "Pero",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "tenía",
+        "start": 0.227,
+        "end": 0.56
+      },
+      {
+        "w": "un",
+        "start": 0.587,
+        "end": 0.64
+      },
+      {
+        "w": "problema:",
+        "start": 0.702,
+        "end": 1.76
+      },
+      {
+        "w": "por",
+        "start": 1.8,
+        "end": 1.92
+      },
+      {
+        "w": "dentro",
+        "start": 1.977,
+        "end": 2.32
+      },
+      {
+        "w": "trabajaba",
+        "start": 2.377,
+        "end": 2.88
+      },
+      {
+        "w": "con",
+        "start": 2.94,
+        "end": 3.12
+      },
+      {
+        "w": "tanto",
+        "start": 3.213,
+        "end": 3.68
+      },
+      {
+        "w": "calor,",
+        "start": 3.747,
+        "end": 4.56
+      },
+      {
+        "w": "que",
+        "start": 4.58,
+        "end": 4.64
+      },
+      {
+        "w": "a",
+        "start": 4.68,
+        "end": 4.72
+      },
+      {
+        "w": "veces…",
+        "start": 4.907,
+        "end": 6.32
+      },
+      {
+        "w": "se",
+        "start": 6.4,
+        "end": 6.56
+      },
+      {
+        "w": "prendía",
+        "start": 6.613,
+        "end": 7.04
+      },
+      {
+        "w": "en",
+        "start": 7.067,
+        "end": 7.12
+      },
+      {
+        "w": "llamas.",
+        "start": 7.173,
+        "end": 7.76
+      }
+    ],
+    [
+      {
+        "w": "¿Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "la",
+        "start": 0.133,
+        "end": 0.24
+      },
+      {
+        "w": "solución",
+        "start": 0.3,
+        "end": 0.8
+      },
+      {
+        "w": "de",
+        "start": 0.827,
+        "end": 0.88
+      },
+      {
+        "w": "Xerox?",
+        "start": 0.96,
+        "end": 1.52
+      },
+      {
+        "w": "Meter",
+        "start": 1.64,
+        "end": 2.24
+      },
+      {
+        "w": "en",
+        "start": 2.267,
+        "end": 2.32
+      },
+      {
+        "w": "la",
+        "start": 2.347,
+        "end": 2.4
+      },
+      {
+        "w": "caja",
+        "start": 2.44,
+        "end": 2.72
+      },
+      {
+        "w": "un",
+        "start": 2.773,
+        "end": 2.88
+      },
+      {
+        "w": "extintor",
+        "start": 2.96,
+        "end": 3.52
+      },
+      {
+        "w": "pequeñito,",
+        "start": 3.573,
+        "end": 4.4
+      },
+      {
+        "w": "al",
+        "start": 4.427,
+        "end": 4.48
+      },
+      {
+        "w": "que",
+        "start": 4.52,
+        "end": 4.64
+      },
+      {
+        "w": "llamaban",
+        "start": 4.688,
+        "end": 5.28
+      },
+      {
+        "w": "el",
+        "start": 5.387,
+        "end": 5.6
+      },
+      {
+        "w": "eliminador",
+        "start": 5.669,
+        "end": 6.32
+      },
+      {
+        "w": "de",
+        "start": 6.373,
+        "end": 6.48
+      },
+      {
+        "w": "quemaduras.",
+        "start": 6.528,
+        "end": 7.44
+      }
+    ],
+    [
+      {
+        "w": "Si",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "te",
+        "start": 0.133,
+        "end": 0.24
+      },
+      {
+        "w": "gustan",
+        "start": 0.288,
+        "end": 0.56
+      },
+      {
+        "w": "estas",
+        "start": 0.613,
+        "end": 0.88
+      },
+      {
+        "w": "historias,",
+        "start": 0.926,
+        "end": 1.68
+      },
+      {
+        "w": "sigue",
+        "start": 1.747,
+        "end": 2.08
+      },
+      {
+        "w": "a",
+        "start": 2.16,
+        "end": 2.24
+      },
+      {
+        "w": "EdayCopy",
+        "start": 2.32,
+        "end": 3.32
+      },
+      {
+        "w": "Digital.",
+        "start": 3.365,
+        "end": 3.68
+      }
+    ],
+    [
+      {
+        "w": "Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "lo",
+        "start": 0.133,
+        "end": 0.24
+      },
+      {
+        "w": "más",
+        "start": 0.32,
+        "end": 0.56
+      },
+      {
+        "w": "loco:",
+        "start": 0.64,
+        "end": 1.04
+      },
+      {
+        "w": "según",
+        "start": 1.147,
+        "end": 1.68
+      },
+      {
+        "w": "cuentan,",
+        "start": 1.733,
+        "end": 2.4
+      },
+      {
+        "w": "se",
+        "start": 2.453,
+        "end": 2.56
+      },
+      {
+        "w": "prendía",
+        "start": 2.613,
+        "end": 2.96
+      },
+      {
+        "w": "con",
+        "start": 3.02,
+        "end": 3.2
+      },
+      {
+        "w": "hojas",
+        "start": 3.227,
+        "end": 3.52
+      },
+      {
+        "w": "llenas",
+        "start": 3.568,
+        "end": 3.92
+      },
+      {
+        "w": "de",
+        "start": 3.947,
+        "end": 4
+      },
+      {
+        "w": "ceros",
+        "start": 4.08,
+        "end": 4.48
+      },
+      {
+        "w": "y",
+        "start": 4.56,
+        "end": 4.64
+      },
+      {
+        "w": "de",
+        "start": 4.693,
+        "end": 4.8
+      },
+      {
+        "w": "letras",
+        "start": 4.88,
+        "end": 5.36
+      },
+      {
+        "w": "o.",
+        "start": 5.52,
+        "end": 5.84
+      },
+      {
+        "w": "Y",
+        "start": 6.08,
+        "end": 6.32
+      },
+      {
+        "w": "el",
+        "start": 6.347,
+        "end": 6.4
+      },
+      {
+        "w": "activista",
+        "start": 6.467,
+        "end": 6.96
+      },
+      {
+        "w": "Ralph",
+        "start": 7.04,
+        "end": 7.36
+      },
+      {
+        "w": "Nader",
+        "start": 7.4,
+        "end": 7.84
+      },
+      {
+        "w": "dijo",
+        "start": 7.952,
+        "end": 8.4
+      },
+      {
+        "w": "que",
+        "start": 8.44,
+        "end": 8.56
+      },
+      {
+        "w": "la",
+        "start": 8.587,
+        "end": 8.64
+      },
+      {
+        "w": "de",
+        "start": 8.693,
+        "end": 8.8
+      },
+      {
+        "w": "su",
+        "start": 8.827,
+        "end": 8.88
+      },
+      {
+        "w": "oficina",
+        "start": 8.933,
+        "end": 9.44
+      },
+      {
+        "w": "se",
+        "start": 9.52,
+        "end": 9.68
+      },
+      {
+        "w": "prendió",
+        "start": 9.733,
+        "end": 10.16
+      },
+      {
+        "w": "tres",
+        "start": 10.24,
+        "end": 10.56
+      },
+      {
+        "w": "veces",
+        "start": 10.64,
+        "end": 11.04
+      },
+      {
+        "w": "en",
+        "start": 11.147,
+        "end": 11.36
+      },
+      {
+        "w": "cuatro",
+        "start": 11.417,
+        "end": 11.76
+      },
+      {
+        "w": "meses.",
+        "start": 11.853,
+        "end": 12.48
+      }
+    ],
+    [
+      {
+        "w": "Hoy",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "ya",
+        "start": 0.213,
+        "end": 0.32
+      },
+      {
+        "w": "no",
+        "start": 0.373,
+        "end": 0.48
+      },
+      {
+        "w": "se",
+        "start": 0.533,
+        "end": 0.64
+      },
+      {
+        "w": "prenden,",
+        "start": 0.68,
+        "end": 1.28
+      },
+      {
+        "w": "pero",
+        "start": 1.312,
+        "end": 1.44
+      },
+      {
+        "w": "el",
+        "start": 1.467,
+        "end": 1.52
+      },
+      {
+        "w": "fusor",
+        "start": 1.58,
+        "end": 1.92
+      },
+      {
+        "w": "sigue",
+        "start": 1.96,
+        "end": 2.16
+      },
+      {
+        "w": "trabajando",
+        "start": 2.217,
+        "end": 2.8
+      },
+      {
+        "w": "con",
+        "start": 2.84,
+        "end": 2.96
+      },
+      {
+        "w": "calor,",
+        "start": 3.027,
+        "end": 3.68
+      },
+      {
+        "w": "y",
+        "start": 3.72,
+        "end": 3.76
+      },
+      {
+        "w": "si",
+        "start": 3.813,
+        "end": 3.92
+      },
+      {
+        "w": "la",
+        "start": 3.947,
+        "end": 4
+      },
+      {
+        "w": "máquina",
+        "start": 4.08,
+        "end": 4.48
+      },
+      {
+        "w": "no",
+        "start": 4.533,
+        "end": 4.64
+      },
+      {
+        "w": "respira,",
+        "start": 4.697,
+        "end": 5.44
+      },
+      {
+        "w": "se",
+        "start": 5.493,
+        "end": 5.6
+      },
+      {
+        "w": "recalienta.",
+        "start": 5.667,
+        "end": 6.48
+      }
+    ],
+    [
+      {
+        "w": "Tu",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "truco:",
+        "start": 0.133,
+        "end": 0.96
+      },
+      {
+        "w": "deja",
+        "start": 1.04,
+        "end": 1.36
+      },
+      {
+        "w": "libres",
+        "start": 1.42,
+        "end": 1.84
+      },
+      {
+        "w": "las",
+        "start": 1.9,
+        "end": 2.08
+      },
+      {
+        "w": "rejillas,",
+        "start": 2.16,
+        "end": 3.12
+      },
+      {
+        "w": "déjale",
+        "start": 3.173,
+        "end": 3.52
+      },
+      {
+        "w": "espacio",
+        "start": 3.57,
+        "end": 3.92
+      },
+      {
+        "w": "a",
+        "start": 3.96,
+        "end": 4
+      },
+      {
+        "w": "los",
+        "start": 4.04,
+        "end": 4.16
+      },
+      {
+        "w": "lados",
+        "start": 4.2,
+        "end": 4.56
+      },
+      {
+        "w": "y",
+        "start": 4.68,
+        "end": 4.8
+      },
+      {
+        "w": "apágala",
+        "start": 4.88,
+        "end": 5.36
+      },
+      {
+        "w": "con",
+        "start": 5.42,
+        "end": 5.6
+      },
+      {
+        "w": "su",
+        "start": 5.653,
+        "end": 5.76
+      },
+      {
+        "w": "botón",
+        "start": 5.8,
+        "end": 6.08
+      },
+      {
+        "w": "al",
+        "start": 6.133,
+        "end": 6.24
+      },
+      {
+        "w": "final",
+        "start": 6.293,
+        "end": 6.56
+      },
+      {
+        "w": "del",
+        "start": 6.6,
+        "end": 6.72
+      },
+      {
+        "w": "día.",
+        "start": 6.8,
+        "end": 7.32
+      },
+      {
+        "w": "Tómale",
+        "start": 7.46,
+        "end": 7.84
+      },
+      {
+        "w": "captura.",
+        "start": 7.888,
+        "end": 8.48
+      }
+    ],
+    [
+      {
+        "w": "Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "si",
+        "start": 0.133,
+        "end": 0.24
+      },
+      {
+        "w": "la",
+        "start": 0.293,
+        "end": 0.4
+      },
+      {
+        "w": "tuya",
+        "start": 0.44,
+        "end": 0.72
+      },
+      {
+        "w": "se",
+        "start": 0.773,
+        "end": 0.88
+      },
+      {
+        "w": "recalienta",
+        "start": 0.933,
+        "end": 1.6
+      },
+      {
+        "w": "o",
+        "start": 1.76,
+        "end": 1.92
+      },
+      {
+        "w": "hace",
+        "start": 1.968,
+        "end": 2.16
+      },
+      {
+        "w": "ruidos",
+        "start": 2.2,
+        "end": 2.56
+      },
+      {
+        "w": "raros,",
+        "start": 2.62,
+        "end": 3.44
+      },
+      {
+        "w": "en",
+        "start": 3.467,
+        "end": 3.52
+      },
+      {
+        "w": "EdayCopy",
+        "start": 3.573,
+        "end": 4.08
+      },
+      {
+        "w": "Digital",
+        "start": 4.14,
+        "end": 4.56
+      },
+      {
+        "w": "la",
+        "start": 4.613,
+        "end": 4.72
+      },
+      {
+        "w": "revisamos",
+        "start": 4.787,
+        "end": 5.44
+      },
+      {
+        "w": "y",
+        "start": 5.52,
+        "end": 5.6
+      },
+      {
+        "w": "le",
+        "start": 5.653,
+        "end": 5.76
+      },
+      {
+        "w": "hacemos",
+        "start": 5.8,
+        "end": 6.16
+      },
+      {
+        "w": "mantenimiento.",
+        "start": 6.206,
+        "end": 7.12
+      }
+    ],
+    [
+      {
+        "w": "Escríbenos",
+        "start": 0,
+        "end": 0.64
+      },
+      {
+        "w": "por",
+        "start": 0.68,
+        "end": 0.8
+      },
+      {
+        "w": "WhatsApp.",
+        "start": 0.862,
+        "end": 1.64
+      },
+      {
+        "w": "Y",
+        "start": 1.78,
+        "end": 1.92
+      },
+      {
+        "w": "en",
+        "start": 1.947,
+        "end": 2
+      },
+      {
+        "w": "el",
+        "start": 2.053,
+        "end": 2.16
+      },
+      {
+        "w": "próximo",
+        "start": 2.22,
+        "end": 2.64
+      },
+      {
+        "w": "video:",
+        "start": 2.707,
+        "end": 3.12
+      },
+      {
+        "w": "la",
+        "start": 3.28,
+        "end": 3.6
+      },
+      {
+        "w": "fotocopiadora",
+        "start": 3.66,
+        "end": 4.48
+      },
+      {
+        "w": "que",
+        "start": 4.54,
+        "end": 4.72
+      },
+      {
+        "w": "casi",
+        "start": 4.816,
+        "end": 5.2
+      },
+      {
+        "w": "nadie",
+        "start": 5.28,
+        "end": 5.6
+      },
+      {
+        "w": "podía",
+        "start": 5.68,
+        "end": 6.08
+      },
+      {
+        "w": "comprar.",
+        "start": 6.14,
+        "end": 6.64
+      },
+      {
+        "w": "Síguenos",
+        "start": 6.88,
+        "end": 7.52
+      },
+      {
+        "w": "para",
+        "start": 7.568,
+        "end": 7.76
+      },
+      {
+        "w": "verlo.",
+        "start": 7.8,
+        "end": 8.24
+      }
+    ]
+  ],
+  "voiceId": "uCQe5kObQIjtylU0HL3m"
+}

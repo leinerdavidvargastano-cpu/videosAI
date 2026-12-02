@@ -1,0 +1,62 @@
+{
+  "nota": "EdayCopy Digital · Curiosidades: la primera fotocopiadora de oficina venía con su propio extintor (Xerox 914, 1959). Historia, sin lista; giro: se prendía con hojas llenas de ceros y letras O (según Edward Tenner) y la de Ralph Nader se prendió tres veces en cuatro meses. Regalo: truco para que no se recaliente. Próximo: la máquina que se alquilaba porque casi nadie podía comprarla. Estilo A (juguetes 3D) con textos 3D y 2D. Ejecuta: npm run voz -- --video eday-extintor",
+  "voz": "uCQe5kObQIjtylU0HL3m",
+  "voz_nombre": "Brian C. - Professional Latin Narrator",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pantalla": {
+    "Edai": "EdayCopy",
+    "Copi": "",
+    "Sírox": "Xerox",
+    "novecientos catorce": "914",
+    "cincuenta y nueve": "1959",
+    "Ralf": "Ralph",
+    "Néider": "Nader"
+  },
+  "verificacion": "Comprobado el 2026-11-30. Xerox 914: presentada en 1959, primera fotocopiadora comercial de papel normal totalmente automática (The Henry Ford; Wikipedia). Se recalentaba y podía prenderse; Xerox incluía un extintor pequeño apodado 'scorch eliminator' (Wikipedia; The Henry Ford conserva un extintor de c. 1959 de General Air Products con Xerox como creador). Según el historiador de tecnología Edward Tenner, en el desarrollo se vio que las copiadoras se prendían con documentos con muchos ceros u 'O' (citado en Wikipedia: se dice 'según cuentan'). Ralph Nader dijo que una de su oficina se prendió tres veces en cuatro meses (Wikipedia). Próximo video: el 914 se alquilaba (unos 95 dólares al mes con 2.000 copias) porque comprarlo costaba unos 27.500–29.500 dólares (Strategyzer, didiy.eu).",
+  "escenas": [
+    {
+      "pieza": "Gancho",
+      "texto": "¿Sabías que la primera fotocopiadora de oficina venía con su propio extintor? Y no era de adorno. Quédate, que al final te doy un truco para que la tuya nunca se recaliente."
+    },
+    {
+      "pieza": "La novedad",
+      "texto": "Era el cincuenta y nueve. Sírox lanzó la novecientos catorce: la primera que copiaba en papel normal con solo apretar un botón. Las oficinas se volvieron locas con ella."
+    },
+    {
+      "pieza": "El problema",
+      "texto": "Pero tenía un problema: por dentro trabajaba con tanto calor, que a veces… se prendía en llamas."
+    },
+    {
+      "pieza": "El extintor",
+      "texto": "¿Y la solución de Sírox? Meter en la caja un extintor pequeñito, al que llamaban el eliminador de quemaduras."
+    },
+    {
+      "pieza": "Seguir",
+      "texto": "Si te gustan estas historias, sigue a Edai Copi Digital."
+    },
+    {
+      "pieza": "El giro",
+      "texto": "Y lo más loco: según cuentan, se prendía con hojas llenas de ceros y de letras o. Y el activista Ralf Néider dijo que la de su oficina se prendió tres veces en cuatro meses."
+    },
+    {
+      "pieza": "Hoy",
+      "texto": "Hoy ya no se prenden, pero el fusor sigue trabajando con calor, y si la máquina no respira, se recalienta."
+    },
+    {
+      "pieza": "Regalo",
+      "texto": "Tu truco: deja libres las rejillas, déjale espacio a los lados y apágala con su botón al final del día. Tómale captura."
+    },
+    {
+      "pieza": "Venta",
+      "texto": "Y si la tuya se recalienta o hace ruidos raros, en Edai Copi Digital la revisamos y le hacemos mantenimiento."
+    },
+    {
+      "pieza": "Próximo video",
+      "texto": "Escríbenos por WhatsApp. Y en el próximo video: la fotocopiadora que casi nadie podía comprar. Síguenos para verlo."
+    }
+  ]
+}

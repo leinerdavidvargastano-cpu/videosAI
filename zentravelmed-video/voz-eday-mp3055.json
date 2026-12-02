@@ -1,0 +1,41 @@
+{
+  "nota": "EdayCopy Digital · Serie de máquinas #1: Ricoh MP 3055 (blanco y negro, oficina). Volteado: el dato que choca primero (escanea 180 caras por minuto pero imprime 30) y preguntas en cadena. Lección de la serie: cada máquina está diseñada para una tarea. Fotos reales: las oficiales de Ricoh (solo en public/maquinas, fuera del repo). Ejecuta: npm run voz -- --video eday-mp3055",
+  "voz": "uCQe5kObQIjtylU0HL3m",
+  "voz_nombre": "Brian C. - Professional Latin Narrator",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pantalla": {
+    "Edai": "EdayCopy",
+    "Copi": ""
+  },
+  "verificacion": "Ficha oficial Ricoh (ricoh.ca y ricoh-usa.com, MP 3055 / MP 3055SP), consultada el 2026-12-01: monocromática para imprimir y copiar, pero escanea a color (Color & B/W hasta 600 dpi, misma velocidad de escaneo a color y en B/N; el escáner no usa tóner); imprime, copia y escanea (fax opcional); 30 ppm; primera página 4,6 s; escaneo hasta 180 ipm a doble cara con el alimentador de una sola pasada SPDF de 220 hojas (79/80 ipm con el ARDF de 100 hojas); panel Smart Operation de 10,1 pulgadas; impresión desde el móvil; 1.200 hojas de serie (2x550 + 100 bypass), hasta 4.700 con LCT; papel de 60 a 300 g/m² en bandejas (52 a 300 en bypass); originales de A5 a A3; volumen mensual máximo 20.000 páginas; zoom 25-400 %; 2 GB RAM + disco de 320 GB. Ricoh ya la descontinuó (se consigue usada o reacondicionada).",
+  "escenas": [
+    {
+      "pieza": "Explosión",
+      "texto": "Esta fotocopiadora escanea ciento ochenta caras por minuto… pero solo imprime treinta. Y no es un error."
+    },
+    {
+      "pieza": "¿Para qué es?",
+      "texto": "¿Entonces para qué es? La Ricoh MP tres mil cincuenta y cinco está hecha para la oficina: imprime y copia en blanco y negro… pero escanea a color, porque el escáner no gasta tóner. Y su superpoder es pasar montañas de papel al computador."
+    },
+    {
+      "pieza": "Lo que trae",
+      "texto": "¿Qué más trae? Una pantalla táctil de diez pulgadas, como una tableta. Imprimes desde el celular. Y le caben mil doscientas hojas… hasta cuatro mil setecientas con bandejas extra."
+    },
+    {
+      "pieza": "¿Qué papel aguanta?",
+      "texto": "¿Y qué papel aguanta? Desde la hoja delgada hasta cartulina de trescientos gramos. De media carta a doble carta."
+    },
+    {
+      "pieza": "Para qué NO",
+      "texto": "Pero ojo: no es para imprimir libros todo el día. Su máximo son veinte mil páginas al mes. Si tu negocio imprime más, necesitas otra máquina."
+    },
+    {
+      "pieza": "Lección y cierre",
+      "texto": "Porque cada máquina está diseñada para una tarea. En Edai Copi Digital te ayudamos a escoger la tuya, en alquiler o venta, con mantenimiento. Escríbenos por WhatsApp."
+    }
+  ]
+}

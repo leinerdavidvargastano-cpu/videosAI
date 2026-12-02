@@ -56,6 +56,21 @@ import { MiniSsd, TanoSsd } from "./tanosoft/serie/ssd";
 import { MiniSeo, TanoSeo } from "./tanosoft/serie/seo";
 import { MiniRam, TanoRam } from "./tanosoft/serie/ram";
 import { MiniIntelRyzen, TanoIntelRyzen } from "./tanosoft/serie/intelryzen";
+import { EdayInsumos, MiniEdayInsumos } from "./edaycopy/insumos";
+import { EdayErrores, MiniEdayErrores } from "./edaycopy/errores";
+import { EdayExtintor, MiniEdayExtintor } from "./edaycopy/extintor";
+import { MiniZenHiroshima, ZenHiroshima } from "./marathon/hiroshima";
+import { MiniZenGaleon, ZenGaleon } from "./marathon/galeon";
+import { EdayAnuncio, MiniEdayAnuncio } from "./edaycopy/anuncio";
+import { EdayToner, MiniEdayToner } from "./edaycopy/toner";
+import { EdayBogota, MiniEdayBogota } from "./edaycopy/bogota";
+import { EdayMP3055, MiniEdayMP3055 } from "./edaycopy/mp3055";
+import { EdayMPC3004, MiniEdayMPC3004 } from "./edaycopy/mpc3004";
+import { EdayComparar2701, MiniEdayComparar2701 } from "./edaycopy/comparar2701";
+import { EdayComprarAlquilar, MiniEdayComprarAlquilar } from "./edaycopy/comprarAlquilar";
+import { ZenOpiniones, MiniZenOpiniones } from "./marathon/opiniones";
+import { ZenCuriosidades1, MiniZenCuriosidades1 } from "./marathon/curiosidades1";
+import { MiniLogos, TanoLogos } from "./tanosoft/serie/logos";
 import { MiniAlgoritmo, MiniApis, MiniFrontBack, MiniGit, MiniHtml, MiniLed, MiniPrimer, MiniPyJs, MiniSql } from "./tanosoft/serie/miniaturas";
 import { withCover } from "./tanosoft/serie/Miniatura";
 
@@ -172,8 +187,37 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="TanoSoft-Seo" component={withCover(TanoSeo.Component, MiniSeo)} width={1080} height={1920} fps={30} durationInFrames={TanoSeo.total} />
       <Composition id="TanoSoft-Ram" component={withCover(TanoRam.Component, MiniRam)} width={1080} height={1920} fps={30} durationInFrames={TanoRam.total} />
       <Composition id="TanoSoft-IntelRyzen" component={withCover(TanoIntelRyzen.Component, MiniIntelRyzen)} width={1080} height={1920} fps={30} durationInFrames={TanoIntelRyzen.total} />
+      <Composition id="EdayCopy-Insumos" component={withCover(EdayInsumos.Component, MiniEdayInsumos)} width={1080} height={1920} fps={30} durationInFrames={EdayInsumos.total} />
+      <Composition id="EdayCopy-Errores" component={withCover(EdayErrores.Component, MiniEdayErrores)} width={1080} height={1920} fps={30} durationInFrames={EdayErrores.total} />
+      <Composition id="EdayCopy-Extintor" component={withCover(EdayExtintor.Component, MiniEdayExtintor)} width={1080} height={1920} fps={30} durationInFrames={EdayExtintor.total} />
+      <Composition id="Zen-Hiroshima" component={withCover(ZenHiroshima.Component, MiniZenHiroshima)} width={1080} height={1920} fps={30} durationInFrames={ZenHiroshima.total} />
+      <Composition id="Zen-Galeon" component={withCover(ZenGaleon.Component, MiniZenGaleon)} width={1080} height={1920} fps={30} durationInFrames={ZenGaleon.total} />
+      <Composition id="EdayCopy-Anuncio" component={withCover(EdayAnuncio.Component, MiniEdayAnuncio)} width={1080} height={1920} fps={30} durationInFrames={EdayAnuncio.total} />
+      <Composition id="EdayCopy-Toner" component={withCover(EdayToner.Component, MiniEdayToner)} width={1080} height={1920} fps={30} durationInFrames={EdayToner.total} />
+      <Composition id="EdayCopy-Bogota" component={withCover(EdayBogota.Component, MiniEdayBogota)} width={1080} height={1920} fps={30} durationInFrames={EdayBogota.total} />
+      <Composition id="EdayCopy-MP3055" component={withCover(EdayMP3055.Component, MiniEdayMP3055)} width={1080} height={1920} fps={30} durationInFrames={EdayMP3055.total} />
+      <Composition id="EdayCopy-MPC3004" component={withCover(EdayMPC3004.Component, MiniEdayMPC3004)} width={1080} height={1920} fps={30} durationInFrames={EdayMPC3004.total} />
+      <Composition id="EdayCopy-M2701-vs-IM2702" component={withCover(EdayComparar2701.Component, MiniEdayComparar2701)} width={1080} height={1920} fps={30} durationInFrames={EdayComparar2701.total} />
+      <Composition id="EdayCopy-Comprar-o-Alquilar" component={withCover(EdayComprarAlquilar.Component, MiniEdayComprarAlquilar)} width={1080} height={1920} fps={30} durationInFrames={EdayComprarAlquilar.total} />
+      <Composition id="Zen-Opiniones-Google" component={withCover(ZenOpiniones.Component, MiniZenOpiniones)} width={1080} height={1920} fps={30} durationInFrames={ZenOpiniones.total} />
+      <Composition id="Zen-Curiosidades-1" component={withCover(ZenCuriosidades1.Component, MiniZenCuriosidades1)} width={1080} height={1920} fps={30} durationInFrames={ZenCuriosidades1.total} />
+      <Composition id="TanoSoft-Logos" component={withCover(TanoLogos.Component, MiniLogos)} width={1080} height={1920} fps={30} durationInFrames={TanoLogos.total} />
       <Folder name="Miniaturas-TanoSoft">
         <Still id="Miniatura-GitGitHub" component={MiniGit} width={1080} height={1920} />
+        <Still id="Miniatura-EdayInsumos" component={MiniEdayInsumos} width={1080} height={1920} />
+        <Still id="Miniatura-EdayErrores" component={MiniEdayErrores} width={1080} height={1920} />
+        <Still id="Miniatura-EdayExtintor" component={MiniEdayExtintor} width={1080} height={1920} />
+        <Still id="Miniatura-ZenHiroshima" component={MiniZenHiroshima} width={1080} height={1920} />
+        <Still id="Miniatura-ZenGaleon" component={MiniZenGaleon} width={1080} height={1920} />
+        <Still id="Miniatura-EdayAnuncio" component={MiniEdayAnuncio} width={1080} height={1920} />
+        <Still id="Miniatura-EdayToner" component={MiniEdayToner} width={1080} height={1920} />
+        <Still id="Miniatura-EdayBogota" component={MiniEdayBogota} width={1080} height={1920} />
+        <Still id="Miniatura-EdayMP3055" component={MiniEdayMP3055} width={1080} height={1920} />
+        <Still id="Miniatura-EdayMPC3004" component={MiniEdayMPC3004} width={1080} height={1920} />
+        <Still id="Miniatura-EdayComparar2701" component={MiniEdayComparar2701} width={1080} height={1920} />
+        <Still id="Miniatura-EdayComprarAlquilar" component={MiniEdayComprarAlquilar} width={1080} height={1920} />
+        <Still id="Miniatura-ZenOpiniones" component={MiniZenOpiniones} width={1080} height={1920} />
+        <Still id="Miniatura-ZenCuriosidades1" component={MiniZenCuriosidades1} width={1080} height={1920} />
         <Still id="Miniatura-LedAzul" component={MiniLed} width={1080} height={1920} />
         <Still id="Miniatura-FrontBack" component={MiniFrontBack} width={1080} height={1920} />
         <Still id="Miniatura-HtmlCssJs" component={MiniHtml} width={1080} height={1920} />
@@ -191,6 +235,7 @@ export const RemotionRoot: React.FC = () => {
         <Still id="Miniatura-Seo" component={MiniSeo} width={1080} height={1920} />
         <Still id="Miniatura-Ram" component={MiniRam} width={1080} height={1920} />
         <Still id="Miniatura-IntelRyzen" component={MiniIntelRyzen} width={1080} height={1920} />
+        <Still id="Miniatura-Logos" component={MiniLogos} width={1080} height={1920} />
       </Folder>
 
       {/* Zen Travel Medellín: TikTok marathon, built from the website recording */}

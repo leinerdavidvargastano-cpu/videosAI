@@ -1,0 +1,18 @@
+{
+  "nota": "EdayCopy Digital · Serie de máquinas #2: Ricoh MP C3004 (color, oficina). Volteado: el dato que choca primero (una fotocopiadora de oficina que imprime banners de 1,26 m a color) y preguntas en cadena. Lección: cada máquina para una tarea; la publicidad en volumen es trabajo de una Pro (próximo video). Fotos oficiales de Ricoh (de la MP C3004ex, mismo cuerpo), solo en public/maquinas, fuera del repo. Ejecuta: npm run voz -- --video eday-mpc3004",
+  "voz": "uCQe5kObQIjtylU0HL3m",
+  "voz_nombre": "Brian C. - Professional Latin Narrator",
+  "modelo": "eleven_v3",
+  "ajustes": { "stability": 0.5 },
+  "timestamps": true,
+  "pantalla": { "Edai": "EdayCopy", "Copi": "", "eme pe ce tres mil cuatro": "MP C3004" },
+  "verificacion": "Catálogo oficial Ricoh MP C3004/MP C3504 (ricoh-americalatina.com/files/18623/mpc3504.pdf) y página oficial de la MP C3004 en ricoh-americalatina.com, consultados el 2026-12-01: 30 ppm a color y en B/N (LTR); primera copia 7,1 s color / 4,6 s B/N; calentamiento 25 s; resolución de impresión 1200x1200 dpi; panel Smart Operation de 10,1 pulgadas; escaneo a color y B/N hasta 180 ipm a doble cara con el SPDF de 220 hojas; papel de 60 a 300 g/m² en bandejas (52-300 en bypass); bypass acepta hojas hasta 12,6 x 49,6 pulgadas (tamaño personalizado hasta 1.260 mm) y bandeja guía opcional para banners ('print banners and posters from the MFP'); 2x550 + 100 hojas de serie, hasta 4.700; 'recalibrates itself so colors remain vivid … from the first page to the last'; tóner PxP-EQ; controlador Fiery E-23C opcional; 101 kg. Cuatro tóners CMYK (cian, magenta, amarillo, negro). Ricoh la descontinuó (se consigue usada o reacondicionada). Lo de que la publicidad en volumen es para máquinas Pro lo dijo el cliente (EdayCopy).",
+  "escenas": [
+    { "pieza": "Explosión", "texto": "Esta fotocopiadora de oficina imprime banners de un metro con veintiséis centímetros… y a todo color." },
+    { "pieza": "¿Cuál es?", "texto": "¿Cuál es? La Ricoh eme pe ce tres mil cuatro. Esa C es de color: tiene cuatro tóners, cian, magenta, amarillo y negro… y mezclándolos saca todos los colores." },
+    { "pieza": "Lo que trae", "texto": "¿Y qué tan rápida es? Treinta páginas por minuto, a color o en blanco y negro, a la misma velocidad. Escanea a color, tiene pantalla táctil de diez pulgadas y aguanta cartulina de trescientos gramos." },
+    { "pieza": "El truco", "texto": "¿Y por qué los colores no se dañan a mitad del trabajo? Porque mientras imprime, la máquina se recalibra sola… para que la última hoja salga igual a la primera." },
+    { "pieza": "Para qué NO", "texto": "Pero ojo: es para la oficina que necesita color. Presentaciones, volantes, cotizaciones. Si tu negocio es la publicidad y sacas miles de piezas, eso es trabajo de una máquina Pro." },
+    { "pieza": "Lección y cierre", "texto": "Porque cada máquina está diseñada para una tarea. En Edai Copi Digital te ayudamos a escoger la tuya, en alquiler o venta, con mantenimiento. Escríbenos por WhatsApp." }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "nota": "Zen Travel Medellín · Video para WhatsApp que invita a dejar una opinión en la ficha de Google (SEO que hace TanoSoft). Guion aprobado por el usuario el 2026-12-02 (GUION-ZEN-OPINIONES-GOOGLE.md). Tono personal y cálido; pasos con la grabación de pantalla real del usuario (nombre borroso). No pide 5 estrellas ni ofrece nada a cambio (reglas de Google). Ejecuta: npm run voz -- --video zen-opiniones",
+  "voz": "yfUfwZTRubVrsUZWqzwp",
+  "voz_nombre": "Lina - Colombian Warm & Confident (voz fija de Zen Travel Medellín)",
+  "modelo": "eleven_v3",
+  "ajustes": { "stability": 0.5 },
+  "timestamps": true,
+  "pantalla": { "Sen": "Zen", "Trável": "Travel" },
+  "verificacion": "Pasos tomados de la grabación de pantalla del usuario (2026-12-02): link de la ficha en WhatsApp → ficha de Google de Zen Travel Medellín → Opiniones → 'Calificar y escribir una opinión en Google' (estrellas) → texto, 'Agregar fotos' y preguntas opcionales (¿con quién viajaste?, precio, duración, facilidad de reserva) → Publicar.",
+  "escenas": [
+    { "pieza": "Saludo", "texto": "¡Hola! Te hablamos desde Sen Trável Medellín. Te queremos pedir un favor muy especial… y solo te toma un minuto." },
+    { "pieza": "Por qué", "texto": "Tu opinión en Google ayuda a que más viajeros nos encuentren y confíen en nosotros." },
+    { "pieza": "Paso 1", "texto": "Toca el link que te enviamos con este video. Se abre Google con nuestra ficha: Sen Trável Medellín." },
+    { "pieza": "Paso 2", "texto": "Toca Opiniones, y después las estrellitas para calificarnos." },
+    { "pieza": "Paso 3", "texto": "Escribe en pocas palabras cómo te fue con nosotros. Si quieres, agrega fotos de tu viaje y responde las preguntas cortas." },
+    { "pieza": "Paso 4", "texto": "Toca Publicar… ¡y listo!" },
+    { "pieza": "Gracias", "texto": "Gracias de corazón por tu apoyo. Cada opinión nos ayuda a seguir llevándote a conocer el mundo. ¡Nos vemos en el próximo viaje!" }
+  ]
+}

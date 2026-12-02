@@ -1,0 +1,62 @@
+{
+  "nota": "TanoSoft · Logotipo, imagotipo, isotipo e isologo, en 4 tipos; sorprende el 3.º (las marcas gigantes borran su nombre). Pedido por el usuario el 2026-11-30. Estilo B (papel recortado). Ejemplo hilo: la marca inventada de café «Tintico» en las 4 versiones. Regalo: comparación en una sola imagen (los 4 tipos + cuál te sirve). Próximo: la RAM (quedó pendiente desde el video del SSD). Ejecuta: npm run voz -- --video tanosoft-logos",
+  "voz": "uCQe5kObQIjtylU0HL3m",
+  "voz_nombre": "Brian C. - Professional Latin Narrator (voz fija de la serie TanoSoft)",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pantalla": {
+    "Gúgol": "Google",
+    "Stárbucks": "Starbucks",
+    "Máster Card": "Mastercard",
+    "Náik": "Nike",
+    "Búrguer King": "Burger King",
+    "dos mil once": "2011",
+    "diecinueve": "2019"
+  },
+  "verificacion": "Comprobado el 2026-11-30. Starbucks presentó el 5 de enero de 2011 su logo solo con la sirena, sin las palabras «Starbucks Coffee»; se volvió estándar en marzo de 2011, en su aniversario 40 (Reuters vía Dawn, AOL, CSMonitor, Wharton). Mastercard anunció el 7 de enero de 2019 que dejaba de usar su nombre en el logo y que los dos círculos aparecerían solos en tarjetas, tiendas y publicidad; el rediseño fue de Pentagram (newsroom.mastercard.com, Dezeen, Fortune). El swoosh de Nike lo diseñó en 1971 Carolyn Davidson, estudiante de Portland State, y le pagaron 35 dólares (about.nike.com, ESPN, Wikipedia). «Logos» en griego significa «palabra». Definiciones usadas en diseño gráfico en español: logotipo = solo tipografía; isotipo = solo símbolo; imagotipo = símbolo + texto que se pueden separar; isologo = símbolo y texto fundidos, no se separan. Ejemplos de manual: Coca-Cola y Google (logotipo), Puma (imagotipo), Burger King (isologo). «Tintico» es una marca inventada para el ejemplo.",
+  "escenas": [
+    {
+      "pieza": "Gancho",
+      "texto": "¿Logotipo, isotipo, imagotipo o isologo? No son lo mismo, aunque casi todos les dicen logo a los cuatro."
+    },
+    {
+      "pieza": "Promesa",
+      "texto": "Te los explico con Tintico, una marca de café inventada, y al final te regalo una imagen para escoger el tuyo."
+    },
+    {
+      "pieza": "1 · Logotipo",
+      "texto": "Uno, el logotipo: solo letras. Logos, en griego, significa palabra. Como Coca-Cola o Gúgol: el nombre y nada más."
+    },
+    {
+      "pieza": "2 · Imagotipo",
+      "texto": "Dos, el imagotipo: dibujo y letras, uno al lado del otro. Se pueden separar y cada parte funciona sola, como el gato de Puma."
+    },
+    {
+      "pieza": "Seguir",
+      "texto": "Si ya te quedó más claro, sigue a TanoSoft y guarda este video."
+    },
+    {
+      "pieza": "3 · Isotipo (sorpresa)",
+      "texto": "Tres, el isotipo: solo el dibujo, sin una letra. Y lo curioso: las marcas gigantes borran su nombre a propósito. Stárbucks lo hizo en el dos mil once y Máster Card en el diecinueve. Cuando todos te reconocen, el dibujo basta. Ah, y el chulito de Náik costó treinta y cinco dólares."
+    },
+    {
+      "pieza": "4 · Isologo",
+      "texto": "Y cuatro, el isologo: letras y dibujo fundidos en una sola pieza. Si los separas, se rompe. Como Búrguer King, con el nombre metido entre los dos panes."
+    },
+    {
+      "pieza": "Regalo",
+      "texto": "Tu regalo: los cuatro en una sola imagen, con la pregunta para escoger el tuyo. Tómale captura."
+    },
+    {
+      "pieza": "Venta",
+      "texto": "El logo es la cara de tu negocio, pero lo que lo mueve por dentro es un buen programa. En TanoSoft lo creamos a tu medida."
+    },
+    {
+      "pieza": "Próximo video",
+      "texto": "En el próximo video, la que quedó pendiente: ¿cuánta memoria RAM necesitas de verdad? Sigue a TanoSoft y te llega apenas salga."
+    }
+  ]
+}

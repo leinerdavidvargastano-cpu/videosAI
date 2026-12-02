@@ -11,6 +11,31 @@ Todo lo que el usuario ha pedido, en un solo lugar. Se aplica a **todos** los vi
   - **Serie para aprender programación**: APIs, SQL, algoritmo, condicionales…
   - El video de curiosidades anuncia al final el próximo tema de la serie de programación, y al revés. Excepción pedida por el usuario (2026-11-29): después del video del bug va otra curiosidad (el primer mensaje de internet). Si el usuario elige el próximo tema, manda su elección. Las historias no van en lista con números, pero sí llevan regalo, llamado a seguir, venta y gancho al próximo video.
 
+## Cuando el usuario manda información (2026-12-01)
+
+- Si el usuario manda un audio, una transcripción o datos de un cliente **sin pedir un video**, solo se **guardan** (en `clientes/<marca>.md`) y se le cuenta qué se guardó. **No se hace un video** a menos que lo pida. («No quería que me hicieras un video, solo que guardaras en memoria esos datos.»)
+- El repo es **público**: de los audios se guarda lo técnico y lo de marca; precios, márgenes, nombres de clientes, de empleados (salvo los autorizados) y finanzas no se suben.
+
+## Prompts maestros y aprobación del guion (2026-12-02)
+
+- Cuando el usuario manda un **prompt maestro** (rol, estructura, reglas, entregables), se guarda en [prompts/README.md](prompts/README.md) y **primero se presenta el guion y la planificación**; el video se produce solo cuando el usuario dice «hazlo» / «haz el video». Si pide «mándame el guion», se le envía como archivo `.md`.
+- Si el guion del usuario tiene un error (un dato que no cuadra con la pregunta final, una foto hecha con IA que deforma un lugar), se le dice antes y se propone el cambio.
+- Todo dato se comprueba en fuentes antes de generar la voz, y se anota en `verificacion` del `voz-*.json` y en el `GUION-*.md` (con links).
+
+## Estilo D · Fotos reales animadas (2026-12-02)
+
+- El usuario pidió **combinar imágenes reales con animación**: lo que dice la voz se muestra con su **foto real de internet** (Wikimedia Commons vía Openverse), animada encima (foto impresa que cae con cinta, marcador, contadores, sellos, zoom tipo dron). Ver [estilos.md](estilos.md) (estilo D) y el kit `src/estilos/fotos.tsx`. Créditos de cada foto en pantalla.
+- No usar fotos hechas con IA que deformen lugares reales; si el usuario manda una, se avisa y se cambia por una real.
+
+## Aprender a hacer mejores videos (2026-12-01)
+
+- El usuario dijo que los videos están «muy sencillos». Antes de cada video, leer [aprendiendo-a-hacer-mejores-videos.md](aprendiendo-a-hacer-mejores-videos.md): ahí está todo lo que manda para mejorar (empezando por los 16 efectos) y la regla de usar al menos 6 efectos distintos por video.
+- **Voltear el video** (2026-12-01): lo más explosivo va en el primer segundo (en voz y en imagen) y enseguida una pregunta que solo se responde si se quedan; el video es una cadena de pregunta → respuesta → nueva pregunta. Prohibido arrancar con saludo, fecha o lugar.
+
+## Ejemplos del usuario (2026-11-30)
+
+- Antes de escribir un guion, leer [ejemplos-de-video.md](ejemplos-de-video.md): ahí están los ejemplos que el usuario manda para copiar. **Los videos no pueden seguir todos la misma plantilla** ni verse estáticos: cada plano con movimiento de cámara y escenas como de película cuando hay historia.
+
 ## Duración y ritmo
 
 - Mínimo **1 minuto**. Lo normal: 65–80 s. (2026-11-29)
@@ -61,6 +86,7 @@ Los videos se estaban viendo iguales. Desde ahora:
 
 - ElevenLabs plan Starter. Voz fija de la serie TanoSoft: **Brian C. – Professional Latin Narrator** (`uCQe5kObQIjtylU0HL3m`, modelo `eleven_v3`, velocidad 1.2). (2026-11-29)
 - Voz fija de **Zen Travel Medellín**: **Lina – Colombian Warm & Confident** (`yfUfwZTRubVrsUZWqzwp`, colombiana, `eleven_v3`, velocidad 1.2). Valentina NO le gustó al usuario. En Zen la venta es «te cotiza una persona, a tu comodidad y como tú lo deseas» y el cierre sí lleva el contacto (WhatsApp, web y correo). (2026-11-29)
+- Para EdayCopy se usa Brian C. también (serie de máquinas); en el texto de la voz se escribe «Edai Copi» y se corrige en pantalla con `pantalla`. Para Zen: «Sen Trável» → «Zen Travel». (2026-12-01)
 - Nada en inglés: ni voz con acento gringo ni texto en pantalla en inglés (salvo nombres de marcas y código).
 
 ## Imagen
@@ -78,6 +104,9 @@ Los videos se estaban viendo iguales. Desde ahora:
 - Se guardan en `miniaturas/` (en esta carpeta y en GitHub) y salen de las composiciones `Miniatura-*` de Remotion.
 
 ## Dónde se guarda todo
+
+- **Videos y miniaturas para el usuario**: se copian a `/home/user/videosAI/videos/` y las imágenes a `/home/user/videosAI/imagenes/` (carpetas fuera de git) y se le envían por el chat.
+- **Fotos de terceros** (Ricoh, Wikimedia, fotos que manda el usuario, grabaciones de su pantalla) van en `public/maquinas/`, `public/zen-curiosidades/`, `public/zen-resena/` y **no se suben al repo público** (están en `.gitignore`).
 
 - Código, guiones, voz, miniaturas e instrucciones: en esta carpeta y en GitHub (repo `videosAI`, rama `videos-remotion`).
 - **GitHub es el manual para aprender a hacer estos videos** (2026-11-29): además del código, se sube el cómo (pasos, comandos, recursos) y lo aprendido en cada video, en [aprendizajes.md](aprendizajes.md). Se actualiza con cada video.

@@ -1,0 +1,1143 @@
+{
+  "seconds": [
+    9.95,
+    10.53,
+    15.88,
+    11.39,
+    10.53,
+    17.08,
+    15.07
+  ],
+  "words": [
+    [
+      {
+        "w": "¿Qué",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "es",
+        "start": 0.213,
+        "end": 0.32
+      },
+      {
+        "w": "mejor?",
+        "start": 0.413,
+        "end": 1.24
+      },
+      {
+        "w": "Estas",
+        "start": 1.33,
+        "end": 1.76
+      },
+      {
+        "w": "dos",
+        "start": 1.8,
+        "end": 1.92
+      },
+      {
+        "w": "fotocopiadoras",
+        "start": 1.96,
+        "end": 2.72
+      },
+      {
+        "w": "pequeñas",
+        "start": 2.773,
+        "end": 3.36
+      },
+      {
+        "w": "imprimen",
+        "start": 3.493,
+        "end": 4
+      },
+      {
+        "w": "igual",
+        "start": 4.053,
+        "end": 4.32
+      },
+      {
+        "w": "de",
+        "start": 4.347,
+        "end": 4.4
+      },
+      {
+        "w": "rápido…",
+        "start": 4.469,
+        "end": 5.28
+      },
+      {
+        "w": "pero",
+        "start": 5.312,
+        "end": 5.44
+      },
+      {
+        "w": "una",
+        "start": 5.52,
+        "end": 5.76
+      },
+      {
+        "w": "cuesta",
+        "start": 5.88,
+        "end": 6.32
+      },
+      {
+        "w": "más.",
+        "start": 6.42,
+        "end": 6.8
+      },
+      {
+        "w": "Hoy",
+        "start": 6.98,
+        "end": 7.52
+      },
+      {
+        "w": "encontramos",
+        "start": 7.57,
+        "end": 8.32
+      },
+      {
+        "w": "tu",
+        "start": 8.4,
+        "end": 8.56
+      },
+      {
+        "w": "máquina",
+        "start": 8.64,
+        "end": 9.12
+      },
+      {
+        "w": "perfecta.",
+        "start": 9.19,
+        "end": 9.92
+      }
+    ],
+    [
+      {
+        "w": "Primero,",
+        "start": 0,
+        "end": 0.56
+      },
+      {
+        "w": "lo",
+        "start": 0.613,
+        "end": 0.72
+      },
+      {
+        "w": "que",
+        "start": 0.76,
+        "end": 0.88
+      },
+      {
+        "w": "tienen",
+        "start": 0.926,
+        "end": 1.2
+      },
+      {
+        "w": "igual:",
+        "start": 1.267,
+        "end": 2
+      },
+      {
+        "w": "las",
+        "start": 2.06,
+        "end": 2.24
+      },
+      {
+        "w": "dos",
+        "start": 2.3,
+        "end": 2.48
+      },
+      {
+        "w": "son",
+        "start": 2.54,
+        "end": 2.72
+      },
+      {
+        "w": "Ricoh,",
+        "start": 2.8,
+        "end": 3.36
+      },
+      {
+        "w": "blanco",
+        "start": 3.406,
+        "end": 3.68
+      },
+      {
+        "w": "y",
+        "start": 3.72,
+        "end": 3.76
+      },
+      {
+        "w": "negro,",
+        "start": 3.827,
+        "end": 4.24
+      },
+      {
+        "w": "imprimen",
+        "start": 4.373,
+        "end": 4.96
+      },
+      {
+        "w": "veintisiete",
+        "start": 4.987,
+        "end": 5.6
+      },
+      {
+        "w": "páginas",
+        "start": 5.68,
+        "end": 6.16
+      },
+      {
+        "w": "por",
+        "start": 6.2,
+        "end": 6.32
+      },
+      {
+        "w": "minuto,",
+        "start": 6.38,
+        "end": 7.12
+      },
+      {
+        "w": "llegan",
+        "start": 7.168,
+        "end": 7.44
+      },
+      {
+        "w": "a",
+        "start": 7.48,
+        "end": 7.52
+      },
+      {
+        "w": "doble",
+        "start": 7.6,
+        "end": 7.92
+      },
+      {
+        "w": "carta",
+        "start": 8,
+        "end": 8.4
+      },
+      {
+        "w": "y",
+        "start": 8.48,
+        "end": 8.56
+      },
+      {
+        "w": "les",
+        "start": 8.62,
+        "end": 8.8
+      },
+      {
+        "w": "caben",
+        "start": 8.84,
+        "end": 9.12
+      },
+      {
+        "w": "seiscientas",
+        "start": 9.2,
+        "end": 9.84
+      },
+      {
+        "w": "hojas.",
+        "start": 9.893,
+        "end": 10.48
+      }
+    ],
+    [
+      {
+        "w": "¿Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "cuál",
+        "start": 0.133,
+        "end": 0.32
+      },
+      {
+        "w": "es",
+        "start": 0.373,
+        "end": 0.48
+      },
+      {
+        "w": "la",
+        "start": 0.507,
+        "end": 0.56
+      },
+      {
+        "w": "diferencia?",
+        "start": 0.611,
+        "end": 1.2
+      },
+      {
+        "w": "La",
+        "start": 1.467,
+        "end": 2
+      },
+      {
+        "w": "IM",
+        "start": 2.08,
+        "end": 2.4
+      },
+      {
+        "w": "trae",
+        "start": 2.453,
+        "end": 2.72
+      },
+      {
+        "w": "pantalla",
+        "start": 2.773,
+        "end": 3.2
+      },
+      {
+        "w": "táctil",
+        "start": 3.28,
+        "end": 3.68
+      },
+      {
+        "w": "de",
+        "start": 3.733,
+        "end": 3.84
+      },
+      {
+        "w": "siete",
+        "start": 3.88,
+        "end": 4.16
+      },
+      {
+        "w": "pulgadas;",
+        "start": 4.22,
+        "end": 5.28
+      },
+      {
+        "w": "la",
+        "start": 5.333,
+        "end": 5.44
+      },
+      {
+        "w": "M,",
+        "start": 5.52,
+        "end": 5.84
+      },
+      {
+        "w": "una",
+        "start": 5.9,
+        "end": 6.08
+      },
+      {
+        "w": "pantallita",
+        "start": 6.144,
+        "end": 6.72
+      },
+      {
+        "w": "de",
+        "start": 6.773,
+        "end": 6.88
+      },
+      {
+        "w": "cuatro",
+        "start": 6.926,
+        "end": 7.2
+      },
+      {
+        "w": "líneas.",
+        "start": 7.28,
+        "end": 7.84
+      },
+      {
+        "w": "La",
+        "start": 8.027,
+        "end": 8.4
+      },
+      {
+        "w": "IM",
+        "start": 8.44,
+        "end": 8.8
+      },
+      {
+        "w": "escanea",
+        "start": 8.88,
+        "end": 9.44
+      },
+      {
+        "w": "cincuenta",
+        "start": 9.52,
+        "end": 10
+      },
+      {
+        "w": "páginas",
+        "start": 10.053,
+        "end": 10.48
+      },
+      {
+        "w": "por",
+        "start": 10.5,
+        "end": 10.56
+      },
+      {
+        "w": "minuto;",
+        "start": 10.62,
+        "end": 11.52
+      },
+      {
+        "w": "la",
+        "start": 11.547,
+        "end": 11.6
+      },
+      {
+        "w": "M,",
+        "start": 11.707,
+        "end": 12.08
+      },
+      {
+        "w": "dieciocho.",
+        "start": 12.18,
+        "end": 13.04
+      },
+      {
+        "w": "Y",
+        "start": 13.24,
+        "end": 13.44
+      },
+      {
+        "w": "la",
+        "start": 13.493,
+        "end": 13.6
+      },
+      {
+        "w": "IM",
+        "start": 13.68,
+        "end": 14.16
+      },
+      {
+        "w": "trae",
+        "start": 14.213,
+        "end": 14.48
+      },
+      {
+        "w": "wifi",
+        "start": 14.608,
+        "end": 15.12
+      },
+      {
+        "w": "de",
+        "start": 15.147,
+        "end": 15.2
+      },
+      {
+        "w": "fábrica.",
+        "start": 15.28,
+        "end": 15.84
+      }
+    ],
+    [
+      {
+        "w": "Entonces,",
+        "start": 0,
+        "end": 0.88
+      },
+      {
+        "w": "¿para",
+        "start": 0.92,
+        "end": 1.12
+      },
+      {
+        "w": "quién",
+        "start": 1.16,
+        "end": 1.36
+      },
+      {
+        "w": "es",
+        "start": 1.413,
+        "end": 1.52
+      },
+      {
+        "w": "la",
+        "start": 1.547,
+        "end": 1.6
+      },
+      {
+        "w": "M 2701?",
+        "start": 1.68,
+        "end": 3.36
+      },
+      {
+        "w": "Para",
+        "start": 3.472,
+        "end": 3.92
+      },
+      {
+        "w": "la",
+        "start": 3.947,
+        "end": 4
+      },
+      {
+        "w": "papelería",
+        "start": 4.06,
+        "end": 4.64
+      },
+      {
+        "w": "o",
+        "start": 4.76,
+        "end": 4.88
+      },
+      {
+        "w": "la",
+        "start": 4.907,
+        "end": 4.96
+      },
+      {
+        "w": "oficina",
+        "start": 5.013,
+        "end": 5.36
+      },
+      {
+        "w": "pequeña",
+        "start": 5.413,
+        "end": 5.92
+      },
+      {
+        "w": "que",
+        "start": 5.98,
+        "end": 6.16
+      },
+      {
+        "w": "más",
+        "start": 6.22,
+        "end": 6.4
+      },
+      {
+        "w": "que",
+        "start": 6.42,
+        "end": 6.48
+      },
+      {
+        "w": "todo",
+        "start": 6.544,
+        "end": 6.8
+      },
+      {
+        "w": "copia",
+        "start": 6.88,
+        "end": 7.28
+      },
+      {
+        "w": "e",
+        "start": 7.36,
+        "end": 7.44
+      },
+      {
+        "w": "imprime,",
+        "start": 7.504,
+        "end": 8.24
+      },
+      {
+        "w": "y",
+        "start": 8.28,
+        "end": 8.32
+      },
+      {
+        "w": "escanea",
+        "start": 8.38,
+        "end": 8.8
+      },
+      {
+        "w": "poquito.",
+        "start": 8.853,
+        "end": 9.68
+      },
+      {
+        "w": "Ahí",
+        "start": 9.733,
+        "end": 9.92
+      },
+      {
+        "w": "te",
+        "start": 9.973,
+        "end": 10.08
+      },
+      {
+        "w": "ahorras",
+        "start": 10.12,
+        "end": 10.48
+      },
+      {
+        "w": "la",
+        "start": 10.507,
+        "end": 10.56
+      },
+      {
+        "w": "diferencia.",
+        "start": 10.625,
+        "end": 11.36
+      }
+    ],
+    [
+      {
+        "w": "¿Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "la",
+        "start": 0.133,
+        "end": 0.24
+      },
+      {
+        "w": "IM 2702?",
+        "start": 0.28,
+        "end": 2.24
+      },
+      {
+        "w": "Para",
+        "start": 2.352,
+        "end": 2.8
+      },
+      {
+        "w": "la",
+        "start": 2.853,
+        "end": 2.96
+      },
+      {
+        "w": "oficina",
+        "start": 3.013,
+        "end": 3.36
+      },
+      {
+        "w": "que",
+        "start": 3.4,
+        "end": 3.52
+      },
+      {
+        "w": "escanea",
+        "start": 3.58,
+        "end": 4
+      },
+      {
+        "w": "todos",
+        "start": 4.067,
+        "end": 4.4
+      },
+      {
+        "w": "los",
+        "start": 4.44,
+        "end": 4.56
+      },
+      {
+        "w": "días,",
+        "start": 4.656,
+        "end": 5.36
+      },
+      {
+        "w": "imprime",
+        "start": 5.408,
+        "end": 5.84
+      },
+      {
+        "w": "desde",
+        "start": 5.88,
+        "end": 6.08
+      },
+      {
+        "w": "el",
+        "start": 6.173,
+        "end": 6.36
+      },
+      {
+        "w": "celular",
+        "start": 6.395,
+        "end": 6.64
+      },
+      {
+        "w": "sin",
+        "start": 6.74,
+        "end": 7.04
+      },
+      {
+        "w": "cables,",
+        "start": 7.109,
+        "end": 7.6
+      },
+      {
+        "w": "y",
+        "start": 7.76,
+        "end": 7.92
+      },
+      {
+        "w": "quiere",
+        "start": 7.954,
+        "end": 8.16
+      },
+      {
+        "w": "mandar",
+        "start": 8.208,
+        "end": 8.48
+      },
+      {
+        "w": "documentos",
+        "start": 8.553,
+        "end": 9.28
+      },
+      {
+        "w": "directo",
+        "start": 9.36,
+        "end": 9.88
+      },
+      {
+        "w": "a",
+        "start": 9.9,
+        "end": 9.92
+      },
+      {
+        "w": "la",
+        "start": 9.947,
+        "end": 10
+      },
+      {
+        "w": "nube.",
+        "start": 10.08,
+        "end": 10.48
+      }
+    ],
+    [
+      {
+        "w": "Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "en",
+        "start": 0.107,
+        "end": 0.16
+      },
+      {
+        "w": "las",
+        "start": 0.22,
+        "end": 0.4
+      },
+      {
+        "w": "dos,",
+        "start": 0.48,
+        "end": 1.04
+      },
+      {
+        "w": "tres",
+        "start": 1.088,
+        "end": 1.28
+      },
+      {
+        "w": "cosas",
+        "start": 1.373,
+        "end": 1.84
+      },
+      {
+        "w": "que",
+        "start": 1.88,
+        "end": 2
+      },
+      {
+        "w": "no",
+        "start": 2.107,
+        "end": 2.32
+      },
+      {
+        "w": "debes",
+        "start": 2.4,
+        "end": 2.8
+      },
+      {
+        "w": "hacer.",
+        "start": 2.867,
+        "end": 3.28
+      },
+      {
+        "w": "No",
+        "start": 3.467,
+        "end": 3.84
+      },
+      {
+        "w": "metas",
+        "start": 3.9,
+        "end": 4.24
+      },
+      {
+        "w": "cartulina",
+        "start": 4.288,
+        "end": 4.8
+      },
+      {
+        "w": "gruesa",
+        "start": 4.853,
+        "end": 5.2
+      },
+      {
+        "w": "por",
+        "start": 5.26,
+        "end": 5.44
+      },
+      {
+        "w": "la",
+        "start": 5.467,
+        "end": 5.52
+      },
+      {
+        "w": "bandeja:",
+        "start": 5.587,
+        "end": 6.48
+      },
+      {
+        "w": "va",
+        "start": 6.533,
+        "end": 6.64
+      },
+      {
+        "w": "por",
+        "start": 6.7,
+        "end": 6.88
+      },
+      {
+        "w": "la",
+        "start": 6.933,
+        "end": 7.04
+      },
+      {
+        "w": "bandeja",
+        "start": 7.093,
+        "end": 7.52
+      },
+      {
+        "w": "de",
+        "start": 7.547,
+        "end": 7.6
+      },
+      {
+        "w": "al",
+        "start": 7.627,
+        "end": 7.68
+      },
+      {
+        "w": "lado,",
+        "start": 7.744,
+        "end": 8.2
+      },
+      {
+        "w": "y",
+        "start": 8.3,
+        "end": 8.4
+      },
+      {
+        "w": "máximo",
+        "start": 8.469,
+        "end": 8.88
+      },
+      {
+        "w": "de",
+        "start": 8.96,
+        "end": 9.12
+      },
+      {
+        "w": "doscientos",
+        "start": 9.18,
+        "end": 9.68
+      },
+      {
+        "w": "dieciséis",
+        "start": 9.76,
+        "end": 10.36
+      },
+      {
+        "w": "gramos.",
+        "start": 10.4,
+        "end": 11.36
+      },
+      {
+        "w": "No",
+        "start": 11.387,
+        "end": 11.44
+      },
+      {
+        "w": "le",
+        "start": 11.467,
+        "end": 11.52
+      },
+      {
+        "w": "pongas",
+        "start": 11.584,
+        "end": 12
+      },
+      {
+        "w": "tóner",
+        "start": 12.04,
+        "end": 12.32
+      },
+      {
+        "w": "genérico",
+        "start": 12.38,
+        "end": 12.96
+      },
+      {
+        "w": "barato.",
+        "start": 13,
+        "end": 13.84
+      },
+      {
+        "w": "Y",
+        "start": 13.88,
+        "end": 13.92
+      },
+      {
+        "w": "no",
+        "start": 14,
+        "end": 14.16
+      },
+      {
+        "w": "compres",
+        "start": 14.224,
+        "end": 14.64
+      },
+      {
+        "w": "la",
+        "start": 14.667,
+        "end": 14.72
+      },
+      {
+        "w": "más",
+        "start": 14.8,
+        "end": 15.04
+      },
+      {
+        "w": "cara",
+        "start": 15.104,
+        "end": 15.36
+      },
+      {
+        "w": "si",
+        "start": 15.44,
+        "end": 15.6
+      },
+      {
+        "w": "no",
+        "start": 15.68,
+        "end": 15.84
+      },
+      {
+        "w": "la",
+        "start": 15.893,
+        "end": 16
+      },
+      {
+        "w": "vas",
+        "start": 16.06,
+        "end": 16.24
+      },
+      {
+        "w": "a",
+        "start": 16.32,
+        "end": 16.4
+      },
+      {
+        "w": "aprovechar.",
+        "start": 16.423,
+        "end": 17.04
+      }
+    ],
+    [
+      {
+        "w": "La",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "máquina",
+        "start": 0.133,
+        "end": 0.4
+      },
+      {
+        "w": "perfecta",
+        "start": 0.46,
+        "end": 0.96
+      },
+      {
+        "w": "no",
+        "start": 1.04,
+        "end": 1.2
+      },
+      {
+        "w": "es",
+        "start": 1.28,
+        "end": 1.44
+      },
+      {
+        "w": "la",
+        "start": 1.467,
+        "end": 1.52
+      },
+      {
+        "w": "más",
+        "start": 1.56,
+        "end": 1.68
+      },
+      {
+        "w": "cara:",
+        "start": 1.744,
+        "end": 2.4
+      },
+      {
+        "w": "es",
+        "start": 2.453,
+        "end": 2.56
+      },
+      {
+        "w": "la",
+        "start": 2.587,
+        "end": 2.64
+      },
+      {
+        "w": "que",
+        "start": 2.7,
+        "end": 2.88
+      },
+      {
+        "w": "hace",
+        "start": 2.928,
+        "end": 3.12
+      },
+      {
+        "w": "lo",
+        "start": 3.173,
+        "end": 3.28
+      },
+      {
+        "w": "que",
+        "start": 3.3,
+        "end": 3.36
+      },
+      {
+        "w": "tu",
+        "start": 3.44,
+        "end": 3.6
+      },
+      {
+        "w": "negocio",
+        "start": 3.66,
+        "end": 4.08
+      },
+      {
+        "w": "necesita.",
+        "start": 4.142,
+        "end": 4.8
+      },
+      {
+        "w": "En",
+        "start": 5.04,
+        "end": 5.52
+      },
+      {
+        "w": "EdayCopy",
+        "start": 5.547,
+        "end": 6.24
+      },
+      {
+        "w": "Digital",
+        "start": 6.27,
+        "end": 6.48
+      },
+      {
+        "w": "te",
+        "start": 6.533,
+        "end": 6.64
+      },
+      {
+        "w": "ayudamos",
+        "start": 6.688,
+        "end": 7.2
+      },
+      {
+        "w": "a",
+        "start": 7.34,
+        "end": 7.48
+      },
+      {
+        "w": "encontrarla.",
+        "start": 7.508,
+        "end": 8
+      },
+      {
+        "w": "Escríbenos",
+        "start": 8.12,
+        "end": 8.8
+      },
+      {
+        "w": "por",
+        "start": 8.84,
+        "end": 8.96
+      },
+      {
+        "w": "WhatsApp.",
+        "start": 9.013,
+        "end": 9.52
+      },
+      {
+        "w": "Y",
+        "start": 9.72,
+        "end": 9.92
+      },
+      {
+        "w": "en",
+        "start": 9.947,
+        "end": 10
+      },
+      {
+        "w": "el",
+        "start": 10.027,
+        "end": 10.08
+      },
+      {
+        "w": "próximo",
+        "start": 10.14,
+        "end": 10.56
+      },
+      {
+        "w": "video:",
+        "start": 10.627,
+        "end": 11.04
+      },
+      {
+        "w": "¿comprar",
+        "start": 11.24,
+        "end": 11.92
+      },
+      {
+        "w": "o",
+        "start": 12,
+        "end": 12.08
+      },
+      {
+        "w": "alquilar?",
+        "start": 12.16,
+        "end": 12.8
+      },
+      {
+        "w": "Síguenos",
+        "start": 13,
+        "end": 13.6
+      },
+      {
+        "w": "para",
+        "start": 13.664,
+        "end": 13.92
+      },
+      {
+        "w": "no",
+        "start": 14,
+        "end": 14.16
+      },
+      {
+        "w": "perdértelo.",
+        "start": 14.208,
+        "end": 15.04
+      }
+    ]
+  ],
+  "voiceId": "uCQe5kObQIjtylU0HL3m"
+}

@@ -1,0 +1,1272 @@
+{
+  "seconds": [
+    12.59,
+    6.92,
+    8.99,
+    9.95,
+    4.28,
+    9.48,
+    5.88,
+    7.55,
+    13.24,
+    10.11
+  ],
+  "words": [
+    [
+      {
+        "w": "Hiroshima,",
+        "start": 0,
+        "end": 1.04
+      },
+      {
+        "w": "seis",
+        "start": 1.088,
+        "end": 1.28
+      },
+      {
+        "w": "de",
+        "start": 1.307,
+        "end": 1.36
+      },
+      {
+        "w": "agosto",
+        "start": 1.417,
+        "end": 1.76
+      },
+      {
+        "w": "del",
+        "start": 1.8,
+        "end": 1.92
+      },
+      {
+        "w": "1945.",
+        "start": 1.947,
+        "end": 2.8
+      },
+      {
+        "w": "Son",
+        "start": 3.02,
+        "end": 3.68
+      },
+      {
+        "w": "las",
+        "start": 3.72,
+        "end": 3.84
+      },
+      {
+        "w": "8:14",
+        "start": 3.92,
+        "end": 4.56
+      },
+      {
+        "w": "de",
+        "start": 4.613,
+        "end": 4.72
+      },
+      {
+        "w": "la",
+        "start": 4.747,
+        "end": 4.8
+      },
+      {
+        "w": "mañana.",
+        "start": 4.869,
+        "end": 5.68
+      },
+      {
+        "w": "La",
+        "start": 5.813,
+        "end": 6.08
+      },
+      {
+        "w": "gente",
+        "start": 6.12,
+        "end": 6.32
+      },
+      {
+        "w": "va",
+        "start": 6.373,
+        "end": 6.48
+      },
+      {
+        "w": "al",
+        "start": 6.533,
+        "end": 6.64
+      },
+      {
+        "w": "trabajo",
+        "start": 6.69,
+        "end": 7.04
+      },
+      {
+        "w": "en",
+        "start": 7.067,
+        "end": 7.12
+      },
+      {
+        "w": "tranvía,",
+        "start": 7.168,
+        "end": 8.08
+      },
+      {
+        "w": "los",
+        "start": 8.12,
+        "end": 8.24
+      },
+      {
+        "w": "niños",
+        "start": 8.293,
+        "end": 8.56
+      },
+      {
+        "w": "van",
+        "start": 8.6,
+        "end": 8.72
+      },
+      {
+        "w": "a",
+        "start": 8.76,
+        "end": 8.8
+      },
+      {
+        "w": "la",
+        "start": 8.827,
+        "end": 8.88
+      },
+      {
+        "w": "escuela…",
+        "start": 8.92,
+        "end": 10
+      },
+      {
+        "w": "y",
+        "start": 10.04,
+        "end": 10.08
+      },
+      {
+        "w": "nadie",
+        "start": 10.14,
+        "end": 10.48
+      },
+      {
+        "w": "sabe",
+        "start": 10.544,
+        "end": 10.8
+      },
+      {
+        "w": "lo",
+        "start": 10.853,
+        "end": 10.96
+      },
+      {
+        "w": "que",
+        "start": 11,
+        "end": 11.12
+      },
+      {
+        "w": "va",
+        "start": 11.173,
+        "end": 11.28
+      },
+      {
+        "w": "a",
+        "start": 11.4,
+        "end": 11.52
+      },
+      {
+        "w": "pasar",
+        "start": 11.56,
+        "end": 11.76
+      },
+      {
+        "w": "en",
+        "start": 11.787,
+        "end": 11.84
+      },
+      {
+        "w": "un",
+        "start": 11.893,
+        "end": 12
+      },
+      {
+        "w": "minuto.",
+        "start": 12.06,
+        "end": 12.56
+      }
+    ],
+    [
+      {
+        "w": "Arriba,",
+        "start": 0,
+        "end": 0.64
+      },
+      {
+        "w": "un",
+        "start": 0.667,
+        "end": 0.72
+      },
+      {
+        "w": "avión",
+        "start": 0.773,
+        "end": 1.04
+      },
+      {
+        "w": "llamado",
+        "start": 1.088,
+        "end": 1.44
+      },
+      {
+        "w": "Enola",
+        "start": 1.52,
+        "end": 1.84
+      },
+      {
+        "w": "Gay",
+        "start": 1.94,
+        "end": 2.24
+      },
+      {
+        "w": "busca",
+        "start": 2.293,
+        "end": 2.56
+      },
+      {
+        "w": "su",
+        "start": 2.613,
+        "end": 2.72
+      },
+      {
+        "w": "blanco:",
+        "start": 2.789,
+        "end": 3.68
+      },
+      {
+        "w": "un",
+        "start": 3.733,
+        "end": 3.84
+      },
+      {
+        "w": "puente",
+        "start": 3.893,
+        "end": 4.24
+      },
+      {
+        "w": "con",
+        "start": 4.3,
+        "end": 4.48
+      },
+      {
+        "w": "forma",
+        "start": 4.533,
+        "end": 4.8
+      },
+      {
+        "w": "de",
+        "start": 4.827,
+        "end": 4.88
+      },
+      {
+        "w": "te,",
+        "start": 4.96,
+        "end": 5.44
+      },
+      {
+        "w": "fácil",
+        "start": 5.507,
+        "end": 5.84
+      },
+      {
+        "w": "de",
+        "start": 5.867,
+        "end": 5.92
+      },
+      {
+        "w": "ver",
+        "start": 5.96,
+        "end": 6.08
+      },
+      {
+        "w": "desde",
+        "start": 6.12,
+        "end": 6.32
+      },
+      {
+        "w": "el",
+        "start": 6.347,
+        "end": 6.4
+      },
+      {
+        "w": "cielo.",
+        "start": 6.453,
+        "end": 6.88
+      }
+    ],
+    [
+      {
+        "w": "8:15.",
+        "start": 0,
+        "end": 0.72
+      },
+      {
+        "w": "Suelta",
+        "start": 0.92,
+        "end": 1.36
+      },
+      {
+        "w": "la",
+        "start": 1.413,
+        "end": 1.52
+      },
+      {
+        "w": "bomba.",
+        "start": 1.584,
+        "end": 2.2
+      },
+      {
+        "w": "Cae",
+        "start": 2.34,
+        "end": 2.64
+      },
+      {
+        "w": "durante",
+        "start": 2.7,
+        "end": 3.12
+      },
+      {
+        "w": "cuarenta",
+        "start": 3.173,
+        "end": 3.6
+      },
+      {
+        "w": "y",
+        "start": 3.64,
+        "end": 3.68
+      },
+      {
+        "w": "tres",
+        "start": 3.696,
+        "end": 3.76
+      },
+      {
+        "w": "segundos…",
+        "start": 3.831,
+        "end": 4.88
+      },
+      {
+        "w": "y",
+        "start": 4.92,
+        "end": 4.96
+      },
+      {
+        "w": "no",
+        "start": 5.013,
+        "end": 5.12
+      },
+      {
+        "w": "toca",
+        "start": 5.2,
+        "end": 5.44
+      },
+      {
+        "w": "el",
+        "start": 5.467,
+        "end": 5.52
+      },
+      {
+        "w": "suelo:",
+        "start": 5.573,
+        "end": 6.48
+      },
+      {
+        "w": "explota",
+        "start": 6.56,
+        "end": 7.12
+      },
+      {
+        "w": "a",
+        "start": 7.16,
+        "end": 7.2
+      },
+      {
+        "w": "600",
+        "start": 7.253,
+        "end": 8
+      },
+      {
+        "w": "metros",
+        "start": 8.057,
+        "end": 8.4
+      },
+      {
+        "w": "de",
+        "start": 8.427,
+        "end": 8.48
+      },
+      {
+        "w": "altura.",
+        "start": 8.537,
+        "end": 8.96
+      }
+    ],
+    [
+      {
+        "w": "Un",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "destello",
+        "start": 0.16,
+        "end": 0.72
+      },
+      {
+        "w": "más",
+        "start": 0.82,
+        "end": 1.12
+      },
+      {
+        "w": "brillante",
+        "start": 1.16,
+        "end": 1.6
+      },
+      {
+        "w": "que",
+        "start": 1.64,
+        "end": 1.76
+      },
+      {
+        "w": "el",
+        "start": 1.787,
+        "end": 1.84
+      },
+      {
+        "w": "sol.",
+        "start": 1.92,
+        "end": 2.24
+      },
+      {
+        "w": "Una",
+        "start": 2.42,
+        "end": 2.96
+      },
+      {
+        "w": "bola",
+        "start": 3.008,
+        "end": 3.2
+      },
+      {
+        "w": "de",
+        "start": 3.227,
+        "end": 3.28
+      },
+      {
+        "w": "fuego,",
+        "start": 3.36,
+        "end": 4.16
+      },
+      {
+        "w": "una",
+        "start": 4.22,
+        "end": 4.4
+      },
+      {
+        "w": "onda",
+        "start": 4.48,
+        "end": 4.72
+      },
+      {
+        "w": "que",
+        "start": 4.76,
+        "end": 4.88
+      },
+      {
+        "w": "arrasa",
+        "start": 4.92,
+        "end": 5.28
+      },
+      {
+        "w": "casi",
+        "start": 5.344,
+        "end": 5.6
+      },
+      {
+        "w": "todo",
+        "start": 5.664,
+        "end": 5.92
+      },
+      {
+        "w": "en",
+        "start": 5.947,
+        "end": 6
+      },
+      {
+        "w": "dos",
+        "start": 6.06,
+        "end": 6.24
+      },
+      {
+        "w": "kilómetros,",
+        "start": 6.3,
+        "end": 7.6
+      },
+      {
+        "w": "y",
+        "start": 7.68,
+        "end": 7.76
+      },
+      {
+        "w": "una",
+        "start": 7.8,
+        "end": 7.92
+      },
+      {
+        "w": "nube",
+        "start": 8,
+        "end": 8.24
+      },
+      {
+        "w": "gigante",
+        "start": 8.3,
+        "end": 8.88
+      },
+      {
+        "w": "en",
+        "start": 8.933,
+        "end": 9.04
+      },
+      {
+        "w": "forma",
+        "start": 9.093,
+        "end": 9.36
+      },
+      {
+        "w": "de",
+        "start": 9.387,
+        "end": 9.44
+      },
+      {
+        "w": "hongo.",
+        "start": 9.52,
+        "end": 9.92
+      }
+    ],
+    [
+      {
+        "w": "Se",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "calcula",
+        "start": 0.126,
+        "end": 0.48
+      },
+      {
+        "w": "que",
+        "start": 0.5,
+        "end": 0.56
+      },
+      {
+        "w": "unas",
+        "start": 0.624,
+        "end": 0.88
+      },
+      {
+        "w": "140.000",
+        "start": 0.92,
+        "end": 1.76
+      },
+      {
+        "w": "personas",
+        "start": 1.831,
+        "end": 2.4
+      },
+      {
+        "w": "murieron",
+        "start": 2.44,
+        "end": 2.8
+      },
+      {
+        "w": "antes",
+        "start": 2.853,
+        "end": 3.12
+      },
+      {
+        "w": "de",
+        "start": 3.147,
+        "end": 3.2
+      },
+      {
+        "w": "terminar",
+        "start": 3.246,
+        "end": 3.6
+      },
+      {
+        "w": "ese",
+        "start": 3.66,
+        "end": 3.84
+      },
+      {
+        "w": "año.",
+        "start": 3.92,
+        "end": 4.24
+      }
+    ],
+    [
+      {
+        "w": "Pero",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "hay",
+        "start": 0.18,
+        "end": 0.24
+      },
+      {
+        "w": "datos",
+        "start": 0.293,
+        "end": 0.56
+      },
+      {
+        "w": "que",
+        "start": 0.6,
+        "end": 0.72
+      },
+      {
+        "w": "casi",
+        "start": 0.768,
+        "end": 0.96
+      },
+      {
+        "w": "nadie",
+        "start": 1.04,
+        "end": 1.36
+      },
+      {
+        "w": "conoce.",
+        "start": 1.42,
+        "end": 2.32
+      },
+      {
+        "w": "Tres",
+        "start": 2.52,
+        "end": 2.8
+      },
+      {
+        "w": "días",
+        "start": 2.864,
+        "end": 3.12
+      },
+      {
+        "w": "después,",
+        "start": 3.17,
+        "end": 3.92
+      },
+      {
+        "w": "un",
+        "start": 3.947,
+        "end": 4
+      },
+      {
+        "w": "tranvía",
+        "start": 4.048,
+        "end": 4.48
+      },
+      {
+        "w": "volvió",
+        "start": 4.52,
+        "end": 4.799
+      },
+      {
+        "w": "a",
+        "start": 4.8,
+        "end": 4.801
+      },
+      {
+        "w": "andar",
+        "start": 4.84,
+        "end": 5.12
+      },
+      {
+        "w": "por",
+        "start": 5.16,
+        "end": 5.28
+      },
+      {
+        "w": "la",
+        "start": 5.307,
+        "end": 5.36
+      },
+      {
+        "w": "ciudad",
+        "start": 5.406,
+        "end": 5.68
+      },
+      {
+        "w": "destruida…",
+        "start": 5.733,
+        "end": 6.32
+      },
+      {
+        "w": "y",
+        "start": 6.68,
+        "end": 7.04
+      },
+      {
+        "w": "dos",
+        "start": 7.1,
+        "end": 7.28
+      },
+      {
+        "w": "de",
+        "start": 7.307,
+        "end": 7.36
+      },
+      {
+        "w": "esos",
+        "start": 7.424,
+        "end": 7.68
+      },
+      {
+        "w": "tranvías",
+        "start": 7.728,
+        "end": 8.16
+      },
+      {
+        "w": "todavía",
+        "start": 8.26,
+        "end": 8.8
+      },
+      {
+        "w": "funcionan.",
+        "start": 8.85,
+        "end": 9.44
+      }
+    ],
+    [
+      {
+        "w": "Unos",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "w": "170",
+        "start": 0.28,
+        "end": 0.96
+      },
+      {
+        "w": "árboles",
+        "start": 1,
+        "end": 1.36
+      },
+      {
+        "w": "sobrevivieron.",
+        "start": 1.4,
+        "end": 2.56
+      },
+      {
+        "w": "Los",
+        "start": 2.58,
+        "end": 2.64
+      },
+      {
+        "w": "ginkgos",
+        "start": 2.72,
+        "end": 3.2
+      },
+      {
+        "w": "volvieron",
+        "start": 3.3,
+        "end": 3.84
+      },
+      {
+        "w": "a",
+        "start": 3.88,
+        "end": 3.92
+      },
+      {
+        "w": "echar",
+        "start": 3.96,
+        "end": 4.08
+      },
+      {
+        "w": "hojas,",
+        "start": 4.133,
+        "end": 4.72
+      },
+      {
+        "w": "y",
+        "start": 4.76,
+        "end": 4.8
+      },
+      {
+        "w": "siguen",
+        "start": 4.88,
+        "end": 5.28
+      },
+      {
+        "w": "vivos.",
+        "start": 5.34,
+        "end": 5.84
+      }
+    ],
+    [
+      {
+        "w": "Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "un",
+        "start": 0.133,
+        "end": 0.24
+      },
+      {
+        "w": "ingeniero,",
+        "start": 0.293,
+        "end": 1.12
+      },
+      {
+        "w": "Tsutomu",
+        "start": 1.147,
+        "end": 1.6
+      },
+      {
+        "w": "Yamaguchi,",
+        "start": 1.64,
+        "end": 2.56
+      },
+      {
+        "w": "sobrevivió",
+        "start": 2.62,
+        "end": 3.2
+      },
+      {
+        "w": "a",
+        "start": 3.24,
+        "end": 3.28
+      },
+      {
+        "w": "la",
+        "start": 3.333,
+        "end": 3.44
+      },
+      {
+        "w": "bomba",
+        "start": 3.488,
+        "end": 3.76
+      },
+      {
+        "w": "de",
+        "start": 3.787,
+        "end": 3.84
+      },
+      {
+        "w": "Hiroshima…",
+        "start": 3.872,
+        "end": 4.96
+      },
+      {
+        "w": "y",
+        "start": 5,
+        "end": 5.04
+      },
+      {
+        "w": "tres",
+        "start": 5.104,
+        "end": 5.36
+      },
+      {
+        "w": "días",
+        "start": 5.424,
+        "end": 5.68
+      },
+      {
+        "w": "después,",
+        "start": 5.74,
+        "end": 6.48
+      },
+      {
+        "w": "a",
+        "start": 6.52,
+        "end": 6.56
+      },
+      {
+        "w": "la",
+        "start": 6.613,
+        "end": 6.72
+      },
+      {
+        "w": "de",
+        "start": 6.747,
+        "end": 6.8
+      },
+      {
+        "w": "Nagasaki.",
+        "start": 6.84,
+        "end": 7.52
+      }
+    ],
+    [
+      {
+        "w": "Hoy",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "Hiroshima",
+        "start": 0.224,
+        "end": 0.72
+      },
+      {
+        "w": "está",
+        "start": 0.768,
+        "end": 0.96
+      },
+      {
+        "w": "llena",
+        "start": 1,
+        "end": 1.28
+      },
+      {
+        "w": "de",
+        "start": 1.307,
+        "end": 1.36
+      },
+      {
+        "w": "vida.",
+        "start": 1.424,
+        "end": 1.76
+      },
+      {
+        "w": "Puedes",
+        "start": 2,
+        "end": 2.48
+      },
+      {
+        "w": "ver",
+        "start": 2.52,
+        "end": 2.64
+      },
+      {
+        "w": "la",
+        "start": 2.693,
+        "end": 2.8
+      },
+      {
+        "w": "Cúpula",
+        "start": 2.84,
+        "end": 3.2
+      },
+      {
+        "w": "que",
+        "start": 3.24,
+        "end": 3.36
+      },
+      {
+        "w": "quedó",
+        "start": 3.408,
+        "end": 3.68
+      },
+      {
+        "w": "en",
+        "start": 3.707,
+        "end": 3.76
+      },
+      {
+        "w": "pie,",
+        "start": 3.82,
+        "end": 4.48
+      },
+      {
+        "w": "la",
+        "start": 4.533,
+        "end": 4.64
+      },
+      {
+        "w": "Llama",
+        "start": 4.68,
+        "end": 4.96
+      },
+      {
+        "w": "de",
+        "start": 4.987,
+        "end": 5.04
+      },
+      {
+        "w": "la",
+        "start": 5.093,
+        "end": 5.2
+      },
+      {
+        "w": "Paz",
+        "start": 5.26,
+        "end": 5.44
+      },
+      {
+        "w": "que",
+        "start": 5.48,
+        "end": 5.6
+      },
+      {
+        "w": "no",
+        "start": 5.653,
+        "end": 5.76
+      },
+      {
+        "w": "se",
+        "start": 5.787,
+        "end": 5.84
+      },
+      {
+        "w": "apagará",
+        "start": 5.893,
+        "end": 6.32
+      },
+      {
+        "w": "hasta",
+        "start": 6.36,
+        "end": 6.56
+      },
+      {
+        "w": "que",
+        "start": 6.6,
+        "end": 6.72
+      },
+      {
+        "w": "no",
+        "start": 6.773,
+        "end": 6.88
+      },
+      {
+        "w": "existan",
+        "start": 6.947,
+        "end": 7.44
+      },
+      {
+        "w": "armas",
+        "start": 7.48,
+        "end": 7.68
+      },
+      {
+        "w": "nucleares,",
+        "start": 7.733,
+        "end": 8.72
+      },
+      {
+        "w": "y",
+        "start": 8.76,
+        "end": 8.8
+      },
+      {
+        "w": "muy",
+        "start": 8.84,
+        "end": 8.96
+      },
+      {
+        "w": "cerca,",
+        "start": 9.04,
+        "end": 9.76
+      },
+      {
+        "w": "la",
+        "start": 9.813,
+        "end": 9.92
+      },
+      {
+        "w": "isla",
+        "start": 10.027,
+        "end": 10.32
+      },
+      {
+        "w": "de",
+        "start": 10.373,
+        "end": 10.48
+      },
+      {
+        "w": "Miyajima,",
+        "start": 10.54,
+        "end": 11.52
+      },
+      {
+        "w": "con",
+        "start": 11.56,
+        "end": 11.68
+      },
+      {
+        "w": "su",
+        "start": 11.733,
+        "end": 11.84
+      },
+      {
+        "w": "puerta",
+        "start": 11.893,
+        "end": 12.24
+      },
+      {
+        "w": "roja",
+        "start": 12.293,
+        "end": 12.56
+      },
+      {
+        "w": "sobre",
+        "start": 12.6,
+        "end": 12.8
+      },
+      {
+        "w": "el",
+        "start": 12.827,
+        "end": 12.88
+      },
+      {
+        "w": "mar.",
+        "start": 12.94,
+        "end": 13.2
+      }
+    ],
+    [
+      {
+        "w": "¿Quieres",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "w": "conocer",
+        "start": 0.37,
+        "end": 0.72
+      },
+      {
+        "w": "Japón",
+        "start": 0.78,
+        "end": 1.2
+      },
+      {
+        "w": "y",
+        "start": 1.24,
+        "end": 1.28
+      },
+      {
+        "w": "su",
+        "start": 1.333,
+        "end": 1.44
+      },
+      {
+        "w": "historia?",
+        "start": 1.493,
+        "end": 2.32
+      },
+      {
+        "w": "En",
+        "start": 2.373,
+        "end": 2.48
+      },
+      {
+        "w": "Zen",
+        "start": 2.52,
+        "end": 2.64
+      },
+      {
+        "w": "Travel",
+        "start": 2.693,
+        "end": 3.04
+      },
+      {
+        "w": "Medellín",
+        "start": 3.08,
+        "end": 3.52
+      },
+      {
+        "w": "tenemos",
+        "start": 3.57,
+        "end": 3.92
+      },
+      {
+        "w": "los",
+        "start": 3.96,
+        "end": 4.08
+      },
+      {
+        "w": "mejores",
+        "start": 4.14,
+        "end": 4.56
+      },
+      {
+        "w": "planes,",
+        "start": 4.617,
+        "end": 5.2
+      },
+      {
+        "w": "y",
+        "start": 5.24,
+        "end": 5.28
+      },
+      {
+        "w": "te",
+        "start": 5.333,
+        "end": 5.44
+      },
+      {
+        "w": "cotiza",
+        "start": 5.5,
+        "end": 5.92
+      },
+      {
+        "w": "una",
+        "start": 6,
+        "end": 6.24
+      },
+      {
+        "w": "persona,",
+        "start": 6.31,
+        "end": 6.96
+      },
+      {
+        "w": "a",
+        "start": 7,
+        "end": 7.04
+      },
+      {
+        "w": "tu",
+        "start": 7.093,
+        "end": 7.2
+      },
+      {
+        "w": "comodidad",
+        "start": 7.24,
+        "end": 7.76
+      },
+      {
+        "w": "y",
+        "start": 7.84,
+        "end": 7.92
+      },
+      {
+        "w": "como",
+        "start": 7.968,
+        "end": 8.16
+      },
+      {
+        "w": "tú",
+        "start": 8.24,
+        "end": 8.4
+      },
+      {
+        "w": "lo",
+        "start": 8.453,
+        "end": 8.56
+      },
+      {
+        "w": "deseas.",
+        "start": 8.624,
+        "end": 9.28
+      },
+      {
+        "w": "Escríbenos.",
+        "start": 9.34,
+        "end": 10.08
+      }
+    ]
+  ],
+  "voiceId": "yfUfwZTRubVrsUZWqzwp"
+}

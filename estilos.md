@@ -1,4 +1,4 @@
-# Los 3 estilos de animación
+# Los 4 estilos de animación
 
 Cada video usa uno solo, y la misma marca nunca repite el estilo en dos videos seguidos. Llevar la cuenta en la tabla de abajo.
 
@@ -24,6 +24,13 @@ Cada video usa uno solo, y la misma marca nunca repite el estilo en dos videos s
 - Cortes secos al ritmo de la voz, con zoom rápido o un destello de color.
 - El número sale en un contador que sube hasta el punto en que vamos.
 
+## D · Fotos reales animadas (pedido del usuario, 2026-12-02)
+- **Lo que dice la voz se ve en una foto real de internet**: cada frase lleva la foto real de eso que se está diciendo (el lugar, el objeto, la gente, el letrero). Nada de ilustraciones si existe la foto real.
+- Fotos de Wikimedia Commons buscadas con la API de Openverse (`source=wikimedia`), bajadas en los tamaños estándar de miniatura (`/thumb/.../1920px-...` o 1280px; el original da error 429). Crédito pequeño en pantalla (autor · licencia · Wikimedia Commons). Las fotos van en `public/<video>/`, fuera del repo.
+- **Animación encima de la foto real**: la foto entra como foto impresa (borde blanco, cinta, sombra, leve giro), cae o se desliza y se apila con las anteriores; zoom y paneo tipo dron sobre la foto de fondo; flechas, círculos de marcador, etiquetas pegadas, contadores y sellos que señalan lo importante de la foto; transiciones de foto que cae encima o que se voltea.
+- Se puede mezclar con muñequitos 3D o tipografía solo en el gancho o el cierre; el cuerpo del video va con fotos reales.
+- Kit: `src/estilos/fotos.tsx` (FotoBg, Polaroid, PhotoStack, Marker y Credit). Primer video: Zen Travel · Curiosidades de viajes #1.
+
 ## Registro
 
 | Video | Marca | Estilo | Puntos / sorpresa | Regalo |
@@ -40,6 +47,15 @@ Cada video usa uno solo, y la misma marca nunca repite el estilo en dos videos s
 | Cómo leer un procesador (i5/i7, U/H) | TanoSoft | B | 5 / el 5.º (i5 H le gana a i7 U) | checklist para la tienda |
 | Cuello de botella en un PC | TanoSoft | C | 4 / el 3.º (disco mecánico) | herramienta gratis de Windows (Administrador de tareas) |
 | SSD o disco duro | TanoSoft | A | 5 / el 2.º (más de 30 veces más rápido) | truco extra (ver si tienes SSD o HDD) |
+| Logotipo, imagotipo, isotipo e isologo | TanoSoft | B | 4 / el 3.º (las marcas borran su nombre) | comparación en una sola imagen (los 4 tipos) |
 | Posicionamiento web (SEO) | TanoSoft | B | 6 / el 6.º (Google califica la versión de celular) | herramientas gratis (Search Console, PageSpeed Insights, Google Trends) |
 | Tipos de RAM | TanoSoft | C | 5 / el 3.º (2 × 8 GB en doble canal suele rendir más que 1 × 16) | comparación en una sola imagen (cuánta RAM según lo que haces) |
 | Intel o Ryzen | TanoSoft | A | 4 rounds / el 2.º (Ryzen X3D de 8 núcleos le gana en juegos a un Intel de 24) | frases útiles (3 preguntas para el vendedor) |
+| ¿Cuándo cambiar insumos y repuestos? | EdayCopy | A + textos 3D/2D | 3 / el 2.º (el tambor y la cuchilla también se gastan) | truco + plantilla (contador de copias y bitácora) |
+| 5 errores que dañan tu fotocopiadora | EdayCopy | A + textos 3D/2D (pedido: igual que insumos) | 5 / el 5.º (tijeras o cuchillo rayan el tambor) | lista para revisar (checklist) |
+| Curiosidades: la fotocopiadora con extintor (Xerox 914) | EdayCopy | A + textos 3D/2D + filtro de película vieja | historia, sin lista / se prendía con ceros y letras O | truco (que no se recaliente) |
+| Hiroshima (historia tipo película, ejemplo 1) | Zen | A con look de cine (barras, letreros, sepia) | historia sin lista + 3 datos / el tranvía que volvió a los 3 días | sin regalo (pedido: historia sin cortes) |
+| Galeón San José (historia completa tipo película, ejemplo 1) | Zen | A con look de cine + filtro bajo el agua | historia sin lista / los delfines tallados en los cañones | sin regalo (historia sin cortes) |
+| Publicidad (alquiler, venta, mantenimiento) | EdayCopy | A + 10 de los 16 efectos (primer video volteado) | cadena de 3 preguntas en comentarios | sin regalo (anuncio) |
+| ¿Qué tóner comprar? (genéricos) | EdayCopy | A + efectos (volteado) | 4 preguntas frecuentes en comentarios / no todos los genéricos son malos | lista para comprar bien |
+| Zen Travel · Curiosidades de viajes #1 (Venecia, Japón, Santorini) | Zen Travel | D · Fotos reales animadas | 3 curiosidades / Santorini es un volcán | — |

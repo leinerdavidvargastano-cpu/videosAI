@@ -1,0 +1,63 @@
+{
+  "nota": "Zen Travel Medellín · Hiroshima: la historia de la bomba, una simulación de la explosión, 3 datos sorprendentes y los lugares que hoy se visitan. Estructura del ejemplo 1 de ejemplos-de-video.md (historia tipo película, sin regalo ni 'sigue' a mitad). Estilo A (juguetes 3D) con cámara siempre en movimiento. Ejecuta: npm run voz -- --video zen-hiroshima",
+  "voz": "yfUfwZTRubVrsUZWqzwp",
+  "voz_nombre": "Lina - Colombian Warm & Confident (voz fija de Zen Travel Medellín)",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pantalla": {
+    "Sen": "Zen",
+    "Trável": "Travel",
+    "ocho y catorce": "8:14",
+    "ocho y quince": "8:15",
+    "cuarenta y cinco": "1945",
+    "ciento cuarenta mil": "140.000",
+    "seiscientos": "600",
+    "ciento setenta": "170"
+  },
+  "verificacion": "Comprobado el 2026-11-30. 6 de agosto de 1945, 8:15 a. m.: el B-29 Enola Gay lanzó la bomba Little Boy apuntando al puente Aioi, con forma de T y fácil de reconocer desde el aire (marcador de Hiroshima, hmdb; Wikipedia 'Aioi Bridge'). Explotó a unos 600 m de altura sobre el Hospital Shima, a unos cientos de metros del puente (Archivo Municipal de Hiroshima; NPS); la caída duró unos 43 segundos (dato muy citado; Atomic Heritage Foundation). La Cúpula de la Bomba Atómica quedó a unos 160 m del hipocentro y siguió en pie (Pacific Wrecks; Patrimonio de la Humanidad desde 1996). Casi todo quedó destruido en unos 2 km a la redonda; se calcula que unas 140.000 personas habían muerto a finales de 1945 (Ciudad de Hiroshima). Tranvía: el servicio volvió el 9 de agosto en un tramo corto, tres días después, y dos tranvías que sobrevivieron siguen en servicio (Hiroden; Prefectura de Hiroshima; Wikipedia 'Hiroshima Electric Railway'). Árboles: unos 170 árboles registrados sobrevivieron (hibakujumoku), entre ellos ginkgos que volvieron a brotar (Wikipedia 'Hibakujumoku'; Ciudad de Hiroshima; UNITAR). Tsutomu Yamaguchi: estaba en Hiroshima por trabajo, volvió a Nagasaki y sobrevivió también a la bomba del 9 de agosto; Japón lo reconoció oficialmente como sobreviviente de las dos en 2009 (Wikipedia; NPR; History.com). Turismo: Parque Memorial de la Paz con la Llama de la Paz (encendida en 1964, arderá hasta que desaparezcan las armas nucleares), Cúpula de la Bomba Atómica y, cerca, la isla de Miyajima con el torii del santuario Itsukushima que parece flotar con la marea alta (Patrimonio de la Humanidad, 1996).",
+  "escenas": [
+    {
+      "pieza": "Arranque",
+      "texto": "Hiroshima, seis de agosto del cuarenta y cinco. Son las ocho y catorce de la mañana. La gente va al trabajo en tranvía, los niños van a la escuela… y nadie sabe lo que va a pasar en un minuto."
+    },
+    {
+      "pieza": "El avión",
+      "texto": "Arriba, un avión llamado Enola Gay busca su blanco: un puente con forma de te, fácil de ver desde el cielo."
+    },
+    {
+      "pieza": "La caída",
+      "texto": "Ocho y quince. Suelta la bomba. Cae durante cuarenta y tres segundos… y no toca el suelo: explota a seiscientos metros de altura."
+    },
+    {
+      "pieza": "La explosión",
+      "texto": "Un destello más brillante que el sol. Una bola de fuego, una onda que arrasa casi todo en dos kilómetros, y una nube gigante en forma de hongo."
+    },
+    {
+      "pieza": "El costo",
+      "texto": "Se calcula que unas ciento cuarenta mil personas murieron antes de terminar ese año."
+    },
+    {
+      "pieza": "Dato: el tranvía",
+      "texto": "Pero hay datos que casi nadie conoce. Tres días después, un tranvía volvió a andar por la ciudad destruida… y dos de esos tranvías todavía funcionan."
+    },
+    {
+      "pieza": "Dato: los árboles",
+      "texto": "Unos ciento setenta árboles sobrevivieron. Los ginkgos volvieron a echar hojas, y siguen vivos."
+    },
+    {
+      "pieza": "Dato: Yamaguchi",
+      "texto": "Y un ingeniero, Tsutomu Yamaguchi, sobrevivió a la bomba de Hiroshima… y tres días después, a la de Nagasaki."
+    },
+    {
+      "pieza": "Hoy",
+      "texto": "Hoy Hiroshima está llena de vida. Puedes ver la Cúpula que quedó en pie, la Llama de la Paz que no se apagará hasta que no existan armas nucleares, y muy cerca, la isla de Miyajima, con su puerta roja sobre el mar."
+    },
+    {
+      "pieza": "Zen",
+      "texto": "¿Quieres conocer Japón y su historia? En Sen Trável Medellín tenemos los mejores planes, y te cotiza una persona, a tu comodidad y como tú lo deseas. Escríbenos."
+    }
+  ]
+}

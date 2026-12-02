@@ -79,3 +79,77 @@ Lo que se ha aprendido haciendo cada video, para que el próximo salga mejor y m
 
 - Condicionales: 1.279 caracteres → 76 s de voz → video de 1:24. Procesador: 1.440 caracteres → 86 s de voz → 1:34 (se pasó; para ≤ 80 s, quedarse en ~1.250).
 - Para que la voz diga bien los modelos: «i siete doce setecientos H» y en `pantalla` se mapea «i siete» → «i7» y «doce setecientos» → «12700». La cuenta de ~0,058–0,060 s por carácter se mantiene.
+
+## Hacer los videos en la nube (Claude Code en la web) (2026-11-30)
+
+- La clave de ElevenLabs se guarda una sola vez como secreto del entorno `videosAI` (formulario seguro, nunca en el chat). Debe ser la clave que empieza por `sk_`: el «ID» que sale en la lista de claves no sirve (ElevenLabs responde `api_key_id_used_as_api_key`). La clave solo se ve al crearla.
+- El proxy pone la clave solo: el script se corre con una clave de mentira y con el proxy activado para `fetch` de Node:
+  `NODE_USE_ENV_PROXY=1 NODE_EXTRA_CA_CERTS=/root/.ccr/ca-bundle.crt ELEVENLABS_API_KEY=proxy-injected npm run voz -- --video <nombre>`
+- Remotion no puede descargar su navegador ni cargar las fuentes de Google con el navegador «headless shell». Se renderiza con el Chromium completo que ya viene instalado:
+  `--chrome-mode=chrome-for-testing --browser-executable=/opt/pw-browsers/chromium-1243/chrome-linux64/chrome`
+- Render 2D (papel) de 1:29 con `--concurrency=4`: unos 6 minutos.
+
+## Tipos de logo (2026-11-30)
+
+- Para explicar tipos de algo visual, una **marca inventada** (Tintico) en sus 4 versiones es más clara que mostrar logos reales, y evita dibujar marcas ajenas. Las marcas reales solo se nombran o se escriben a mano.
+- Los planos se cortan **en la palabra de la voz** con `cutsAt` / `shotsOf` (`logos.tsx`): el peso de cada plano sale de los tiempos de las palabras del `voiceover-*.json`, no a ojo. Así cada plano entra justo cuando la voz lo nombra.
+- 1.292 caracteres → 80 s de voz → video de 1:29 (con el regalo de 3 s y el cierre).
+- Miniatura con letra Permanent Marker: un título de 16 letras a 116 px se parte en dos y se monta encima del resto; a 88 px y con `whiteSpace: "nowrap"` cabe en una línea.
+
+## EdayCopy en estilo A con textos 3D (2026-11-30)
+
+- El usuario pidió **más cambios de escena, muñequitos y textos animados en 3D y 2D** también para EdayCopy. El video de insumos tiene 36 planos en 78 s (uno cada ~2 s), cortados en las palabras de la voz con `cutsAt` / `shotsOf` (copiados de `logos.tsx`).
+- **Texto 3D sin librerías** (`Text3D` en `src/edaycopy/insumos.tsx`): letra Anton con 14 sombras apiladas (da el grosor), `perspective` y entradas `swing` (gira en Y), `flip` (gira en X), `spin` (vuelta completa) y `drop` (cae); después flota y se balancea. Texto 2D: `Letters` (cada letra cae y rebota) y `Typed` (máquina de escribir).
+- Props 3D nuevos: `Copier3D` (hoja que sale, hoja fea, pantalla en alerta, atasco), `Toner3D`, `Drum3D` (con la cuchilla y versión gastada), `Rollers3D` (lisos, dos hojas, hoja torcida), `Box3D` y `Shelf`. Personajes: dueño, empleada (fucsia) y técnico de EdayCopy (casco amarillo y llave).
+- **En vertical el ángulo horizontal es de solo ~29°**: un objeto de 2 unidades de ancho necesita la cámara a ~5,5 unidades. Unos rodillos vistos de frente se ven de punta: se giran 90° (`rotY`) para que la hoja venga hacia la cámara.
+- Para revisar sin esperar el render: `npx remotion bundle --out-dir=<carpeta>` una vez y luego `npx remotion still <carpeta> <Id> f.png --frame=N --scale=0.25` en paralelo (6 a la vez) para el fotograma del medio de cada plano.
+- Voz: Brian C. también le queda bien a EdayCopy (latino, sin acento gringo). 1.213 caracteres → 84 s de voz → video de 1:18.
+- **Render en la nube con el Chromium completo: usar `--concurrency=1`.** Con 4 (y también con 2) algunos cuadros salen rotos: subtítulos con el recuadro vacío, la imagen repetida en mosaico o corrida. Con 1 proceso salen limpios (2.356 cuadros en unos 25 min). Revisar siempre unos 30 cuadros seguidos del video final, no solo una hoja cada 2,4 s.
+- Segundo video de EdayCopy con el mismo estilo (pedido del usuario, aunque la regla dice no repetir estilo): «5 errores que dañan tu fotocopiadora». Para que no se vea igual: ambientes distintos, regalo distinto (lista para revisar) y otro orden de transiciones (`cycle` con zoom, whip, flash y drop).
+- **Curiosidades de EdayCopy** (2026-11-30): se buscaron 3 historias en internet y se eligió la «más loca» (la Xerox 914 traía un extintor). Las otras dos quedan como próximos videos: «xerox» viene del griego «escritura seca» y la 914 se alquilaba porque casi nadie la podía comprar. Para que la época se note: copiadora en beige (`body` en `Copier3D`), personajes con corbata y gafas, filtro sepia con rayas de película (`OldFilm`) y un contador de años 2026 → 1959.
+- Fuego 3D sin texturas: 5 conos con `emissive` naranja/amarillo que cambian de alto cada cuadro + una `pointLight` naranja. Espuma del extintor: esferas blancas semitransparentes que salen de la boquilla.
+
+## Historia tipo película (Zen · Hiroshima, 2026-11-30)
+
+- Primera vez con la estructura del ejemplo 1 de [ejemplos-de-video.md](ejemplos-de-video.md). Recursos de cine: `Letterbox` (barras negras de 90 px), `PlaceCard` (lugar y fecha que se escriben como subtítulo de película), `Sepia` para el pasado y colores vivos para el presente.
+- Cámara en movimiento en todos los planos con `path(f, desde, hasta, cuadros)` (travelling con easing). Persecución: la cámara se mueve con el mismo `x` del objeto (tranvía, avión).
+- Simulación de explosión en una maqueta: `City` (manzanas en cuadrícula, ríos en T y el puente) con `ruin`/`topple` (las manzanas cercanas se derrumban según la distancia al hipocentro), bola de fuego (esfera emisiva que crece), onda (`ringGeometry` que se abre) con anillos fijos de 1 y 2 km, y `Mushroom` (tronco + esferas que crecen).
+- Tema trágico: los muñequitos nunca aparecen heridos; las víctimas se cuentan con faroles flotando y una cifra, y el tono pasa a esperanza en «hoy».
+- 1.383 caracteres con Lina a 1.2 → 89 s de voz → video de ~1:19.
+- **El tiempo extra del final (`END_HOLD`, 90 cuadros) se reparte entre todos los planos del último paso según su peso.** Si el último plano es el contacto, hay que darle a mano el peso del cierre (en Hiroshima: `ZEN_STEP_S - …`), si no la tarjeta de contacto sale menos de 1 s. Revisar siempre que el contacto quede ≥ 4 s.
+- **Galeón San José** (Zen, 2026-12-01): segunda historia tipo película. Props nuevos en `src/marathon/galeon.tsx`: `Galleon3D` (con versión inglesa, cañonazos, `tilt` y `sink` para hundirlo), `Cannon3D` con los delfines, `Chest3D` (se abre con monedas y esmeraldas), `Remus3D` (robot con luz), `Wreck`/`Seabed`, `CaribeMap` (mapa con ruta animada) y `Flag`. Bajo el agua: `env="archivo"`, poca luz ambiente, una `spotLight` y el filtro `Underwater` (degradado azul + partículas que suben).
+- «La historia completa» pedida por el usuario: 1.477 caracteres → 95 s de voz → video de ~1:24, más largo de lo normal pero justificado.
+
+## Primer video con lo aprendido (EdayCopy · anuncio, 2026-12-01)
+
+- Efectos nuevos y reutilizables en `src/efectos/efectos.tsx`: `CommentBubble`, `BeforeAfter`, `DepthScatter`, `Label3D` (texto pegado a un objeto 3D, dibujado en un canvas como sprite), `FovRig` + `vertigo()` (dolly zoom: se aleja la cámara y se cierra el lente), `PhoneMockup` + `ChatBubble` y `HeadlineWall`. El pull-back reveal y el frame break van dentro de cada video.
+- **Vértigo**: solo se nota si hay fondo con profundidad (montañas, edificios); sobre un cielo de noche liso no se ve el efecto.
+- **Zoom-through cut**: la cámara vuela hasta el panel, la pantalla llena el cuadro con su color y el plano siguiente arranca con ese mismo color que se desvanece; la transición entre los dos es `cut`.
+- **Frame break**: la escena va recortada dentro de la foto y el personaje se dibuja otra vez en un `Stage` transparente encima, para que salga del marco.
+- **Antes y después**: cada lado tiene su texto en su propia mitad de la pantalla; si los dos textos van en el mismo sitio, se mezclan en la línea divisoria.
+- Sonidos hechos con Earshot en `public/sfx/<marca>/` y colocados en las palabras de la voz (`wordFrame`), además de los *whoosh* de las transiciones de la plantilla.
+- Un anuncio de 36 s con 537 caracteres de voz.
+
+## Serie de máquinas EdayCopy · «Encontrando tu máquina perfecta» (2026-12-01/02)
+
+- Un video por máquina, de la más básica a la más costosa; lección fija: **cada máquina está diseñada para una tarea**. Capítulos: #1 Ricoh MP 3055 (`src/edaycopy/mp3055.tsx`), #2 MP C3004 color (`mpc3004.tsx`), #3 ¿Qué es mejor, M 2701 o IM 2702? (`comparar2701.tsx`), #4 ¿Comprar o alquilar? (`comprarAlquilar.tsx`, desde el prompt maestro).
+- **Error corregido**: una máquina blanco y negro **escanea a color** (el escáner no gasta tóner). Nunca decir que una B/N «escanea en blanco y negro».
+- Fichas oficiales: ricoh.ca / ricoh-usa.com / ricoh-americalatina.com (catálogos PDF) y ricoh-ap.com (fichas completas). Fotos oficiales de Ricoh: solo locales.
+- **Recortar fotos de producto blancas sobre fondo blanco**: el recorte por color (flood fill) se come la máquina. Usar `remove_background` de Higgsfield y después el **efecto papel recortado** (borde blanco grueso, sombra suave, leve giro): `public/maquinas/comparar-2701-2702/*-papel.png` y el componente `Machine`/`PaperCopier`.
+- Ganchos usados en un mismo video: ¿Qué es mejor? (apertura) + ¿Cuál es la diferencia? (mitad) + lista «3 cosas que NO debes hacer» + gancho al próximo video. Sin precios: «$» vs «$$$».
+- Logo EdayCopy en HD: `public/logo-edaycopy-hd.png` (de la versión 4K sin fondo); `EdayLogo` ya lo usa.
+
+## Imágenes con IA (2026-12-02)
+
+- **Agrandar/aclarar una imagen**: `upscale_image` de Higgsfield a 4K (2 créditos). Los filtros locales no recuperan la letra pequeña.
+- **La IA inventa la letra pequeña** (palabras sin sentido). Revisar con zoom y **reescribir esos textos** con Inter sobre un fondo limpio (`clean()` en `scratchpad/hf4k/fix.py`: filtro máximo + desenfoque y fundido). Si un dato es ilegible en el original (ej. el modelo comparado), no inventarlo: frase genérica y avisar al usuario.
+- Logo 4K sin fondo: upscale + quitar el gris por distancia de color con alfa suave y des-contaminación del borde; quitar el marco de la imagen original (5 % del borde).
+- Subir a Higgsfield: `media_upload` → `curl -X PUT` con `If-None-Match: *` → `media_confirm`. Hosts permitidos en el entorno: `upload.higgsfield.ai` y `d2ol7oe51mr4n9.cloudfront.net` (resultados en `d8j0ntlcm91z4.cloudfront.net`).
+
+## Zen Travel (2026-12-02)
+
+- **Video de reseñas para WhatsApp** (`src/marathon/opiniones.tsx`): tono personal, pasos con la **grabación de pantalla real** del usuario dentro de un celular (`Phone`: zoom por palabras, anillos de toque, tapas de privacidad con «Aquí sale tu nombre»). Reglas de Google: no pedir 5 estrellas, nada a cambio, solo a quien ha usado el servicio, no reseñas del dueño.
+- **Serie «Curiosidades de viajes»** (prompt guardado): marca de agua «ZEN TRAVEL MEDELLÍN» + logo arriba a la derecha al 70 % **todo el video**, dibujada fuera de `Base.Component` para que no desaparezca en las transiciones; `brand.Bug` vacío. #1 Venecia/Japón/Santorini (`curiosidades1.tsx`), en estilo D.
+- **Wikimedia**: bajar en tamaños estándar de miniatura (`/thumb/a/ab/Archivo/1920px-Archivo`, si falla 1280 o 960); el archivo original da **429**. Dejar 3–4 s entre descargas. **Openverse** limita las búsquedas anónimas (se bloquea ~10 h tras unas 20 búsquedas seguidas): buscar pocas y con términos simples.
+- Fotos panorámicas en vertical: para ver un lugar entero (la caldera de Santorini) usar `contain` sobre un fondo del mismo color, no `cover`.
+- Earshot para sonidos nuevos (`public/sfx/zen/`: agua, volcán, aeropuerto, llave); recortarlos a 4 s con ffmpeg.
