@@ -1,0 +1,58 @@
+{
+  "nota": "TanoSoft · La señal Wow! (prompt maestro del usuario, 2026-12-02; guion aprobado con «Sí, hazlo»). Serie de curiosidades e historias, documental con look de cine. Narración del usuario + seguir, datos raros, regalo (leer 6EQUJ5), venta y próximo video (las funciones). Ejecuta: npm run voz -- --video tanosoft-wow",
+  "voz": "uCQe5kObQIjtylU0HL3m",
+  "voz_nombre": "Brian C. - Professional Latin Narrator (voz fija de la serie TanoSoft)",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pantalla": {
+    "Yérri Íman": "Jerry Ehman",
+    "Big Ir": "Big Ear",
+    "guáu": "Wow"
+  },
+  "verificacion": "Comprobado el 2026-12-02 (fuentes en GUION-TANOSOFT-WOW.md). Big Ear (Ohio State) captó la señal el 15-ago-1977; Jerry Ehman la encontró días después en las hojas impresas, rodeó 6EQUJ5 y escribió «Wow!» en rojo (NPR, Discover, Wikipedia). 72 s = lo que el Big Ear veía un punto del cielo con la rotación de la Tierra (Wikipedia). Cerca de la línea del hidrógeno, ~1420 MHz (Wikipedia, arXiv 2508.10657). Nunca se volvió a detectar (SETI Institute, NatGeo). Big Ear desmantelado en 1998; terreno para urbanización y ampliación de un campo de golf (OSU, CLUI, bigear.org). 2024: Méndez y otros proponen que un estallido fuerte, como un magnetar, encendió una nube fría de hidrógeno; hipótesis por comprobar (arXiv 2408.08513). Escala: espacio 0, 1-9, A=10 … U=30 (pico entre 30 y 31).",
+  "escenas": [
+    {
+      "pieza": "Gancho",
+      "texto": "En 1977, un radiotelescopio captó una señal procedente del espacio que dejó a los científicos completamente sorprendidos. Fue tan extraña que alguien escribió una sola palabra junto a ella: ¡guáu! Al final te enseño a leer ese código."
+    },
+    {
+      "pieza": "El descubrimiento",
+      "texto": "Todo ocurrió el 15 de agosto de 1977. El radiotelescopio Big Ir, en Ohio, estaba escuchando las ondas de radio del universo cuando detectó algo extraordinario. Y nadie lo vio en vivo: quedó impreso en papel."
+    },
+    {
+      "pieza": "Los 72 segundos",
+      "texto": "La señal duró aproximadamente setenta y dos segundos. Su intensidad y características llamaron tanto la atención que el astrónomo Yérri Íman rodeó los datos y escribió una palabra que pasaría a la historia: ¡guáu!"
+    },
+    {
+      "pieza": "Seguir",
+      "texto": "Sigue a TanoSoft: lo más raro viene ahora."
+    },
+    {
+      "pieza": "El gran misterio",
+      "texto": "Llegó cerca de la frecuencia del hidrógeno, el elemento más común del universo. Y lo más desconcertante es que nunca se volvió a detectar aquella misma señal. Se han propuesto diferentes explicaciones, pero ninguna ha conseguido resolver definitivamente el misterio."
+    },
+    {
+      "pieza": "Datos raros",
+      "texto": "Un dato raro: el Big Ir ya no existe. En 1998 lo desmantelaron, y su terreno terminó en un proyecto con campo de golf. Y en 2024, un equipo propuso que una nube de hidrógeno se encendió de golpe por el estallido de un magnetar. Es una hipótesis, no un hecho."
+    },
+    {
+      "pieza": "El final",
+      "texto": "¿Fue un fenómeno natural? ¿Una fuente astronómica que todavía no comprendemos? No tenemos una respuesta definitiva. Y quizás lo más fascinante de todo es que el universo todavía guarda secretos que apenas estamos comenzando a descubrir."
+    },
+    {
+      "pieza": "Regalo",
+      "texto": "El regalo: cada carácter es la fuerza de la señal. Después del nueve siguen letras: la A vale diez, la B once… y la U, el pico, treinta. Por eso se lee así: sube y vuelve a bajar."
+    },
+    {
+      "pieza": "Venta",
+      "texto": "En TanoSoft creemos que cada gran descubrimiento comienza con una pregunta. Y los datos de tu negocio también esconden respuestas: creamos programas a tu medida para encontrarlas."
+    },
+    {
+      "pieza": "Cierre",
+      "texto": "¿Qué crees que produjo aquella misteriosa señal? Te leo en los comentarios. Síguenos y descubre más historias donde la ciencia y la tecnología parecen superar la imaginación. Y en el próximo volvemos a programar: las funciones, para no escribir el mismo código dos veces."
+    }
+  ]
+}

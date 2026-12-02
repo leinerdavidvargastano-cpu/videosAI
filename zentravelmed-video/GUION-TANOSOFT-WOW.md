@@ -1,6 +1,8 @@
 # TanoSoft · La señal Wow!: el misterio que llegó del espacio (vertical 9:16, documental de cine)
 
-**Estado: BORRADOR para aprobar.** No se genera voz ni se produce nada hasta que el usuario diga «hazlo».
+**Estado: PRODUCIDO (2026-12-02).** Aprobado con «Sí, hazlo». Video: `out/tanosoft-wow-final.mp4` (**2:11**, 3931 cuadros). Miniatura: `miniaturas/wow.png`.
+
+**Lo que se decidió sin respuesta del usuario (valores por defecto):** se deja en ~2:10 (no se recortó a 1:55) · próximo video = **las funciones** (serie de programación) · se publica **después** del video de los bucles.
 
 - **Origen:** prompt maestro del 2026-12-02, guardado en `prompts/README.md`.
 - **Archivos previstos:**
@@ -51,7 +53,7 @@
 | 6 · El final | «¿Fue un fenómeno natural? ¿Una fuente astronómica que todavía no comprendemos? No tenemos una respuesta definitiva. Y quizás lo más fascinante de todo es que el universo todavía guarda secretos que apenas estamos comenzando a descubrir.» | Signos de pregunta que flotan sobre galaxias reales del Hubble/James Webb. **Cámara que se aleja de la Tierra** (foto real de la NASA) hacia la Vía Láctea | EL UNIVERSO TODAVÍA GUARDA SECRETOS | Pad de suspenso que crece |
 | Regalo | «El regalo: cada carácter es la fuerza de la señal. Después del nueve siguen letras: la A vale diez, la B once… y la U, el pico, treinta. Por eso se lee así: sube y vuelve a bajar.» | La hoja real con **6 E Q U J 5**. Cada letra se convierte en su número (6 · 14 · 26 · 30 · 19 · 5) y se vuelve una barra: queda la curva que sube y baja. Se sostiene para hacerle pantallazo | 6EQUJ5 = 6 · 14 · 26 · 30 · 19 · 5 | Clic de cámara |
 | Venta | «En TanoSoft creemos que cada gran descubrimiento comienza con una pregunta. Y los datos de tu negocio también esconden respuestas: creamos programas a tu medida para encontrarlas.» | La hoja de números se convierte en un panel de un negocio (ventas, clientes) donde un pico se marca en rojo. Logo de TanoSoft con animación de señal | TanoSoft · Software a tu medida | — |
-| Cierre | «¿Qué crees que produjo aquella misteriosa señal? Te leo en los comentarios. Síguenos y descubre más historias donde la ciencia y la tecnología parecen superar la imaginación.» + [próximo video, por definir] | Burbuja de comentario «Yo creo que…». El cielo con la onda que se va. 3 s de aire al final | ¿QUÉ CREES QUE LA PRODUJO? | Riser + golpe |
+| Cierre | «¿Qué crees que produjo aquella misteriosa señal? Te leo en los comentarios. Síguenos y descubre más historias donde la ciencia y la tecnología parecen superar la imaginación.» + «Y en el próximo volvemos a programar: las funciones, para no escribir el mismo código dos veces.» | Burbuja de comentario «Yo creo que…». El cielo con la onda que se va. 3 s de aire al final | ¿QUÉ CREES QUE LA PRODUJO? | Riser + golpe |
 
 **Pronunciación** (va en el campo `pantalla` del json):
 
@@ -86,9 +88,21 @@
 - Fotos históricas del Big Ear (bigear.org, con crédito).
 - Videos reales de la NASA (dominio público) para movimientos de cámara del espacio.
 
-## Falta del usuario
+## Preguntas del borrador (se resolvieron con los valores por defecto de arriba)
 
 1. **Duración:** ¿se deja en ~2:10 o se recorta a ~1:55 para cumplir los 90–120 s?
 2. **Próximo video al final.** Por la regla de alternar series, después de una curiosidad va programación. Propuesta: **las funciones** («cómo no escribir el mismo código dos veces»). ¿O prefieres otro misterio?
 3. **Orden de publicación:** este va después del video de los bucles (que todavía no está hecho), para no romper la promesa del video de GTA 6. ¿Te parece?
 4. **Visto bueno** al guion → «hazlo».
+
+## Producción (cómo quedó)
+
+- **Fotos** en `public/wow/` (fuera del repo):
+  - del usuario: el Big Ear y la hoja original;
+  - de Wikimedia Commons, con crédito en pantalla: ALMA, un radiotelescopio de la ESO, otro telescopio de la ESO y la Vía Láctea hacia Sagitario (todas CC BY 4.0), el campo profundo del Hubble y la Tierra del Apolo 17 (NASA, dominio público), y Arecibo (NSF, CC BY 4.0).
+- **No se usaron** las imágenes 3 y 4 del usuario: la antena no es el Big Ear y las dos parecen ilustraciones.
+- **La hoja sin tinta roja:** `printout-clean.jpg` se hizo con `dered.py` (numpy + scipy). Los píxeles rojos se rellenan con el papel de alrededor. Encima se descubre la hoja original por partes: el círculo de arriba hacia abajo y el «Wow!» de izquierda a derecha, en la palabra exacta de la voz.
+- **3D:** recreación del Big Ear (piso metálico, reflector plano, reflector curvo y ondas que caen), con la etiqueta «recreación».
+- **Look de cine:** barras negras, grano, viñeta, logo pequeño de TanoSoft arriba a la izquierda y subtítulos en cian.
+- **Música:** «Alien Sci Fi Ambient» de onderwish (freesound, CC0), en `public/music/mystery.mp3`.
+- **Código:** `src/tanosoft/serie/wow.tsx`. Composiciones `TanoSoft-Wow` y `Miniatura-Wow`.

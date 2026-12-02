@@ -1,0 +1,1782 @@
+{
+  "seconds": [
+    16.48,
+    15.28,
+    14.56,
+    3.2,
+    17.76,
+    19.84,
+    15.76,
+    15.68,
+    11.44,
+    18.08
+  ],
+  "words": [
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "1977,",
+        "start": 0.96,
+        "end": 1.92
+      },
+      {
+        "w": "un",
+        "start": 1.973,
+        "end": 2.08
+      },
+      {
+        "w": "radiotelescopio",
+        "start": 2.128,
+        "end": 2.96
+      },
+      {
+        "w": "captó",
+        "start": 3.04,
+        "end": 3.44
+      },
+      {
+        "w": "una",
+        "start": 3.46,
+        "end": 3.52
+      },
+      {
+        "w": "señal",
+        "start": 3.6,
+        "end": 3.92
+      },
+      {
+        "w": "procedente",
+        "start": 3.977,
+        "end": 4.56
+      },
+      {
+        "w": "del",
+        "start": 4.6,
+        "end": 4.72
+      },
+      {
+        "w": "espacio",
+        "start": 4.79,
+        "end": 5.28
+      },
+      {
+        "w": "que",
+        "start": 5.38,
+        "end": 5.68
+      },
+      {
+        "w": "dejó",
+        "start": 5.74,
+        "end": 5.96
+      },
+      {
+        "w": "a",
+        "start": 5.98,
+        "end": 6
+      },
+      {
+        "w": "los",
+        "start": 6.02,
+        "end": 6.08
+      },
+      {
+        "w": "científicos",
+        "start": 6.133,
+        "end": 6.88
+      },
+      {
+        "w": "completamente",
+        "start": 6.949,
+        "end": 7.84
+      },
+      {
+        "w": "sorprendidos.",
+        "start": 7.88,
+        "end": 8.641
+      },
+      {
+        "w": "Fue",
+        "start": 8.92,
+        "end": 9.28
+      },
+      {
+        "w": "tan",
+        "start": 9.32,
+        "end": 9.44
+      },
+      {
+        "w": "extraña",
+        "start": 9.493,
+        "end": 9.92
+      },
+      {
+        "w": "que",
+        "start": 9.98,
+        "end": 10.16
+      },
+      {
+        "w": "alguien",
+        "start": 10.19,
+        "end": 10.4
+      },
+      {
+        "w": "escribió",
+        "start": 10.453,
+        "end": 11.2
+      },
+      {
+        "w": "una",
+        "start": 11.26,
+        "end": 11.44
+      },
+      {
+        "w": "sola",
+        "start": 11.504,
+        "end": 11.76
+      },
+      {
+        "w": "palabra",
+        "start": 11.81,
+        "end": 12.16
+      },
+      {
+        "w": "junto",
+        "start": 12.213,
+        "end": 12.48
+      },
+      {
+        "w": "a",
+        "start": 12.52,
+        "end": 12.56
+      },
+      {
+        "w": "ella:",
+        "start": 12.624,
+        "end": 12.96
+      },
+      {
+        "w": "¡Wow!",
+        "start": 13.16,
+        "end": 14
+      },
+      {
+        "w": "Al",
+        "start": 14.08,
+        "end": 14.24
+      },
+      {
+        "w": "final",
+        "start": 14.307,
+        "end": 14.64
+      },
+      {
+        "w": "te",
+        "start": 14.693,
+        "end": 14.8
+      },
+      {
+        "w": "enseño",
+        "start": 14.864,
+        "end": 15.28
+      },
+      {
+        "w": "a",
+        "start": 15.32,
+        "end": 15.36
+      },
+      {
+        "w": "leer",
+        "start": 15.408,
+        "end": 15.6
+      },
+      {
+        "w": "ese",
+        "start": 15.66,
+        "end": 15.84
+      },
+      {
+        "w": "código.",
+        "start": 15.909,
+        "end": 16.48
+      }
+    ],
+    [
+      {
+        "w": "Todo",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "w": "ocurrió",
+        "start": 0.288,
+        "end": 0.72
+      },
+      {
+        "w": "el",
+        "start": 0.8,
+        "end": 0.96
+      },
+      {
+        "w": "15",
+        "start": 1.12,
+        "end": 1.36
+      },
+      {
+        "w": "de",
+        "start": 1.387,
+        "end": 1.44
+      },
+      {
+        "w": "agosto",
+        "start": 1.497,
+        "end": 1.84
+      },
+      {
+        "w": "de",
+        "start": 1.867,
+        "end": 1.92
+      },
+      {
+        "w": "1977.",
+        "start": 2.08,
+        "end": 3.6
+      },
+      {
+        "w": "El",
+        "start": 3.787,
+        "end": 4.16
+      },
+      {
+        "w": "radiotelescopio",
+        "start": 4.192,
+        "end": 5.12
+      },
+      {
+        "w": "Big Ear,",
+        "start": 5.22,
+        "end": 6.08
+      },
+      {
+        "w": "en",
+        "start": 6.133,
+        "end": 6.24
+      },
+      {
+        "w": "Ohio,",
+        "start": 6.336,
+        "end": 7.12
+      },
+      {
+        "w": "estaba",
+        "start": 7.166,
+        "end": 7.44
+      },
+      {
+        "w": "escuchando",
+        "start": 7.48,
+        "end": 7.92
+      },
+      {
+        "w": "las",
+        "start": 7.96,
+        "end": 8.08
+      },
+      {
+        "w": "ondas",
+        "start": 8.133,
+        "end": 8.4
+      },
+      {
+        "w": "de",
+        "start": 8.427,
+        "end": 8.48
+      },
+      {
+        "w": "radio",
+        "start": 8.533,
+        "end": 8.8
+      },
+      {
+        "w": "del",
+        "start": 8.84,
+        "end": 8.96
+      },
+      {
+        "w": "universo",
+        "start": 9.02,
+        "end": 9.52
+      },
+      {
+        "w": "cuando",
+        "start": 9.623,
+        "end": 10.24
+      },
+      {
+        "w": "detectó",
+        "start": 10.297,
+        "end": 10.8
+      },
+      {
+        "w": "algo",
+        "start": 10.88,
+        "end": 11.2
+      },
+      {
+        "w": "extraordinario.",
+        "start": 11.258,
+        "end": 12.24
+      },
+      {
+        "w": "Y",
+        "start": 12.44,
+        "end": 12.64
+      },
+      {
+        "w": "nadie",
+        "start": 12.7,
+        "end": 12.96
+      },
+      {
+        "w": "lo",
+        "start": 13.013,
+        "end": 13.12
+      },
+      {
+        "w": "vio",
+        "start": 13.16,
+        "end": 13.28
+      },
+      {
+        "w": "en",
+        "start": 13.307,
+        "end": 13.36
+      },
+      {
+        "w": "vivo:",
+        "start": 13.424,
+        "end": 13.92
+      },
+      {
+        "w": "quedó",
+        "start": 13.984,
+        "end": 14.32
+      },
+      {
+        "w": "impreso",
+        "start": 14.36,
+        "end": 14.72
+      },
+      {
+        "w": "en",
+        "start": 14.747,
+        "end": 14.8
+      },
+      {
+        "w": "papel.",
+        "start": 14.867,
+        "end": 15.28
+      }
+    ],
+    [
+      {
+        "w": "La",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "señal",
+        "start": 0.14,
+        "end": 0.48
+      },
+      {
+        "w": "duró",
+        "start": 0.56,
+        "end": 0.88
+      },
+      {
+        "w": "aproximadamente",
+        "start": 0.94,
+        "end": 1.76
+      },
+      {
+        "w": "setenta",
+        "start": 1.84,
+        "end": 2.32
+      },
+      {
+        "w": "y",
+        "start": 2.36,
+        "end": 2.4
+      },
+      {
+        "w": "dos",
+        "start": 2.42,
+        "end": 2.48
+      },
+      {
+        "w": "segundos.",
+        "start": 2.56,
+        "end": 3.48
+      },
+      {
+        "w": "Su",
+        "start": 3.573,
+        "end": 3.76
+      },
+      {
+        "w": "intensidad",
+        "start": 3.829,
+        "end": 4.64
+      },
+      {
+        "w": "y",
+        "start": 4.68,
+        "end": 4.72
+      },
+      {
+        "w": "características",
+        "start": 4.78,
+        "end": 5.68
+      },
+      {
+        "w": "llamaron",
+        "start": 5.76,
+        "end": 6.32
+      },
+      {
+        "w": "tanto",
+        "start": 6.373,
+        "end": 6.64
+      },
+      {
+        "w": "la",
+        "start": 6.667,
+        "end": 6.72
+      },
+      {
+        "w": "atención",
+        "start": 6.782,
+        "end": 7.28
+      },
+      {
+        "w": "que",
+        "start": 7.34,
+        "end": 7.52
+      },
+      {
+        "w": "el",
+        "start": 7.573,
+        "end": 7.68
+      },
+      {
+        "w": "astrónomo",
+        "start": 7.728,
+        "end": 8.32
+      },
+      {
+        "w": "Jerry Ehman",
+        "start": 8.44,
+        "end": 9.2
+      },
+      {
+        "w": "rodeó",
+        "start": 9.328,
+        "end": 9.92
+      },
+      {
+        "w": "los",
+        "start": 9.96,
+        "end": 10.08
+      },
+      {
+        "w": "datos",
+        "start": 10.147,
+        "end": 10.48
+      },
+      {
+        "w": "y",
+        "start": 10.6,
+        "end": 10.72
+      },
+      {
+        "w": "escribió",
+        "start": 10.773,
+        "end": 11.2
+      },
+      {
+        "w": "una",
+        "start": 11.24,
+        "end": 11.36
+      },
+      {
+        "w": "palabra",
+        "start": 11.42,
+        "end": 11.84
+      },
+      {
+        "w": "que",
+        "start": 11.9,
+        "end": 12.08
+      },
+      {
+        "w": "pasaría",
+        "start": 12.16,
+        "end": 12.72
+      },
+      {
+        "w": "a",
+        "start": 12.76,
+        "end": 12.8
+      },
+      {
+        "w": "la",
+        "start": 12.827,
+        "end": 12.88
+      },
+      {
+        "w": "historia:",
+        "start": 12.942,
+        "end": 13.84
+      },
+      {
+        "w": "¡Wow!",
+        "start": 13.88,
+        "end": 14.56
+      }
+    ],
+    [
+      {
+        "w": "Sigue",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "w": "a",
+        "start": 0.36,
+        "end": 0.4
+      },
+      {
+        "w": "TanoSoft:",
+        "start": 0.44,
+        "end": 1.28
+      },
+      {
+        "w": "lo",
+        "start": 1.36,
+        "end": 1.52
+      },
+      {
+        "w": "más",
+        "start": 1.58,
+        "end": 1.76
+      },
+      {
+        "w": "raro",
+        "start": 1.88,
+        "end": 2.24
+      },
+      {
+        "w": "viene",
+        "start": 2.32,
+        "end": 2.72
+      },
+      {
+        "w": "ahora.",
+        "start": 2.787,
+        "end": 3.2
+      }
+    ],
+    [
+      {
+        "w": "Llegó",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "w": "cerca",
+        "start": 0.52,
+        "end": 0.72
+      },
+      {
+        "w": "de",
+        "start": 0.747,
+        "end": 0.8
+      },
+      {
+        "w": "la",
+        "start": 0.827,
+        "end": 0.88
+      },
+      {
+        "w": "frecuencia",
+        "start": 0.928,
+        "end": 1.52
+      },
+      {
+        "w": "del",
+        "start": 1.56,
+        "end": 1.68
+      },
+      {
+        "w": "hidrógeno,",
+        "start": 1.72,
+        "end": 2.56
+      },
+      {
+        "w": "el",
+        "start": 2.587,
+        "end": 2.64
+      },
+      {
+        "w": "elemento",
+        "start": 2.711,
+        "end": 3.28
+      },
+      {
+        "w": "más",
+        "start": 3.36,
+        "end": 3.6
+      },
+      {
+        "w": "común",
+        "start": 3.64,
+        "end": 3.92
+      },
+      {
+        "w": "del",
+        "start": 3.96,
+        "end": 4.08
+      },
+      {
+        "w": "universo.",
+        "start": 4.13,
+        "end": 4.72
+      },
+      {
+        "w": "Y",
+        "start": 4.92,
+        "end": 5.12
+      },
+      {
+        "w": "lo",
+        "start": 5.147,
+        "end": 5.2
+      },
+      {
+        "w": "más",
+        "start": 5.28,
+        "end": 5.52
+      },
+      {
+        "w": "desconcertante",
+        "start": 5.577,
+        "end": 6.48
+      },
+      {
+        "w": "es",
+        "start": 6.64,
+        "end": 6.96
+      },
+      {
+        "w": "que",
+        "start": 7,
+        "end": 7.12
+      },
+      {
+        "w": "nunca",
+        "start": 7.213,
+        "end": 7.68
+      },
+      {
+        "w": "se",
+        "start": 7.733,
+        "end": 7.84
+      },
+      {
+        "w": "volvió",
+        "start": 7.88,
+        "end": 8.2
+      },
+      {
+        "w": "a",
+        "start": 8.22,
+        "end": 8.24
+      },
+      {
+        "w": "detectar",
+        "start": 8.309,
+        "end": 8.8
+      },
+      {
+        "w": "aquella",
+        "start": 8.9,
+        "end": 9.44
+      },
+      {
+        "w": "misma",
+        "start": 9.507,
+        "end": 9.84
+      },
+      {
+        "w": "señal.",
+        "start": 9.9,
+        "end": 10.64
+      },
+      {
+        "w": "Se",
+        "start": 10.747,
+        "end": 10.96
+      },
+      {
+        "w": "han",
+        "start": 11,
+        "end": 11.12
+      },
+      {
+        "w": "propuesto",
+        "start": 11.168,
+        "end": 11.6
+      },
+      {
+        "w": "diferentes",
+        "start": 11.651,
+        "end": 12.16
+      },
+      {
+        "w": "explicaciones,",
+        "start": 12.217,
+        "end": 13.44
+      },
+      {
+        "w": "pero",
+        "start": 13.472,
+        "end": 13.6
+      },
+      {
+        "w": "ninguna",
+        "start": 13.66,
+        "end": 14.08
+      },
+      {
+        "w": "ha",
+        "start": 14.16,
+        "end": 14.32
+      },
+      {
+        "w": "conseguido",
+        "start": 14.377,
+        "end": 14.88
+      },
+      {
+        "w": "resolver",
+        "start": 14.951,
+        "end": 15.52
+      },
+      {
+        "w": "definitivamente",
+        "start": 15.63,
+        "end": 16.96
+      },
+      {
+        "w": "el",
+        "start": 17.013,
+        "end": 17.12
+      },
+      {
+        "w": "misterio.",
+        "start": 17.16,
+        "end": 17.76
+      }
+    ],
+    [
+      {
+        "w": "Un",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "dato",
+        "start": 0.144,
+        "end": 0.4
+      },
+      {
+        "w": "raro:",
+        "start": 0.48,
+        "end": 0.8
+      },
+      {
+        "w": "el",
+        "start": 0.933,
+        "end": 1.2
+      },
+      {
+        "w": "Big Ear",
+        "start": 1.26,
+        "end": 1.92
+      },
+      {
+        "w": "ya",
+        "start": 2.027,
+        "end": 2.24
+      },
+      {
+        "w": "no",
+        "start": 2.267,
+        "end": 2.32
+      },
+      {
+        "w": "existe.",
+        "start": 2.4,
+        "end": 2.96
+      },
+      {
+        "w": "En",
+        "start": 3.147,
+        "end": 3.52
+      },
+      {
+        "w": "1998",
+        "start": 3.6,
+        "end": 5.12
+      },
+      {
+        "w": "lo",
+        "start": 5.173,
+        "end": 5.28
+      },
+      {
+        "w": "desmantelaron,",
+        "start": 5.34,
+        "end": 6.48
+      },
+      {
+        "w": "y",
+        "start": 6.52,
+        "end": 6.56
+      },
+      {
+        "w": "su",
+        "start": 6.587,
+        "end": 6.64
+      },
+      {
+        "w": "terreno",
+        "start": 6.7,
+        "end": 7.12
+      },
+      {
+        "w": "terminó",
+        "start": 7.166,
+        "end": 7.52
+      },
+      {
+        "w": "en",
+        "start": 7.547,
+        "end": 7.6
+      },
+      {
+        "w": "un",
+        "start": 7.627,
+        "end": 7.68
+      },
+      {
+        "w": "proyecto",
+        "start": 7.751,
+        "end": 8.32
+      },
+      {
+        "w": "con",
+        "start": 8.36,
+        "end": 8.48
+      },
+      {
+        "w": "campo",
+        "start": 8.56,
+        "end": 8.96
+      },
+      {
+        "w": "de",
+        "start": 8.987,
+        "end": 9.04
+      },
+      {
+        "w": "golf.",
+        "start": 9.136,
+        "end": 9.52
+      },
+      {
+        "w": "Y",
+        "start": 9.8,
+        "end": 10.08
+      },
+      {
+        "w": "en",
+        "start": 10.133,
+        "end": 10.24
+      },
+      {
+        "w": "2024,",
+        "start": 10.64,
+        "end": 11.44
+      },
+      {
+        "w": "un",
+        "start": 11.467,
+        "end": 11.52
+      },
+      {
+        "w": "equipo",
+        "start": 11.577,
+        "end": 11.92
+      },
+      {
+        "w": "propuso",
+        "start": 11.968,
+        "end": 12.4
+      },
+      {
+        "w": "que",
+        "start": 12.46,
+        "end": 12.64
+      },
+      {
+        "w": "una",
+        "start": 12.68,
+        "end": 12.8
+      },
+      {
+        "w": "nube",
+        "start": 12.88,
+        "end": 13.12
+      },
+      {
+        "w": "de",
+        "start": 13.147,
+        "end": 13.2
+      },
+      {
+        "w": "hidrógeno",
+        "start": 13.24,
+        "end": 13.76
+      },
+      {
+        "w": "se",
+        "start": 13.84,
+        "end": 14
+      },
+      {
+        "w": "encendió",
+        "start": 14.06,
+        "end": 14.48
+      },
+      {
+        "w": "de",
+        "start": 14.507,
+        "end": 14.56
+      },
+      {
+        "w": "golpe",
+        "start": 14.62,
+        "end": 14.96
+      },
+      {
+        "w": "por",
+        "start": 15.02,
+        "end": 15.2
+      },
+      {
+        "w": "el",
+        "start": 15.227,
+        "end": 15.28
+      },
+      {
+        "w": "estallido",
+        "start": 15.32,
+        "end": 15.84
+      },
+      {
+        "w": "de",
+        "start": 15.92,
+        "end": 16.08
+      },
+      {
+        "w": "un",
+        "start": 16.133,
+        "end": 16.24
+      },
+      {
+        "w": "magnetar.",
+        "start": 16.297,
+        "end": 16.96
+      },
+      {
+        "w": "Es",
+        "start": 17.2,
+        "end": 17.68
+      },
+      {
+        "w": "una",
+        "start": 17.72,
+        "end": 17.84
+      },
+      {
+        "w": "hipótesis,",
+        "start": 17.88,
+        "end": 18.72
+      },
+      {
+        "w": "no",
+        "start": 18.827,
+        "end": 19.04
+      },
+      {
+        "w": "un",
+        "start": 19.12,
+        "end": 19.28
+      },
+      {
+        "w": "hecho.",
+        "start": 19.347,
+        "end": 19.84
+      }
+    ],
+    [
+      {
+        "w": "¿Fue",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "un",
+        "start": 0.213,
+        "end": 0.32
+      },
+      {
+        "w": "fenómeno",
+        "start": 0.38,
+        "end": 0.88
+      },
+      {
+        "w": "natural?",
+        "start": 0.95,
+        "end": 1.64
+      },
+      {
+        "w": "¿Una",
+        "start": 1.74,
+        "end": 2
+      },
+      {
+        "w": "fuente",
+        "start": 2.053,
+        "end": 2.32
+      },
+      {
+        "w": "astronómica",
+        "start": 2.384,
+        "end": 3.12
+      },
+      {
+        "w": "que",
+        "start": 3.18,
+        "end": 3.36
+      },
+      {
+        "w": "todavía",
+        "start": 3.42,
+        "end": 3.92
+      },
+      {
+        "w": "no",
+        "start": 3.947,
+        "end": 4
+      },
+      {
+        "w": "comprendemos?",
+        "start": 4.053,
+        "end": 5.04
+      },
+      {
+        "w": "No",
+        "start": 5.173,
+        "end": 5.44
+      },
+      {
+        "w": "tenemos",
+        "start": 5.5,
+        "end": 5.92
+      },
+      {
+        "w": "una",
+        "start": 5.98,
+        "end": 6.16
+      },
+      {
+        "w": "respuesta",
+        "start": 6.216,
+        "end": 6.72
+      },
+      {
+        "w": "definitiva.",
+        "start": 6.78,
+        "end": 7.52
+      },
+      {
+        "w": "Y",
+        "start": 7.76,
+        "end": 8
+      },
+      {
+        "w": "quizás",
+        "start": 8.064,
+        "end": 8.48
+      },
+      {
+        "w": "lo",
+        "start": 8.613,
+        "end": 8.88
+      },
+      {
+        "w": "más",
+        "start": 8.92,
+        "end": 9.04
+      },
+      {
+        "w": "fascinante",
+        "start": 9.088,
+        "end": 9.6
+      },
+      {
+        "w": "de",
+        "start": 9.627,
+        "end": 9.68
+      },
+      {
+        "w": "todo",
+        "start": 9.76,
+        "end": 10.08
+      },
+      {
+        "w": "es",
+        "start": 10.24,
+        "end": 10.56
+      },
+      {
+        "w": "que",
+        "start": 10.6,
+        "end": 10.72
+      },
+      {
+        "w": "el",
+        "start": 10.773,
+        "end": 10.88
+      },
+      {
+        "w": "universo",
+        "start": 10.93,
+        "end": 11.36
+      },
+      {
+        "w": "todavía",
+        "start": 11.44,
+        "end": 12.08
+      },
+      {
+        "w": "guarda",
+        "start": 12.126,
+        "end": 12.4
+      },
+      {
+        "w": "secretos",
+        "start": 12.457,
+        "end": 12.96
+      },
+      {
+        "w": "que",
+        "start": 13.04,
+        "end": 13.28
+      },
+      {
+        "w": "apenas",
+        "start": 13.337,
+        "end": 13.68
+      },
+      {
+        "w": "estamos",
+        "start": 13.76,
+        "end": 14.32
+      },
+      {
+        "w": "comenzando",
+        "start": 14.377,
+        "end": 14.96
+      },
+      {
+        "w": "a",
+        "start": 15,
+        "end": 15.04
+      },
+      {
+        "w": "descubrir.",
+        "start": 15.088,
+        "end": 15.76
+      }
+    ],
+    [
+      {
+        "w": "El",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "regalo:",
+        "start": 0.22,
+        "end": 0.8
+      },
+      {
+        "w": "cada",
+        "start": 0.912,
+        "end": 1.36
+      },
+      {
+        "w": "carácter",
+        "start": 1.4,
+        "end": 1.92
+      },
+      {
+        "w": "es",
+        "start": 2.053,
+        "end": 2.32
+      },
+      {
+        "w": "la",
+        "start": 2.373,
+        "end": 2.48
+      },
+      {
+        "w": "fuerza",
+        "start": 2.528,
+        "end": 2.96
+      },
+      {
+        "w": "de",
+        "start": 2.987,
+        "end": 3.04
+      },
+      {
+        "w": "la",
+        "start": 3.067,
+        "end": 3.12
+      },
+      {
+        "w": "señal.",
+        "start": 3.2,
+        "end": 3.68
+      },
+      {
+        "w": "Después",
+        "start": 3.88,
+        "end": 4.64
+      },
+      {
+        "w": "del",
+        "start": 4.68,
+        "end": 4.8
+      },
+      {
+        "w": "nueve",
+        "start": 4.86,
+        "end": 5.12
+      },
+      {
+        "w": "siguen",
+        "start": 5.18,
+        "end": 5.52
+      },
+      {
+        "w": "letras:",
+        "start": 5.589,
+        "end": 6.32
+      },
+      {
+        "w": "la",
+        "start": 6.373,
+        "end": 6.48
+      },
+      {
+        "w": "A",
+        "start": 6.64,
+        "end": 6.8
+      },
+      {
+        "w": "vale",
+        "start": 6.848,
+        "end": 7.04
+      },
+      {
+        "w": "diez,",
+        "start": 7.12,
+        "end": 7.76
+      },
+      {
+        "w": "la",
+        "start": 7.787,
+        "end": 7.84
+      },
+      {
+        "w": "B",
+        "start": 8.04,
+        "end": 8.24
+      },
+      {
+        "w": "once…",
+        "start": 8.368,
+        "end": 9.36
+      },
+      {
+        "w": "y",
+        "start": 9.4,
+        "end": 9.44
+      },
+      {
+        "w": "la",
+        "start": 9.493,
+        "end": 9.6
+      },
+      {
+        "w": "U,",
+        "start": 9.72,
+        "end": 10.08
+      },
+      {
+        "w": "el",
+        "start": 10.133,
+        "end": 10.24
+      },
+      {
+        "w": "pico,",
+        "start": 10.32,
+        "end": 11.04
+      },
+      {
+        "w": "treinta.",
+        "start": 11.08,
+        "end": 11.68
+      },
+      {
+        "w": "Por",
+        "start": 11.82,
+        "end": 12.24
+      },
+      {
+        "w": "eso",
+        "start": 12.3,
+        "end": 12.48
+      },
+      {
+        "w": "se",
+        "start": 12.56,
+        "end": 12.72
+      },
+      {
+        "w": "lee",
+        "start": 12.78,
+        "end": 12.96
+      },
+      {
+        "w": "así:",
+        "start": 13.06,
+        "end": 13.76
+      },
+      {
+        "w": "sube",
+        "start": 13.86,
+        "end": 14.24
+      },
+      {
+        "w": "y",
+        "start": 14.4,
+        "end": 14.56
+      },
+      {
+        "w": "vuelve",
+        "start": 14.64,
+        "end": 15.04
+      },
+      {
+        "w": "a",
+        "start": 15.06,
+        "end": 15.08
+      },
+      {
+        "w": "bajar.",
+        "start": 15.1,
+        "end": 15.68
+      }
+    ],
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "TanoSoft",
+        "start": 0.12,
+        "end": 0.72
+      },
+      {
+        "w": "creemos",
+        "start": 0.84,
+        "end": 1.44
+      },
+      {
+        "w": "que",
+        "start": 1.5,
+        "end": 1.68
+      },
+      {
+        "w": "cada",
+        "start": 1.728,
+        "end": 1.92
+      },
+      {
+        "w": "gran",
+        "start": 1.984,
+        "end": 2.24
+      },
+      {
+        "w": "descubrimiento",
+        "start": 2.288,
+        "end": 3.12
+      },
+      {
+        "w": "comienza",
+        "start": 3.2,
+        "end": 3.84
+      },
+      {
+        "w": "con",
+        "start": 3.9,
+        "end": 4.08
+      },
+      {
+        "w": "una",
+        "start": 4.12,
+        "end": 4.24
+      },
+      {
+        "w": "pregunta.",
+        "start": 4.302,
+        "end": 4.88
+      },
+      {
+        "w": "Y",
+        "start": 5.16,
+        "end": 5.44
+      },
+      {
+        "w": "los",
+        "start": 5.48,
+        "end": 5.6
+      },
+      {
+        "w": "datos",
+        "start": 5.653,
+        "end": 5.92
+      },
+      {
+        "w": "de",
+        "start": 5.947,
+        "end": 6
+      },
+      {
+        "w": "tu",
+        "start": 6.053,
+        "end": 6.16
+      },
+      {
+        "w": "negocio",
+        "start": 6.22,
+        "end": 6.64
+      },
+      {
+        "w": "también",
+        "start": 6.71,
+        "end": 7.2
+      },
+      {
+        "w": "esconden",
+        "start": 7.253,
+        "end": 7.68
+      },
+      {
+        "w": "respuestas:",
+        "start": 7.728,
+        "end": 8.8
+      },
+      {
+        "w": "creamos",
+        "start": 8.853,
+        "end": 9.2
+      },
+      {
+        "w": "programas",
+        "start": 9.248,
+        "end": 9.68
+      },
+      {
+        "w": "a",
+        "start": 9.72,
+        "end": 9.76
+      },
+      {
+        "w": "tu",
+        "start": 9.813,
+        "end": 9.92
+      },
+      {
+        "w": "medida",
+        "start": 9.977,
+        "end": 10.32
+      },
+      {
+        "w": "para",
+        "start": 10.368,
+        "end": 10.56
+      },
+      {
+        "w": "encontrarlas.",
+        "start": 10.616,
+        "end": 11.44
+      }
+    ],
+    [
+      {
+        "w": "¿Qué",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "crees",
+        "start": 0.14,
+        "end": 0.48
+      },
+      {
+        "w": "que",
+        "start": 0.5,
+        "end": 0.56
+      },
+      {
+        "w": "produjo",
+        "start": 0.627,
+        "end": 1.2
+      },
+      {
+        "w": "aquella",
+        "start": 1.3,
+        "end": 1.76
+      },
+      {
+        "w": "misteriosa",
+        "start": 1.8,
+        "end": 2.4
+      },
+      {
+        "w": "señal?",
+        "start": 2.48,
+        "end": 2.96
+      },
+      {
+        "w": "Te",
+        "start": 3.173,
+        "end": 3.6
+      },
+      {
+        "w": "leo",
+        "start": 3.66,
+        "end": 3.84
+      },
+      {
+        "w": "en",
+        "start": 3.867,
+        "end": 3.92
+      },
+      {
+        "w": "los",
+        "start": 3.96,
+        "end": 4.08
+      },
+      {
+        "w": "comentarios.",
+        "start": 4.14,
+        "end": 5.04
+      },
+      {
+        "w": "Síguenos",
+        "start": 5.16,
+        "end": 5.68
+      },
+      {
+        "w": "y",
+        "start": 5.76,
+        "end": 5.84
+      },
+      {
+        "w": "descubre",
+        "start": 5.888,
+        "end": 6.24
+      },
+      {
+        "w": "más",
+        "start": 6.3,
+        "end": 6.48
+      },
+      {
+        "w": "historias",
+        "start": 6.526,
+        "end": 7.04
+      },
+      {
+        "w": "donde",
+        "start": 7.107,
+        "end": 7.44
+      },
+      {
+        "w": "la",
+        "start": 7.467,
+        "end": 7.52
+      },
+      {
+        "w": "ciencia",
+        "start": 7.573,
+        "end": 7.84
+      },
+      {
+        "w": "y",
+        "start": 7.88,
+        "end": 7.92
+      },
+      {
+        "w": "la",
+        "start": 7.947,
+        "end": 8
+      },
+      {
+        "w": "tecnología",
+        "start": 8.048,
+        "end": 8.72
+      },
+      {
+        "w": "parecen",
+        "start": 8.784,
+        "end": 9.12
+      },
+      {
+        "w": "superar",
+        "start": 9.187,
+        "end": 9.68
+      },
+      {
+        "w": "la",
+        "start": 9.787,
+        "end": 10
+      },
+      {
+        "w": "imaginación.",
+        "start": 10.069,
+        "end": 11.04
+      },
+      {
+        "w": "Y",
+        "start": 11.2,
+        "end": 11.36
+      },
+      {
+        "w": "en",
+        "start": 11.387,
+        "end": 11.44
+      },
+      {
+        "w": "el",
+        "start": 11.467,
+        "end": 11.52
+      },
+      {
+        "w": "próximo",
+        "start": 11.59,
+        "end": 12.08
+      },
+      {
+        "w": "volvemos",
+        "start": 12.18,
+        "end": 12.96
+      },
+      {
+        "w": "a",
+        "start": 13.04,
+        "end": 13.12
+      },
+      {
+        "w": "programar:",
+        "start": 13.17,
+        "end": 14.08
+      },
+      {
+        "w": "las",
+        "start": 14.16,
+        "end": 14.4
+      },
+      {
+        "w": "funciones,",
+        "start": 14.464,
+        "end": 15.12
+      },
+      {
+        "w": "para",
+        "start": 15.184,
+        "end": 15.44
+      },
+      {
+        "w": "no",
+        "start": 15.467,
+        "end": 15.52
+      },
+      {
+        "w": "escribir",
+        "start": 15.56,
+        "end": 15.92
+      },
+      {
+        "w": "el",
+        "start": 15.947,
+        "end": 16
+      },
+      {
+        "w": "mismo",
+        "start": 16.053,
+        "end": 16.32
+      },
+      {
+        "w": "código",
+        "start": 16.411,
+        "end": 16.96
+      },
+      {
+        "w": "dos",
+        "start": 17.06,
+        "end": 17.36
+      },
+      {
+        "w": "veces.",
+        "start": 17.453,
+        "end": 18.08
+      }
+    ]
+  ],
+  "voiceId": "uCQe5kObQIjtylU0HL3m"
+}

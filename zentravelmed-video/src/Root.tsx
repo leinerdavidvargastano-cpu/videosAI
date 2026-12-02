@@ -58,6 +58,7 @@ import { MiniRam, TanoRam } from "./tanosoft/serie/ram";
 import { MiniIntelRyzen, TanoIntelRyzen } from "./tanosoft/serie/intelryzen";
 import { MiniPc2m, TanoPc2m } from "./tanosoft/serie/pc2m";
 import { MiniGta6, TanoGta6 } from "./tanosoft/serie/gta6";
+import { MiniWow, TanoWow } from "./tanosoft/serie/wow";
 import { EdayInsumos, MiniEdayInsumos } from "./edaycopy/insumos";
 import { EdayErrores, MiniEdayErrores } from "./edaycopy/errores";
 import { EdayExtintor, MiniEdayExtintor } from "./edaycopy/extintor";
@@ -190,6 +191,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="TanoSoft-Ram" component={withCover(TanoRam.Component, MiniRam)} width={1080} height={1920} fps={30} durationInFrames={TanoRam.total} />
       <Composition id="TanoSoft-IntelRyzen" component={withCover(TanoIntelRyzen.Component, MiniIntelRyzen)} width={1080} height={1920} fps={30} durationInFrames={TanoIntelRyzen.total} />
       <Composition id="TanoSoft-PC2M" component={withCover(TanoPc2m.Component, MiniPc2m)} width={1080} height={1920} fps={30} durationInFrames={TanoPc2m.total} />
+      <Composition id="TanoSoft-Wow" component={withCover(TanoWow.Component, MiniWow)} width={1080} height={1920} fps={30} durationInFrames={TanoWow.total} />
       <Composition id="TanoSoft-GTA6" component={withCover(TanoGta6.Component, MiniGta6)} width={1080} height={1920} fps={30} durationInFrames={TanoGta6.total} />
       <Composition id="EdayCopy-Insumos" component={withCover(EdayInsumos.Component, MiniEdayInsumos)} width={1080} height={1920} fps={30} durationInFrames={EdayInsumos.total} />
       <Composition id="EdayCopy-Errores" component={withCover(EdayErrores.Component, MiniEdayErrores)} width={1080} height={1920} fps={30} durationInFrames={EdayErrores.total} />
@@ -240,6 +242,7 @@ export const RemotionRoot: React.FC = () => {
         <Still id="Miniatura-Ram" component={MiniRam} width={1080} height={1920} />
         <Still id="Miniatura-IntelRyzen" component={MiniIntelRyzen} width={1080} height={1920} />
         <Still id="Miniatura-PC2M" component={MiniPc2m} width={1080} height={1920} />
+        <Still id="Miniatura-Wow" component={MiniWow} width={1080} height={1920} />
         <Still id="Miniatura-GTA6" component={MiniGta6} width={1080} height={1920} />
         <Still id="Miniatura-Logos" component={MiniLogos} width={1080} height={1920} />
       </Folder>
