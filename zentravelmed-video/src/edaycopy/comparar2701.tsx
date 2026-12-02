@@ -74,13 +74,14 @@ const T5 = startsAt(5, M5);
 // ---------- Building blocks ----------
 const Machine: React.FC<{ which: "m" | "im"; x: number; y: number; h: number; sweepAt?: number; dim?: number }> = ({ which, x, y, h, sweepAt, dim = 0 }) => {
   const f = useCurrentFrame();
-  const src = which === "m" ? "m2701-recorte.png" : "im2702-recorte.png";
-  const ar = which === "m" ? 819 / 911 : 771 / 913;
+  // Paper cut-out: AI cutout with a thick white paper border, a soft drop shadow and a slight tilt.
+  const src = which === "m" ? "m2701-papel.png" : "im2702-papel.png";
+  const ar = which === "m" ? 860 / 952 : 811 / 954;
+  const tilt = which === "m" ? -2.5 : 2.5;
   const w = h * ar;
   const sw = sweepAt === undefined ? -1 : interpolate(f, [sweepAt, sweepAt + 22], [-0.4, 1.4], clamp);
   return (
-    <div style={{ position: "absolute", left: x - w / 2, top: y - h / 2, width: w, height: h, filter: dim ? `grayscale(${dim}) brightness(${1 - dim * 0.4})` : undefined }}>
-      <div style={{ position: "absolute", left: "-8%", right: "-8%", bottom: -h * 0.03, height: h * 0.07, borderRadius: "50%", background: "radial-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0) 70%)" }} />
+    <div style={{ position: "absolute", left: x - w / 2, top: y - h / 2, width: w, height: h, rotate: `${tilt + Math.sin(f / 18 + (which === "m" ? 0 : 2)) * 0.6}deg`, filter: `drop-shadow(0 ${h * 0.02}px ${h * 0.025}px rgba(0,0,0,0.35))${dim ? ` grayscale(${dim}) brightness(${1 - dim * 0.4})` : ""}` }}>
       <Img src={img(src)} style={{ position: "absolute", inset: 0, width: "100%", height: "100%" }} />
       {sw > -0.4 ? (
         <div style={{ position: "absolute", inset: 0, WebkitMaskImage: `url(${img(src)})`, WebkitMaskSize: "100% 100%", background: `linear-gradient(105deg, rgba(255,255,255,0) ${(sw - 0.15) * 100}%, rgba(255,255,255,0.85) ${sw * 100}%, rgba(255,255,255,0) ${(sw + 0.15) * 100}%)` }} />
@@ -120,10 +121,10 @@ const QueEsMejor: React.FC = () => {
       <div style={{ position: "absolute", left: 0, top: 0, width: 540, height: 1920, background: "#E9EDF6" }} />
       <div style={{ position: "absolute", left: 540, top: 0, width: 540, height: 1920, background: "#DDE3F3" }} />
       <div style={{ position: "absolute", inset: 0, translate: `${interpolate(f, [0, 10], [-400, 0], { ...clamp, easing: back })}px 0`, width: 540 }}>
-        <Machine which="m" x={270} y={980} h={620} />
+        <Machine which="m" x={272} y={980} h={540} />
       </div>
       <div style={{ position: "absolute", inset: 0, translate: `${interpolate(f, [0, 10], [400, 0], { ...clamp, easing: back })}px 0` }}>
-        <Machine which="im" x={810} y={980} h={620} />
+        <Machine which="im" x={808} y={980} h={540} />
       </div>
       <NameTag text="M 2701" x={270} y={1350} at={4} />
       <NameTag text="IM 2702" x={810} y={1350} at={6} color={BLUE} fg="#FFFFFF" />
@@ -143,8 +144,8 @@ const IgualRapido: React.FC = () => {
           return <div key={`${cx}-${k}`} style={{ position: "absolute", left: cx - 80 + t * 40, top: 1080 - t * 650, width: 160, height: 210, background: "#FFFFFF", border: `4px solid ${INK}`, borderRadius: 6, rotate: `${(t - 0.5) * 30}deg`, opacity: t < 0.1 ? t * 10 : 1 - Math.max(0, t - 0.8) * 5 }} />;
         }),
       )}
-      <Machine which="m" x={270} y={1260} h={560} />
-      <Machine which="im" x={810} y={1260} h={560} />
+      <Machine which="m" x={272} y={1260} h={520} />
+      <Machine which="im" x={808} y={1260} h={520} />
       <Center top={230} style={big(72)}>imprimen igual de rápido</Center>
       <Counter to={27} at={at(0, "igual", T0[1]) - 6} top={380} left={270} size={150} color={CMYK.y} />
       <Counter to={27} at={at(0, "igual", T0[1]) - 6} top={380} left={810} size={150} color={CMYK.y} />
@@ -161,8 +162,8 @@ const CuestaMas: React.FC = () => {
         const y = interpolate(f, [k * 2, k * 2 + 30], [-200, 1700 - (k % 4) * 40], { ...clamp, easing: Easing.in(Easing.quad) });
         return <div key={k} style={{ position: "absolute", left: 640 + ((k * 97) % 360), top: y, fontSize: 90, rotate: `${k * 40}deg` }}>🪙</div>;
       })}
-      <Machine which="m" x={270} y={1000} h={640} />
-      <Machine which="im" x={810} y={1000} h={640} />
+      <Machine which="m" x={272} y={1000} h={540} />
+      <Machine which="im" x={808} y={1000} h={540} />
       <NameTag text="$" x={270} y={640} at={2} color="#FFFFFF" size={110} />
       <NameTag text="$$$" x={810} y={640} at={8} color={CMYK.y} size={110} />
       <Center top={230} style={big(110, INK)}>pero una cuesta más</Center>
@@ -442,10 +443,10 @@ const Balanza: React.FC = () => {
       <div style={{ position: "absolute", left: 540, top: 1300, translate: "-50% 0", width: 30, height: 420, background: "#C9A227", borderRadius: 10 }} />
       <div style={{ position: "absolute", left: 140, top: 1300, width: 800, height: 24, background: "#C9A227", borderRadius: 12, rotate: `${tilt}deg`, transformOrigin: "50% 50%" }}>
         <div style={{ position: "absolute", left: -40, top: -330, width: 300 }}>
-          <Img src={img("m2701-recorte.png")} style={{ width: 260 }} />
+          <Img src={img("m2701-papel.png")} style={{ width: 260, rotate: "-3deg", filter: "drop-shadow(0 8px 10px rgba(0,0,0,0.35))" }} />
         </div>
         <div style={{ position: "absolute", right: -40, top: -330, width: 300 }}>
-          <Img src={img("im2702-recorte.png")} style={{ width: 250 }} />
+          <Img src={img("im2702-papel.png")} style={{ width: 250, rotate: "3deg", filter: "drop-shadow(0 8px 10px rgba(0,0,0,0.35))" }} />
         </div>
       </div>
       <Text3D text="la perfecta" y={230} size={130} color="#FFFFFF" side={BLUE_D} at={0} enter="flip" />
@@ -577,8 +578,8 @@ export const MiniEdayComparar2701: React.FC = () => (
   <AbsoluteFill>
     <div style={{ position: "absolute", left: 0, top: 0, width: 540, height: 1920, background: "#E9EDF6" }} />
     <div style={{ position: "absolute", left: 540, top: 0, width: 540, height: 1920, background: "#C9D3F0" }} />
-    <Machine which="m" x={270} y={1150} h={600} />
-    <Machine which="im" x={810} y={1150} h={600} />
+    <Machine which="m" x={272} y={1150} h={540} />
+    <Machine which="im" x={808} y={1150} h={540} />
     <NameTag text="M 2701" x={270} y={1520} color="#FFFFFF" />
     <NameTag text="IM 2702" x={810} y={1520} color={BLUE} fg="#FFFFFF" />
     <div style={{ position: "absolute", left: 540, top: 1150, translate: "-50% -50%", width: 190, height: 190, borderRadius: 95, background: RED, border: `10px solid ${INK}`, display: "flex", alignItems: "center", justifyContent: "center", ...big(90) }}>VS</div>
