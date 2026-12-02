@@ -1,0 +1,19 @@
+{
+  "nota": "Zen Travel Medellín · Serie 'Curiosidades de viajes' #1: Venecia, Japón y Santorini. Prompt de video del usuario (prompts/README.md, 2026-12-02), guion del usuario aprobado con un cambio (curiosidad 3 = Santorini en vez de repetir Venecia). Marca de agua ZEN TRAVEL MEDELLÍN arriba a la derecha todo el video. Ejecuta: npm run voz -- --video zen-curiosidades-1",
+  "voz": "yfUfwZTRubVrsUZWqzwp",
+  "voz_nombre": "Lina - Colombian Warm & Confident (voz fija de Zen Travel Medellín)",
+  "modelo": "eleven_v3",
+  "ajustes": { "stability": 0.5 },
+  "timestamps": true,
+  "pantalla": { "Sen": "Zen", "Trável": "Travel", "ciento dieciocho": "118", "tres mil seiscientos": "3.600", "Oía": "Oia" },
+  "verificacion": "Comprobado el 2026-12-02. Venecia: centro histórico sobre unas 118 islas (Britannica; otras fuentes recientes cuentan 126) separadas por canales y unidas por unos 400 puentes; sin carros en el centro histórico. Nadar en los canales está prohibido: multa de 350 € y alejamiento del lugar según el reglamento municipal (comune.venezia.it, 'Forbidden behaviour'); se han reportado multas de hasta 450-500 €. Japón: el agua de la llave es potable (Ministerio de Salud de Japón, mhlw.go.jp; Japan National Tourism Organization). Narita, Haneda y Kansai ofrecen envío de equipaje al hotel (Yamato Transport, JAL ABC; japan.travel 'Luggage storage'). Santorini: la caldera actual se formó con la erupción minoica hace unos 3.600 años (c. 1600 a. C.), una de las más grandes de la historia humana (VEI 7, Smithsonian GVP; Wikipedia 'Minoan eruption'); el mar inundó la caldera y los pueblos como Oia están en su borde. Fotos: Wikimedia Commons (Julian Herzog CC BY 4.0; Steve Jurvetson CC BY 2.0; Klearchos Kapoutsis CC BY 2.0) y fotos del usuario.",
+  "escenas": [
+    { "pieza": "Gancho", "texto": "¿Sabías que el mundo tiene lugares que parecen sacados de otro planeta? Hoy te traigo tres curiosidades de viaje que seguro no conocías… y la tercera es un volcán." },
+    { "pieza": "Venecia", "texto": "Curiosidad número uno: Venecia. Esta ciudad no está construida sobre tierra firme, sino sobre unas ciento dieciocho islitas, separadas por canales y unidas por cientos de puentes. Por eso aquí no hay carros: se anda a pie o en barco." },
+    { "pieza": "Venecia sorpresa", "texto": "Y aunque sus canales parecen una piscina gigante… nadar en ellos está prohibido. Si te tiras al agua, te pueden poner una multa de cientos de euros." },
+    { "pieza": "Japón", "texto": "Curiosidad número dos: Japón. Allá puedes tomar agua directamente de la llave, porque es potable. Y en aeropuertos como Narita, Haneda o Kansai puedes mandar tus maletas directo al hotel… mientras tú paseas con las manos libres." },
+    { "pieza": "Santorini", "texto": "Curiosidad número tres: Santorini, en Grecia. Esas casitas blancas con cúpulas azules están en el borde de un volcán. Hace unos tres mil seiscientos años, una de las erupciones más grandes de la historia humana dejó un cráter gigante… y el mar lo llenó. Ese mar azul que ves desde Oía es, en realidad, el interior del volcán." },
+    { "pieza": "Pregunta", "texto": "Ahora dime algo: si pudieras viajar mañana mismo, ¿elegirías Japón, Italia o Grecia? Déjamelo en los comentarios." },
+    { "pieza": "Cierre", "texto": "Síguenos en Sen Trável Medellín, porque el mundo está lleno de lugares increíbles esperándote. Y recuerda: tu próximo destino puede ser el viaje de tus sueños." }
+  ]
+}
