@@ -1,0 +1,573 @@
+{
+  "seconds": [
+    6.84,
+    4.68,
+    6.03,
+    3.79,
+    7.24,
+    2.27,
+    8.05
+  ],
+  "words": [
+    [
+      {
+        "w": "¡Hola!",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "w": "Te",
+        "start": 0.427,
+        "end": 0.64
+      },
+      {
+        "w": "hablamos",
+        "start": 0.68,
+        "end": 1.04
+      },
+      {
+        "w": "desde",
+        "start": 1.08,
+        "end": 1.28
+      },
+      {
+        "w": "Zen",
+        "start": 1.32,
+        "end": 1.44
+      },
+      {
+        "w": "Travel",
+        "start": 1.493,
+        "end": 1.84
+      },
+      {
+        "w": "Medellín.",
+        "start": 1.88,
+        "end": 2.48
+      },
+      {
+        "w": "Te",
+        "start": 2.613,
+        "end": 2.88
+      },
+      {
+        "w": "queremos",
+        "start": 2.912,
+        "end": 3.28
+      },
+      {
+        "w": "pedir",
+        "start": 3.32,
+        "end": 3.52
+      },
+      {
+        "w": "un",
+        "start": 3.547,
+        "end": 3.6
+      },
+      {
+        "w": "favor",
+        "start": 3.653,
+        "end": 3.92
+      },
+      {
+        "w": "muy",
+        "start": 4,
+        "end": 4.24
+      },
+      {
+        "w": "especial…",
+        "start": 4.311,
+        "end": 5.12
+      },
+      {
+        "w": "y",
+        "start": 5.16,
+        "end": 5.2
+      },
+      {
+        "w": "solo",
+        "start": 5.248,
+        "end": 5.44
+      },
+      {
+        "w": "te",
+        "start": 5.493,
+        "end": 5.6
+      },
+      {
+        "w": "toma",
+        "start": 5.653,
+        "end": 5.92
+      },
+      {
+        "w": "un",
+        "start": 6.027,
+        "end": 6.24
+      },
+      {
+        "w": "minuto.",
+        "start": 6.3,
+        "end": 6.8
+      }
+    ],
+    [
+      {
+        "w": "Tu",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "opinión",
+        "start": 0.128,
+        "end": 0.48
+      },
+      {
+        "w": "en",
+        "start": 0.507,
+        "end": 0.56
+      },
+      {
+        "w": "Google",
+        "start": 0.617,
+        "end": 0.96
+      },
+      {
+        "w": "ayuda",
+        "start": 1.027,
+        "end": 1.36
+      },
+      {
+        "w": "a",
+        "start": 1.4,
+        "end": 1.44
+      },
+      {
+        "w": "que",
+        "start": 1.48,
+        "end": 1.6
+      },
+      {
+        "w": "más",
+        "start": 1.66,
+        "end": 1.84
+      },
+      {
+        "w": "viajeros",
+        "start": 1.88,
+        "end": 2.24
+      },
+      {
+        "w": "nos",
+        "start": 2.28,
+        "end": 2.4
+      },
+      {
+        "w": "encuentren",
+        "start": 2.46,
+        "end": 3.04
+      },
+      {
+        "w": "y",
+        "start": 3.12,
+        "end": 3.2
+      },
+      {
+        "w": "confíen",
+        "start": 3.264,
+        "end": 3.76
+      },
+      {
+        "w": "en",
+        "start": 3.787,
+        "end": 3.84
+      },
+      {
+        "w": "nosotros.",
+        "start": 3.911,
+        "end": 4.64
+      }
+    ],
+    [
+      {
+        "w": "Toca",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "w": "el",
+        "start": 0.267,
+        "end": 0.32
+      },
+      {
+        "w": "link",
+        "start": 0.352,
+        "end": 0.48
+      },
+      {
+        "w": "que",
+        "start": 0.5,
+        "end": 0.56
+      },
+      {
+        "w": "te",
+        "start": 0.613,
+        "end": 0.72
+      },
+      {
+        "w": "enviamos",
+        "start": 0.76,
+        "end": 1.12
+      },
+      {
+        "w": "con",
+        "start": 1.16,
+        "end": 1.28
+      },
+      {
+        "w": "este",
+        "start": 1.344,
+        "end": 1.6
+      },
+      {
+        "w": "video.",
+        "start": 1.667,
+        "end": 2.24
+      },
+      {
+        "w": "Se",
+        "start": 2.373,
+        "end": 2.64
+      },
+      {
+        "w": "abre",
+        "start": 2.688,
+        "end": 2.88
+      },
+      {
+        "w": "Google",
+        "start": 2.937,
+        "end": 3.28
+      },
+      {
+        "w": "con",
+        "start": 3.34,
+        "end": 3.52
+      },
+      {
+        "w": "nuestra",
+        "start": 3.56,
+        "end": 3.84
+      },
+      {
+        "w": "ficha:",
+        "start": 3.904,
+        "end": 4.48
+      },
+      {
+        "w": "Zen",
+        "start": 4.54,
+        "end": 4.72
+      },
+      {
+        "w": "Travel",
+        "start": 4.773,
+        "end": 5.12
+      },
+      {
+        "w": "Medellín.",
+        "start": 5.18,
+        "end": 6
+      }
+    ],
+    [
+      {
+        "w": "Toca",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "w": "Opiniones,",
+        "start": 0.293,
+        "end": 1.12
+      },
+      {
+        "w": "y",
+        "start": 1.16,
+        "end": 1.2
+      },
+      {
+        "w": "después",
+        "start": 1.26,
+        "end": 1.68
+      },
+      {
+        "w": "las",
+        "start": 1.76,
+        "end": 2
+      },
+      {
+        "w": "estrellitas",
+        "start": 2.04,
+        "end": 2.56
+      },
+      {
+        "w": "para",
+        "start": 2.592,
+        "end": 2.72
+      },
+      {
+        "w": "calificarnos.",
+        "start": 2.78,
+        "end": 3.76
+      }
+    ],
+    [
+      {
+        "w": "Escribe",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "w": "en",
+        "start": 0.373,
+        "end": 0.48
+      },
+      {
+        "w": "pocas",
+        "start": 0.52,
+        "end": 0.72
+      },
+      {
+        "w": "palabras",
+        "start": 0.782,
+        "end": 1.28
+      },
+      {
+        "w": "cómo",
+        "start": 1.328,
+        "end": 1.52
+      },
+      {
+        "w": "te",
+        "start": 1.573,
+        "end": 1.68
+      },
+      {
+        "w": "fue",
+        "start": 1.72,
+        "end": 1.84
+      },
+      {
+        "w": "con",
+        "start": 1.88,
+        "end": 2
+      },
+      {
+        "w": "nosotros.",
+        "start": 2.062,
+        "end": 2.64
+      },
+      {
+        "w": "Si",
+        "start": 2.8,
+        "end": 3.12
+      },
+      {
+        "w": "quieres,",
+        "start": 3.17,
+        "end": 3.6
+      },
+      {
+        "w": "agrega",
+        "start": 3.653,
+        "end": 4
+      },
+      {
+        "w": "fotos",
+        "start": 4.053,
+        "end": 4.32
+      },
+      {
+        "w": "de",
+        "start": 4.347,
+        "end": 4.4
+      },
+      {
+        "w": "tu",
+        "start": 4.453,
+        "end": 4.56
+      },
+      {
+        "w": "viaje",
+        "start": 4.6,
+        "end": 4.96
+      },
+      {
+        "w": "y",
+        "start": 5.16,
+        "end": 5.36
+      },
+      {
+        "w": "responde",
+        "start": 5.4,
+        "end": 5.84
+      },
+      {
+        "w": "las",
+        "start": 5.86,
+        "end": 5.92
+      },
+      {
+        "w": "preguntas",
+        "start": 5.968,
+        "end": 6.48
+      },
+      {
+        "w": "cortas.",
+        "start": 6.544,
+        "end": 7.2
+      }
+    ],
+    [
+      {
+        "w": "Toca",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "w": "Publicar…",
+        "start": 0.297,
+        "end": 1.2
+      },
+      {
+        "w": "¡y",
+        "start": 1.36,
+        "end": 1.72
+      },
+      {
+        "w": "listo!",
+        "start": 1.76,
+        "end": 2.24
+      }
+    ],
+    [
+      {
+        "w": "Gracias",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "w": "de",
+        "start": 0.453,
+        "end": 0.56
+      },
+      {
+        "w": "corazón",
+        "start": 0.613,
+        "end": 1.04
+      },
+      {
+        "w": "por",
+        "start": 1.06,
+        "end": 1.12
+      },
+      {
+        "w": "tu",
+        "start": 1.173,
+        "end": 1.28
+      },
+      {
+        "w": "apoyo.",
+        "start": 1.36,
+        "end": 1.76
+      },
+      {
+        "w": "Cada",
+        "start": 1.96,
+        "end": 2.32
+      },
+      {
+        "w": "opinión",
+        "start": 2.384,
+        "end": 2.96
+      },
+      {
+        "w": "nos",
+        "start": 3.02,
+        "end": 3.2
+      },
+      {
+        "w": "ayuda",
+        "start": 3.253,
+        "end": 3.52
+      },
+      {
+        "w": "a",
+        "start": 3.56,
+        "end": 3.6
+      },
+      {
+        "w": "seguir",
+        "start": 3.657,
+        "end": 4
+      },
+      {
+        "w": "llevándote",
+        "start": 4.048,
+        "end": 4.64
+      },
+      {
+        "w": "a",
+        "start": 4.68,
+        "end": 4.72
+      },
+      {
+        "w": "conocer",
+        "start": 4.79,
+        "end": 5.28
+      },
+      {
+        "w": "el",
+        "start": 5.307,
+        "end": 5.36
+      },
+      {
+        "w": "mundo.",
+        "start": 5.427,
+        "end": 5.84
+      },
+      {
+        "w": "¡Nos",
+        "start": 6.04,
+        "end": 6.4
+      },
+      {
+        "w": "vemos",
+        "start": 6.44,
+        "end": 6.72
+      },
+      {
+        "w": "en",
+        "start": 6.747,
+        "end": 6.8
+      },
+      {
+        "w": "el",
+        "start": 6.827,
+        "end": 6.88
+      },
+      {
+        "w": "próximo",
+        "start": 6.94,
+        "end": 7.36
+      },
+      {
+        "w": "viaje!",
+        "start": 7.44,
+        "end": 8
+      }
+    ]
+  ],
+  "voiceId": "yfUfwZTRubVrsUZWqzwp"
+}
