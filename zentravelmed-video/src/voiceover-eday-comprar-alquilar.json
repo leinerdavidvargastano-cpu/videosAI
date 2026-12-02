@@ -1,0 +1,1286 @@
+{
+  "seconds": [
+    3.71,
+    11.47,
+    18.91,
+    15.49,
+    5.96,
+    13.87,
+    13.87,
+    14.99
+  ],
+  "words": [
+    [
+      {
+        "w": "¿Comprar",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "w": "una",
+        "start": 0.36,
+        "end": 0.48
+      },
+      {
+        "w": "fotocopiadora",
+        "start": 0.54,
+        "end": 1.6
+      },
+      {
+        "w": "es",
+        "start": 1.653,
+        "end": 1.76
+      },
+      {
+        "w": "de",
+        "start": 1.787,
+        "end": 1.84
+      },
+      {
+        "w": "verdad",
+        "start": 1.897,
+        "end": 2.24
+      },
+      {
+        "w": "más",
+        "start": 2.3,
+        "end": 2.48
+      },
+      {
+        "w": "barato",
+        "start": 2.52,
+        "end": 2.88
+      },
+      {
+        "w": "que",
+        "start": 2.9,
+        "end": 2.96
+      },
+      {
+        "w": "alquilarla?",
+        "start": 3.013,
+        "end": 3.68
+      }
+    ],
+    [
+      {
+        "w": "Muchos",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "w": "empresarios",
+        "start": 0.377,
+        "end": 1.04
+      },
+      {
+        "w": "creen",
+        "start": 1.1,
+        "end": 1.36
+      },
+      {
+        "w": "que",
+        "start": 1.4,
+        "end": 1.52
+      },
+      {
+        "w": "comprar",
+        "start": 1.59,
+        "end": 2.08
+      },
+      {
+        "w": "es",
+        "start": 2.213,
+        "end": 2.48
+      },
+      {
+        "w": "ahorrar…",
+        "start": 2.533,
+        "end": 3.28
+      },
+      {
+        "w": "pero",
+        "start": 3.344,
+        "end": 3.6
+      },
+      {
+        "w": "se",
+        "start": 3.653,
+        "end": 3.76
+      },
+      {
+        "w": "olvidan",
+        "start": 3.813,
+        "end": 4.16
+      },
+      {
+        "w": "de",
+        "start": 4.187,
+        "end": 4.24
+      },
+      {
+        "w": "algo:",
+        "start": 4.304,
+        "end": 4.96
+      },
+      {
+        "w": "la",
+        "start": 5.013,
+        "end": 5.12
+      },
+      {
+        "w": "máquina",
+        "start": 5.2,
+        "end": 5.68
+      },
+      {
+        "w": "no",
+        "start": 5.76,
+        "end": 5.92
+      },
+      {
+        "w": "es",
+        "start": 5.973,
+        "end": 6.08
+      },
+      {
+        "w": "el",
+        "start": 6.133,
+        "end": 6.24
+      },
+      {
+        "w": "único",
+        "start": 6.293,
+        "end": 6.56
+      },
+      {
+        "w": "gasto.",
+        "start": 6.6,
+        "end": 7.36
+      },
+      {
+        "w": "Quédate",
+        "start": 7.38,
+        "end": 7.68
+      },
+      {
+        "w": "hasta",
+        "start": 7.707,
+        "end": 7.84
+      },
+      {
+        "w": "el",
+        "start": 7.867,
+        "end": 7.92
+      },
+      {
+        "w": "final,",
+        "start": 7.973,
+        "end": 8.56
+      },
+      {
+        "w": "que",
+        "start": 8.58,
+        "end": 8.64
+      },
+      {
+        "w": "te",
+        "start": 8.693,
+        "end": 8.8
+      },
+      {
+        "w": "cuento",
+        "start": 8.827,
+        "end": 9.12
+      },
+      {
+        "w": "cuál",
+        "start": 9.173,
+        "end": 9.44
+      },
+      {
+        "w": "es",
+        "start": 9.467,
+        "end": 9.52
+      },
+      {
+        "w": "el",
+        "start": 9.573,
+        "end": 9.68
+      },
+      {
+        "w": "costo",
+        "start": 9.747,
+        "end": 10.08
+      },
+      {
+        "w": "que",
+        "start": 10.14,
+        "end": 10.32
+      },
+      {
+        "w": "casi",
+        "start": 10.4,
+        "end": 10.72
+      },
+      {
+        "w": "nadie",
+        "start": 10.8,
+        "end": 11.12
+      },
+      {
+        "w": "ve.",
+        "start": 11.2,
+        "end": 11.44
+      }
+    ],
+    [
+      {
+        "w": "Cuando",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "w": "compras,",
+        "start": 0.293,
+        "end": 0.88
+      },
+      {
+        "w": "la",
+        "start": 0.933,
+        "end": 1.04
+      },
+      {
+        "w": "máquina",
+        "start": 1.093,
+        "end": 1.44
+      },
+      {
+        "w": "es",
+        "start": 1.493,
+        "end": 1.6
+      },
+      {
+        "w": "tuya.",
+        "start": 1.64,
+        "end": 2
+      },
+      {
+        "w": "Pero",
+        "start": 2.144,
+        "end": 2.72
+      },
+      {
+        "w": "también",
+        "start": 2.76,
+        "end": 3.04
+      },
+      {
+        "w": "son",
+        "start": 3.08,
+        "end": 3.2
+      },
+      {
+        "w": "tuyos",
+        "start": 3.28,
+        "end": 3.68
+      },
+      {
+        "w": "el",
+        "start": 3.787,
+        "end": 4
+      },
+      {
+        "w": "tóner,",
+        "start": 4.04,
+        "end": 4.64
+      },
+      {
+        "w": "los",
+        "start": 4.68,
+        "end": 4.8
+      },
+      {
+        "w": "repuestos,",
+        "start": 4.88,
+        "end": 5.76
+      },
+      {
+        "w": "el",
+        "start": 5.787,
+        "end": 5.84
+      },
+      {
+        "w": "mantenimiento,",
+        "start": 5.897,
+        "end": 6.8
+      },
+      {
+        "w": "las",
+        "start": 6.9,
+        "end": 7.2
+      },
+      {
+        "w": "reparaciones…",
+        "start": 7.267,
+        "end": 8.56
+      },
+      {
+        "w": "y",
+        "start": 8.6,
+        "end": 8.64
+      },
+      {
+        "w": "el",
+        "start": 8.667,
+        "end": 8.72
+      },
+      {
+        "w": "día",
+        "start": 8.78,
+        "end": 8.96
+      },
+      {
+        "w": "que",
+        "start": 9,
+        "end": 9.12
+      },
+      {
+        "w": "se",
+        "start": 9.173,
+        "end": 9.28
+      },
+      {
+        "w": "quede",
+        "start": 9.307,
+        "end": 9.52
+      },
+      {
+        "w": "vieja,",
+        "start": 9.58,
+        "end": 10.08
+      },
+      {
+        "w": "cambiarla.",
+        "start": 10.14,
+        "end": 10.8
+      },
+      {
+        "w": "Es",
+        "start": 10.96,
+        "end": 11.28
+      },
+      {
+        "w": "como",
+        "start": 11.328,
+        "end": 11.52
+      },
+      {
+        "w": "comprar",
+        "start": 11.57,
+        "end": 11.92
+      },
+      {
+        "w": "carro:",
+        "start": 11.987,
+        "end": 12.72
+      },
+      {
+        "w": "el",
+        "start": 12.747,
+        "end": 12.8
+      },
+      {
+        "w": "precio",
+        "start": 12.891,
+        "end": 13.44
+      },
+      {
+        "w": "es",
+        "start": 13.52,
+        "end": 13.68
+      },
+      {
+        "w": "solo",
+        "start": 13.728,
+        "end": 13.92
+      },
+      {
+        "w": "el",
+        "start": 13.947,
+        "end": 14
+      },
+      {
+        "w": "comienzo;",
+        "start": 14.06,
+        "end": 15.04
+      },
+      {
+        "w": "después",
+        "start": 15.09,
+        "end": 15.44
+      },
+      {
+        "w": "vienen",
+        "start": 15.493,
+        "end": 15.84
+      },
+      {
+        "w": "la",
+        "start": 15.92,
+        "end": 16.08
+      },
+      {
+        "w": "gasolina,",
+        "start": 16.14,
+        "end": 17.04
+      },
+      {
+        "w": "el",
+        "start": 17.067,
+        "end": 17.12
+      },
+      {
+        "w": "taller",
+        "start": 17.189,
+        "end": 17.6
+      },
+      {
+        "w": "y",
+        "start": 17.76,
+        "end": 17.92
+      },
+      {
+        "w": "las",
+        "start": 17.96,
+        "end": 18.08
+      },
+      {
+        "w": "llantas.",
+        "start": 18.133,
+        "end": 18.88
+      }
+    ],
+    [
+      {
+        "w": "Cuando",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "alquilas,",
+        "start": 0.213,
+        "end": 0.88
+      },
+      {
+        "w": "no",
+        "start": 0.96,
+        "end": 1.12
+      },
+      {
+        "w": "haces",
+        "start": 1.16,
+        "end": 1.44
+      },
+      {
+        "w": "esa",
+        "start": 1.5,
+        "end": 1.68
+      },
+      {
+        "w": "inversión",
+        "start": 1.726,
+        "end": 2.16
+      },
+      {
+        "w": "grande",
+        "start": 2.217,
+        "end": 2.56
+      },
+      {
+        "w": "de",
+        "start": 2.587,
+        "end": 2.64
+      },
+      {
+        "w": "una",
+        "start": 2.7,
+        "end": 2.88
+      },
+      {
+        "w": "vez:",
+        "start": 2.96,
+        "end": 3.6
+      },
+      {
+        "w": "pagas",
+        "start": 3.64,
+        "end": 4.08
+      },
+      {
+        "w": "una",
+        "start": 4.14,
+        "end": 4.32
+      },
+      {
+        "w": "cuota.",
+        "start": 4.373,
+        "end": 4.8
+      },
+      {
+        "w": "Y",
+        "start": 5,
+        "end": 5.2
+      },
+      {
+        "w": "en",
+        "start": 5.227,
+        "end": 5.28
+      },
+      {
+        "w": "EdayCopy",
+        "start": 5.333,
+        "end": 5.84
+      },
+      {
+        "w": "Digital",
+        "start": 5.9,
+        "end": 6.32
+      },
+      {
+        "w": "nos",
+        "start": 6.4,
+        "end": 6.64
+      },
+      {
+        "w": "encargamos",
+        "start": 6.7,
+        "end": 7.2
+      },
+      {
+        "w": "de",
+        "start": 7.227,
+        "end": 7.28
+      },
+      {
+        "w": "la",
+        "start": 7.307,
+        "end": 7.36
+      },
+      {
+        "w": "instalación,",
+        "start": 7.406,
+        "end": 8.32
+      },
+      {
+        "w": "el",
+        "start": 8.347,
+        "end": 8.4
+      },
+      {
+        "w": "mantenimiento",
+        "start": 8.446,
+        "end": 9.12
+      },
+      {
+        "w": "preventivo",
+        "start": 9.17,
+        "end": 9.68
+      },
+      {
+        "w": "y",
+        "start": 9.8,
+        "end": 9.92
+      },
+      {
+        "w": "correctivo,",
+        "start": 9.95,
+        "end": 10.56
+      },
+      {
+        "w": "el",
+        "start": 10.587,
+        "end": 10.64
+      },
+      {
+        "w": "soporte",
+        "start": 10.72,
+        "end": 11.12
+      },
+      {
+        "w": "técnico…",
+        "start": 11.184,
+        "end": 12.08
+      },
+      {
+        "w": "y",
+        "start": 12.12,
+        "end": 12.16
+      },
+      {
+        "w": "el",
+        "start": 12.187,
+        "end": 12.24
+      },
+      {
+        "w": "tóner",
+        "start": 12.32,
+        "end": 12.64
+      },
+      {
+        "w": "y",
+        "start": 12.68,
+        "end": 12.72
+      },
+      {
+        "w": "los",
+        "start": 12.76,
+        "end": 12.88
+      },
+      {
+        "w": "insumos,",
+        "start": 12.933,
+        "end": 13.68
+      },
+      {
+        "w": "según",
+        "start": 13.747,
+        "end": 14.08
+      },
+      {
+        "w": "el",
+        "start": 14.133,
+        "end": 14.24
+      },
+      {
+        "w": "plan",
+        "start": 14.288,
+        "end": 14.48
+      },
+      {
+        "w": "que",
+        "start": 14.52,
+        "end": 14.64
+      },
+      {
+        "w": "contrates.",
+        "start": 14.693,
+        "end": 15.44
+      }
+    ],
+    [
+      {
+        "w": "Si",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "esto",
+        "start": 0.144,
+        "end": 0.4
+      },
+      {
+        "w": "te",
+        "start": 0.427,
+        "end": 0.48
+      },
+      {
+        "w": "está",
+        "start": 0.528,
+        "end": 0.72
+      },
+      {
+        "w": "sirviendo,",
+        "start": 0.78,
+        "end": 1.6
+      },
+      {
+        "w": "síguenos:",
+        "start": 1.653,
+        "end": 2.48
+      },
+      {
+        "w": "esta",
+        "start": 2.544,
+        "end": 2.8
+      },
+      {
+        "w": "serie",
+        "start": 2.867,
+        "end": 3.2
+      },
+      {
+        "w": "es",
+        "start": 3.333,
+        "end": 3.6
+      },
+      {
+        "w": "para",
+        "start": 3.632,
+        "end": 3.76
+      },
+      {
+        "w": "encontrar",
+        "start": 3.816,
+        "end": 4.32
+      },
+      {
+        "w": "tu",
+        "start": 4.427,
+        "end": 4.64
+      },
+      {
+        "w": "máquina",
+        "start": 4.747,
+        "end": 5.12
+      },
+      {
+        "w": "perfecta.",
+        "start": 5.19,
+        "end": 5.92
+      }
+    ],
+    [
+      {
+        "w": "Entonces,",
+        "start": 0,
+        "end": 0.72
+      },
+      {
+        "w": "¿qué",
+        "start": 0.84,
+        "end": 1.04
+      },
+      {
+        "w": "es",
+        "start": 1.093,
+        "end": 1.2
+      },
+      {
+        "w": "mejor?",
+        "start": 1.28,
+        "end": 2.12
+      },
+      {
+        "w": "Depende.",
+        "start": 2.23,
+        "end": 3.16
+      },
+      {
+        "w": "Comprar",
+        "start": 3.23,
+        "end": 3.6
+      },
+      {
+        "w": "te",
+        "start": 3.653,
+        "end": 3.76
+      },
+      {
+        "w": "conviene",
+        "start": 3.808,
+        "end": 4.24
+      },
+      {
+        "w": "si",
+        "start": 4.32,
+        "end": 4.48
+      },
+      {
+        "w": "tienes",
+        "start": 4.526,
+        "end": 4.8
+      },
+      {
+        "w": "el",
+        "start": 4.827,
+        "end": 4.88
+      },
+      {
+        "w": "presupuesto",
+        "start": 4.937,
+        "end": 5.6
+      },
+      {
+        "w": "y",
+        "start": 5.68,
+        "end": 5.76
+      },
+      {
+        "w": "quieres",
+        "start": 5.81,
+        "end": 6.16
+      },
+      {
+        "w": "el",
+        "start": 6.187,
+        "end": 6.24
+      },
+      {
+        "w": "equipo",
+        "start": 6.297,
+        "end": 6.64
+      },
+      {
+        "w": "propio.",
+        "start": 6.709,
+        "end": 7.44
+      },
+      {
+        "w": "Alquilar",
+        "start": 7.547,
+        "end": 8.08
+      },
+      {
+        "w": "te",
+        "start": 8.107,
+        "end": 8.16
+      },
+      {
+        "w": "conviene",
+        "start": 8.208,
+        "end": 8.64
+      },
+      {
+        "w": "si",
+        "start": 8.72,
+        "end": 8.88
+      },
+      {
+        "w": "prefieres",
+        "start": 8.928,
+        "end": 9.28
+      },
+      {
+        "w": "cuidar",
+        "start": 9.328,
+        "end": 9.68
+      },
+      {
+        "w": "tu",
+        "start": 9.733,
+        "end": 9.84
+      },
+      {
+        "w": "caja,",
+        "start": 9.88,
+        "end": 10.48
+      },
+      {
+        "w": "tener",
+        "start": 10.52,
+        "end": 10.72
+      },
+      {
+        "w": "soporte",
+        "start": 10.773,
+        "end": 11.2
+      },
+      {
+        "w": "técnico",
+        "start": 11.264,
+        "end": 11.76
+      },
+      {
+        "w": "y",
+        "start": 11.88,
+        "end": 12
+      },
+      {
+        "w": "saber",
+        "start": 12.053,
+        "end": 12.32
+      },
+      {
+        "w": "cuánto",
+        "start": 12.4,
+        "end": 12.72
+      },
+      {
+        "w": "gastas",
+        "start": 12.784,
+        "end": 13.2
+      },
+      {
+        "w": "cada",
+        "start": 13.232,
+        "end": 13.36
+      },
+      {
+        "w": "mes.",
+        "start": 13.46,
+        "end": 13.84
+      }
+    ],
+    [
+      {
+        "w": "Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "aquí",
+        "start": 0.128,
+        "end": 0.32
+      },
+      {
+        "w": "está",
+        "start": 0.384,
+        "end": 0.64
+      },
+      {
+        "w": "lo",
+        "start": 0.747,
+        "end": 0.96
+      },
+      {
+        "w": "que",
+        "start": 1.02,
+        "end": 1.2
+      },
+      {
+        "w": "casi",
+        "start": 1.296,
+        "end": 1.68
+      },
+      {
+        "w": "nadie",
+        "start": 1.76,
+        "end": 2.16
+      },
+      {
+        "w": "ve:",
+        "start": 2.24,
+        "end": 2.96
+      },
+      {
+        "w": "el",
+        "start": 3.013,
+        "end": 3.12
+      },
+      {
+        "w": "verdadero",
+        "start": 3.152,
+        "end": 3.6
+      },
+      {
+        "w": "costo",
+        "start": 3.667,
+        "end": 4
+      },
+      {
+        "w": "de",
+        "start": 4.027,
+        "end": 4.08
+      },
+      {
+        "w": "una",
+        "start": 4.14,
+        "end": 4.32
+      },
+      {
+        "w": "fotocopiadora",
+        "start": 4.38,
+        "end": 5.2
+      },
+      {
+        "w": "no",
+        "start": 5.333,
+        "end": 5.6
+      },
+      {
+        "w": "está",
+        "start": 5.664,
+        "end": 5.92
+      },
+      {
+        "w": "solo",
+        "start": 5.952,
+        "end": 6.08
+      },
+      {
+        "w": "en",
+        "start": 6.133,
+        "end": 6.24
+      },
+      {
+        "w": "comprarla,",
+        "start": 6.29,
+        "end": 7.04
+      },
+      {
+        "w": "sino",
+        "start": 7.104,
+        "end": 7.36
+      },
+      {
+        "w": "en",
+        "start": 7.413,
+        "end": 7.52
+      },
+      {
+        "w": "mantenerla",
+        "start": 7.573,
+        "end": 8.16
+      },
+      {
+        "w": "funcionando.",
+        "start": 8.21,
+        "end": 8.96
+      },
+      {
+        "w": "Por",
+        "start": 9.06,
+        "end": 9.36
+      },
+      {
+        "w": "eso",
+        "start": 9.44,
+        "end": 9.68
+      },
+      {
+        "w": "no",
+        "start": 9.76,
+        "end": 9.92
+      },
+      {
+        "w": "mires",
+        "start": 9.96,
+        "end": 10.24
+      },
+      {
+        "w": "solo",
+        "start": 10.288,
+        "end": 10.48
+      },
+      {
+        "w": "el",
+        "start": 10.507,
+        "end": 10.56
+      },
+      {
+        "w": "precio:",
+        "start": 10.617,
+        "end": 11.2
+      },
+      {
+        "w": "mira",
+        "start": 11.24,
+        "end": 11.44
+      },
+      {
+        "w": "cuánto",
+        "start": 11.52,
+        "end": 11.92
+      },
+      {
+        "w": "te",
+        "start": 11.947,
+        "end": 12
+      },
+      {
+        "w": "cuesta",
+        "start": 12.08,
+        "end": 12.4
+      },
+      {
+        "w": "tenerla",
+        "start": 12.48,
+        "end": 13.04
+      },
+      {
+        "w": "trabajando.",
+        "start": 13.086,
+        "end": 13.84
+      }
+    ],
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "EdayCopy",
+        "start": 0.16,
+        "end": 0.72
+      },
+      {
+        "w": "Digital",
+        "start": 0.79,
+        "end": 1.28
+      },
+      {
+        "w": "te",
+        "start": 1.36,
+        "end": 1.52
+      },
+      {
+        "w": "ayudamos",
+        "start": 1.568,
+        "end": 2.08
+      },
+      {
+        "w": "a",
+        "start": 2.24,
+        "end": 2.4
+      },
+      {
+        "w": "encontrar",
+        "start": 2.432,
+        "end": 2.72
+      },
+      {
+        "w": "la",
+        "start": 2.8,
+        "end": 2.96
+      },
+      {
+        "w": "solución",
+        "start": 3,
+        "end": 3.44
+      },
+      {
+        "w": "que",
+        "start": 3.46,
+        "end": 3.52
+      },
+      {
+        "w": "necesita",
+        "start": 3.591,
+        "end": 4.16
+      },
+      {
+        "w": "tu",
+        "start": 4.187,
+        "end": 4.24
+      },
+      {
+        "w": "empresa,",
+        "start": 4.3,
+        "end": 5.12
+      },
+      {
+        "w": "ya",
+        "start": 5.173,
+        "end": 5.28
+      },
+      {
+        "w": "sea",
+        "start": 5.36,
+        "end": 5.6
+      },
+      {
+        "w": "comprando",
+        "start": 5.667,
+        "end": 6.32
+      },
+      {
+        "w": "o",
+        "start": 6.4,
+        "end": 6.48
+      },
+      {
+        "w": "alquilando.",
+        "start": 6.56,
+        "end": 7.28
+      },
+      {
+        "w": "¿Todavía",
+        "start": 7.48,
+        "end": 8.08
+      },
+      {
+        "w": "no",
+        "start": 8.107,
+        "end": 8.16
+      },
+      {
+        "w": "sabes",
+        "start": 8.22,
+        "end": 8.56
+      },
+      {
+        "w": "cuál",
+        "start": 8.613,
+        "end": 8.8
+      },
+      {
+        "w": "te",
+        "start": 8.853,
+        "end": 8.96
+      },
+      {
+        "w": "conviene?",
+        "start": 8.992,
+        "end": 9.6
+      },
+      {
+        "w": "Te",
+        "start": 9.653,
+        "end": 9.76
+      },
+      {
+        "w": "asesoramos.",
+        "start": 9.813,
+        "end": 10.64
+      },
+      {
+        "w": "Escríbenos",
+        "start": 10.78,
+        "end": 11.52
+      },
+      {
+        "w": "por",
+        "start": 11.56,
+        "end": 11.68
+      },
+      {
+        "w": "WhatsApp",
+        "start": 11.742,
+        "end": 12.24
+      },
+      {
+        "w": "y",
+        "start": 12.36,
+        "end": 12.48
+      },
+      {
+        "w": "encuentra",
+        "start": 12.528,
+        "end": 12.96
+      },
+      {
+        "w": "la",
+        "start": 12.987,
+        "end": 13.04
+      },
+      {
+        "w": "solución",
+        "start": 13.1,
+        "end": 13.52
+      },
+      {
+        "w": "ideal",
+        "start": 13.587,
+        "end": 13.92
+      },
+      {
+        "w": "para",
+        "start": 13.968,
+        "end": 14.16
+      },
+      {
+        "w": "tu",
+        "start": 14.213,
+        "end": 14.32
+      },
+      {
+        "w": "negocio.",
+        "start": 14.39,
+        "end": 14.96
+      }
+    ]
+  ],
+  "voiceId": "uCQe5kObQIjtylU0HL3m"
+}
