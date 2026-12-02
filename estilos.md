@@ -1,4 +1,4 @@
-# Los 3 estilos de animación
+# Los 4 estilos de animación
 
 Cada video usa uno solo, y la misma marca nunca repite el estilo en dos videos seguidos. Llevar la cuenta en la tabla de abajo.
 
@@ -24,6 +24,13 @@ Cada video usa uno solo, y la misma marca nunca repite el estilo en dos videos s
 - Cortes secos al ritmo de la voz, con zoom rápido o un destello de color.
 - El número sale en un contador que sube hasta el punto en que vamos.
 
+## D · Fotos reales animadas (pedido del usuario, 2026-12-02)
+- **Lo que dice la voz se ve en una foto real de internet**: cada frase lleva la foto real de eso que se está diciendo (el lugar, el objeto, la gente, el letrero). Nada de ilustraciones si existe la foto real.
+- Fotos de Wikimedia Commons buscadas con la API de Openverse (`source=wikimedia`), bajadas en los tamaños estándar de miniatura (`/thumb/.../1920px-...` o 1280px; el original da error 429). Crédito pequeño en pantalla (autor · licencia · Wikimedia Commons). Las fotos van en `public/<video>/`, fuera del repo.
+- **Animación encima de la foto real**: la foto entra como foto impresa (borde blanco, cinta, sombra, leve giro), cae o se desliza y se apila con las anteriores; zoom y paneo tipo dron sobre la foto de fondo; flechas, círculos de marcador, etiquetas pegadas, contadores y sellos que señalan lo importante de la foto; transiciones de foto que cae encima o que se voltea.
+- Se puede mezclar con muñequitos 3D o tipografía solo en el gancho o el cierre; el cuerpo del video va con fotos reales.
+- Kit: `src/estilos/fotos.tsx` (FotoBg, Polaroid, PhotoStack, Marker y Credit). Primer video: Zen Travel · Curiosidades de viajes #1.
+
 ## Registro
 
 | Video | Marca | Estilo | Puntos / sorpresa | Regalo |
@@ -48,3 +55,4 @@ Cada video usa uno solo, y la misma marca nunca repite el estilo en dos videos s
 | Galeón San José (historia completa tipo película, ejemplo 1) | Zen | A con look de cine + filtro bajo el agua | historia sin lista / los delfines tallados en los cañones | sin regalo (historia sin cortes) |
 | Publicidad (alquiler, venta, mantenimiento) | EdayCopy | A + 10 de los 16 efectos (primer video volteado) | cadena de 3 preguntas en comentarios | sin regalo (anuncio) |
 | ¿Qué tóner comprar? (genéricos) | EdayCopy | A + efectos (volteado) | 4 preguntas frecuentes en comentarios / no todos los genéricos son malos | lista para comprar bien |
+| Zen Travel · Curiosidades de viajes #1 (Venecia, Japón, Santorini) | Zen Travel | D · Fotos reales animadas | 3 curiosidades / Santorini es un volcán | — |
