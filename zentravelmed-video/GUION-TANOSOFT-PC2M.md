@@ -73,6 +73,6 @@ Prompt maestro del 2026-12-02 (guardado en `prompts/README.md`). Es el video que
 
 ## Decisiones tomadas sin respuesta del usuario
 
-1. **Fotos:** no llegaron fotos propias. Se usaron fotos de fabricante y de tiendas, con crédito en pantalla y fuera del repo (`public/pc2m/`): Gigabyte (board), publicación de tienda en Amazon y Buyn (procesador), PCH Connect y Visão VIP (RAM), Dynaquest y AAA Wave (SSD), The Mark (fuente), Mercado Libre (gabinete).
+1. **Fotos:** no llegaron fotos propias. Se usaron fotos de fabricante y de tiendas, con crédito en pantalla y fuera del repo (`public/pc2m/`): Gigabyte (board), publicación de tienda en Amazon y Buyn (procesador), PCH Connect y Visão VIP (RAM), Dynaquest y AAA Wave (SSD), The Mark (fuente), Mercado Libre (gabinete). Arranque y miniatura: foto de referencia de Christian Wiediger en Unsplash (licencia libre); desde «eso cuesta este PC completo» entran las fotos de las piezas reales.
 2. **Logo:** no llegó el logo oficial. La marca de agua es el texto «TANOSOFT» (70 %) y el cierre usa el TanoMark de la serie. Si llega el logo oficial, se cambia en `Watermark` de `src/tanosoft/serie/pc2m.tsx`.
 3. **Próximo video:** curiosidad del primer mensaje de internet (ARPANET, 29-oct-1969, solo alcanzó a mandar «LO»).

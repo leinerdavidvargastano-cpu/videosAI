@@ -552,23 +552,64 @@ const Studio: React.FC<{ cam: V3; look: V3; fov?: number; hue?: string; children
 );
 
 // ---------- 1 · Hook ----------
+// Hook: a real, well-lit PC photo (Christian Wiediger, Unsplash licence) grabs attention while the price lands.
+// It is a reference photo, not this build, so on «eso cuesta este PC completo» the 6 real parts of the
+// build fly in over it and the photo goes dark: the price is always tied to the real parts.
+const HERO = "pc-hero.jpg";
+const PARTS: [string, string][] = [
+  ["cpu-caja-chip.jpg", "$670.000"],
+  ["board2.png", "$357.000"],
+  ["ram-modulo.jpg", "$400.000"],
+  ["ssd-nv3.png", "$340.000"],
+  ["fuente.jpg", "$195.415"],
+  ["gabinete-lado.jpg", "$89.500"],
+];
+const HeroPhoto: React.FC<{ f: number; dim?: number; blur?: number }> = ({ f, dim = 0, blur = 0 }) => (
+  <AbsoluteFill style={{ background: "#02060E", overflow: "hidden" }}>
+    <Img
+      src={pic(HERO)}
+      style={{ position: "absolute", width: "100%", height: "100%", objectFit: "cover", objectPosition: "55% 50%", scale: String(0.94 + f * 0.0012), translate: `0 ${150 - f * 0.3}px`, filter: `brightness(${1 - dim * 0.6}) blur(${blur}px) saturate(1.15)` }}
+    />
+    {/* glint sweeping across the glass */}
+    <div style={{ position: "absolute", top: -400, bottom: -400, width: 260, left: interpolate(f % 150, [0, 60], [-400, 1300], clamp), rotate: "18deg", background: "linear-gradient(90deg, transparent, rgba(190,240,255,0.16), transparent)", mixBlendMode: "screen" }} />
+    <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(2,6,14,0.85) 0%, rgba(2,6,14,0) 34%, rgba(2,6,14,0) 62%, rgba(2,6,14,0.8) 100%)" }} />
+  </AbsoluteFill>
+);
 const Explota: React.FC = () => {
   const f = useCurrentFrame();
-  const t = interpolate(f, [0, 16], [0.05, 1], { ...clamp, easing: out }) + Math.sin(f / 30) * 0.03;
-  const ang = 0.55 + f * 0.004;
+  const swap = 2 + r(2.4); // «eso cuesta…»
+  const d = interpolate(f, [swap, swap + 10], [0, 1], clamp);
   return (
     <AbsoluteFill>
-      <Studio cam={[Math.sin(ang) * 14, 1.6, Math.cos(ang) * 14]} look={[0, 0.2, 0.8]} floorY={-2.05} hue="#1A2B4A">
-        <Pc3D t={t} fanSpin={f * 0.3} />
-      </Studio>
-      <AbsoluteFill style={{ background: "#FFFFFF", opacity: interpolate(f, [0, 5], [0.85, 0], clamp) }} />
-      <Title top={300} size={92} at={r(1.2)}>¿PC por 2 millones?</Title>
-      <div style={{ position: "absolute", top: 420, left: 0, right: 0, textAlign: "center", fontFamily: heavy, fontSize: 170, color: GOLD, lineHeight: 1, scale: String(interpolate(f, [0, 6, 12], [1.9, 0.95, 1], clamp)), textShadow: "0 0 50px rgba(243,207,106,0.5)" }}>
+      <HeroPhoto f={f} dim={d} blur={d * 10} />
+      <AbsoluteFill style={{ background: "#FFFFFF", opacity: interpolate(f, [0, 5], [0.7, 0], clamp) }} />
+      <Title top={250} size={94} at={0}>¿PC por 2 millones?</Title>
+      <div style={{ position: "absolute", top: 360, left: 0, right: 0, textAlign: "center", fontFamily: heavy, fontSize: 180, color: GOLD, lineHeight: 1, scale: String(interpolate(f, [4, 10, 16], [1.9, 0.95, 1], clamp)), opacity: f < 4 ? 0 : 1, textShadow: "0 0 50px rgba(243,207,106,0.5), 0 8px 30px rgba(0,0,0,0.8)" }}>
         $2.051.915
       </div>
-      <Title top={1190} size={96} color={CYAN} at={r(3.6)}>¡Vamos a armarla!</Title>
+      {/* the real parts of this build */}
+      {PARTS.map(([src, price], i) => {
+        const at = swap + 2 + i * 4;
+        if (f < at) return null;
+        const p = k(f, at, 12, back);
+        const col = i % 3;
+        const row = Math.floor(i / 3);
+        return (
+          <div key={src} style={{ position: "absolute", left: 75 + col * 320, top: 640 + row * 320, width: 290, height: 290, scale: String(p), rotate: `${(random(`hp${i}`) - 0.5) * 8}deg` }}>
+            <div style={{ position: "absolute", inset: 0, borderRadius: 20, background: "#FFFFFF", overflow: "hidden", boxShadow: `0 20px 50px rgba(0,0,0,0.6), 0 0 0 3px ${CYAN}55` }}>
+              <Img src={pic(src)} style={{ width: "100%", height: "100%", objectFit: "contain", padding: 14, boxSizing: "border-box" }} />
+            </div>
+            <div style={{ position: "absolute", left: "50%", bottom: -22, translate: "-50% 0", background: INK, color: GOLD, fontFamily: code, fontWeight: 800, fontSize: 30, padding: "4px 14px", borderRadius: 10, whiteSpace: "nowrap", border: `2px solid ${GOLD}66` }}>{price}</div>
+          </div>
+        );
+      })}
+      <Title top={1300} size={86} color={CYAN} at={r(3.9)}>¡Vamos a armarla!</Title>
+      {d < 1 ? <Credit text="referencia, Christian Wiediger (Unsplash)" /> : null}
       <Sequence durationInFrames={30} layout="none">
         <Audio src={staticFile("sfx/subdrop_1.wav")} volume={0.5} />
+      </Sequence>
+      <Sequence from={swap} durationInFrames={20} layout="none">
+        <Audio src={staticFile("sfx/whoosh_1.wav")} volume={0.35} />
       </Sequence>
     </AbsoluteFill>
   );
@@ -1189,21 +1230,22 @@ export const TanoPc2m = { Component: Video, total: Serie.total };
 // ---------- Thumbnail (also frame 0) ----------
 export const MiniPc2m: React.FC = () => (
   <AbsoluteFill>
-    <Studio cam={[Math.sin(0.6) * 14, 1.6, Math.cos(0.6) * 14]} look={[0, 0, 0.8]} floorY={-2.05} hue="#1A2B4A">
-      <Pc3D t={0.9} />
-    </Studio>
-    <div style={{ position: "absolute", left: 0, right: 0, top: 230, textAlign: "center", fontFamily: heavy, lineHeight: 0.95, textShadow: "0 10px 40px rgba(0,0,0,0.8)" }}>
+    <HeroPhoto f={0} />
+    <div style={{ position: "absolute", left: 0, right: 0, top: 200, textAlign: "center", fontFamily: heavy, lineHeight: 0.95, textShadow: "0 10px 40px rgba(0,0,0,0.85)" }}>
       <div style={{ fontSize: 150, color: "#FFFFFF" }}>¿PC POR</div>
       <div style={{ fontSize: 210, color: GOLD }}>2 MILLONES?</div>
     </div>
-    <div style={{ position: "absolute", left: 0, right: 0, top: 1210, textAlign: "center", fontFamily: code, fontWeight: 800, fontSize: 54, color: CYAN, textShadow: "0 4px 18px #000" }}>pieza por pieza, con precios</div>
-    <div style={{ position: "absolute", left: 0, right: 0, top: 1460, display: "flex", justifyContent: "center", alignItems: "center", gap: 18 }}>
+    <div style={{ position: "absolute", left: 0, right: 0, top: 1330, textAlign: "center" }}>
+      <span style={{ fontFamily: code, fontWeight: 800, fontSize: 52, color: CYAN, background: "rgba(2,6,14,0.82)", padding: "10px 26px", borderRadius: 12 }}>pieza por pieza, con precios</span>
+    </div>
+    <div style={{ position: "absolute", left: 0, right: 0, top: 1500, display: "flex", justifyContent: "center", alignItems: "center", gap: 18 }}>
       <TanoMark size={96} />
       <div style={{ display: "flex", flexDirection: "column", lineHeight: 1.0 }}>
         <div style={{ fontFamily: heavy, fontSize: 70, color: "#FFFFFF" }}>TanoSoft</div>
         <div style={{ fontFamily: sans, fontWeight: 700, fontSize: 36, color: GOLD }}>Software a tu medida</div>
       </div>
     </div>
+    <Credit text="referencia, Christian Wiediger (Unsplash)" />
     <Watermark />
   </AbsoluteFill>
 );
