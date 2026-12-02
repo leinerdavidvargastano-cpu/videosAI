@@ -16,8 +16,11 @@ Composición: `Zen-Curiosidades-1` (~77 s). Voz: `voz-zen-curiosidades-1.json` (
 - Agua potable en Japón: Ministerio de Salud de Japón; JNTO. Envío de maletas al hotel desde Narita, Haneda y Kansai: japan.travel (Yamato Transport, JAL ABC).
 - Santorini, erupción minoica (~3.600 años, VEI 7): Smithsonian GVP; Wikipedia "Minoan eruption".
 
+## Estilo
+Estilo D · Fotos reales animadas (`estilos.md`): cada frase se ve con su foto real de internet, animada encima (fotos impresas que caen con cinta, marcador, contadores, sellos). Kit `src/estilos/fotos.tsx`.
+
 ## Fotos
-Del usuario: vista aérea de Venecia, góndola, Fuji con tren, Oia. Wikimedia Commons (créditos en pantalla): Julian Herzog (CC BY 4.0), Steve Jurvetson (CC BY 2.0), Klearchos Kapoutsis (CC BY 2.0). La foto de Venecia al atardecer del usuario no se usó (parece hecha con IA y muestra un puente que no existe).
+Del usuario: vista aérea de Venecia, góndola, Fuji con tren, Oia. Wikimedia Commons (créditos en pantalla): Julian Herzog (CC BY 4.0), Steve Jurvetson (CC BY 2.0), Klearchos Kapoutsis (CC BY 2.0), Iain Cameron (Rialto, CC BY 2.0), Peter K Burian (vaporetti, CC BY-SA 4.0), Lionel Allorge (euros, CC BY-SA 3.0), bjornman (fuente en Tokio, CC BY-SA 3.0), Nanashinodensyaku (Narita, CC BY-SA 4.0), Comyu (camión Yamato, CC BY-SA 4.0), Zde (cráter de Nea Kameni, CC BY-SA 4.0). La foto de Venecia al atardecer del usuario no se usó (parece hecha con IA y muestra un puente que no existe).
 
 ## Texto para publicar
 ¿Sabías que el mundo tiene lugares que parecen de otro planeta? 🌎

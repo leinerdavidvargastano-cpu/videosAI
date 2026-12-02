@@ -12,6 +12,8 @@ import { CommentBubble } from "../efectos/efectos";
 import { Logo } from "../components/Logo";
 import { outline, Text3D } from "../edaycopy/insumos";
 import { ZEN } from "./brand";
+import { Credit, FotoBg, Marker, Polaroid } from "../estilos/fotos";
+import { hand } from "../estilos/papel";
 
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 const back = Easing.bezier(0.3, 1.6, 0.5, 1);
@@ -48,7 +50,7 @@ const at = (i: number, word: string, t0 = 0) => {
   return Math.max(0, Math.round((((w?.start ?? t0) - t0) / RATE) * 30));
 };
 const M0 = ["hoy", "y"];
-const M1 = ["esta", "unas", "por"];
+const M1 = ["esta", "unas", "eso"];
 const M2 = ["nadar", "si"];
 const M3 = ["allá", "y", "mientras"];
 const M4 = ["esas", "hace", "ese"];
@@ -69,9 +71,6 @@ const Photo: React.FC<{ n: string; s0?: number; s1?: number; x0?: number; x1?: n
     </AbsoluteFill>
   );
 };
-const Credit: React.FC<{ text: string }> = ({ text }) => (
-  <div style={{ position: "absolute", left: 30, bottom: 40, ...label(22, "rgba(255,255,255,0.85)"), fontWeight: 600, textShadow: "0 2px 6px #000" }}>📷 {text}</div>
-);
 const Card: React.FC<{ n: number; flag: string; place: string; a?: number }> = ({ n, flag, place, a = 0 }) => {
   const f = useCurrentFrame();
   const p = pop(f, a, 12);
@@ -104,37 +103,33 @@ const OtroPlaneta: React.FC = () => {
 };
 const Tres: React.FC = () => {
   const f = useCurrentFrame();
-  const items = [
-    { e: "🇮🇹", n: "1" },
-    { e: "🇯🇵", n: "2" },
-    { e: "❓", n: "3" },
-  ];
   return (
-    <AbsoluteFill style={{ background: `radial-gradient(circle at 50% 45%, #1F6B3E 0%, ${ZEN.greenDark} 85%)` }}>
-      <Center top={260} style={big(110)}>3 curiosidades</Center>
-      <Center top={390} style={big(80, ZEN.lime)}>que seguro no conocías</Center>
-      {items.map((x, k) => {
-        const p = pop(f, 6 + k * 6, 12);
-        return (
-          <div key={k} style={{ position: "absolute", left: 130 + k * 290, top: 800, width: 240, height: 320, borderRadius: 30, background: "#FFFFFF", border: `8px solid ${ZEN.lime}`, transform: `perspective(900px) rotateY(${(1 - p) * 180}deg)`, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 10 }}>
-            <div style={{ fontSize: 120 }}>{x.e}</div>
-            <div style={big(70, ZEN.greenDark)}>{x.n}</div>
-          </div>
-        );
-      })}
+    <AbsoluteFill>
+      <FotoBg src="zen-curiosidades/venecia-aerea.jpg" blur={14} dim={0.35} s0={1.2} s1={1.3} />
+      <Center top={230} style={big(110)}>3 curiosidades</Center>
+      <Center top={360} style={big(80, ZEN.lime)}>que seguro no conocías</Center>
+      <Polaroid src="zen-curiosidades/venecia-gondola.jpg" x={300} y={850} w={360} h={300} rot={-8} at={4} caption="1 · Italia" seed="t1" />
+      <Polaroid src="zen-curiosidades/japon-fuji.jpg" x={760} y={1000} w={360} h={300} rot={6} at={10} caption="2 · Japón" seed="t2" />
+      <div style={{ position: "absolute", left: 540, top: 1330, translate: "-50% -50%", scale: String(pop(f, 16, 12)), rotate: "-3deg", width: 400, height: 330, background: "#FFFDF7", boxShadow: "0 24px 40px rgba(0,0,0,0.45)", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center" }}>
+        <div style={{ fontSize: 150 }}>❓</div>
+        <div style={{ fontFamily: hand, fontWeight: 700, fontSize: 52, color: "#22252B" }}>3 · ¿?</div>
+      </div>
     </AbsoluteFill>
   );
 };
+
 const Teaser: React.FC = () => {
   const f = useCurrentFrame();
   const glow = 0.5 + Math.sin(f / 3) * 0.2;
+  const a = at(0, "volcán", startsAt(0, M0)[2]) - 4;
   return (
     <AbsoluteFill>
-      <Photo n="santorini-volcan" s0={1.05} s1={1.2} y0={-6} y1={-10} dur={60} pos="45% 50%" />
+      <FotoBg src="zen-curiosidades/santorini-volcan.jpg" s0={1.05} s1={1.2} y0={-6} y1={-10} dur={60} pos="45% 50%" />
       <AbsoluteFill style={{ background: `radial-gradient(circle at 50% 60%, rgba(255,90,0,${glow * 0.5}) 0%, rgba(0,0,0,0) 60%)` }} />
       <Text3D text="…y la tercera" y={280} size={110} color="#FFFFFF" at={0} enter="swing" />
-      <Text3D text="es un VOLCÁN 🌋" y={420} size={120} color="#FF8A3D" side="#4A1A00" at={at(0, "volcán", startsAt(0, M0)[2]) - 4} enter="drop" />
-      <Credit text="Klearchos Kapoutsis · CC BY 2.0 · Wikimedia Commons" />
+      <Text3D text="es un VOLCÁN 🌋" y={420} size={120} color="#FF8A3D" side="#4A1A00" at={a} enter="drop" />
+      <Polaroid src="zen-curiosidades/nea-kameni-crater.jpg" x={540} y={1180} w={560} h={420} rot={4} at={a + 4} caption="un cráter de verdad" seed="tz" />
+      <Credit text="Klearchos Kapoutsis CC BY 2.0 · Zde CC BY-SA 4.0 · Wikimedia Commons" />
     </AbsoluteFill>
   );
 };
@@ -162,33 +157,39 @@ const DOTS = Array.from({ length: 40 }, (_, k) => k);
 const Islas: React.FC = () => {
   const f = useCurrentFrame();
   const n = Math.round(interpolate(f, [4, 40], [0, 118], { ...clamp, easing: Easing.out(Easing.cubic) }));
+  const br = at(1, "puentes", T1[2]) - 6;
   return (
     <AbsoluteFill>
-      <Photo n="venecia-aerea" s0={1.25} s1={1.35} x0={-3} x1={3} pos="45% 50%" />
+      <FotoBg src="zen-curiosidades/venecia-aerea.jpg" s0={1.25} s1={1.35} x0={-3} x1={3} pos="45% 50%" />
       {DOTS.map((k) => {
         const p = pop(f, 4 + k, 6);
         const x = 140 + ((k * 211) % 800);
         const y = 700 + ((k * 137) % 560);
-        return <div key={k} style={{ position: "absolute", left: x, top: y, width: 26, height: 26, borderRadius: 13, background: ZEN.lime, border: "4px solid #0F3D22", scale: String(p) }} />;
+        return <div key={k} style={{ position: "absolute", left: x, top: y, width: 26, height: 26, borderRadius: 13, background: ZEN.lime, border: "4px solid #0F3D22", scale: String(p * (f > br ? 0.6 : 1)) }} />;
       })}
       <Center top={230} style={big(230, ZEN.lime)}>{n}</Center>
       <Center top={470} style={big(84)}>islitas 🏝️</Center>
-      <div style={{ position: "absolute", left: 540, top: 1640, translate: "-50% 0", scale: String(pop(f, at(1, "puentes", T1[2]) - 4, 10)), background: "rgba(15,61,34,0.85)", borderRadius: 30, padding: "12px 30px", ...label(50) }}>🌉 unidas por cientos de puentes</div>
+      <Polaroid src="zen-curiosidades/venecia-rialto.jpg" x={560} y={1180} w={600} h={450} rot={-5} at={br} caption="Puente de Rialto 🌉" seed="ri" />
+      {f >= br ? <Credit text="Iain Cameron · CC BY 2.0 · Wikimedia Commons" /> : null}
     </AbsoluteFill>
   );
 };
+
 const SinCarros: React.FC = () => {
   const f = useCurrentFrame();
+  const t0 = T1[3];
   return (
     <AbsoluteFill>
-      <Photo n="venecia-gondola" s0={1.05} s1={1.25} y0={3} y1={-3} />
-      <div style={{ position: "absolute", left: 540, top: 330, translate: "-50% -50%", scale: String(pop(f, 0, 10)), display: "flex", gap: 30, alignItems: "center" }}>
+      <FotoBg src="zen-curiosidades/venecia-gondola.jpg" s0={1.05} s1={1.2} y0={3} y1={-3} dim={0.3} />
+      <div style={{ position: "absolute", left: 540, top: 330, translate: "-50% -50%", scale: String(pop(f, 0, 10)) }}>
         <div style={{ position: "relative", fontSize: 150 }}>
           🚗
           <div style={{ position: "absolute", inset: 0, display: "flex", alignItems: "center", justifyContent: "center", fontSize: 190 }}>🚫</div>
         </div>
       </div>
-      <Center top={520} style={{ ...big(90), opacity: pop(f, at(1, "pie", T1[3]) - 6, 10) }}>a pie 🚶 o en barco ⛵</Center>
+      <Polaroid src="zen-curiosidades/venecia-rialto.jpg" x={330} y={880} w={420} h={340} rot={-7} at={at(1, "pie", t0) - 6} caption="a pie 🚶" seed="pie" pos="20% 60%" />
+      <Polaroid src="zen-curiosidades/venecia-vaporetti.jpg" x={730} y={1180} w={420} h={340} rot={6} at={at(1, "barco", t0) - 6} caption="en barco ⛵" seed="bar" from="right" />
+      <Credit text="Iain Cameron CC BY 2.0 · Peter K Burian CC BY-SA 4.0 · Wikimedia Commons" />
     </AbsoluteFill>
   );
 };
@@ -219,18 +220,15 @@ const Prohibido: React.FC = () => {
     </AbsoluteFill>
   );
 };
-const BILLS = Array.from({ length: 14 }, (_, k) => k);
 const Multa: React.FC = () => {
   const f = useCurrentFrame();
+  const a = at(2, "multa", startsAt(2, M2)[2]) - 6;
   return (
-    <AbsoluteFill style={{ background: "#2A0F0F" }}>
-      {BILLS.map((k) => {
-        const y = interpolate(f, [k * 2, k * 2 + 40], [-200, 1900], clamp);
-        return <div key={k} style={{ position: "absolute", left: (k * 151) % 980, top: y, fontSize: 110, rotate: `${k * 33 + f * 3}deg` }}>💶</div>;
-      })}
-      <Center top={700} style={big(120)}>multa de</Center>
-      <Center top={850} style={{ ...big(150, "#FFD25A"), scale: String(pop(f, at(2, "cientos", startsAt(2, M2)[2]) - 4, 10)) }}>cientos de €</Center>
-      <Center top={1060} style={label(48, "#FFB3A8")}>(y te sacan del lugar)</Center>
+    <AbsoluteFill>
+      <FotoBg src="zen-curiosidades/venecia-salute.jpg" s0={1.3} s1={1.4} blur={6} dim={0.4} pos="50% 75%" />
+      <Polaroid src="zen-curiosidades/euros.jpg" x={540} y={900} w={640} h={480} rot={-4} at={a} caption="multa: cientos de €" seed="eu" />
+      <div style={{ position: "absolute", left: 540, top: 1350, translate: "-50% -50%", rotate: "-8deg", scale: String(pop(f, a + 12, 8)), border: "10px solid #E5412D", borderRadius: 20, padding: "6px 26px", background: "rgba(255,255,255,0.92)", ...label(64, "#E5412D") }}>¡y te sacan del lugar!</div>
+      <Credit text="Lionel Allorge CC BY-SA 3.0 · Julian Herzog CC BY 4.0 · Wikimedia Commons" />
     </AbsoluteFill>
   );
 };
@@ -244,23 +242,23 @@ const JaponTitulo: React.FC = () => (
 );
 const Llave: React.FC = () => {
   const f = useCurrentFrame();
-  const fill = interpolate(f, [6, 70], [0, 1], clamp);
+  const fill = interpolate(f, [10, 70], [0, 1], clamp);
   return (
-    <AbsoluteFill style={{ background: "linear-gradient(180deg, #E8F6FF 0%, #BFE3FA 100%)" }}>
-      {/* tap */}
-      <div style={{ position: "absolute", left: 360, top: 540, width: 360, height: 70, borderRadius: 35, background: "#9AA6B2", border: "8px solid #5D6873" }} />
-      <div style={{ position: "absolute", left: 640, top: 600, width: 60, height: 110, background: "#9AA6B2", border: "8px solid #5D6873", borderRadius: "0 0 20px 20px" }} />
-      {/* water stream */}
-      <div style={{ position: "absolute", left: 657, top: 712, width: 26, height: interpolate(f, [2, 8], [0, 520 - fill * 220], clamp), background: "rgba(80,170,255,0.75)", borderRadius: 13 }} />
-      {/* glass */}
-      <div style={{ position: "absolute", left: 540, top: 1000, width: 280, height: 380, borderRadius: "20px 20px 50px 50px", border: "10px solid rgba(255,255,255,0.95)", background: "rgba(255,255,255,0.25)", overflow: "hidden", boxShadow: "0 20px 40px rgba(0,0,0,0.15)" }}>
-        <div style={{ position: "absolute", left: 0, right: 0, bottom: 0, height: `${fill * 85}%`, background: "rgba(80,170,255,0.6)" }} />
+    <AbsoluteFill>
+      <FotoBg src="zen-curiosidades/japon-fuji.jpg" blur={12} dim={0.35} s0={1.2} s1={1.3} />
+      <Polaroid src="zen-curiosidades/japon-fuente.jpg" x={540} y={820} w={640} h={480} rot={-3} at={2} caption="fuente pública en Tokio" seed="fu" pos="45% 60%" />
+      <Marker kind="circle" x={480} y={760} w={170} h={200} at={14} />
+      {/* animated glass filling, as a sticker */}
+      <div style={{ position: "absolute", left: 800, top: 1180, width: 170, height: 230, borderRadius: "14px 14px 34px 34px", border: "8px solid #FFFFFF", background: "rgba(255,255,255,0.25)", overflow: "hidden", rotate: "6deg", scale: String(pop(f, 8, 10)), boxShadow: "0 16px 30px rgba(0,0,0,0.35)" }}>
+        <div style={{ position: "absolute", left: 0, right: 0, bottom: 0, height: `${fill * 85}%`, background: "rgba(80,170,255,0.75)" }} />
       </div>
-      <Center top={240} style={big(96, "#0B3A66")}>agua de la llave</Center>
-      <div style={{ position: "absolute", left: 540, top: 1480, translate: "-50% 0", scale: String(pop(f, at(3, "potable", T3[1]) - 4, 10)), background: ZEN.green, borderRadius: 40, padding: "16px 44px", ...label(70), whiteSpace: "nowrap" }}>✓ potable</div>
+      <Center top={240} style={big(96)}>agua de la llave</Center>
+      <div style={{ position: "absolute", left: 360, top: 1290, translate: "-50% 0", scale: String(pop(f, at(3, "potable", T3[1]) - 4, 10)), background: ZEN.green, borderRadius: 40, padding: "14px 40px", ...label(66), whiteSpace: "nowrap" }}>✓ potable</div>
+      <Credit text="bjornman · CC BY-SA 3.0 · Wikimedia Commons" />
     </AbsoluteFill>
   );
 };
+
 const AIRPORTS = [
   { n: "NARITA", w: "narita" },
   { n: "HANEDA", w: "haneda" },
@@ -269,26 +267,24 @@ const AIRPORTS = [
 const Maletas: React.FC = () => {
   const f = useCurrentFrame();
   const t0 = T3[2];
-  const go = at(3, "maletas", t0);
-  const x = interpolate(f, [go, go + 40], [180, 860], { ...clamp, easing: Easing.inOut(Easing.cubic) });
+  const go = at(3, "maletas", t0) - 6;
   return (
-    <AbsoluteFill style={{ background: "#111827" }}>
-      <div style={{ position: "absolute", left: 90, right: 90, top: 220, borderRadius: 24, background: "#0B0F14", border: "6px solid #2B3340", padding: "20px 30px" }}>
-        <div style={label(40, "#FFC83D")}>✈️ AEROPUERTOS · JAPÓN</div>
+    <AbsoluteFill>
+      <FotoBg src="zen-curiosidades/narita.jpg" s0={1.15} s1={1.3} x0={-3} x1={3} dim={0.25} />
+      <div style={{ position: "absolute", left: 90, right: 90, top: 220, borderRadius: 24, background: "rgba(11,15,20,0.88)", border: "6px solid #2B3340", padding: "18px 30px" }}>
+        <div style={label(38, "#FFC83D")}>✈️ AEROPUERTOS · JAPÓN</div>
         {AIRPORTS.map((a) => (
-          <div key={a.n} style={{ ...label(64, f >= at(3, a.w, t0) - 4 ? "#FFFFFF" : "#3A4250"), fontFamily: "monospace", marginTop: 14 }}>
+          <div key={a.n} style={{ ...label(58, f >= at(3, a.w, t0) - 4 ? "#FFFFFF" : "#3A4250"), fontFamily: "monospace", marginTop: 10 }}>
             {a.n} {f >= at(3, a.w, t0) - 4 ? "✓" : ""}
           </div>
         ))}
       </div>
-      <div style={{ position: "absolute", left: 0, right: 0, top: 1180, height: 10, background: "repeating-linear-gradient(90deg, #FFC83D 0 60px, transparent 60px 120px)" }} />
-      <div style={{ position: "absolute", left: 120, top: 980, fontSize: 150 }}>🛫</div>
-      <div style={{ position: "absolute", left: 860, top: 960, fontSize: 170 }}>🏨</div>
-      <div style={{ position: "absolute", left: x, top: 1090, translate: "-50% -50%", fontSize: 140, rotate: `${Math.sin(f / 2) * 6}deg` }}>🧳</div>
-      <Center top={1300} style={{ ...big(76), opacity: pop(f, go + 10, 10) }}>directo a tu hotel</Center>
+      <Polaroid src="zen-curiosidades/yamato.jpg" x={560} y={1200} w={600} h={450} rot={4} at={go} caption="🧳 directo a tu hotel" seed="ya" from="left" />
+      <Credit text="Nanashinodensyaku CC BY-SA 4.0 · Comyu CC BY-SA 4.0 · Wikimedia Commons" />
     </AbsoluteFill>
   );
 };
+
 const ManosLibres: React.FC = () => {
   const f = useCurrentFrame();
   return (
@@ -345,14 +341,15 @@ const Erupcion: React.FC = () => {
   );
 };
 const Interior: React.FC = () => {
-  const f = useCurrentFrame();
+  const a = at(4, "interior", T4[3]) - 6;
   return (
     <AbsoluteFill>
-      <Photo n="santorini-volcan" s0={1.25} s1={1.05} y0={-10} y1={-6} dur={160} pos="45% 50%" />
+      <FotoBg src="zen-curiosidades/santorini-volcan.jpg" s0={1.25} s1={1.05} y0={-10} y1={-6} dur={160} pos="45% 50%" />
       <Text3D text="ese mar azul…" y={260} size={120} color="#FFFFFF" side={ZEN.greenDark} at={0} enter="swing" />
       <Text3D text="¡es el volcán por dentro!" y={420} size={90} color={ZEN.lime} side={ZEN.greenDark} at={at(4, "realidad", T4[3]) - 4} enter="drop" />
-      <div style={{ position: "absolute", left: 540, top: 1150, translate: "-50% -50%", fontSize: 140, opacity: pop(f, at(4, "interior", T4[3]) - 4, 10) }}>⬇️</div>
-      <Credit text="Klearchos Kapoutsis · CC BY 2.0 · Wikimedia Commons" />
+      <Marker kind="arrow" x={260} y={820} to={[470, 1240]} at={at(4, "mar", T4[3]) + 4} label="el mar" />
+      <Polaroid src="zen-curiosidades/nea-kameni-crater.jpg" x={700} y={1330} w={420} h={320} rot={5} at={a} caption="Nea Kameni 🌋" seed="nk" from="right" />
+      <Credit text="Klearchos Kapoutsis CC BY 2.0 · Zde CC BY-SA 4.0 · Wikimedia Commons" />
     </AbsoluteFill>
   );
 };
@@ -382,11 +379,14 @@ const Pregunta: React.FC = () => {
   );
 };
 const Comentarios: React.FC = () => (
-  <AbsoluteFill style={{ background: `linear-gradient(180deg, ${ZEN.pink} 0%, #FFFFFF 100%)` }}>
-    <Center top={230} style={big(100, ZEN.greenDark)}>¿cuál eliges? 👇</Center>
-    <CommentBubble text="¡Japón! 🇯🇵🌸" user="viajera_medellin" y={560} at={2} width={640} tilt={-3} />
-    <CommentBubble text="Italia de una 🇮🇹🍝" user="camilo.viajero" y={820} at={8} width={660} tilt={2} />
-    <CommentBubble text="Grecia 🇬🇷💙 sin pensarlo" user="laura_explora" y={1080} at={14} width={700} tilt={-2} />
+  <AbsoluteFill>
+    <FotoBg src="zen-curiosidades/santorini-oia.jpg" blur={14} dim={0.35} s0={1.2} s1={1.3} />
+    <Center top={230} style={big(100)}>¿cuál eliges? 👇</Center>
+    <Polaroid src="zen-curiosidades/japon-fuji.jpg" x={260} y={720} w={300} h={240} rot={-8} at={0} caption="Japón" seed="c1" />
+    <Polaroid src="zen-curiosidades/venecia-gondola.jpg" x={560} y={760} w={300} h={240} rot={3} at={4} caption="Italia" seed="c2" />
+    <Polaroid src="zen-curiosidades/santorini-oia.jpg" x={850} y={720} w={300} h={240} rot={8} at={8} caption="Grecia" seed="c3" />
+    <CommentBubble text="¡Japón! 🇯🇵🌸" user="viajera_medellin" y={1020} at={10} width={600} tilt={-3} />
+    <CommentBubble text="Grecia 🇬🇷💙 sin pensarlo" user="laura_explora" y={1230} at={18} width={660} tilt={2} />
   </AbsoluteFill>
 );
 
