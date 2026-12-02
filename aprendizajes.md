@@ -112,3 +112,27 @@ Lo que se ha aprendido haciendo cada video, para que el próximo salga mejor y m
 - **Antes y después**: cada lado tiene su texto en su propia mitad de la pantalla; si los dos textos van en el mismo sitio, se mezclan en la línea divisoria.
 - Sonidos hechos con Earshot en `public/sfx/<marca>/` y colocados en las palabras de la voz (`wordFrame`), además de los *whoosh* de las transiciones de la plantilla.
 - Un anuncio de 36 s con 537 caracteres de voz.
+
+## Serie de máquinas EdayCopy · «Encontrando tu máquina perfecta» (2026-12-01/02)
+
+- Un video por máquina, de la más básica a la más costosa; lección fija: **cada máquina está diseñada para una tarea**. Capítulos: #1 Ricoh MP 3055 (`src/edaycopy/mp3055.tsx`), #2 MP C3004 color (`mpc3004.tsx`), #3 ¿Qué es mejor, M 2701 o IM 2702? (`comparar2701.tsx`), #4 ¿Comprar o alquilar? (`comprarAlquilar.tsx`, desde el prompt maestro).
+- **Error corregido**: una máquina blanco y negro **escanea a color** (el escáner no gasta tóner). Nunca decir que una B/N «escanea en blanco y negro».
+- Fichas oficiales: ricoh.ca / ricoh-usa.com / ricoh-americalatina.com (catálogos PDF) y ricoh-ap.com (fichas completas). Fotos oficiales de Ricoh: solo locales.
+- **Recortar fotos de producto blancas sobre fondo blanco**: el recorte por color (flood fill) se come la máquina. Usar `remove_background` de Higgsfield y después el **efecto papel recortado** (borde blanco grueso, sombra suave, leve giro): `public/maquinas/comparar-2701-2702/*-papel.png` y el componente `Machine`/`PaperCopier`.
+- Ganchos usados en un mismo video: ¿Qué es mejor? (apertura) + ¿Cuál es la diferencia? (mitad) + lista «3 cosas que NO debes hacer» + gancho al próximo video. Sin precios: «$» vs «$$$».
+- Logo EdayCopy en HD: `public/logo-edaycopy-hd.png` (de la versión 4K sin fondo); `EdayLogo` ya lo usa.
+
+## Imágenes con IA (2026-12-02)
+
+- **Agrandar/aclarar una imagen**: `upscale_image` de Higgsfield a 4K (2 créditos). Los filtros locales no recuperan la letra pequeña.
+- **La IA inventa la letra pequeña** (palabras sin sentido). Revisar con zoom y **reescribir esos textos** con Inter sobre un fondo limpio (`clean()` en `scratchpad/hf4k/fix.py`: filtro máximo + desenfoque y fundido). Si un dato es ilegible en el original (ej. el modelo comparado), no inventarlo: frase genérica y avisar al usuario.
+- Logo 4K sin fondo: upscale + quitar el gris por distancia de color con alfa suave y des-contaminación del borde; quitar el marco de la imagen original (5 % del borde).
+- Subir a Higgsfield: `media_upload` → `curl -X PUT` con `If-None-Match: *` → `media_confirm`. Hosts permitidos en el entorno: `upload.higgsfield.ai` y `d2ol7oe51mr4n9.cloudfront.net` (resultados en `d8j0ntlcm91z4.cloudfront.net`).
+
+## Zen Travel (2026-12-02)
+
+- **Video de reseñas para WhatsApp** (`src/marathon/opiniones.tsx`): tono personal, pasos con la **grabación de pantalla real** del usuario dentro de un celular (`Phone`: zoom por palabras, anillos de toque, tapas de privacidad con «Aquí sale tu nombre»). Reglas de Google: no pedir 5 estrellas, nada a cambio, solo a quien ha usado el servicio, no reseñas del dueño.
+- **Serie «Curiosidades de viajes»** (prompt guardado): marca de agua «ZEN TRAVEL MEDELLÍN» + logo arriba a la derecha al 70 % **todo el video**, dibujada fuera de `Base.Component` para que no desaparezca en las transiciones; `brand.Bug` vacío. #1 Venecia/Japón/Santorini (`curiosidades1.tsx`), en estilo D.
+- **Wikimedia**: bajar en tamaños estándar de miniatura (`/thumb/a/ab/Archivo/1920px-Archivo`, si falla 1280 o 960); el archivo original da **429**. Dejar 3–4 s entre descargas. **Openverse** limita las búsquedas anónimas (se bloquea ~10 h tras unas 20 búsquedas seguidas): buscar pocas y con términos simples.
+- Fotos panorámicas en vertical: para ver un lugar entero (la caldera de Santorini) usar `contain` sobre un fondo del mismo color, no `cover`.
+- Earshot para sonidos nuevos (`public/sfx/zen/`: agua, volcán, aeropuerto, llave); recortarlos a 4 s con ffmpeg.
