@@ -1,0 +1,26 @@
+{
+  "nota": "EdayCopy Digital · Serie 'Encontrando tu máquina perfecta' #3: ¿Qué es mejor, Ricoh M 2701 o IM 2702? Dos A3 blanco y negro pequeñas, parecidas, con precio distinto. Ganchos: ¿Qué es mejor? (apertura), ¿Cuál es la diferencia? (mitad), lista de 3 cosas que NO debes hacer, y gancho al próximo video (¿comprar o alquilar?). Fotos oficiales de Ricoh (ricoh-ap.com) solo en public/maquinas, fuera del repo. Ejecuta: npm run voz -- --video eday-2701-vs-2702",
+  "voz": "uCQe5kObQIjtylU0HL3m",
+  "voz_nombre": "Brian C. - Professional Latin Narrator",
+  "modelo": "eleven_v3",
+  "ajustes": { "stability": 0.5 },
+  "timestamps": true,
+  "pantalla": {
+    "Edai": "EdayCopy",
+    "Copi": "",
+    "eme dos mil setecientos uno": "M 2701",
+    "i eme dos mil setecientos dos": "IM 2702",
+    "i eme": "IM",
+    "eme": "M"
+  },
+  "verificacion": "Fichas oficiales de Ricoh Asia-Pacífico (ricoh-ap.com/products/office-printing/mfp-black-and-white/m-2701 y /im-2702), consultadas el 2026-12-02. Iguales: A3 blanco y negro, copia/imprime/escanea, 27 ppm y 27 cpm, primera copia 6,5 s, entrada estándar 600 hojas (500 + 100 bypass) y máxima 1.600, papel de 52 a 216 g/m², escaneo a color, AirPrint y Mopria, dúplex estándar, zoom 25-400 %. Diferencias: panel M 2701 = LCD de 4 líneas / IM 2702 = pantalla táctil a color de 7 pulgadas; memoria 512 MB / 4 GB; escaneo M 2701 = 18 ipm B/N (6 ipm color) / IM 2702 = 50 ipm; alimentador ARDF 50 hojas / 100 hojas; Wi-Fi opcional en la M 2701 / Wi-Fi, Bluetooth y NFC de serie en la IM 2702; lenguaje de impresión GDI (driver DDST) / PCL 5e, PCL 6 y PostScript 3; fax: no tiene / opcional; la IM 2702 se conecta a apps y servicios en la nube (RICOH Smart Integration); peso 39 / 46,5 kg. En las dos, el papel grueso solo entra por la bandeja bypass (la ficha lo dice en la M 2701 y la lista de papeles de la bandeja estándar de la IM 2702 tampoco incluye papel grueso). La IM 2702 cuesta más (Ricoh la presenta como la versión 'inteligente'); no se dan precios. Lo del tóner genérico barato viene del video de tóner de EdayCopy.",
+  "escenas": [
+    { "pieza": "Gancho: ¿Qué es mejor?", "texto": "¿Qué es mejor? Estas dos fotocopiadoras pequeñas imprimen igual de rápido… pero una cuesta más. Hoy encontramos tu máquina perfecta." },
+    { "pieza": "Lo que tienen igual", "texto": "Primero, lo que tienen igual: las dos son Ricoh, blanco y negro, imprimen veintisiete páginas por minuto, llegan a doble carta y les caben seiscientas hojas." },
+    { "pieza": "¿Cuál es la diferencia?", "texto": "¿Y cuál es la diferencia? La i eme trae pantalla táctil de siete pulgadas; la eme, una pantallita de cuatro líneas. La i eme escanea cincuenta páginas por minuto; la eme, dieciocho. Y la i eme trae wifi de fábrica." },
+    { "pieza": "Para quién es la M 2701", "texto": "Entonces, ¿para quién es la eme dos mil setecientos uno? Para la papelería o la oficina pequeña que más que todo copia e imprime, y escanea poquito. Ahí te ahorras la diferencia." },
+    { "pieza": "Para quién es la IM 2702", "texto": "¿Y la i eme dos mil setecientos dos? Para la oficina que escanea todos los días, imprime desde el celular sin cables, y quiere mandar documentos directo a la nube." },
+    { "pieza": "Tres cosas que NO", "texto": "Y en las dos, tres cosas que no debes hacer. No metas cartulina gruesa por la bandeja: va por la bandeja de al lado, y máximo de doscientos dieciséis gramos. No le pongas tóner genérico barato. Y no compres la más cara si no la vas a aprovechar." },
+    { "pieza": "Cierre", "texto": "La máquina perfecta no es la más cara: es la que hace lo que tu negocio necesita. En Edai Copi Digital te ayudamos a encontrarla. Escríbenos por WhatsApp. Y en el próximo video: ¿comprar o alquilar? Síguenos para no perdértelo." }
+  ]
+}
