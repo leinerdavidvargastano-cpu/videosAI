@@ -36,3 +36,19 @@ Reglas: no prometer rendimiento en juegos ni en apps sin pruebas; no inventar pr
 **Marca de agua «TANOSOFT»** arriba a la derecha, ~70 %, todo el video, también en transiciones, sin tapar información; logo oficial si existe.
 **Reglas:** no inventar curiosidades ni datos; no inventar requisitos de GTA VI; no usar fotos de piezas distintas a las elegidas; nada genérico repetitivo ni infantil.
 **Recursos del usuario:** `OneDrive\Desktop\videos\tanosoft\imagenes\gta 6` (9 imágenes: ciudad, 2 artes de GTA VI, 3 PCs ilustrativos, tarjeta en despiece, 2 chips ilustrativos).
+
+## 2026-12-02 · TanoSoft · La señal Wow!: el misterio que llegó del espacio
+
+**Formato:** 9:16, 90–120 s, documental cinematográfico de misterio científico y tecnología. Objetivo: viralidad, retención, crecimiento y reconocimiento de marca.
+**Material pedido:** fotos reales de radiotelescopios, videos reales del espacio y de observatorios, recreaciones 2D y 3D, ondas de radio viajando por el universo, galaxias y estrellas, sonido ambiente y música de suspenso. Colores azul oscuro, negro y cian; luz volumétrica; transiciones suaves; subtítulos sincronizados.
+**Escenas (narración del usuario):**
+1. Gancho (0–10 s): «En 1977, un radiotelescopio captó una señal procedente del espacio que dejó a los científicos completamente sorprendidos. Fue tan extraña que alguien escribió una sola palabra junto a ella: ¡WOW!» · texto «¿UNA SEÑAL DEL ESPACIO?»
+2. El descubrimiento: «Todo ocurrió el 15 de agosto de 1977. El radiotelescopio Big Ear, en Ohio, estaba escuchando las ondas de radio del universo cuando detectó algo extraordinario.»
+3. Los 72 segundos: «La señal duró aproximadamente 72 segundos. Su intensidad y características llamaron tanto la atención que el astrónomo Jerry Ehman rodeó los datos y escribió una palabra que pasaría a la historia: WOW!»
+4. El gran misterio: «Lo más desconcertante es que nunca se volvió a detectar aquella misma señal. Se han propuesto diferentes explicaciones, pero ninguna ha conseguido resolver definitivamente el misterio.»
+5. Final impactante: «¿Fue un fenómeno natural? ¿Una fuente astronómica que todavía no comprendemos? No tenemos una respuesta definitiva. Y quizás lo más fascinante de todo es que el universo todavía guarda secretos que apenas estamos comenzando a descubrir.» · texto «EL UNIVERSO TODAVÍA GUARDA SECRETOS.»
+6. Marca: «En TanoSoft creemos que cada gran descubrimiento comienza con una pregunta. Síguenos y descubre más historias donde la ciencia y la tecnología parecen superar la imaginación.»
+**Llamado a la acción:** seguir a TanoSoft y comentar «¿Qué crees que produjo aquella misteriosa señal?».
+**Marca de agua:** logotipo de TanoSoft pequeño en una esquina, visible todo el video.
+**Reglas:** no inventar declaraciones de científicos; no afirmar que fue extraterrestre; separar hechos de hipótesis; nada genérico repetitivo; cada imagen ligada a su frase; sin silencios ni escenas vacías.
+**Recursos del usuario:** `OneDrive\Desktop\videos\tanosoft\videos\mistrios` (4 imágenes: foto aérea del Big Ear, la hoja original con el «Wow!», una antena con onda de radio ilustrada y la Tierra con la Vía Láctea ilustrada).
