@@ -20,3 +20,19 @@ Rol: equipo de producción audiovisual, dirección creativa, animación 3D, foto
 Escenas: 1 gancho (piezas que se separan en el aire, «¿PC POR 2 MILLONES? ¡VAMOS A ARMARLA!») → 2 procesador (6 núcleos, 12 hilos, gráficos integrados) → 3 board (el procesador encaja en el socket) → 4 RAM (dos personajes-módulo entran en las ranuras) → 5 SSD M.2 → 6 fuente y gabinete → 7 ensamblaje final + tabla de presupuesto → 8 cierre con logo 3D y pregunta para comentar.
 **Marca de agua obligatoria todo el video:** «TANOSOFT», esquina superior derecha, ~70 % de opacidad, también en las transiciones, sin tapar información; si hay logo oficial, sin alterarlo.
 Reglas: no prometer rendimiento en juegos ni en apps sin pruebas; no inventar precios ni especificaciones; **verificar compatibilidad y montaje** antes de presentarla como lista para armar; estética tecnológica premium, sin escenas estáticas largas.
+
+## 2026-12-02 · TanoSoft · Proyecto GTA VI: ¿Qué PC necesitamos para jugar GTA 6?
+
+**Rol:** equipo de producción audiovisual (tecnología, hardware, 3D, foto cinematográfica, contenido viral) para TanoSoft.
+**Formato:** 9:16, 1080×1920, mínimo 1 min, español latino, subtítulos dinámicos, música tecnológica cinematográfica, SFX sincronizados, cambios visuales frecuentes.
+**Objetivo:** atrapar en 3 s, curiosidad por GTA VI y el hardware, enseñar datos reales, cómo elegir piezas, posicionar a TanoSoft como experta, generar comentarios y clientes.
+**Gancho (narración del usuario):** «¡GTA 6 ya está aquí! Pero hay un pequeño problema para los jugadores de PC: Rockstar todavía no ha anunciado su versión para computadores. Entonces, ¿qué PC deberíamos comenzar a construir para estar preparados?» · texto «¿QUÉ PC NECESITAMOS PARA GTA 6?» · ciudad tipo Vice City + PC que se enciende.
+**3 curiosidades poco conocidas y verificables** (nada obvio): memoria de video, por qué los mismos FPS se sienten distinto (tiempos de cuadro), cómo el almacenamiento carga los mundos abiertos. Cada una: explicación simple, demostración visual, animación 2D/3D, dato técnico real, conclusión sorprendente.
+**Construcción:** procesador, gráfica, RAM, board, SSD NVMe, fuente, refrigeración, gabinete; compatibles y explicando por qué. **No decir que es compatible con GTA VI** hasta que Rockstar publique requisitos de PC.
+**Piezas y precios del usuario (captura del 2026-12-02):** Ryzen 5 5500 $440.000 · Gigabyte A520M K V2 $240.000 · ASRock RX 7600 8 GB $1.580.000 · Crucial DDR4 16 GB 3200 $370.000 · Patriot P300 NVMe 512 GB $350.000 · Thermaltake Versa H16 + 650 W Bronze $450.000 → subtotal $3.430.000; IVA estimado 19 % → $4.081.700 (supera el presupuesto por $81.700).
+**Estilo:** fotografía real (piezas, PCs gamer, macro de circuitos) + 2D (personajes tecnológicos pequeños, gráficas de rendimiento, comparaciones) + 3D (piezas flotando, despiece, ensamblaje, circuitos, memoria). Personajes modernos, no infantiles.
+**Escenas:** 1 gancho · 2 curiosidad VRAM · 3 curiosidad FPS · 4 curiosidad almacenamiento · 5 piezas reales · 6 ensamblaje · 7 presupuesto · 8 cierre con el PC terminado en luz de cine.
+**Cierre (narración del usuario):** «Preparar una PC para los videojuegos del futuro no consiste simplemente en comprar los componentes más caros. Consiste en elegir inteligentemente. ¿Tú qué componentes utilizarías para construir esta máquina? Somos TanoSoft.»
+**Marca de agua «TANOSOFT»** arriba a la derecha, ~70 %, todo el video, también en transiciones, sin tapar información; logo oficial si existe.
+**Reglas:** no inventar curiosidades ni datos; no inventar requisitos de GTA VI; no usar fotos de piezas distintas a las elegidas; nada genérico repetitivo ni infantil.
+**Recursos del usuario:** `OneDrive\Desktop\videos\tanosoft\imagenes\gta 6` (9 imágenes: ciudad, 2 artes de GTA VI, 3 PCs ilustrativos, tarjeta en despiece, 2 chips ilustrativos).
