@@ -1,0 +1,20 @@
+{
+  "nota": "EdayCopy Digital · ¿Comprar o alquilar una fotocopiadora? Hecho con el prompt maestro del usuario (prompts/README.md, 2026-12-02), guion aprobado por el usuario. Serie 'Encontrando tu máquina perfecta' #4. Sin precios, porcentajes ni estadísticas; lo que incluye el alquiler va 'según el plan que contrates'; no se declara ganador. Ejecuta: npm run voz -- --video eday-comprar-alquilar",
+  "voz": "uCQe5kObQIjtylU0HL3m",
+  "voz_nombre": "Brian C. - Professional Latin Narrator",
+  "modelo": "eleven_v3",
+  "ajustes": { "stability": 0.5 },
+  "timestamps": true,
+  "pantalla": { "Edai": "EdayCopy", "Copi": "" },
+  "verificacion": "Servicios de alquiler de EdayCopy según el cliente (prompt maestro del 2026-12-02): instalación, mantenimiento preventivo y correctivo, soporte técnico, y tóner e insumos según el servicio contratado. Costos de comprar (tóner, repuestos, mantenimiento, reparaciones, renovación) son categorías, sin cifras. Sin precios ni estadísticas.",
+  "escenas": [
+    { "pieza": "Gancho", "texto": "¿Comprar una fotocopiadora es de verdad más barato que alquilarla?" },
+    { "pieza": "Curiosidad", "texto": "Muchos empresarios creen que comprar es ahorrar… pero se olvidan de algo: la máquina no es el único gasto. Quédate hasta el final, que te cuento cuál es el costo que casi nadie ve." },
+    { "pieza": "La compra", "texto": "Cuando compras, la máquina es tuya. Pero también son tuyos el tóner, los repuestos, el mantenimiento, las reparaciones… y el día que se quede vieja, cambiarla. Es como comprar carro: el precio es solo el comienzo; después vienen la gasolina, el taller y las llantas." },
+    { "pieza": "El alquiler", "texto": "Cuando alquilas, no haces esa inversión grande de una vez: pagas una cuota. Y en Edai Copi Digital nos encargamos de la instalación, el mantenimiento preventivo y correctivo, el soporte técnico… y el tóner y los insumos, según el plan que contrates." },
+    { "pieza": "Síguenos", "texto": "Si esto te está sirviendo, síguenos: esta serie es para encontrar tu máquina perfecta." },
+    { "pieza": "Comparación", "texto": "Entonces, ¿qué es mejor? Depende. Comprar te conviene si tienes el presupuesto y quieres el equipo propio. Alquilar te conviene si prefieres cuidar tu caja, tener soporte técnico y saber cuánto gastas cada mes." },
+    { "pieza": "Revelación", "texto": "Y aquí está lo que casi nadie ve: el verdadero costo de una fotocopiadora no está solo en comprarla, sino en mantenerla funcionando. Por eso no mires solo el precio: mira cuánto te cuesta tenerla trabajando." },
+    { "pieza": "Cierre", "texto": "En Edai Copi Digital te ayudamos a encontrar la solución que necesita tu empresa, ya sea comprando o alquilando. ¿Todavía no sabes cuál te conviene? Te asesoramos. Escríbenos por WhatsApp y encuentra la solución ideal para tu negocio." }
+  ]
+}

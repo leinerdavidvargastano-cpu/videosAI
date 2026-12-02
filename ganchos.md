@@ -69,4 +69,5 @@ Frases de venta ya usadas: Logos → «El logo es la cara de tu negocio, pero lo
 | ¿Logotipo, isotipo, imagotipo o isologo? No son lo mismo, aunque casi todos les dicen logo a los cuatro. | TanoSoft · Tipos de logo |
 | ¿Impresora o fotocopiadora? Si elegís mal, terminás pagando de más en cada hoja. | EdayCopy · Impresora |
 | ¿Qué es mejor? Estas dos fotocopiadoras pequeñas imprimen igual de rápido… pero una cuesta más. | EdayCopy · M 2701 vs IM 2702 |
+| ¿Comprar una fotocopiadora es de verdad más barato que alquilarla? | EdayCopy · Comprar o alquilar |
 | ¿Primer crucero? Antes de empacar, mira esto: seis trucos, y el último te puede dejar en tierra. | Zen Travel · Primer crucero |
