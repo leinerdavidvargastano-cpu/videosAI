@@ -17,20 +17,20 @@ import { CommentBubble, FovRig, Label3D, vertigo } from "../../efectos/efectos";
 import { code, heavy } from "../../estilos/tipo";
 import { makeSerieVideo } from "./SerieTemplate";
 
-const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
-const out = Easing.bezier(0.16, 1, 0.3, 1);
-const back = Easing.bezier(0.3, 1.6, 0.5, 1);
-const CYAN = "#5BE7FF";
-const ORANGE = "#FF7A1A";
-const INK = "#070B14";
-const GOLD = "#F3CF6A";
+export const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
+export const out = Easing.bezier(0.16, 1, 0.3, 1);
+export const back = Easing.bezier(0.3, 1.6, 0.5, 1);
+export const CYAN = "#5BE7FF";
+export const ORANGE = "#FF7A1A";
+export const INK = "#070B14";
+export const GOLD = "#F3CF6A";
 // Voice seconds → frames inside a shot (the series speed is 1.2, so one second of voice = 25 frames).
 const r = (sec: number) => Math.round(sec * 25);
-const k = (f: number, a: number, d = 12, e = out) => interpolate(f, [a, a + d], [0, 1], { ...clamp, easing: e });
+export const k = (f: number, a: number, d = 12, e = out) => interpolate(f, [a, a + d], [0, 1], { ...clamp, easing: e });
 const pic = (n: string) => staticFile(`pc2m/${n}`);
 
 // ---------- Look: dark tech studio ----------
-const TechBg: React.FC<{ hue?: string; children?: React.ReactNode }> = ({ hue = "#0F2440", children }) => {
+export const TechBg: React.FC<{ hue?: string; children?: React.ReactNode }> = ({ hue = "#0F2440", children }) => {
   const f = useCurrentFrame();
   return (
     <AbsoluteFill style={{ background: `radial-gradient(120% 80% at 50% 38%, ${hue} 0%, #0A1222 45%, ${INK} 100%)`, overflow: "hidden" }}>
@@ -48,7 +48,7 @@ const TechBg: React.FC<{ hue?: string; children?: React.ReactNode }> = ({ hue = 
   );
 };
 
-const Title: React.FC<{ top: number; children: React.ReactNode; size?: number; color?: string; at?: number; left?: number }> = ({ top, children, size = 110, color = "#FFFFFF", at = 0, left }) => {
+export const Title: React.FC<{ top: number; children: React.ReactNode; size?: number; color?: string; at?: number; left?: number }> = ({ top, children, size = 110, color = "#FFFFFF", at = 0, left }) => {
   const f = useCurrentFrame();
   const p = k(f, at, 10);
   return (
@@ -74,7 +74,7 @@ const Title: React.FC<{ top: number; children: React.ReactNode; size?: number; c
     </div>
   );
 };
-const Spec: React.FC<{ top: number; children: React.ReactNode; at?: number; color?: string; size?: number }> = ({ top, children, at = 0, color = CYAN, size = 44 }) => {
+export const Spec: React.FC<{ top: number; children: React.ReactNode; at?: number; color?: string; size?: number }> = ({ top, children, at = 0, color = CYAN, size = 44 }) => {
   const f = useCurrentFrame();
   const p = k(f, at, 8);
   const shown = typeof children === "string" ? children.slice(0, Math.max(0, Math.floor((f - at) * 1.6))) : children;
@@ -102,7 +102,7 @@ const Price: React.FC<{ x?: number; y: number; value: string; store: string; at:
 };
 
 // A real product photo on a white studio plate inside a HUD frame (corner brackets, cyan edge).
-const PhotoCard: React.FC<{ src: string; x: number; y: number; w: number; h: number; at?: number; from?: "left" | "right" | "bottom" | "top"; rot?: number; plate?: string; fit?: "contain" | "cover"; zoom?: number; pos?: string }> = ({
+export const PhotoCard: React.FC<{ src: string; x: number; y: number; w: number; h: number; at?: number; from?: "left" | "right" | "bottom" | "top"; rot?: number; plate?: string; fit?: "contain" | "cover"; zoom?: number; pos?: string }> = ({
   src,
   x,
   y,
@@ -137,12 +137,12 @@ const PhotoCard: React.FC<{ src: string; x: number; y: number; w: number; h: num
   );
 };
 
-const Credit: React.FC<{ text: string }> = ({ text }) => (
+export const Credit: React.FC<{ text: string }> = ({ text }) => (
   <div style={{ position: "absolute", left: 34, bottom: 36, fontFamily: sans, fontWeight: 600, fontSize: 22, color: "rgba(255,255,255,0.75)", textShadow: "0 2px 6px #000" }}>Foto: {text}</div>
 );
 
 // Hand-drawn marker that boils (redrawn every 3 frames with a little jitter): circle or arrow.
-const Doodle: React.FC<{ kind: "circle" | "arrow"; x: number; y: number; w?: number; h?: number; to?: [number, number]; at: number; color?: string; label?: string; labelPos?: [number, number] }> = ({ kind, x, y, w = 300, h = 200, to, at, color = GOLD, label, labelPos }) => {
+export const Doodle: React.FC<{ kind: "circle" | "arrow"; x: number; y: number; w?: number; h?: number; to?: [number, number]; at: number; color?: string; label?: string; labelPos?: [number, number] }> = ({ kind, x, y, w = 300, h = 200, to, at, color = GOLD, label, labelPos }) => {
   const f = useCurrentFrame();
   const p = interpolate(f, [at, at + 10], [0, 1], clamp);
   if (p <= 0) return null;
@@ -175,7 +175,7 @@ const Doodle: React.FC<{ kind: "circle" | "arrow"; x: number; y: number; w?: num
 
 // ---------- Hologram character (line figure with a visor, not a toy) ----------
 type Pose = "idle" | "point" | "present" | "wave";
-const Holo: React.FC<{ x: number; y: number; s?: number; pose?: Pose; dir?: 1 | -1; at?: number }> = ({ x, y, s = 1, pose = "idle", dir = 1, at = 0 }) => {
+export const Holo: React.FC<{ x: number; y: number; s?: number; pose?: Pose; dir?: 1 | -1; at?: number }> = ({ x, y, s = 1, pose = "idle", dir = 1, at = 0 }) => {
   const f = useCurrentFrame();
   if (f < at) return null;
   const t = f - at;
@@ -270,7 +270,7 @@ const useCanvasTex = (draw: (g: CanvasRenderingContext2D, w: number, h: number) 
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [key]);
 
-const Mt: React.FC<{ c: string; r?: number; m?: number; e?: string; ei?: number; o?: number }> = ({ c, r: rough = 0.55, m = 0, e, ei = 0, o }) => (
+export const Mt: React.FC<{ c: string; r?: number; m?: number; e?: string; ei?: number; o?: number }> = ({ c, r: rough = 0.55, m = 0, e, ei = 0, o }) => (
   <meshStandardMaterial color={c} roughness={rough} metalness={m} emissive={e ?? "#000000"} emissiveIntensity={ei} transparent={o !== undefined} opacity={o ?? 1} />
 );
 
@@ -279,12 +279,12 @@ const Mt: React.FC<{ c: string; r?: number; m?: number; e?: string; ei?: number;
 // M.2 (0.57, 0.70) next to the "80" standoff.
 const BW = 2.4;
 const BH = 2.71;
-const onBoard = (nx: number, ny: number): [number, number] => [(nx - 0.5) * BW, (0.5 - ny) * BH];
+export const onBoard = (nx: number, ny: number): [number, number] => [(nx - 0.5) * BW, (0.5 - ny) * BH];
 const SOCKET = onBoard(0.57, 0.35);
-const SLOT_A = onBoard(0.825, 0.35);
-const SLOT_B = onBoard(0.866, 0.35);
+export const SLOT_A = onBoard(0.825, 0.35);
+export const SLOT_B = onBoard(0.866, 0.35);
 const M2 = onBoard(0.57, 0.7);
-const BoardPhoto: React.FC = () => {
+export const BoardPhoto: React.FC = () => {
   const tex = useTex(pic("board2.png"));
   return (
     <group>
@@ -394,7 +394,7 @@ const Cooler3D: React.FC<{ position?: V3; spin?: number }> = ({ position = [0, 0
 );
 
 // Kingston DDR4 8 GB: green PCB, black chips, gold edge; it stands in the slot (long side along y).
-const Ram3D: React.FC<{ position?: V3; rotation?: V3 }> = ({ position = [0, 0, 0], rotation = [0, 0, 0] }) => (
+export const Ram3D: React.FC<{ position?: V3; rotation?: V3 }> = ({ position = [0, 0, 0], rotation = [0, 0, 0] }) => (
   <group position={position} rotation={rotation}>
     <mesh>
       <boxGeometry args={[0.02, 1.48, 0.34]} />
@@ -534,7 +534,7 @@ const Pc3D: React.FC<{ t: number; side?: number; fanSpin?: number }> = ({ t, sid
 };
 
 // A 3D view inside the tech studio. Lights: warm key (orange), cyan rim, soft fill.
-const Studio: React.FC<{ cam: V3; look: V3; fov?: number; hue?: string; children: React.ReactNode; floorY?: number }> = ({ cam, look, fov = 40, hue, children, floorY }) => (
+export const Studio: React.FC<{ cam: V3; look: V3; fov?: number; hue?: string; children: React.ReactNode; floorY?: number }> = ({ cam, look, fov = 40, hue, children, floorY }) => (
   <TechBg hue={hue}>
     <Stage cam={cam} look={look} fov={fov} floor={null} ambient={0.75}>
       <pointLight position={[4, 5, 6]} intensity={40} color="#FFB27A" distance={30} />

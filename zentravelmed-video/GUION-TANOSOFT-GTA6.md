@@ -1,6 +1,8 @@
 # TanoSoft · ¿Qué PC necesitamos para GTA 6? (vertical 9:16, estilo D + 2D + 3D)
 
-**Estado: BORRADOR para aprobar.** No se genera voz ni se produce nada hasta que el usuario diga «hazlo».
+**Estado: PRODUCIDO (2026-12-02).** Aprobado con «Sí, hazlo». Video: `out/tanosoft-gta6-final.mp4` (**3:01**, 5.427 cuadros). Miniatura: `miniaturas/gta6.png`.
+
+**Lo que se decidió sin respuesta del usuario (valores por defecto):** ASRock RX 7600 **Challenger** 8 GB OC · RAM = **1 módulo** de 16 GB (no se dice doble canal) · precios e IVA tal cual el pantallazo · este video sale **después** del del primer mensaje de internet · próximo video = **los bucles** (serie de programación).
 
 Prompt maestro del 2026-12-02 (guardado en `prompts/README.md`). Composición prevista: `TanoSoft-GTA6` (`src/tanosoft/serie/gta6.tsx`). Voz: `voz-tanosoft-gta6.json` (Brian C., `eleven_v3`, velocidad 1.2). Miniatura: `Miniatura-GTA6`.
 
@@ -8,7 +10,8 @@ Prompt maestro del 2026-12-02 (guardado en `prompts/README.md`). Composición pr
 - **Tipo:** gancho de noticia + 3 curiosidades + la máquina pieza por pieza + presupuesto. La sorpresa fuerte es la 3.ª curiosidad: Rockstar recomendaba **no** instalar todo GTA 5 en Xbox 360.
 - **Regalo:** un truco para ver en tu propio PC si hay tirones (panel de métricas de AMD Software con el tiempo de cuadro). Es de un tipo distinto a los dos anteriores (lista para pantallazo y frases).
 - **Marca de agua:** «TANOSOFT» arriba a la derecha, al 70 %, por encima de todo, incluidas las transiciones.
-- **Duración estimada:** **~2:40.** Medida con el ritmo real de la voz del video anterior (0,059 s por carácter), no con la fórmula vieja. Es largo porque el prompt pide 3 curiosidades, 8 piezas, ensamblaje y presupuesto. Abajo hay una propuesta para dejarlo en ~2:00.
+- **Duración real: 3:01** (estimada ~2:40; la voz salió a 0,063 s por carácter).
+- **Duración estimada (borrador):** **~2:40.** Medida con el ritmo real de la voz del video anterior (0,059 s por carácter), no con la fórmula vieja. Es largo porque el prompt pide 3 curiosidades, 8 piezas, ensamblaje y presupuesto. Abajo hay una propuesta para dejarlo en ~2:00.
 
 ## Datos comprobados (2026-12-02)
 
@@ -52,7 +55,7 @@ Prompt maestro del 2026-12-02 (guardado en `prompts/README.md`). Composición pr
 | 7 · Presupuesto | «Subtotal: tres millones cuatrocientos treinta mil pesos; con IVA, cuatro millones ochenta y un mil setecientos. ¿Correrá GTA 6? Nadie lo sabe aún: Rockstar no ha publicado requisitos para PC.» | Recibo que se imprime con las 6 piezas y sus precios. Sello «REQUISITOS DE PC: SIN PUBLICAR». | SUBTOTAL $3.430.000 · CON IVA $4.081.700 | Impresora + sello |
 | Regalo | «El truco: en el programa AMD Software, entra a Rendimiento, Métricas, y activa el panel en pantalla con el tiempo de cuadro. Si ves picos, ahí están tus tirones.» | Pasos en pantalla, con flechas: AMD Software → Rendimiento → Métricas → panel. Aparece la gráfica de la curiosidad 2. | Rendimiento → Métricas → tiempo de cuadro | Clic de cámara |
 | Venta | «Y en tu negocio pasa lo mismo: el mejor programa no es el más caro, sino el hecho para lo que haces. En TanoSoft lo creamos a tu medida.» | Las piezas se vuelven módulos de un programa. TanoSoft · Software a tu medida. | TanoSoft · Software a tu medida | — |
-| 8 · Cierre | «Preparar una PC para los juegos del futuro no es comprar lo más caro: es elegir con inteligencia. ¿Tú qué componentes usarías para esta máquina? Te leo en los comentarios. Somos TanoSoft.» + [próximo video, pendiente] | Gabinete real con luz de cine y la ciudad de fondo. 3 s de aire. | ¿TÚ QUÉ LE PONDRÍAS? | Riser + golpe |
+| 8 · Cierre | «Preparar una PC para los juegos del futuro no es comprar lo más caro: es elegir con inteligencia. ¿Tú qué componentes usarías para esta máquina? Te leo en los comentarios. Y en el próximo, programación: los bucles, la forma de que el computador repita una tarea mil veces sin que escribas mil líneas. Activa el seguir para que no se te pase.» | Gabinete real con luz de cine y la ciudad de fondo. 3 s de aire. | ¿TÚ QUÉ LE PONDRÍAS? | Riser + golpe |
 
 **Efectos:** 02, 06, 10, 13, 14 y 16, más gráficas 2D. No se repiten seguidos.
 
@@ -92,7 +95,7 @@ Prompt maestro del 2026-12-02 (guardado en `prompts/README.md`). Composición pr
 
 Las fotos reales de las piezas exactas (caja del 5500, ASRock RX 7600, Crucial, Patriot P300, Versa H16) se buscan como en *PC de 2 millones*: fuera del repo y con crédito en pantalla.
 
-## Falta del usuario
+## Preguntas del borrador (se resolvieron con los valores por defecto de arriba)
 
 1. **¿Qué modelo exacto de ASRock RX 7600?** (Challenger, Phantom Gaming o Steel Legend). Para usar la foto correcta.
 2. **La RAM Crucial de 16 GB, ¿es un solo módulo de 16 o dos de 8?** Si es uno solo, trabaja en un canal. Ojo: muchas «Crucial 16 GB 3200» en Mercado Libre son **de portátil** (SODIMM) y no sirven en esta board.
@@ -101,3 +104,10 @@ Las fotos reales de las piezas exactas (caja del 5500, ASRock RX 7600, Crucial, 
 5. **Orden de publicación.** El video anterior termina prometiendo «el primer mensaje de internet» como el siguiente. Si este va primero, se rompe la promesa.
 6. **Próximo video** al final de este.
 7. **Visto bueno** a los cambios y al guion → «hazlo».
+
+## Producción (cómo quedó)
+
+- **Fotos:** `public/gta6/` (fuera del repo). Oficiales de Thermaltake (Versa H16 y Smart BX1, latam.thermaltake.com), tienda compumaxchile (RX 7600 Challenger), PcComponentes (caja del 5500, recortada sin etiquetas), comx (Crucial), memoryzone (Patriot P300), Gigabyte (board). Imagen 1 del usuario = ciudad (gancho, curiosidades, cierre); imagen 4 (arte de Rockstar) solo ~1,6 s con crédito; la 8 no se usó.
+- **Recorte de fondo blanco:** `cutout.py` (numpy + scipy: relleno desde los bordes + borde suave) → `*-cut.png`. Al gabinete se le quitó también el reflejo del piso.
+- **3D:** la board real en 3D (cámara que gira, etiqueta «Ryzen 5 5500 ✓»). El resto, fotos reales y gráficas 2D.
+- **Código:** `src/tanosoft/serie/gta6.tsx` (reusa piezas exportadas de `pc2m.tsx`). Composiciones `TanoSoft-GTA6` y `Miniatura-GTA6`.

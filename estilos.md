@@ -52,6 +52,7 @@ Cada video usa uno solo, y la misma marca nunca repite el estilo en dos videos s
 | Tipos de RAM | TanoSoft | C | 5 / el 3.º (2 × 8 GB en doble canal suele rendir más que 1 × 16) | comparación en una sola imagen (cuánta RAM según lo que haces) |
 | Intel o Ryzen | TanoSoft | A | 4 rounds / el 2.º (Ryzen X3D de 8 núcleos le gana en juegos a un Intel de 24) | frases útiles (3 preguntas para el vendedor) |
 | PC de 2 millones (prompt maestro) | TanoSoft | D · fotos reales de las piezas exactas + 3D sobre la foto real de la board + personajes de línea tipo holograma | paso a paso de 6 piezas / el procesador ya trae video y disipador | lista con tienda y precio para pantallazo + truco de la BIOS |
+| ¿Qué PC para GTA 6? (prompt maestro) | TanoSoft | D · fotos reales de las piezas exactas recortadas sobre la ciudad + gráficas 2D + board real en 3D + holograma | 3 curiosidades + 6 piezas / Rockstar recomendaba NO instalar el disco 2 de GTA 5 | truco: panel de métricas de AMD Software (tiempo de cuadro) |
 | ¿Cuándo cambiar insumos y repuestos? | EdayCopy | A + textos 3D/2D | 3 / el 2.º (el tambor y la cuchilla también se gastan) | truco + plantilla (contador de copias y bitácora) |
 | 5 errores que dañan tu fotocopiadora | EdayCopy | A + textos 3D/2D (pedido: igual que insumos) | 5 / el 5.º (tijeras o cuchillo rayan el tambor) | lista para revisar (checklist) |
 | Curiosidades: la fotocopiadora con extintor (Xerox 914) | EdayCopy | A + textos 3D/2D + filtro de película vieja | historia, sin lista / se prendía con ceros y letras O | truco (que no se recaliente) |

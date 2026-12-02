@@ -1,0 +1,91 @@
+{
+  "nota": "TanoSoft · ¿Qué PC necesitamos para GTA 6? (prompt maestro del usuario, 2026-12-02; guion aprobado con «Sí, hazlo»). Gancho y cierre con el texto del usuario. 3 curiosidades (VRAM y PCIe, 60 FPS con tirones, GTA 5 en dos discos). Piezas y precios del pantallazo del usuario. Regalo: panel de métricas de AMD Software. Próximo: serie de programación, los bucles. Ejecuta: npm run voz -- --video tanosoft-gta6",
+  "voz": "uCQe5kObQIjtylU0HL3m",
+  "voz_nombre": "Brian C. - Professional Latin Narrator (voz fija de la serie TanoSoft)",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pantalla": {
+    "Ráizen cinco cinco mil quinientos": "Ryzen 5 5500",
+    "erre equis setenta y seis cien": "RX 7600",
+    "a quinientos veinte eme ka ve dos": "A520M K V2",
+    "Termaltéik Versa hache dieciséis": "Thermaltake Versa H16",
+    "Pátriot pe trescientos": "Patriot P300",
+    "Equis box trescientos sesenta": "Xbox 360",
+    "a eme de Sóftwer": "AMD Software",
+    "Díyital Faundri": "Digital Foundry",
+    "ochenta plus bronce": "80 Plus Bronze",
+    "ge te a seis": "GTA 6",
+    "ge te a cinco": "GTA 5",
+    "ene ve eme e": "NVMe",
+    "pe ce i e": "PCIe",
+    "efe pe ese": "FPS",
+    "pe ce": "PC",
+    "As Rok": "ASRock",
+    "Gigabait": "Gigabyte",
+    "Crúshal": "Crucial",
+    "Rocstar": "Rockstar",
+    "bíos": "BIOS"
+  },
+  "verificacion": "Comprobado el 2026-12-02 (fuentes en GUION-TANOSOFT-GTA6.md). GTA VI: salió el 19-nov-2026 en PS5 y Xbox Series X|S; versión de PC sin anunciar y sin requisitos (rockstargames.com/VI). RX 7600: 8 GB GDDR6, 288 GB/s, PCIe 4.0 x8 (TechPowerUp). Ryzen 5 5500 y A520 = PCIe 3.0 → 8 GT/s × 8 × 128/130 ÷ 8 ≈ 7,9 GB/s; 288/7,9 ≈ 36. 60 FPS = 16,7 ms; 59 × 15 + 100 = 985 ms (aritmética, ejemplo). GTA 5 Xbox 360: Rockstar recomendaba no instalar el disco de juego (soporte Rockstar); la explicación de leer de dos fuentes es de Digital Foundry (Engadget, Kotaku). Ryzen 5 5500: 6 núcleos, 12 hilos, Wraith Stealth en caja, sin video integrado (TechPowerUp, Micro Center). A520M K V2 lo reconoce desde la BIOS F1 (lista de CPU de Gigabyte). Patriot P300 512 GB: hasta 1.700 MB/s de lectura (Guru3D). Versa H16 TG ARGB C+P: fuente Smart BX1 650 W 80 Plus Bronze y 3 ventiladores ARGB de 120 mm (Thermaltake LATAM). AMD Software: Rendimiento → Métricas → panel en pantalla (AMD). Suma 440+240+1.580+370+350+450 mil = 3.430.000; ×1,19 = 4.081.700 (precios del pantallazo del usuario). RAM: un módulo de 16 GB (no se dice doble canal).",
+  "escenas": [
+    {
+      "pieza": "Gancho",
+      "texto": "¡ge te a seis ya está aquí! Pero solo en consolas: Rocstar todavía no ha anunciado la versión para computadores. Entonces, ¿qué pe ce deberíamos empezar a armar para estar listos? Al final te dejo un truco para ver si tu pe ce de verdad va fluido."
+    },
+    {
+      "pieza": "Curiosidad 1 · VRAM",
+      "texto": "Primera curiosidad: cuando la memoria de la tarjeta de video se llena, el juego no se cierra. Va a buscar lo que falta a la RAM del computador, pero por un camino mucho más angosto: en este equipo, unos ocho gigas por segundo, contra doscientos ochenta y ocho de la memoria de video. Unas treinta y seis veces más lento. Ahí nacen los tirones."
+    },
+    {
+      "pieza": "Curiosidad 2 · FPS",
+      "texto": "Segunda: dos pe ce pueden marcar sesenta efe pe ese y sentirse distinto. Si cincuenta y nueve cuadros salen en quince milisegundos y uno se demora cien, el contador sigue diciendo sesenta… pero tú ves el salto. Por eso las pruebas serias miran también el uno por ciento más lento."
+    },
+    {
+      "pieza": "Curiosidad 3 · Discos",
+      "texto": "Tercera, de la misma saga: en Equis box trescientos sesenta, ge te a cinco venía en dos discos, y Rocstar recomendaba no instalar el segundo. Según Díyital Faundri, el juego leía del disco y del disco duro al mismo tiempo; con todo instalado, las texturas aparecían tarde. En un mundo abierto, la ciudad se carga mientras manejas."
+    },
+    {
+      "pieza": "Seguir",
+      "texto": "¿Ya vas armando la tuya? Sigue a TanoSoft, que ahora viene la máquina."
+    },
+    {
+      "pieza": "1 · Procesador",
+      "texto": "El procesador: Ráizen cinco cinco mil quinientos, seis núcleos, doce hilos, y trae su disipador en la caja."
+    },
+    {
+      "pieza": "2 · Tarjeta de video",
+      "texto": "La tarjeta de video: As Rok Radeon erre equis setenta y seis cien de ocho gigas. Es la pieza más cara y la que más pesa en los juegos."
+    },
+    {
+      "pieza": "3 · Board, RAM y SSD",
+      "texto": "Todo va en la Gigabait a quinientos veinte eme ka ve dos, que reconoce este procesador desde su primera bíos. Dieciséis gigas de RAM Crúshal a tres mil doscientos, y un SSD Pátriot pe trescientos ene ve eme e de quinientos doce gigas, que lee hasta mil setecientos megas por segundo."
+    },
+    {
+      "pieza": "4 · Gabinete y fuente",
+      "texto": "Gabinete Termaltéik Versa hache dieciséis, con fuente de seiscientos cincuenta vatios ochenta plus bronce y tres ventiladores incluidos."
+    },
+    {
+      "pieza": "Detalle honesto",
+      "texto": "Un detalle honesto: esta tarjeta usa ocho carriles y esta placa es pe ce i e tres, así que su conexión trabaja a la mitad. Cuando la memoria de video se llena, se nota más: es la primera curiosidad."
+    },
+    {
+      "pieza": "Presupuesto",
+      "texto": "Subtotal: tres millones cuatrocientos treinta mil pesos; con IVA, cuatro millones ochenta y un mil setecientos. ¿Correrá ge te a seis? Nadie lo sabe aún: Rocstar no ha publicado requisitos para pe ce."
+    },
+    {
+      "pieza": "Regalo",
+      "texto": "El truco: en el programa a eme de Sóftwer, entra a Rendimiento, Métricas, y activa el panel en pantalla con el tiempo de cuadro. Si ves picos, ahí están tus tirones."
+    },
+    {
+      "pieza": "Venta",
+      "texto": "Y en tu negocio pasa lo mismo: el mejor programa no es el más caro, sino el hecho para lo que haces. En TanoSoft lo creamos a tu medida."
+    },
+    {
+      "pieza": "Próximo video",
+      "texto": "Preparar una pe ce para los juegos del futuro no es comprar lo más caro: es elegir con inteligencia. ¿Tú qué componentes usarías para esta máquina? Te leo en los comentarios. Y en el próximo, programación: los bucles, la forma de que el computador repita una tarea mil veces sin que escribas mil líneas. Activa el seguir para que no se te pase."
+    }
+  ]
+}
