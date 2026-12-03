@@ -1,0 +1,40 @@
+{
+  "nota": "Zentravelmed · Video de presentación para la historia destacada «INICIO» de Instagram (~30 s). Prompt del usuario (2026-12-03) aprobado: fotos reales de Wikimedia, voz Lina, 1080x1920, colores verde oscuro, dorado, crema y blanco. Ejecuta: npm run voz -- --video zen-inicio",
+  "voz": "yfUfwZTRubVrsUZWqzwp",
+  "voz_nombre": "Lina - Colombian Warm & Confident (voz fija de Zen Travel Medellín)",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pantalla": {
+    "Sen Trável Med": "Zentravelmed"
+  },
+  "verificacion": "Video de marca sin datos; los servicios (destinos nacionales e internacionales, tours, paquetes a la medida, cotización) son los del prompt del usuario.",
+  "escenas": [
+    {
+      "pieza": "Bienvenida",
+      "texto": "¡Bienvenido a Sen Trável Med! El lugar donde tu próxima aventura comienza a hacerse realidad."
+    },
+    {
+      "pieza": "Destinos",
+      "texto": "Descubre destinos increíbles, desde rincones maravillosos de Colombia hasta los lugares más sorprendentes del mundo."
+    },
+    {
+      "pieza": "Tours",
+      "texto": "Encuentra tours, excursiones y experiencias para descubrir cada destino de una manera diferente."
+    },
+    {
+      "pieza": "Paquetes",
+      "texto": "También creamos paquetes de viaje a tu comodidad, totalmente personalizables y adaptables a tus gustos, necesidades y presupuesto."
+    },
+    {
+      "pieza": "Mucho más",
+      "texto": "Y eso no es todo… descubre todo lo que tenemos preparado para hacer de tu próximo viaje una experiencia inolvidable."
+    },
+    {
+      "pieza": "Cierre",
+      "texto": "¿Listo para tu próxima aventura? Escríbenos y comencemos a planearla. ¡El mundo te espera!"
+    }
+  ]
+}

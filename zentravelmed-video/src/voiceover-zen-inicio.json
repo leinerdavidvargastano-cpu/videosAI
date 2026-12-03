@@ -1,0 +1,490 @@
+{
+  "seconds": [
+    5.25,
+    6.53,
+    5.41,
+    7.31,
+    7.24,
+    5.72
+  ],
+  "words": [
+    [
+      {
+        "w": "¡Bienvenido",
+        "start": 0,
+        "end": 0.64
+      },
+      {
+        "w": "a",
+        "start": 0.68,
+        "end": 0.72
+      },
+      {
+        "w": "Zentravelmed!",
+        "start": 0.78,
+        "end": 1.68
+      },
+      {
+        "w": "El",
+        "start": 1.787,
+        "end": 2
+      },
+      {
+        "w": "lugar",
+        "start": 2.053,
+        "end": 2.32
+      },
+      {
+        "w": "donde",
+        "start": 2.36,
+        "end": 2.56
+      },
+      {
+        "w": "tu",
+        "start": 2.613,
+        "end": 2.72
+      },
+      {
+        "w": "próxima",
+        "start": 2.77,
+        "end": 3.12
+      },
+      {
+        "w": "aventura",
+        "start": 3.16,
+        "end": 3.6
+      },
+      {
+        "w": "comienza",
+        "start": 3.68,
+        "end": 4.16
+      },
+      {
+        "w": "a",
+        "start": 4.2,
+        "end": 4.24
+      },
+      {
+        "w": "hacerse",
+        "start": 4.28,
+        "end": 4.56
+      },
+      {
+        "w": "realidad.",
+        "start": 4.622,
+        "end": 5.2
+      }
+    ],
+    [
+      {
+        "w": "Descubre",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "w": "destinos",
+        "start": 0.528,
+        "end": 0.96
+      },
+      {
+        "w": "increíbles,",
+        "start": 1.027,
+        "end": 1.92
+      },
+      {
+        "w": "desde",
+        "start": 1.96,
+        "end": 2.16
+      },
+      {
+        "w": "rincones",
+        "start": 2.22,
+        "end": 2.64
+      },
+      {
+        "w": "maravillosos",
+        "start": 2.7,
+        "end": 3.28
+      },
+      {
+        "w": "de",
+        "start": 3.333,
+        "end": 3.44
+      },
+      {
+        "w": "Colombia",
+        "start": 3.493,
+        "end": 3.92
+      },
+      {
+        "w": "hasta",
+        "start": 3.987,
+        "end": 4.32
+      },
+      {
+        "w": "los",
+        "start": 4.36,
+        "end": 4.48
+      },
+      {
+        "w": "lugares",
+        "start": 4.53,
+        "end": 4.88
+      },
+      {
+        "w": "más",
+        "start": 4.94,
+        "end": 5.12
+      },
+      {
+        "w": "sorprendentes",
+        "start": 5.18,
+        "end": 5.84
+      },
+      {
+        "w": "del",
+        "start": 5.86,
+        "end": 5.92
+      },
+      {
+        "w": "mundo.",
+        "start": 6,
+        "end": 6.48
+      }
+    ],
+    [
+      {
+        "w": "Encuentra",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "w": "tours,",
+        "start": 0.48,
+        "end": 1.04
+      },
+      {
+        "w": "excursiones",
+        "start": 1.08,
+        "end": 1.6
+      },
+      {
+        "w": "y",
+        "start": 1.64,
+        "end": 1.68
+      },
+      {
+        "w": "experiencias",
+        "start": 1.737,
+        "end": 2.4
+      },
+      {
+        "w": "para",
+        "start": 2.432,
+        "end": 2.56
+      },
+      {
+        "w": "descubrir",
+        "start": 2.608,
+        "end": 3.12
+      },
+      {
+        "w": "cada",
+        "start": 3.168,
+        "end": 3.36
+      },
+      {
+        "w": "destino",
+        "start": 3.43,
+        "end": 3.92
+      },
+      {
+        "w": "de",
+        "start": 3.947,
+        "end": 4
+      },
+      {
+        "w": "una",
+        "start": 4.04,
+        "end": 4.16
+      },
+      {
+        "w": "manera",
+        "start": 4.217,
+        "end": 4.56
+      },
+      {
+        "w": "diferente.",
+        "start": 4.624,
+        "end": 5.36
+      }
+    ],
+    [
+      {
+        "w": "También",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "w": "creamos",
+        "start": 0.387,
+        "end": 0.8
+      },
+      {
+        "w": "paquetes",
+        "start": 0.853,
+        "end": 1.2
+      },
+      {
+        "w": "de",
+        "start": 1.227,
+        "end": 1.28
+      },
+      {
+        "w": "viaje",
+        "start": 1.34,
+        "end": 1.6
+      },
+      {
+        "w": "a",
+        "start": 1.64,
+        "end": 1.68
+      },
+      {
+        "w": "tu",
+        "start": 1.707,
+        "end": 1.76
+      },
+      {
+        "w": "comodidad,",
+        "start": 1.8,
+        "end": 2.56
+      },
+      {
+        "w": "totalmente",
+        "start": 2.611,
+        "end": 3.12
+      },
+      {
+        "w": "personalizables",
+        "start": 3.173,
+        "end": 4.08
+      },
+      {
+        "w": "y",
+        "start": 4.16,
+        "end": 4.24
+      },
+      {
+        "w": "adaptables",
+        "start": 4.288,
+        "end": 4.8
+      },
+      {
+        "w": "a",
+        "start": 4.84,
+        "end": 4.88
+      },
+      {
+        "w": "tus",
+        "start": 4.94,
+        "end": 5.12
+      },
+      {
+        "w": "gustos,",
+        "start": 5.184,
+        "end": 5.6
+      },
+      {
+        "w": "necesidades",
+        "start": 5.653,
+        "end": 6.32
+      },
+      {
+        "w": "y",
+        "start": 6.36,
+        "end": 6.4
+      },
+      {
+        "w": "presupuesto.",
+        "start": 6.457,
+        "end": 7.28
+      }
+    ],
+    [
+      {
+        "w": "Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "eso",
+        "start": 0.16,
+        "end": 0.4
+      },
+      {
+        "w": "no",
+        "start": 0.453,
+        "end": 0.56
+      },
+      {
+        "w": "es",
+        "start": 0.587,
+        "end": 0.64
+      },
+      {
+        "w": "todo…",
+        "start": 0.704,
+        "end": 1.28
+      },
+      {
+        "w": "descubre",
+        "start": 1.344,
+        "end": 1.84
+      },
+      {
+        "w": "todo",
+        "start": 1.888,
+        "end": 2.08
+      },
+      {
+        "w": "lo",
+        "start": 2.133,
+        "end": 2.24
+      },
+      {
+        "w": "que",
+        "start": 2.26,
+        "end": 2.32
+      },
+      {
+        "w": "tenemos",
+        "start": 2.37,
+        "end": 2.72
+      },
+      {
+        "w": "preparado",
+        "start": 2.789,
+        "end": 3.36
+      },
+      {
+        "w": "para",
+        "start": 3.392,
+        "end": 3.52
+      },
+      {
+        "w": "hacer",
+        "start": 3.573,
+        "end": 3.84
+      },
+      {
+        "w": "de",
+        "start": 3.867,
+        "end": 3.92
+      },
+      {
+        "w": "tu",
+        "start": 3.973,
+        "end": 4.08
+      },
+      {
+        "w": "próximo",
+        "start": 4.14,
+        "end": 4.56
+      },
+      {
+        "w": "viaje",
+        "start": 4.62,
+        "end": 4.96
+      },
+      {
+        "w": "una",
+        "start": 5.1,
+        "end": 5.52
+      },
+      {
+        "w": "experiencia",
+        "start": 5.587,
+        "end": 6.32
+      },
+      {
+        "w": "inolvidable.",
+        "start": 6.373,
+        "end": 7.2
+      }
+    ],
+    [
+      {
+        "w": "¿Listo",
+        "start": 0,
+        "end": 0.44
+      },
+      {
+        "w": "para",
+        "start": 0.464,
+        "end": 0.56
+      },
+      {
+        "w": "tu",
+        "start": 0.613,
+        "end": 0.72
+      },
+      {
+        "w": "próxima",
+        "start": 0.77,
+        "end": 1.12
+      },
+      {
+        "w": "aventura?",
+        "start": 1.16,
+        "end": 1.68
+      },
+      {
+        "w": "Escríbenos",
+        "start": 1.84,
+        "end": 2.72
+      },
+      {
+        "w": "y",
+        "start": 2.8,
+        "end": 2.88
+      },
+      {
+        "w": "comencemos",
+        "start": 2.92,
+        "end": 3.44
+      },
+      {
+        "w": "a",
+        "start": 3.48,
+        "end": 3.52
+      },
+      {
+        "w": "planearla.",
+        "start": 3.568,
+        "end": 4.16
+      },
+      {
+        "w": "¡El",
+        "start": 4.36,
+        "end": 4.64
+      },
+      {
+        "w": "mundo",
+        "start": 4.707,
+        "end": 5.04
+      },
+      {
+        "w": "te",
+        "start": 5.067,
+        "end": 5.12
+      },
+      {
+        "w": "espera!",
+        "start": 5.189,
+        "end": 5.68
+      }
+    ]
+  ],
+  "voiceId": "yfUfwZTRubVrsUZWqzwp"
+}
