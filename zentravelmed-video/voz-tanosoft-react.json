@@ -1,0 +1,50 @@
+{
+  "nota": "TanoSoft · React: el secreto detrás de las interfaces interactivas (prompt maestro del usuario, 2026-12-03; guion aprobado con «Sí, hazlo»). Serie de programación, estilo B (papel recortado, stop-motion). Regalo: el contador con useState. Próximo: las funciones. Ejecuta: npm run voz -- --video tanosoft-react",
+  "voz": "uCQe5kObQIjtylU0HL3m",
+  "voz_nombre": "Brian C. - Professional Latin Narrator (voz fija de la serie TanoSoft)",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pantalla": {
+    "Riáct": "React",
+    "Yavascript": "JavaScript",
+    "Steit": "State"
+  },
+  "verificacion": "Comprobado el 2026-12-03 en react.dev (fuentes en GUION-TANOSOFT-REACT.md): React es una biblioteca de JavaScript para interfaces de usuario; componentes reutilizables; props = información que se pasa entre componentes; state = memoria del componente (useState); al actualizar el estado React vuelve a renderizar; un componente es una función de JavaScript. El código del regalo se probó en el navegador con React.",
+  "escenas": [
+    {
+      "pieza": "Gancho",
+      "texto": "¿Cómo logra una página web cambiar de contenido, actualizar un contador y responder a tus clics sin recargar toda la página? La respuesta puede estar en Riáct. Y al final te regalo el código de tu primer contador."
+    },
+    {
+      "pieza": "La explicación",
+      "texto": "Riáct es una biblioteca de Yavascript que permite construir interfaces de usuario mediante componentes. Imagínate que una página web fuera un rompecabezas: cada pieza tiene una función y todas trabajan juntas."
+    },
+    {
+      "pieza": "Componentes",
+      "texto": "Por ejemplo, puedes crear un componente para un botón, otro para una tarjeta de producto y otro para el menú. Después puedes reutilizarlos en diferentes partes de tu aplicación sin tener que escribir todo desde cero."
+    },
+    {
+      "pieza": "Seguir",
+      "texto": "¿Ya le vas cogiendo el hilo? Sigue a TanoSoft, que falta lo mejor."
+    },
+    {
+      "pieza": "Props y State",
+      "texto": "Riáct también permite pasar información entre componentes mediante Props y manejar datos que cambian mediante Steit. Por ejemplo, puedes mostrar diferentes productos y actualizar un carrito cuando alguien presiona un botón."
+    },
+    {
+      "pieza": "El momento sorprendente",
+      "texto": "Y aquí viene lo interesante: cuando actualizas el estado de un componente, Riáct vuelve a renderizarlo para reflejar los cambios en pantalla. Así puedes construir interfaces interactivas que responden a las acciones del usuario."
+    },
+    {
+      "pieza": "Regalo",
+      "texto": "El regalo: guarda este ejemplo. Con unas pocas líneas puedes crear tu primer contador interactivo en Riáct."
+    },
+    {
+      "pieza": "Venta y cierre",
+      "texto": "En TanoSoft utilizamos la tecnología para convertir ideas en soluciones reales. Desarrollamos software a tu medida, pensado para las necesidades de cada negocio. Síguenos y descubre cómo la programación puede transformar tus ideas. En el próximo video: las funciones, la base de cada componente de Riáct."
+    }
+  ]
+}

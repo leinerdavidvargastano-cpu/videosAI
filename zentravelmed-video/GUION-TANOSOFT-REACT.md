@@ -1,6 +1,13 @@
 # TanoSoft · React: el secreto detrás de las interfaces interactivas (vertical 9:16, estilo B papel)
 
-**Estado: BORRADOR (2026-12-03), esperando aprobación.**
+**Estado: PRODUCIDO (2026-12-03).** Aprobado con «Sí, hazlo». Video: `out/tanosoft-react-final.mp4` (1:31). Miniatura: `miniaturas/react.png` (también es el cuadro 0).
+
+- **Lo que se usó:**
+  - el botón del contador son **capturas reales**: el código del regalo corriendo con React 19 en el navegador, con clics de verdad (`public/react/clics-0…3.png`);
+  - el logo oficial de React (Wikimedia Commons, `React-icon.svg`);
+  - música CC0 «Free Uplifting Music» de Seth_Makes_Sounds (freesound 670819), guardada en `public/music/uplift.mp3`;
+  - tus imágenes: la página web de papel (gancho y miniatura) y el escritorio con el monitor (un plano corto).
+- **Transiciones entre escenas:** rasgado, pasar página, caída, barrido, iris y volteo. Dentro de cada escena van cortes duros.
 
 - **Origen:** prompt maestro del 2026-12-03, guardado en `prompts/README.md`. Fuentes del usuario: `videos/tanosoft/videos/react` (5 imágenes).
 - **Archivos previstos:**

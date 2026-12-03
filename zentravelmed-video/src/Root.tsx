@@ -60,6 +60,7 @@ import { MiniPc2m, TanoPc2m } from "./tanosoft/serie/pc2m";
 import { MiniGta6, TanoGta6 } from "./tanosoft/serie/gta6";
 import { MiniWow, TanoWow } from "./tanosoft/serie/wow";
 import { MiniGitDos, TanoGitDos } from "./tanosoft/serie/git";
+import { MiniReact, TanoReact } from "./tanosoft/serie/react";
 import { EdayInsumos, MiniEdayInsumos } from "./edaycopy/insumos";
 import { EdayErrores, MiniEdayErrores } from "./edaycopy/errores";
 import { EdayExtintor, MiniEdayExtintor } from "./edaycopy/extintor";
@@ -194,6 +195,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="TanoSoft-PC2M" component={withCover(TanoPc2m.Component, MiniPc2m)} width={1080} height={1920} fps={30} durationInFrames={TanoPc2m.total} />
       <Composition id="TanoSoft-Wow" component={withCover(TanoWow.Component, MiniWow)} width={1080} height={1920} fps={30} durationInFrames={TanoWow.total} />
       <Composition id="TanoSoft-Git" component={withCover(TanoGitDos.Component, MiniGitDos)} width={1080} height={1920} fps={30} durationInFrames={TanoGitDos.total} />
+      <Composition id="TanoSoft-React" component={withCover(TanoReact.Component, MiniReact)} width={1080} height={1920} fps={30} durationInFrames={TanoReact.total} />
       <Composition id="TanoSoft-GTA6" component={withCover(TanoGta6.Component, MiniGta6)} width={1080} height={1920} fps={30} durationInFrames={TanoGta6.total} />
       <Composition id="EdayCopy-Insumos" component={withCover(EdayInsumos.Component, MiniEdayInsumos)} width={1080} height={1920} fps={30} durationInFrames={EdayInsumos.total} />
       <Composition id="EdayCopy-Errores" component={withCover(EdayErrores.Component, MiniEdayErrores)} width={1080} height={1920} fps={30} durationInFrames={EdayErrores.total} />
@@ -246,6 +248,7 @@ export const RemotionRoot: React.FC = () => {
         <Still id="Miniatura-PC2M" component={MiniPc2m} width={1080} height={1920} />
         <Still id="Miniatura-Wow" component={MiniWow} width={1080} height={1920} />
         <Still id="Miniatura-Git" component={MiniGitDos} width={1080} height={1920} />
+        <Still id="Miniatura-React" component={MiniReact} width={1080} height={1920} />
         <Still id="Miniatura-GTA6" component={MiniGta6} width={1080} height={1920} />
         <Still id="Miniatura-Logos" component={MiniLogos} width={1080} height={1920} />
       </Folder>

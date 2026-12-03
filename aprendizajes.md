@@ -197,3 +197,13 @@ Lo que se ha aprendido haciendo cada video, para que el próximo salga mejor y m
 - **Líneas 3D entre dos puntos:** un cilindro en el punto medio, girado con `Quaternion.setFromUnitVectors(eje Y, dirección)`. Calcular los ángulos a mano dejó las líneas apuntando a cualquier lado.
 - **Miniatura con foto real:** el título va en la parte oscura de la foto (pecho y escritorio), no sobre la cara; la foto se aclara con `brightness(1.45)`.
 - **Cada línea de la terminal con su rama:** si el prompt muestra la rama, la línea donde se escribió el comando conserva la rama de ese momento; solo el prompt nuevo cambia a `(nueva-funcion)`. Un solo `branch` para toda la ventana hacía que la primera línea mintiera.
+
+## React: el secreto detrás de las interfaces (TanoSoft, estilo B papel, 2026-12-03)
+
+- **Probar el código del regalo con React de verdad, sin instalar nada:** una página HTML con un *import map* a `esm.sh` (`react@19.1.0`, `react/jsx-runtime` y `react-dom/client`) y Babel standalone. Ojo: con el preset `react` normal sale «React is not defined», porque el código del regalo no importa `React`. Hay que registrar un preset con `runtime: "automatic"` (`Babel.registerPreset("react-auto", …)`) y usar `<script type="text/babel" data-type="module" data-presets="react-auto">`. Se sirve con `python -m http.server` desde `launch.json` y se abre en el navegador integrado.
+- **Capturas nítidas del navegador integrado:** el `zoom` del navegador recorta al tamaño de la pantalla y se ve pequeño. Se agranda la página con `document.body.style.zoom = "2.6"` (solo para la captura, sin tocar el código de React), se hacen los clics reales y se recorta cada captura con ffmpeg (`crop`).
+- **La nota del regalo se movió arriba a la derecha:** abajo de la marca (top 300) chocaba con títulos, carritos y notas en casi todos los planos. En este video va a `top: 92`, a la altura de la marca de TanoSoft, donde no hay nada.
+- **Números en letra de marcador:** en Permanent Marker el «1» parece una raya y el «3» se confunde con un «4». Los contadores y las cantidades van en la letra normal (sans, 800).
+- **Rompecabezas de papel:** si las fichas se dibujan en orden, las de después tapan las pestañas de las de antes y quedan cuatro cuadros. Se dibujan al revés, para que cada pestaña quede encima de la ficha vecina.
+- **Contar los clics contra el guion:** si el número arranca en 1 y hay tres clics, termina en 4. El guion decía 1 → 2 → 3: van dos clics.
+- **Duración:** 1.566 caracteres de voz → **1:31** con el regalo quieto (90 cuadros) y el aire final.
