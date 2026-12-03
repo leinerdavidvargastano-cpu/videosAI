@@ -1,6 +1,6 @@
 # TanoSoft · React: el secreto detrás de las interfaces interactivas (vertical 9:16, estilo B papel)
 
-**Estado: PRODUCIDO (2026-12-03).** Aprobado con «Sí, hazlo». Video: `out/tanosoft-react-final.mp4` (1:31). Miniatura: `miniaturas/react.png` (también es el cuadro 0).
+**Estado: PRODUCIDO (2026-12-03).** Aprobado con «Sí, hazlo». Video: `out/tanosoft-react-final.mp4` (1:31). Miniatura: `../miniaturas/react.png` (también es el cuadro 0).
 
 - **Lo que se usó:**
   - el botón del contador son **capturas reales**: el código del regalo corriendo con React 19 en el navegador, con clics de verdad (`public/react/clics-0…3.png`);
