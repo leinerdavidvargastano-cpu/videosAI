@@ -1,0 +1,36 @@
+{
+  "nota": "Zentravelmed · Video publicitario de destinos (~32 s). Prompt del usuario (2026-12-03) aprobado: fotos reales de Wikimedia de cada destino nombrado, voz Lina, 1080x1920, verde bosque, dorado, crema y blanco. Sin paquetes, precios ni promociones. Ejecuta: npm run voz -- --video zen-destinos",
+  "voz": "yfUfwZTRubVrsUZWqzwp",
+  "voz_nombre": "Lina - Colombian Warm & Confident (voz fija de Zen Travel Medellín)",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pantalla": {
+    "Sen Trável Med": "Zentravelmed"
+  },
+  "verificacion": "Video de marca: solo nombra destinos (Cartagena, San Andrés, Medellín, Eje Cafetero, Tayrona, Cancún, Punta Cana, Río de Janeiro, Machu Picchu, Nueva York, París, Roma, Alpes suizos, Japón, Dubái), sin datos ni ofertas.",
+  "escenas": [
+    {
+      "pieza": "Intro",
+      "texto": "¿A dónde quieres viajar? ¡El mundo está lleno de lugares increíbles esperándote!"
+    },
+    {
+      "pieza": "Colombia",
+      "texto": "Descubre la magia de Colombia: playas paradisíacas, montañas, ciudades fascinantes y experiencias inolvidables."
+    },
+    {
+      "pieza": "Caribe y América",
+      "texto": "Explora el Caribe y América: desde las playas de Cancún y Punta Cana hasta los paisajes de Perú, Brasil y las grandes ciudades del mundo."
+    },
+    {
+      "pieza": "Europa y el mundo",
+      "texto": "¿Sueñas con Europa, Asia o destinos extraordinarios? Hay un mundo entero esperando convertirse en tu próxima aventura."
+    },
+    {
+      "pieza": "Cierre",
+      "texto": "En Sen Trável Med te ayudamos a encontrar el destino ideal y planear un viaje a tu medida. Cuéntanos dónde quieres ir. ¡Tu próxima aventura comienza aquí!"
+    }
+  ]
+}

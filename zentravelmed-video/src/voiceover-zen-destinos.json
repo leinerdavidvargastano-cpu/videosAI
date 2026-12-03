@@ -1,0 +1,482 @@
+{
+  "seconds": [
+    4.68,
+    7.63,
+    8.12,
+    7.08,
+    8.99
+  ],
+  "words": [
+    [
+      {
+        "w": "¿A",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "dónde",
+        "start": 0.133,
+        "end": 0.4
+      },
+      {
+        "w": "quieres",
+        "start": 0.43,
+        "end": 0.64
+      },
+      {
+        "w": "viajar?",
+        "start": 0.68,
+        "end": 1.32
+      },
+      {
+        "w": "¡El",
+        "start": 1.42,
+        "end": 1.68
+      },
+      {
+        "w": "mundo",
+        "start": 1.747,
+        "end": 2.08
+      },
+      {
+        "w": "está",
+        "start": 2.128,
+        "end": 2.32
+      },
+      {
+        "w": "lleno",
+        "start": 2.352,
+        "end": 2.56
+      },
+      {
+        "w": "de",
+        "start": 2.587,
+        "end": 2.64
+      },
+      {
+        "w": "lugares",
+        "start": 2.69,
+        "end": 3.04
+      },
+      {
+        "w": "increíbles",
+        "start": 3.107,
+        "end": 3.76
+      },
+      {
+        "w": "esperándote!",
+        "start": 3.813,
+        "end": 4.64
+      }
+    ],
+    [
+      {
+        "w": "Descubre",
+        "start": 0,
+        "end": 0.56
+      },
+      {
+        "w": "la",
+        "start": 0.587,
+        "end": 0.64
+      },
+      {
+        "w": "magia",
+        "start": 0.7,
+        "end": 1.04
+      },
+      {
+        "w": "de",
+        "start": 1.067,
+        "end": 1.12
+      },
+      {
+        "w": "Colombia:",
+        "start": 1.173,
+        "end": 1.92
+      },
+      {
+        "w": "playas",
+        "start": 1.968,
+        "end": 2.24
+      },
+      {
+        "w": "paradisíacas,",
+        "start": 2.293,
+        "end": 3.36
+      },
+      {
+        "w": "montañas,",
+        "start": 3.424,
+        "end": 4.32
+      },
+      {
+        "w": "ciudades",
+        "start": 4.347,
+        "end": 4.8
+      },
+      {
+        "w": "fascinantes",
+        "start": 4.848,
+        "end": 5.52
+      },
+      {
+        "w": "y",
+        "start": 5.68,
+        "end": 5.84
+      },
+      {
+        "w": "experiencias",
+        "start": 5.897,
+        "end": 6.56
+      },
+      {
+        "w": "inolvidables.",
+        "start": 6.613,
+        "end": 7.6
+      }
+    ],
+    [
+      {
+        "w": "Explora",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "w": "el",
+        "start": 0.507,
+        "end": 0.56
+      },
+      {
+        "w": "Caribe",
+        "start": 0.62,
+        "end": 0.96
+      },
+      {
+        "w": "y",
+        "start": 1,
+        "end": 1.04
+      },
+      {
+        "w": "América:",
+        "start": 1.11,
+        "end": 1.92
+      },
+      {
+        "w": "desde",
+        "start": 1.96,
+        "end": 2.16
+      },
+      {
+        "w": "las",
+        "start": 2.2,
+        "end": 2.32
+      },
+      {
+        "w": "playas",
+        "start": 2.368,
+        "end": 2.64
+      },
+      {
+        "w": "de",
+        "start": 2.667,
+        "end": 2.72
+      },
+      {
+        "w": "Cancún",
+        "start": 2.784,
+        "end": 3.2
+      },
+      {
+        "w": "y",
+        "start": 3.28,
+        "end": 3.36
+      },
+      {
+        "w": "Punta",
+        "start": 3.4,
+        "end": 3.68
+      },
+      {
+        "w": "Cana",
+        "start": 3.72,
+        "end": 3.92
+      },
+      {
+        "w": "hasta",
+        "start": 3.987,
+        "end": 4.32
+      },
+      {
+        "w": "los",
+        "start": 4.36,
+        "end": 4.48
+      },
+      {
+        "w": "paisajes",
+        "start": 4.528,
+        "end": 5.04
+      },
+      {
+        "w": "de",
+        "start": 5.067,
+        "end": 5.12
+      },
+      {
+        "w": "Perú,",
+        "start": 5.18,
+        "end": 5.6
+      },
+      {
+        "w": "Brasil",
+        "start": 5.68,
+        "end": 6.16
+      },
+      {
+        "w": "y",
+        "start": 6.24,
+        "end": 6.32
+      },
+      {
+        "w": "las",
+        "start": 6.38,
+        "end": 6.56
+      },
+      {
+        "w": "grandes",
+        "start": 6.6,
+        "end": 6.88
+      },
+      {
+        "w": "ciudades",
+        "start": 6.933,
+        "end": 7.36
+      },
+      {
+        "w": "del",
+        "start": 7.4,
+        "end": 7.52
+      },
+      {
+        "w": "mundo.",
+        "start": 7.587,
+        "end": 8.08
+      }
+    ],
+    [
+      {
+        "w": "¿Sueñas",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "w": "con",
+        "start": 0.44,
+        "end": 0.56
+      },
+      {
+        "w": "Europa,",
+        "start": 0.64,
+        "end": 1.28
+      },
+      {
+        "w": "Asia",
+        "start": 1.376,
+        "end": 1.76
+      },
+      {
+        "w": "o",
+        "start": 1.84,
+        "end": 1.92
+      },
+      {
+        "w": "destinos",
+        "start": 1.984,
+        "end": 2.4
+      },
+      {
+        "w": "extraordinarios?",
+        "start": 2.451,
+        "end": 3.56
+      },
+      {
+        "w": "Hay",
+        "start": 3.61,
+        "end": 3.76
+      },
+      {
+        "w": "un",
+        "start": 3.787,
+        "end": 3.84
+      },
+      {
+        "w": "mundo",
+        "start": 3.893,
+        "end": 4.16
+      },
+      {
+        "w": "entero",
+        "start": 4.2,
+        "end": 4.56
+      },
+      {
+        "w": "esperando",
+        "start": 4.613,
+        "end": 4.96
+      },
+      {
+        "w": "convertirse",
+        "start": 5.01,
+        "end": 5.6
+      },
+      {
+        "w": "en",
+        "start": 5.627,
+        "end": 5.68
+      },
+      {
+        "w": "tu",
+        "start": 5.733,
+        "end": 5.84
+      },
+      {
+        "w": "próxima",
+        "start": 5.9,
+        "end": 6.32
+      },
+      {
+        "w": "aventura.",
+        "start": 6.36,
+        "end": 7.04
+      }
+    ],
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "Zentravelmed",
+        "start": 0.22,
+        "end": 1.12
+      },
+      {
+        "w": "te",
+        "start": 1.173,
+        "end": 1.28
+      },
+      {
+        "w": "ayudamos",
+        "start": 1.344,
+        "end": 1.84
+      },
+      {
+        "w": "a",
+        "start": 1.88,
+        "end": 1.92
+      },
+      {
+        "w": "encontrar",
+        "start": 1.96,
+        "end": 2.32
+      },
+      {
+        "w": "el",
+        "start": 2.347,
+        "end": 2.4
+      },
+      {
+        "w": "destino",
+        "start": 2.45,
+        "end": 2.8
+      },
+      {
+        "w": "ideal",
+        "start": 2.867,
+        "end": 3.2
+      },
+      {
+        "w": "y",
+        "start": 3.28,
+        "end": 3.36
+      },
+      {
+        "w": "planear",
+        "start": 3.424,
+        "end": 3.76
+      },
+      {
+        "w": "un",
+        "start": 3.813,
+        "end": 3.92
+      },
+      {
+        "w": "viaje",
+        "start": 3.98,
+        "end": 4.24
+      },
+      {
+        "w": "a",
+        "start": 4.28,
+        "end": 4.32
+      },
+      {
+        "w": "tu",
+        "start": 4.347,
+        "end": 4.4
+      },
+      {
+        "w": "medida.",
+        "start": 4.48,
+        "end": 5.04
+      },
+      {
+        "w": "Cuéntanos",
+        "start": 5.147,
+        "end": 5.76
+      },
+      {
+        "w": "dónde",
+        "start": 5.813,
+        "end": 6
+      },
+      {
+        "w": "quieres",
+        "start": 6.05,
+        "end": 6.4
+      },
+      {
+        "w": "ir.",
+        "start": 6.48,
+        "end": 6.72
+      },
+      {
+        "w": "¡Tu",
+        "start": 6.84,
+        "end": 7.04
+      },
+      {
+        "w": "próxima",
+        "start": 7.09,
+        "end": 7.44
+      },
+      {
+        "w": "aventura",
+        "start": 7.493,
+        "end": 8
+      },
+      {
+        "w": "comienza",
+        "start": 8.06,
+        "end": 8.48
+      },
+      {
+        "w": "aquí!",
+        "start": 8.544,
+        "end": 8.96
+      }
+    ]
+  ],
+  "voiceId": "yfUfwZTRubVrsUZWqzwp"
+}
