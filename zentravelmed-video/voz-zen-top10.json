@@ -1,0 +1,67 @@
+{
+  "nota": "Zen Travel Medellín (Zentravelmed) · Top 10 países con experiencias que parecen inventadas. Prompt maestro del usuario (prompts/README.md, 2026-12-02), aprobado: fotos reales de Wikimedia, voz masculina (Brian C.), 1080x1920, velocidad 1.25 para ~120 s sin recortar la narración. Ejecuta: npm run voz -- --video zen-top10",
+  "voz": "uCQe5kObQIjtylU0HL3m",
+  "voz_nombre": "Brian C. - Professional Latin Narrator (voz masculina pedida en el prompt)",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pantalla": {
+    "Sen Trável Med": "Zentravelmed",
+    "mil doscientas sesenta": "1.260",
+    "novecientos": "900",
+    "diez": "10"
+  },
+  "verificacion": "Fuentes del usuario (tabla del prompt) y comprobación propia el 2026-12-03: Horizontal Falls (mareas de más de 10 m, Broome Visitor Centre); Zhangjiajie (más de 3.000 picos de arenisca, gobierno de Hunan); Chocolate Hills (al menos 1.260 colinas, Love Philippines); monstruos de nieve de Zao (hielo y nieve sobre los árboles, JNTO); Deadvlei (árboles de unos 900 años según las fuentes turísticas más citadas; Wikipedia dice que murieron hace 600-700 años; conservados por la aridez); Vinicunca (minerales y sedimentos, peru.travel); lago Natron (hábitat de reproducción de millones de flamencos enanos); Caño Cristales (Macarenia clavigera); cuevas de hielo de Islandia (hielo compactado sin aire, Visit Iceland); Salar de Uyuni (efecto espejo con la capa de agua de la temporada de lluvias).",
+  "escenas": [
+    {
+      "pieza": "Intro",
+      "texto": "¿Sabías que existen lugares en nuestro planeta donde puedes caminar sobre un espejo infinito, contemplar montañas que parecen flotar y entrar en cuevas completamente azules? Hoy viajamos por diez países con experiencias que parecen inventadas."
+    },
+    {
+      "pieza": "10 · Australia",
+      "texto": "En Australia existen las Cataratas Horizontales. No son cascadas tradicionales: las enormes mareas empujan el agua a través de estrechos desfiladeros, creando rápidos que parecen cascadas acostadas."
+    },
+    {
+      "pieza": "9 · China",
+      "texto": "En Zhangjiajie encontrarás miles de columnas gigantes de piedra que se elevan entre la niebla. Algunas parecen montañas suspendidas en el aire."
+    },
+    {
+      "pieza": "8 · Filipinas",
+      "texto": "En Bohol existen más de mil doscientas sesenta colinas casi idénticas. Durante la temporada seca, el pasto cambia de verde a marrón y parecen gigantescas montañas de chocolate."
+    },
+    {
+      "pieza": "7 · Japón",
+      "texto": "En las montañas de Zao aparecen los llamados monstruos de nieve: árboles completamente cubiertos de hielo que adquieren formas gigantescas y misteriosas."
+    },
+    {
+      "pieza": "6 · Namibia",
+      "texto": "En Deadvlei puedes caminar entre árboles muertos de aproximadamente novecientos años, rodeados de dunas rojizas. El clima extremadamente seco ha conservado sus troncos durante siglos."
+    },
+    {
+      "pieza": "5 · Perú",
+      "texto": "En Perú existe una montaña que parece pintada a mano. Vinicunca muestra franjas naturales de diferentes colores, creadas por capas de minerales y sedimentos."
+    },
+    {
+      "pieza": "4 · Tanzania",
+      "texto": "El lago Natron es uno de los grandes refugios de reproducción de los flamencos enanos. Millones de estas aves encuentran aquí un ecosistema extraordinario en medio de un paisaje casi extraterrestre."
+    },
+    {
+      "pieza": "3 · Colombia",
+      "texto": "En Colombia tenemos Caño Cristales, un río que parece pintado de rojo, verde y amarillo. Sus colores aparecen gracias a una planta acuática que florece bajo determinadas condiciones."
+    },
+    {
+      "pieza": "2 · Islandia",
+      "texto": "En Islandia puedes entrar en cuevas naturales de hielo glaciar. Sus paredes adquieren tonalidades azules porque el hielo compactado ha perdido gran parte del aire que contiene la nieve."
+    },
+    {
+      "pieza": "1 · Bolivia",
+      "texto": "Y en el primer lugar está el Salar de Uyuni. Durante la temporada de lluvias, una fina capa de agua convierte el suelo en un espejo gigantesco que refleja el cielo. Es como caminar entre las nubes."
+    },
+    {
+      "pieza": "Cierre",
+      "texto": "El mundo está lleno de lugares que todavía pueden sorprenderte. Y lo mejor es que muchos están esperando por ti. ¿Cuál de estas experiencias vivirías primero? Cuéntanos en los comentarios y comienza a planear tu próxima aventura con Sen Trável Med. ¡El mundo te espera!"
+    }
+  ]
+}
