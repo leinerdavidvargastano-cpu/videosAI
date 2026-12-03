@@ -52,3 +52,19 @@ Reglas: no prometer rendimiento en juegos ni en apps sin pruebas; no inventar pr
 **Marca de agua:** logotipo de TanoSoft pequeño en una esquina, visible todo el video.
 **Reglas:** no inventar declaraciones de científicos; no afirmar que fue extraterrestre; separar hechos de hipótesis; nada genérico repetitivo; cada imagen ligada a su frase; sin silencios ni escenas vacías.
 **Recursos del usuario:** `OneDrive\Desktop\videos\tanosoft\videos\mistrios` (4 imágenes: foto aérea del Big Ear, la hoja original con el «Wow!», una antena con onda de radio ilustrada y la Tierra con la Vía Láctea ilustrada).
+
+## 2026-12-03 · TanoSoft · Git y GitHub: los dos aliados de todo programador
+
+**Formato:** 9:16, 1080 × 1920, 75–85 s, estética cinematográfica tecnológica. Voz masculina en español de Colombia, dinámica y cercana. Fotos y grabaciones reales + animaciones 2D + personajes 3D tipo muñequitos. Cambio de plano cada ~2 s, subtítulos grandes sincronizados, vinotinto y beige como acentos y marca de agua TanoSoft permanente.
+**Escenas (narración del usuario):**
+1. **El problema (0–9 s):** un cambio daña todo; «¿Y SI PUDIERAS VOLVER ATRÁS?».
+2. **Aparece Git (9–21 s):** máquina del tiempo; partidas de videojuego; «GIT = CONTROL DE VERSIONES».
+3. **Cómo funciona (21–38 s):** editor y terminal reales; `git add .`, `git commit -m "Primera versión"`, `git branch nueva-funcion`.
+4. **GitHub (38–52 s):** la nube; repositorio compartido; «GITHUB = COLABORACIÓN Y REPOSITORIOS EN LÍNEA».
+5. **La diferencia (52–62 s):** pantalla dividida; «GIT ≠ GITHUB».
+6. **Regalo (62–70 s):** tarjeta con `git init`, `git add`, `git commit` y `git push`, al menos 3 s; mostrar que push requiere un remoto.
+7. **Venta y cierre (70–82 s):** software a la medida; próximo video: por qué a los errores se les llama bugs; cierre TANOSOFT · TECNOLOGÍA Y PROGRAMACIÓN · SOFTWARE A TU MEDIDA.
+
+**Dirección:** grabaciones reales de código y terminal, personajes 3D, interfaces, ramas, commits y repositorios animados, partículas y conexiones, y al menos 5 transiciones (zoom, barrido, volteo, iris, cubo).
+**Reglas:** no confundir Git con GitHub, no mostrar comandos incorrectos, interfaces coherentes, no inventar funciones, no ponerse demasiado técnico, no deformar logos, no poner textos importantes detrás de los subtítulos.
+**Guion:** `zentravelmed-video/GUION-TANOSOFT-GIT.md`.
