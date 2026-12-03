@@ -68,3 +68,19 @@ Reglas: no prometer rendimiento en juegos ni en apps sin pruebas; no inventar pr
 **Dirección:** grabaciones reales de código y terminal, personajes 3D, interfaces, ramas, commits y repositorios animados, partículas y conexiones, y al menos 5 transiciones (zoom, barrido, volteo, iris, cubo).
 **Reglas:** no confundir Git con GitHub, no mostrar comandos incorrectos, interfaces coherentes, no inventar funciones, no ponerse demasiado técnico, no deformar logos, no poner textos importantes detrás de los subtítulos.
 **Guion:** `zentravelmed-video/GUION-TANOSOFT-GIT.md`.
+
+## 2026-12-03 · TanoSoft · React: el secreto detrás de las interfaces interactivas
+
+**Formato:** 9:16, 1080 × 1920, 75–85 s. Voz masculina en español de Colombia, profesional, dinámica y cercana. **Estilo B:** papel recortado, stop-motion a 12 fps, cintas, tarjetas y marcador, con grabaciones reales de código y animación 2D/3D. Vinotinto y beige como acentos, marca de agua TanoSoft permanente, música tecnológica moderna y SFX sincronizados.
+**Escenas (narración del usuario):**
+1. **Gancho (0–9 s):** página de papel con el botón COMPRAR; «¿QUÉ ES REACT?».
+2. **La explicación (9–22 s):** la página desarmada en tarjetas; el rompecabezas; «REACT = COMPONENTES REUTILIZABLES».
+3. **Componentes (22–34 s):** tienda en tarjetas (encabezado, menú, productos, botones, carrito); la misma tarjeta reutilizada; «UN COMPONENTE = UNA PIEZA DE TU INTERFAZ».
+4. **Props y State (34–49 s):** dos tarjetas con distintos datos; botón que sube la cantidad; «PROPS = INFORMACIÓN · STATE = DATOS QUE CAMBIAN».
+5. **El momento sorprendente (49–61 s):** contador; pantalla dividida código | resultado; «CAMBIAS EL ESTADO → REACT ACTUALIZA LA INTERFAZ».
+6. **Regalo (61–72 s):** hoja beige con el contador de `useState`, visible al menos 3 s, con la demostración funcionando.
+7. **Venta y cierre (72–83 s):** las tarjetas se vuelven tienda, panel y app; TANOSOFT · TECNOLOGÍA Y PROGRAMACIÓN · SOFTWARE A TU MEDIDA; próximo video: qué es una API.
+
+**Dirección:** papel recortado y stop-motion, editor de código real, ejemplos funcionales, al menos 5 transiciones y ambientes distintos (escritorio, cafetería, oficina, estudio tecnológico).
+**Reglas:** React es una biblioteca de JavaScript (no un lenguaje), componentes reutilizables, distinguir bien Props y State, `useState` como ejemplo, código funcional y coherente con la animación, no inventar características.
+**Guion:** `zentravelmed-video/GUION-TANOSOFT-REACT.md`.
