@@ -1,6 +1,12 @@
 # TanoSoft · Las funciones: escribe una vez, úsalo siempre (vertical 9:16, estilo C tipografía en movimiento)
 
-**Estado: BORRADOR (2026-12-03), esperando aprobación.**
+**Estado: PRODUCIDO (2026-12-03).** Aprobado con «Sí, hazlo». Video: `out/tanosoft-funciones-final.mp4` (1:36, −14 LUFS). Miniatura: `../miniaturas/funciones.png` (también es el cuadro 0).
+
+- **Lo que se usó:**
+  - fotos de Unsplash con licencia libre: la licuadora con mango (Andrea Niosi) para el gancho y la miniatura, y la licuadora con fresas (CGXL MEDIA). Van en `public/funciones/`, fuera del repo;
+  - **capturas del código corriendo de verdad en el navegador** (`consola-con`, `-sin`, `-saludar` y `-formas`). El Playground de MDN no ejecutaba el código en el navegador integrado, así que se hizo una página propia: corre cada ejemplo y muestra lo que devuelve con el formato de la consola de Chrome;
+  - música CC0 «Funky Groove» de code_box (freesound 566952), en `public/music/funky.mp3`.
+- **Cambio frente al borrador:** la duración. La voz quedó en 1.454 caracteres, pero a ese ritmo da 1:36 y no 1:20.
 
 - **Origen:** el usuario pidió «el siguiente video es de funciones».
 - **Promesas que cumple:**

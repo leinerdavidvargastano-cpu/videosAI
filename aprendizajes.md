@@ -207,3 +207,16 @@ Lo que se ha aprendido haciendo cada video, para que el próximo salga mejor y m
 - **Rompecabezas de papel:** si las fichas se dibujan en orden, las de después tapan las pestañas de las de antes y quedan cuatro cuadros. Se dibujan al revés, para que cada pestaña quede encima de la ficha vecina.
 - **Contar los clics contra el guion:** si el número arranca en 1 y hay tres clics, termina en 4. El guion decía 1 → 2 → 3: van dos clics.
 - **Duración:** 1.566 caracteres de voz → **1:31** con el regalo quieto (90 cuadros) y el aire final.
+
+## Las funciones (TanoSoft, estilo C tipografía, 2026-12-03)
+
+- **Capturas de consola cuando el Playground de MDN no corre:** en el navegador integrado, el Playground de MDN (`developer.mozilla.org/es/play`) no muestra nada en su consola, porque el código corre en un iframe de `mdnplay.dev` que no responde ahí. Solución: una página propia servida con `python -m http.server` (configuración `funciones-consola` en `launch.json`). La página ejecuta el código de verdad con `new Function(...)` y pinta cada llamada y lo que devolvió, con el formato de la consola de Chrome (`>` y `<·`). Se cambia de caso con `#con`, `#sin`, `#saludar` y `#formas`; se agranda con `document.body.style.zoom = "2"` y se recorta con ffmpeg (`crop=582:alto:12:12`).
+- **Revelar una captura fila por fila:** cada fila de la consola mide 42 px en la captura. Con `clipPath: inset(0 0 Npx 0)` se van mostrando la pregunta y la respuesta al ritmo de la voz («a Ana, a Juan»).
+- **Página editable desde fuera:** los editores del Playground de MDN son componentes `mdn-play-editor` dentro de `shadowRoot` y aceptan `editor.value = "…"`. Sirve para cargar código sin escribirlo tecla por tecla.
+- **Analogía que se repite en todo el video:** la licuadora (entra algo = parámetros, la prendes = la llamas, sale un jugo = `return`). Se dibuja con líneas (jarra, tapa, base, botón y cuchillas que giran) y vuelve en cada pieza: apagada cuando la función solo está escrita, prendida con `saludar()`, y con el vaso vacío cuando falta el `return`.
+- **El regalo con el mismo nombre tres veces:** las 3 formas se muestran como `sumar` para que se vea que son la misma función, con la nota «cada una por separado» (en un solo archivo, declarar `sumar` tres veces da error). En la prueba se usaron `sumar`, `sumar2` y `sumar3`.
+- **Música nueva:** «Funky Groove» de code_box (freesound 566952, CC0), encontrada con la API de Openverse y bajada 1,5 dB para igualarla con las demás (`public/music/funky.mp3`).
+- **Sin ligaduras en el código:** JetBrains Mono junta `=>` en una sola flecha (⇒) y quien empieza no la reconoce. En los bloques de código va `fontVariantLigatures: "none"`.
+- **La nota «al final» y el contador del estilo C** ocupan la esquina de arriba a la derecha (y 130–420). Los títulos grandes van de y 470 hacia abajo para no chocar.
+- **`Stretch` con dos palabras se partía en dos líneas** («MIL / USOS»); al kit se le agregó `whiteSpace: "nowrap"`.
+- **Duración:** 1.454 caracteres de voz → **1:36** con el regalo quieto (90 cuadros) y el aire final.

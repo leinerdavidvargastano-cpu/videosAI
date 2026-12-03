@@ -116,7 +116,7 @@ export const Stretch: React.FC<{ children: React.ReactNode; y: number; size: num
   const sx = interpolate(f - at, [0, 5, 60], [0.3, 1.15, 1.35], { ...clamp, easing: Easing.out(Easing.cubic) });
   const sy = interpolate(f - at, [0, 5, 60], [2, 0.9, 1], clamp);
   return (
-    <div style={{ position: "absolute", left: 540, top: y, translate: "-50% -50%", transform: `scale(${sx}, ${sy})`, fontFamily: heavy, fontSize: size, lineHeight: 0.85, color, textTransform: "uppercase" }}>
+    <div style={{ position: "absolute", left: 540, top: y, translate: "-50% -50%", transform: `scale(${sx}, ${sy})`, fontFamily: heavy, fontSize: size, lineHeight: 0.85, color, textTransform: "uppercase", whiteSpace: "nowrap" }}>
       {children}
     </div>
   );

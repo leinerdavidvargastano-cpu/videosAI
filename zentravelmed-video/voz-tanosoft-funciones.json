@@ -1,0 +1,61 @@
+{
+  "nota": "TanoSoft · Las funciones (serie de programación, 2026-12-03; guion aprobado con «Sí, hazlo»). Estilo C (tipografía en movimiento) + foto real de una licuadora + capturas del código corriendo en el navegador. 3 piezas; sorprende la 3.ª (sin return sale undefined). Regalo: comparación en una sola imagen (las 3 formas de escribir una función). Próximo: el primer mensaje de internet. Ejecuta: npm run voz -- --video tanosoft-funciones",
+  "voz": "uCQe5kObQIjtylU0HL3m",
+  "voz_nombre": "Brian C. - Professional Latin Narrator (voz fija de la serie TanoSoft)",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pantalla": {
+    "fánshon": "function",
+    "ritérn": "return",
+    "andefáind": "undefined",
+    "Yavascript": "JavaScript",
+    "Riáct": "React",
+    "lóguin": "LOGIN"
+  },
+  "verificacion": "Comprobado el 2026-12-03 (fuentes en GUION-TANOSOFT-FUNCIONES.md): MDN Functions (una función se define una vez y se ejecuta al llamarla con paréntesis), MDN return (sin return la función devuelve undefined), MDN Arrow functions (declaración, expresión y flecha); react.dev (un componente es una función de JavaScript). Todo el código se probó en Node y en el navegador: saludar('Ana') → 'Hola, Ana'; sin return → undefined; las 3 formas → 5. Próximo video: primer mensaje de ARPANET (1969), «LOGIN», el sistema se cayó antes de terminar la palabra (relato de Leonard Kleinrock, UCLA).",
+  "escenas": [
+    {
+      "pieza": "Gancho",
+      "texto": "¿Copias y pegas el mismo código una y otra vez? Hay una forma de escribirlo una vez y usarlo siempre: las funciones. Al final te dejo un resumen en una sola imagen para guardar."
+    },
+    {
+      "pieza": "Qué es",
+      "texto": "Una función es como una licuadora: le echas algo, la prendes y te devuelve un jugo. Son tres piezas, y la tercera es la que más se olvida."
+    },
+    {
+      "pieza": "1 · El nombre",
+      "texto": "Uno: el nombre. Escribes fánshon, un nombre como saludar, y entre llaves lo que hace. Ojo: escribirla no la ejecuta. Como la licuadora, no hace nada hasta que la prendes: la llamas por su nombre con paréntesis."
+    },
+    {
+      "pieza": "2 · Los parámetros",
+      "texto": "Dos: los parámetros, lo que le echas. Con saludar de nombre, la misma función saluda a Ana, a Juan o a quien le pases."
+    },
+    {
+      "pieza": "Seguir",
+      "texto": "¿Cuántas líneas te ahorrarías? Sigue a TanoSoft, que la tercera es la que más falla."
+    },
+    {
+      "pieza": "3 · Return",
+      "texto": "Tres: ritérn, el jugo que sale. Le devuelve el resultado a quien la llamó. Y si se te olvida, no sale ningún error: te responde andefáind, o sea, aquí no hay nada."
+    },
+    {
+      "pieza": "El puente",
+      "texto": "¿Y el contador de Riáct del video pasado? Ese componente era una función. Y la flechita del botón, también."
+    },
+    {
+      "pieza": "Regalo",
+      "texto": "El regalo: la misma función en las tres formas que vas a ver en Yavascript. Las tres dan cinco. Guárdala en tu galería."
+    },
+    {
+      "pieza": "Venta",
+      "texto": "Una función hace el trabajo una vez y te sirve siempre. Así es el software que creamos en TanoSoft: a la medida de tu negocio, para que lo de todos los días salga solo."
+    },
+    {
+      "pieza": "Próximo y cierre",
+      "texto": "En el próximo, por fin, la historia del primer mensaje de internet. Iban a escribir lóguin y el sistema se cayó antes de terminar la palabra. Sigue a TanoSoft para verla."
+    }
+  ]
+}
