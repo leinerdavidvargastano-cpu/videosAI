@@ -73,6 +73,7 @@ Frases de venta ya usadas: Señal Wow! → «En TanoSoft creemos que cada gran d
 | Dos millones cincuenta y un mil pesos: eso cuesta este PC completo. ¿Creías que necesitabas cuatro o cinco millones? | TanoSoft · PC de 2 millones |
 | ¡GTA 6 ya está aquí! Pero solo en consolas. Entonces, ¿qué PC deberíamos empezar a armar para estar listos? (texto del usuario) | TanoSoft · ¿Qué PC para GTA 6? |
 | En 1977, un radiotelescopio captó una señal procedente del espacio… Fue tan extraña que alguien escribió una sola palabra junto a ella: ¡Wow! (texto del usuario) | TanoSoft · La señal Wow! |
+| Imagina que estás programando y, después de horas de trabajo, haces un cambio que daña absolutamente todo. ¿Y si pudieras regresar a una versión anterior? (texto del usuario) | TanoSoft · Git y GitHub, los dos aliados |
 | ¿Impresora o fotocopiadora? Si elegís mal, terminás pagando de más en cada hoja. | EdayCopy · Impresora |
 | ¿Qué es mejor? Estas dos fotocopiadoras pequeñas imprimen igual de rápido… pero una cuesta más. | EdayCopy · M 2701 vs IM 2702 |
 | ¿Comprar una fotocopiadora es de verdad más barato que alquilarla? | EdayCopy · Comprar o alquilar |

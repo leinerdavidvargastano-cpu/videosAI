@@ -1,0 +1,1286 @@
+{
+  "seconds": [
+    13.76,
+    13.52,
+    15.44,
+    4,
+    14.8,
+    12.32,
+    10.64,
+    16.16
+  ],
+  "words": [
+    [
+      {
+        "w": "Imagina",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "w": "que",
+        "start": 0.5,
+        "end": 0.56
+      },
+      {
+        "w": "estás",
+        "start": 0.6,
+        "end": 0.88
+      },
+      {
+        "w": "programando",
+        "start": 0.92,
+        "end": 1.52
+      },
+      {
+        "w": "y,",
+        "start": 1.64,
+        "end": 1.84
+      },
+      {
+        "w": "después",
+        "start": 1.9,
+        "end": 2.32
+      },
+      {
+        "w": "de",
+        "start": 2.347,
+        "end": 2.4
+      },
+      {
+        "w": "horas",
+        "start": 2.453,
+        "end": 2.72
+      },
+      {
+        "w": "de",
+        "start": 2.747,
+        "end": 2.8
+      },
+      {
+        "w": "trabajo,",
+        "start": 2.86,
+        "end": 3.52
+      },
+      {
+        "w": "haces",
+        "start": 3.56,
+        "end": 3.84
+      },
+      {
+        "w": "un",
+        "start": 3.893,
+        "end": 4
+      },
+      {
+        "w": "cambio",
+        "start": 4.046,
+        "end": 4.32
+      },
+      {
+        "w": "que",
+        "start": 4.38,
+        "end": 4.56
+      },
+      {
+        "w": "daña",
+        "start": 4.64,
+        "end": 4.88
+      },
+      {
+        "w": "absolutamente",
+        "start": 4.98,
+        "end": 6.08
+      },
+      {
+        "w": "todo.",
+        "start": 6.16,
+        "end": 6.6
+      },
+      {
+        "w": "¿Y",
+        "start": 6.66,
+        "end": 6.8
+      },
+      {
+        "w": "si",
+        "start": 6.853,
+        "end": 6.96
+      },
+      {
+        "w": "pudieras",
+        "start": 7,
+        "end": 7.44
+      },
+      {
+        "w": "regresar",
+        "start": 7.48,
+        "end": 7.92
+      },
+      {
+        "w": "a",
+        "start": 7.96,
+        "end": 8
+      },
+      {
+        "w": "una",
+        "start": 8.06,
+        "end": 8.24
+      },
+      {
+        "w": "versión",
+        "start": 8.29,
+        "end": 8.64
+      },
+      {
+        "w": "anterior",
+        "start": 8.684,
+        "end": 9.04
+      },
+      {
+        "w": "de",
+        "start": 9.093,
+        "end": 9.2
+      },
+      {
+        "w": "tu",
+        "start": 9.253,
+        "end": 9.36
+      },
+      {
+        "w": "proyecto?",
+        "start": 9.413,
+        "end": 10.32
+      },
+      {
+        "w": "Al",
+        "start": 10.373,
+        "end": 10.48
+      },
+      {
+        "w": "final",
+        "start": 10.52,
+        "end": 10.72
+      },
+      {
+        "w": "te",
+        "start": 10.773,
+        "end": 10.88
+      },
+      {
+        "w": "regalo",
+        "start": 10.92,
+        "end": 11.28
+      },
+      {
+        "w": "cuatro",
+        "start": 11.337,
+        "end": 11.68
+      },
+      {
+        "w": "comandos",
+        "start": 11.72,
+        "end": 12.16
+      },
+      {
+        "w": "que",
+        "start": 12.22,
+        "end": 12.4
+      },
+      {
+        "w": "vas",
+        "start": 12.46,
+        "end": 12.64
+      },
+      {
+        "w": "a",
+        "start": 12.68,
+        "end": 12.72
+      },
+      {
+        "w": "usar",
+        "start": 12.8,
+        "end": 13.12
+      },
+      {
+        "w": "siempre.",
+        "start": 13.19,
+        "end": 13.76
+      }
+    ],
+    [
+      {
+        "w": "Aquí",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "w": "entra",
+        "start": 0.387,
+        "end": 0.72
+      },
+      {
+        "w": "Git.",
+        "start": 0.76,
+        "end": 1.44
+      },
+      {
+        "w": "Es",
+        "start": 1.493,
+        "end": 1.6
+      },
+      {
+        "w": "un",
+        "start": 1.653,
+        "end": 1.76
+      },
+      {
+        "w": "sistema",
+        "start": 1.81,
+        "end": 2.16
+      },
+      {
+        "w": "de",
+        "start": 2.213,
+        "end": 2.32
+      },
+      {
+        "w": "control",
+        "start": 2.36,
+        "end": 2.64
+      },
+      {
+        "w": "de",
+        "start": 2.667,
+        "end": 2.72
+      },
+      {
+        "w": "versiones",
+        "start": 2.79,
+        "end": 3.36
+      },
+      {
+        "w": "que",
+        "start": 3.44,
+        "end": 3.68
+      },
+      {
+        "w": "registra",
+        "start": 3.737,
+        "end": 4.16
+      },
+      {
+        "w": "los",
+        "start": 4.2,
+        "end": 4.32
+      },
+      {
+        "w": "cambios",
+        "start": 4.37,
+        "end": 4.72
+      },
+      {
+        "w": "de",
+        "start": 4.747,
+        "end": 4.8
+      },
+      {
+        "w": "tu",
+        "start": 4.853,
+        "end": 4.96
+      },
+      {
+        "w": "proyecto.",
+        "start": 5.022,
+        "end": 5.92
+      },
+      {
+        "w": "Es",
+        "start": 5.973,
+        "end": 6.08
+      },
+      {
+        "w": "como",
+        "start": 6.128,
+        "end": 6.32
+      },
+      {
+        "w": "guardar",
+        "start": 6.36,
+        "end": 6.64
+      },
+      {
+        "w": "diferentes",
+        "start": 6.691,
+        "end": 7.2
+      },
+      {
+        "w": "partidas",
+        "start": 7.264,
+        "end": 7.76
+      },
+      {
+        "w": "de",
+        "start": 7.813,
+        "end": 7.92
+      },
+      {
+        "w": "un",
+        "start": 7.947,
+        "end": 8
+      },
+      {
+        "w": "videojuego:",
+        "start": 8.067,
+        "end": 9.12
+      },
+      {
+        "w": "puedes",
+        "start": 9.154,
+        "end": 9.36
+      },
+      {
+        "w": "consultar",
+        "start": 9.416,
+        "end": 9.92
+      },
+      {
+        "w": "versiones",
+        "start": 9.96,
+        "end": 10.32
+      },
+      {
+        "w": "anteriores",
+        "start": 10.38,
+        "end": 10.96
+      },
+      {
+        "w": "y",
+        "start": 11.08,
+        "end": 11.2
+      },
+      {
+        "w": "recuperar",
+        "start": 11.27,
+        "end": 11.84
+      },
+      {
+        "w": "el",
+        "start": 11.867,
+        "end": 11.92
+      },
+      {
+        "w": "estado",
+        "start": 11.989,
+        "end": 12.4
+      },
+      {
+        "w": "que",
+        "start": 12.44,
+        "end": 12.56
+      },
+      {
+        "w": "necesitas.",
+        "start": 12.613,
+        "end": 13.52
+      }
+    ],
+    [
+      {
+        "w": "Por",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "ejemplo,",
+        "start": 0.14,
+        "end": 0.96
+      },
+      {
+        "w": "modificas",
+        "start": 1.02,
+        "end": 1.6
+      },
+      {
+        "w": "tu",
+        "start": 1.627,
+        "end": 1.68
+      },
+      {
+        "w": "código,",
+        "start": 1.749,
+        "end": 2.48
+      },
+      {
+        "w": "utilizas",
+        "start": 2.56,
+        "end": 3.28
+      },
+      {
+        "w": "Git Add",
+        "start": 3.4,
+        "end": 3.92
+      },
+      {
+        "w": "para",
+        "start": 3.984,
+        "end": 4.24
+      },
+      {
+        "w": "preparar",
+        "start": 4.286,
+        "end": 4.64
+      },
+      {
+        "w": "los",
+        "start": 4.7,
+        "end": 4.88
+      },
+      {
+        "w": "cambios",
+        "start": 4.94,
+        "end": 5.36
+      },
+      {
+        "w": "y",
+        "start": 5.6,
+        "end": 5.84
+      },
+      {
+        "w": "Git Commit",
+        "start": 5.92,
+        "end": 6.56
+      },
+      {
+        "w": "para",
+        "start": 6.624,
+        "end": 6.88
+      },
+      {
+        "w": "guardar",
+        "start": 6.92,
+        "end": 7.2
+      },
+      {
+        "w": "una",
+        "start": 7.26,
+        "end": 7.44
+      },
+      {
+        "w": "nueva",
+        "start": 7.493,
+        "end": 7.76
+      },
+      {
+        "w": "versión.",
+        "start": 7.82,
+        "end": 8.32
+      },
+      {
+        "w": "Si",
+        "start": 8.533,
+        "end": 8.96
+      },
+      {
+        "w": "quieres",
+        "start": 8.99,
+        "end": 9.2
+      },
+      {
+        "w": "trabajar",
+        "start": 9.244,
+        "end": 9.6
+      },
+      {
+        "w": "en",
+        "start": 9.653,
+        "end": 9.76
+      },
+      {
+        "w": "una",
+        "start": 9.8,
+        "end": 9.92
+      },
+      {
+        "w": "función",
+        "start": 9.98,
+        "end": 10.4
+      },
+      {
+        "w": "diferente,",
+        "start": 10.456,
+        "end": 11.36
+      },
+      {
+        "w": "puedes",
+        "start": 11.394,
+        "end": 11.6
+      },
+      {
+        "w": "crear",
+        "start": 11.653,
+        "end": 11.92
+      },
+      {
+        "w": "una",
+        "start": 11.96,
+        "end": 12.08
+      },
+      {
+        "w": "rama",
+        "start": 12.16,
+        "end": 12.48
+      },
+      {
+        "w": "sin",
+        "start": 12.56,
+        "end": 12.8
+      },
+      {
+        "w": "alterar",
+        "start": 12.853,
+        "end": 13.2
+      },
+      {
+        "w": "directamente",
+        "start": 13.246,
+        "end": 14
+      },
+      {
+        "w": "la",
+        "start": 14.08,
+        "end": 14.24
+      },
+      {
+        "w": "versión",
+        "start": 14.3,
+        "end": 14.72
+      },
+      {
+        "w": "principal.",
+        "start": 14.784,
+        "end": 15.44
+      }
+    ],
+    [
+      {
+        "w": "¿Te",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "está",
+        "start": 0.128,
+        "end": 0.32
+      },
+      {
+        "w": "sirviendo?",
+        "start": 0.38,
+        "end": 1.2
+      },
+      {
+        "w": "Sigue",
+        "start": 1.24,
+        "end": 1.52
+      },
+      {
+        "w": "a",
+        "start": 1.56,
+        "end": 1.6
+      },
+      {
+        "w": "TanoSoft,",
+        "start": 1.64,
+        "end": 2.48
+      },
+      {
+        "w": "que",
+        "start": 2.5,
+        "end": 2.56
+      },
+      {
+        "w": "ahora",
+        "start": 2.627,
+        "end": 2.96
+      },
+      {
+        "w": "viene",
+        "start": 3.027,
+        "end": 3.36
+      },
+      {
+        "w": "la",
+        "start": 3.387,
+        "end": 3.44
+      },
+      {
+        "w": "nube.",
+        "start": 3.52,
+        "end": 4
+      }
+    ],
+    [
+      {
+        "w": "Pero",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "w": "¿dónde",
+        "start": 0.4,
+        "end": 0.72
+      },
+      {
+        "w": "compartes",
+        "start": 0.78,
+        "end": 1.36
+      },
+      {
+        "w": "tu",
+        "start": 1.387,
+        "end": 1.44
+      },
+      {
+        "w": "proyecto",
+        "start": 1.502,
+        "end": 2
+      },
+      {
+        "w": "con",
+        "start": 2.06,
+        "end": 2.24
+      },
+      {
+        "w": "otros",
+        "start": 2.307,
+        "end": 2.64
+      },
+      {
+        "w": "desarrolladores?",
+        "start": 2.688,
+        "end": 3.6
+      },
+      {
+        "w": "Aquí",
+        "start": 3.76,
+        "end": 4.4
+      },
+      {
+        "w": "aparece",
+        "start": 4.493,
+        "end": 5.12
+      },
+      {
+        "w": "GitHub.",
+        "start": 5.2,
+        "end": 5.92
+      },
+      {
+        "w": "Es",
+        "start": 6.053,
+        "end": 6.32
+      },
+      {
+        "w": "una",
+        "start": 6.36,
+        "end": 6.48
+      },
+      {
+        "w": "plataforma",
+        "start": 6.531,
+        "end": 7.04
+      },
+      {
+        "w": "donde",
+        "start": 7.08,
+        "end": 7.28
+      },
+      {
+        "w": "puedes",
+        "start": 7.337,
+        "end": 7.68
+      },
+      {
+        "w": "alojar",
+        "start": 7.72,
+        "end": 8
+      },
+      {
+        "w": "repositorios",
+        "start": 8.053,
+        "end": 8.8
+      },
+      {
+        "w": "Git,",
+        "start": 8.84,
+        "end": 9.44
+      },
+      {
+        "w": "colaborar",
+        "start": 9.49,
+        "end": 9.92
+      },
+      {
+        "w": "con",
+        "start": 9.98,
+        "end": 10.16
+      },
+      {
+        "w": "otras",
+        "start": 10.213,
+        "end": 10.48
+      },
+      {
+        "w": "personas,",
+        "start": 10.551,
+        "end": 11.36
+      },
+      {
+        "w": "revisar",
+        "start": 11.427,
+        "end": 11.84
+      },
+      {
+        "w": "cambios",
+        "start": 11.91,
+        "end": 12.4
+      },
+      {
+        "w": "y",
+        "start": 12.52,
+        "end": 12.64
+      },
+      {
+        "w": "organizar",
+        "start": 12.693,
+        "end": 13.28
+      },
+      {
+        "w": "el",
+        "start": 13.333,
+        "end": 13.44
+      },
+      {
+        "w": "desarrollo",
+        "start": 13.491,
+        "end": 14
+      },
+      {
+        "w": "de",
+        "start": 14.053,
+        "end": 14.16
+      },
+      {
+        "w": "software.",
+        "start": 14.213,
+        "end": 14.8
+      }
+    ],
+    [
+      {
+        "w": "¡Ojo",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "w": "con",
+        "start": 0.38,
+        "end": 0.56
+      },
+      {
+        "w": "esto!",
+        "start": 0.624,
+        "end": 0.96
+      },
+      {
+        "w": "Git",
+        "start": 1.16,
+        "end": 1.6
+      },
+      {
+        "w": "es",
+        "start": 1.733,
+        "end": 2
+      },
+      {
+        "w": "la",
+        "start": 2.027,
+        "end": 2.08
+      },
+      {
+        "w": "herramienta",
+        "start": 2.131,
+        "end": 2.72
+      },
+      {
+        "w": "que",
+        "start": 2.74,
+        "end": 2.8
+      },
+      {
+        "w": "controla",
+        "start": 2.86,
+        "end": 3.36
+      },
+      {
+        "w": "las",
+        "start": 3.4,
+        "end": 3.52
+      },
+      {
+        "w": "versiones.",
+        "start": 3.58,
+        "end": 4.24
+      },
+      {
+        "w": "GitHub",
+        "start": 4.44,
+        "end": 5.12
+      },
+      {
+        "w": "es",
+        "start": 5.227,
+        "end": 5.44
+      },
+      {
+        "w": "una",
+        "start": 5.48,
+        "end": 5.6
+      },
+      {
+        "w": "plataforma",
+        "start": 5.651,
+        "end": 6.16
+      },
+      {
+        "w": "que",
+        "start": 6.18,
+        "end": 6.24
+      },
+      {
+        "w": "utiliza",
+        "start": 6.3,
+        "end": 6.72
+      },
+      {
+        "w": "Git",
+        "start": 6.8,
+        "end": 7.12
+      },
+      {
+        "w": "para",
+        "start": 7.184,
+        "end": 7.44
+      },
+      {
+        "w": "alojar",
+        "start": 7.5,
+        "end": 7.84
+      },
+      {
+        "w": "proyectos",
+        "start": 7.904,
+        "end": 8.48
+      },
+      {
+        "w": "y",
+        "start": 8.56,
+        "end": 8.64
+      },
+      {
+        "w": "facilitar",
+        "start": 8.7,
+        "end": 9.28
+      },
+      {
+        "w": "el",
+        "start": 9.307,
+        "end": 9.36
+      },
+      {
+        "w": "trabajo",
+        "start": 9.43,
+        "end": 9.92
+      },
+      {
+        "w": "colaborativo.",
+        "start": 9.98,
+        "end": 10.88
+      },
+      {
+        "w": "No",
+        "start": 11.067,
+        "end": 11.44
+      },
+      {
+        "w": "son",
+        "start": 11.5,
+        "end": 11.68
+      },
+      {
+        "w": "lo",
+        "start": 11.733,
+        "end": 11.84
+      },
+      {
+        "w": "mismo.",
+        "start": 11.92,
+        "end": 12.32
+      }
+    ],
+    [
+      {
+        "w": "El",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "regalo:",
+        "start": 0.14,
+        "end": 0.64
+      },
+      {
+        "w": "guarda",
+        "start": 0.731,
+        "end": 1.28
+      },
+      {
+        "w": "estos",
+        "start": 1.333,
+        "end": 1.6
+      },
+      {
+        "w": "cuatro",
+        "start": 1.634,
+        "end": 1.84
+      },
+      {
+        "w": "comandos",
+        "start": 1.9,
+        "end": 2.4
+      },
+      {
+        "w": "porque",
+        "start": 2.446,
+        "end": 2.72
+      },
+      {
+        "w": "te",
+        "start": 2.773,
+        "end": 2.88
+      },
+      {
+        "w": "servirán",
+        "start": 2.928,
+        "end": 3.36
+      },
+      {
+        "w": "muchísimo",
+        "start": 3.408,
+        "end": 3.84
+      },
+      {
+        "w": "cuando",
+        "start": 3.886,
+        "end": 4.16
+      },
+      {
+        "w": "empieces",
+        "start": 4.2,
+        "end": 4.64
+      },
+      {
+        "w": "a",
+        "start": 4.68,
+        "end": 4.72
+      },
+      {
+        "w": "programar.",
+        "start": 4.77,
+        "end": 5.56
+      },
+      {
+        "w": "Eso",
+        "start": 5.7,
+        "end": 6
+      },
+      {
+        "w": "sí:",
+        "start": 6.053,
+        "end": 6.64
+      },
+      {
+        "w": "para",
+        "start": 6.672,
+        "end": 6.8
+      },
+      {
+        "w": "usar",
+        "start": 6.848,
+        "end": 7.04
+      },
+      {
+        "w": "push,",
+        "start": 7.12,
+        "end": 7.68
+      },
+      {
+        "w": "primero",
+        "start": 7.72,
+        "end": 8
+      },
+      {
+        "w": "conectas",
+        "start": 8.046,
+        "end": 8.4
+      },
+      {
+        "w": "tu",
+        "start": 8.453,
+        "end": 8.56
+      },
+      {
+        "w": "proyecto",
+        "start": 8.604,
+        "end": 8.96
+      },
+      {
+        "w": "a",
+        "start": 9.04,
+        "end": 9.12
+      },
+      {
+        "w": "un",
+        "start": 9.147,
+        "end": 9.2
+      },
+      {
+        "w": "repositorio",
+        "start": 9.28,
+        "end": 10.08
+      },
+      {
+        "w": "remoto.",
+        "start": 10.12,
+        "end": 10.64
+      }
+    ],
+    [
+      {
+        "w": "Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "si",
+        "start": 0.133,
+        "end": 0.24
+      },
+      {
+        "w": "tu",
+        "start": 0.293,
+        "end": 0.4
+      },
+      {
+        "w": "negocio",
+        "start": 0.46,
+        "end": 0.88
+      },
+      {
+        "w": "necesita",
+        "start": 0.951,
+        "end": 1.52
+      },
+      {
+        "w": "un",
+        "start": 1.573,
+        "end": 1.68
+      },
+      {
+        "w": "sistema,",
+        "start": 1.74,
+        "end": 2.32
+      },
+      {
+        "w": "una",
+        "start": 2.38,
+        "end": 2.56
+      },
+      {
+        "w": "plataforma",
+        "start": 2.618,
+        "end": 3.2
+      },
+      {
+        "w": "o",
+        "start": 3.32,
+        "end": 3.44
+      },
+      {
+        "w": "una",
+        "start": 3.48,
+        "end": 3.6
+      },
+      {
+        "w": "aplicación",
+        "start": 3.658,
+        "end": 4.24
+      },
+      {
+        "w": "diseñada",
+        "start": 4.293,
+        "end": 4.72
+      },
+      {
+        "w": "para",
+        "start": 4.768,
+        "end": 4.96
+      },
+      {
+        "w": "sus",
+        "start": 5,
+        "end": 5.12
+      },
+      {
+        "w": "necesidades,",
+        "start": 5.173,
+        "end": 6.24
+      },
+      {
+        "w": "en",
+        "start": 6.293,
+        "end": 6.4
+      },
+      {
+        "w": "TanoSoft",
+        "start": 6.44,
+        "end": 7.04
+      },
+      {
+        "w": "desarrollamos",
+        "start": 7.104,
+        "end": 7.92
+      },
+      {
+        "w": "software",
+        "start": 7.964,
+        "end": 8.32
+      },
+      {
+        "w": "a",
+        "start": 8.36,
+        "end": 8.4
+      },
+      {
+        "w": "tu",
+        "start": 8.453,
+        "end": 8.56
+      },
+      {
+        "w": "medida.",
+        "start": 8.629,
+        "end": 9.12
+      },
+      {
+        "w": "Síguenos,",
+        "start": 9.36,
+        "end": 10.08
+      },
+      {
+        "w": "porque",
+        "start": 10.114,
+        "end": 10.32
+      },
+      {
+        "w": "en",
+        "start": 10.347,
+        "end": 10.4
+      },
+      {
+        "w": "el",
+        "start": 10.427,
+        "end": 10.48
+      },
+      {
+        "w": "próximo",
+        "start": 10.53,
+        "end": 10.88
+      },
+      {
+        "w": "video",
+        "start": 10.947,
+        "end": 11.28
+      },
+      {
+        "w": "descubrirás",
+        "start": 11.344,
+        "end": 12
+      },
+      {
+        "w": "por",
+        "start": 12.04,
+        "end": 12.16
+      },
+      {
+        "w": "qué",
+        "start": 12.2,
+        "end": 12.32
+      },
+      {
+        "w": "el",
+        "start": 12.347,
+        "end": 12.4
+      },
+      {
+        "w": "primer",
+        "start": 12.457,
+        "end": 12.8
+      },
+      {
+        "w": "mensaje",
+        "start": 12.85,
+        "end": 13.2
+      },
+      {
+        "w": "de",
+        "start": 13.227,
+        "end": 13.28
+      },
+      {
+        "w": "internet",
+        "start": 13.342,
+        "end": 13.84
+      },
+      {
+        "w": "se",
+        "start": 13.973,
+        "end": 14.24
+      },
+      {
+        "w": "cayó",
+        "start": 14.32,
+        "end": 14.64
+      },
+      {
+        "w": "en",
+        "start": 14.667,
+        "end": 14.72
+      },
+      {
+        "w": "la",
+        "start": 14.773,
+        "end": 14.88
+      },
+      {
+        "w": "segunda",
+        "start": 14.95,
+        "end": 15.44
+      },
+      {
+        "w": "letra.",
+        "start": 15.533,
+        "end": 16.16
+      }
+    ]
+  ],
+  "voiceId": "uCQe5kObQIjtylU0HL3m"
+}

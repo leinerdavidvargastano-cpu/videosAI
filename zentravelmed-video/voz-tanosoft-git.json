@@ -1,0 +1,52 @@
+{
+  "nota": "TanoSoft · Git y GitHub: los dos aliados de todo programador (prompt maestro del usuario, 2026-12-03; guion aprobado con «Sí, hazlo»). Serie de programación, estilo A (muñequitos 3D) + fotos reales + terminal real. Regalo: los 4 comandos. Próximo: el primer mensaje de internet (curiosidades). Ejecuta: npm run voz -- --video tanosoft-git",
+  "voz": "uCQe5kObQIjtylU0HL3m",
+  "voz_nombre": "Brian C. - Professional Latin Narrator (voz fija de la serie TanoSoft)",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pantalla": {
+    "Guitjab": "GitHub",
+    "Guit Ad": "Git Add",
+    "Guit Comit": "Git Commit",
+    "Guit": "Git",
+    "púsh": "push"
+  },
+  "verificacion": "Comprobado el 2026-12-03 con la documentación oficial (git-scm.com y docs.github.com; fuentes en GUION-TANOSOFT-GIT.md). git add prepara cambios; git commit guarda una versión; git branch crea la rama sin cambiarse a ella (git switch); git init crea un repositorio; git push envía commits a un remoto configurado (git remote add origin <url>). GitHub aloja repositorios Git para colaborar y revisar cambios; Git y GitHub no son lo mismo.",
+  "escenas": [
+    {
+      "pieza": "El problema",
+      "texto": "Imagina que estás programando y, después de horas de trabajo, haces un cambio que daña absolutamente todo. ¿Y si pudieras regresar a una versión anterior de tu proyecto? Al final te regalo cuatro comandos que vas a usar siempre."
+    },
+    {
+      "pieza": "Aparece Git",
+      "texto": "Aquí entra Guit. Es un sistema de control de versiones que registra los cambios de tu proyecto. Es como guardar diferentes partidas de un videojuego: puedes consultar versiones anteriores y recuperar el estado que necesitas."
+    },
+    {
+      "pieza": "Cómo funciona",
+      "texto": "Por ejemplo, modificas tu código, utilizas Guit Ad para preparar los cambios y Guit Comit para guardar una nueva versión. Si quieres trabajar en una función diferente, puedes crear una rama sin alterar directamente la versión principal."
+    },
+    {
+      "pieza": "Seguir",
+      "texto": "¿Te está sirviendo? Sigue a TanoSoft, que ahora viene la nube."
+    },
+    {
+      "pieza": "GitHub",
+      "texto": "Pero ¿dónde compartes tu proyecto con otros desarrolladores? Aquí aparece Guitjab. Es una plataforma donde puedes alojar repositorios Guit, colaborar con otras personas, revisar cambios y organizar el desarrollo de software."
+    },
+    {
+      "pieza": "La diferencia",
+      "texto": "¡Ojo con esto! Guit es la herramienta que controla las versiones. Guitjab es una plataforma que utiliza Guit para alojar proyectos y facilitar el trabajo colaborativo. No son lo mismo."
+    },
+    {
+      "pieza": "Regalo",
+      "texto": "El regalo: guarda estos cuatro comandos porque te servirán muchísimo cuando empieces a programar. Eso sí: para usar púsh, primero conectas tu proyecto a un repositorio remoto."
+    },
+    {
+      "pieza": "Venta y cierre",
+      "texto": "Y si tu negocio necesita un sistema, una plataforma o una aplicación diseñada para sus necesidades, en TanoSoft desarrollamos software a tu medida. Síguenos, porque en el próximo video descubrirás por qué el primer mensaje de internet se cayó en la segunda letra."
+    }
+  ]
+}

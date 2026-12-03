@@ -1,6 +1,8 @@
 # TanoSoft · Git y GitHub: los dos aliados de todo programador (vertical 9:16)
 
-**Estado: BORRADOR (2026-12-03), esperando aprobación.**
+**Estado: PRODUCIDO (2026-12-03).** Aprobado con «Sí, hazlo». Video: `out/tanosoft-git-final.mp4` (**1:31**, 2744 cuadros). Miniatura: `miniaturas/git.png`. Música: «Circuit Synthwave» de Doctor_Dreamchip (Freesound 460357, CC0), en `public/music/circuit.mp3`.
+
+**Lo que se decidió:** se dejó el texto completo (con la voz real dura ~1:31, no 1:47) · cierre: el primer mensaje de internet (el video del bug ya existe) · la rama se llama `master`, como la crea Git en este computador.
 
 - **Origen:** prompt maestro del 2026-12-03, guardado en `prompts/README.md`. Fuentes del usuario: `videos/tanosoft/videos/git y github` (4 imágenes).
 - **No es el mismo video de antes.** El primero de TanoSoft (`GUION-TANOSOFT.md`, ~41 s) ya habló de Git y GitHub. Este es más largo y enseña los comandos. Ninguna frase del primero se repite: allá Git era «una máquina del tiempo para el código»; aquí la voz usa la comparación del prompt, «guardar partidas de un videojuego». La máquina del tiempo queda solo en la imagen, como pide la escena 2.
@@ -84,3 +86,10 @@ Las salidas de la terminal se van a copiar de **comandos reales** ejecutados en 
   - escena 4: dejar solo «alojar repositorios y colaborar»;
   - escena 7: quitar «una plataforma».
 - **Por defecto se deja el texto completo (~1:47)**, como se hizo en el video Wow.
+
+## Producción
+
+- Fotos (fuera del repo, en `public/git/`): `noche.jpg` (@afgprogrammer / Unsplash), `portatil.jpg` (@ricaros / Unsplash), `monitores.jpg` (@max_duz / Unsplash, sin usar), `gitkraken.jpg` y `equipo.jpg` (del usuario), `git-icon.png` (Jason Long, CC BY 3.0) y `github-mark.png` (GitHub Octicons, MIT).
+- Salidas de terminal: comandos reales con git 2.56 en Windows.
+- Transiciones entre escenas: zoom, barrido (wipe/whip), volteo, iris, cubo y reloj; cortes duros dentro de cada escena.
+- Render: `npx remotion render TanoSoft-Git out/tanosoft-git.mp4 --concurrency=4 --gl=angle`, luego loudnorm (−14 LUFS) → `out/tanosoft-git-final.mp4`.
