@@ -70,6 +70,7 @@ import { ZenCuriosidades1, MiniZenCuriosidades1 } from "./marathon/curiosidades1
 import { ZenTop10, MiniZenTop10 } from "./marathon/top10";
 import { ZenInicio, MiniZenInicio } from "./marathon/inicio";
 import { ZenDestinos, MiniZenDestinos } from "./marathon/destinos";
+import { ZenColombia, MiniZenColombia } from "./marathon/colombia";
 import { MiniLogos, TanoLogos } from "./tanosoft/serie/logos";
 import { MiniAlgoritmo, MiniApis, MiniFrontBack, MiniGit, MiniHtml, MiniLed, MiniPrimer, MiniPyJs, MiniSql } from "./tanosoft/serie/miniaturas";
 import { withCover } from "./tanosoft/serie/Miniatura";
@@ -201,6 +202,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="Zen-Top10" component={withCover(ZenTop10.Component, MiniZenTop10)} width={1080} height={1920} fps={30} durationInFrames={ZenTop10.total} />
       <Composition id="Zen-Inicio" component={withCover(ZenInicio.Component, MiniZenInicio)} width={1080} height={1920} fps={30} durationInFrames={ZenInicio.total} />
       <Composition id="Zen-Destinos" component={withCover(ZenDestinos.Component, MiniZenDestinos)} width={1080} height={1920} fps={30} durationInFrames={ZenDestinos.total} />
+      <Composition id="Zen-Colombia" component={withCover(ZenColombia.Component, MiniZenColombia)} width={1080} height={1920} fps={30} durationInFrames={ZenColombia.total} />
       <Composition id="TanoSoft-Logos" component={withCover(TanoLogos.Component, MiniLogos)} width={1080} height={1920} fps={30} durationInFrames={TanoLogos.total} />
       <Folder name="Miniaturas-TanoSoft">
         <Still id="Miniatura-GitGitHub" component={MiniGit} width={1080} height={1920} />
@@ -221,6 +223,7 @@ export const RemotionRoot: React.FC = () => {
         <Still id="Miniatura-ZenTop10" component={MiniZenTop10} width={1080} height={1920} />
         <Still id="Miniatura-ZenInicio" component={MiniZenInicio} width={1080} height={1920} />
         <Still id="Miniatura-ZenDestinos" component={MiniZenDestinos} width={1080} height={1920} />
+        <Still id="Miniatura-ZenColombia" component={MiniZenColombia} width={1080} height={1920} />
         <Still id="Miniatura-LedAzul" component={MiniLed} width={1080} height={1920} />
         <Still id="Miniatura-FrontBack" component={MiniFrontBack} width={1080} height={1920} />
         <Still id="Miniatura-HtmlCssJs" component={MiniHtml} width={1080} height={1920} />

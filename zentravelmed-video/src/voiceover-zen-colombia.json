@@ -1,0 +1,1058 @@
+{
+  "seconds": [
+    8.12,
+    9.72,
+    11,
+    11.55,
+    11.15,
+    13.09,
+    10.92
+  ],
+  "words": [
+    [
+      {
+        "w": "¿Sabías",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "w": "que",
+        "start": 0.5,
+        "end": 0.56
+      },
+      {
+        "w": "en",
+        "start": 0.587,
+        "end": 0.64
+      },
+      {
+        "w": "Colombia",
+        "start": 0.693,
+        "end": 1.12
+      },
+      {
+        "w": "hay",
+        "start": 1.14,
+        "end": 1.2
+      },
+      {
+        "w": "una",
+        "start": 1.24,
+        "end": 1.36
+      },
+      {
+        "w": "catedral",
+        "start": 1.4,
+        "end": 1.92
+      },
+      {
+        "w": "a",
+        "start": 2,
+        "end": 2.08
+      },
+      {
+        "w": "180",
+        "start": 2.12,
+        "end": 2.72
+      },
+      {
+        "w": "metros",
+        "start": 2.777,
+        "end": 3.12
+      },
+      {
+        "w": "bajo",
+        "start": 3.168,
+        "end": 3.36
+      },
+      {
+        "w": "tierra…",
+        "start": 3.413,
+        "end": 3.84
+      },
+      {
+        "w": "construida",
+        "start": 3.886,
+        "end": 4.4
+      },
+      {
+        "w": "dentro",
+        "start": 4.457,
+        "end": 4.8
+      },
+      {
+        "w": "de",
+        "start": 4.827,
+        "end": 4.88
+      },
+      {
+        "w": "una",
+        "start": 4.92,
+        "end": 5.04
+      },
+      {
+        "w": "mina",
+        "start": 5.08,
+        "end": 5.28
+      },
+      {
+        "w": "de",
+        "start": 5.307,
+        "end": 5.36
+      },
+      {
+        "w": "sal?",
+        "start": 5.44,
+        "end": 5.92
+      },
+      {
+        "w": "Y",
+        "start": 5.96,
+        "end": 6
+      },
+      {
+        "w": "no",
+        "start": 6.027,
+        "end": 6.08
+      },
+      {
+        "w": "es",
+        "start": 6.133,
+        "end": 6.24
+      },
+      {
+        "w": "lo",
+        "start": 6.267,
+        "end": 6.32
+      },
+      {
+        "w": "más",
+        "start": 6.36,
+        "end": 6.48
+      },
+      {
+        "w": "sorprendente",
+        "start": 6.52,
+        "end": 7.12
+      },
+      {
+        "w": "de",
+        "start": 7.147,
+        "end": 7.2
+      },
+      {
+        "w": "este",
+        "start": 7.232,
+        "end": 7.36
+      },
+      {
+        "w": "país.",
+        "start": 7.456,
+        "end": 8.08
+      }
+    ],
+    [
+      {
+        "w": "Curiosidad",
+        "start": 0,
+        "end": 0.64
+      },
+      {
+        "w": "uno:",
+        "start": 0.74,
+        "end": 1.52
+      },
+      {
+        "w": "la",
+        "start": 1.573,
+        "end": 1.68
+      },
+      {
+        "w": "Catedral",
+        "start": 1.72,
+        "end": 2.24
+      },
+      {
+        "w": "de",
+        "start": 2.267,
+        "end": 2.32
+      },
+      {
+        "w": "Sal",
+        "start": 2.4,
+        "end": 2.64
+      },
+      {
+        "w": "de",
+        "start": 2.667,
+        "end": 2.72
+      },
+      {
+        "w": "Zipaquirá,",
+        "start": 2.78,
+        "end": 3.44
+      },
+      {
+        "w": "cerca",
+        "start": 3.48,
+        "end": 3.68
+      },
+      {
+        "w": "de",
+        "start": 3.707,
+        "end": 3.76
+      },
+      {
+        "w": "Bogotá.",
+        "start": 3.82,
+        "end": 4.32
+      },
+      {
+        "w": "Está",
+        "start": 4.48,
+        "end": 5.08
+      },
+      {
+        "w": "hecha",
+        "start": 5.12,
+        "end": 5.28
+      },
+      {
+        "w": "en",
+        "start": 5.307,
+        "end": 5.36
+      },
+      {
+        "w": "los",
+        "start": 5.4,
+        "end": 5.52
+      },
+      {
+        "w": "túneles",
+        "start": 5.573,
+        "end": 6
+      },
+      {
+        "w": "de",
+        "start": 6.027,
+        "end": 6.08
+      },
+      {
+        "w": "una",
+        "start": 6.12,
+        "end": 6.24
+      },
+      {
+        "w": "mina",
+        "start": 6.3,
+        "end": 6.56
+      },
+      {
+        "w": "de",
+        "start": 6.587,
+        "end": 6.64
+      },
+      {
+        "w": "sal,",
+        "start": 6.74,
+        "end": 7.04
+      },
+      {
+        "w": "y",
+        "start": 7.24,
+        "end": 7.44
+      },
+      {
+        "w": "su",
+        "start": 7.493,
+        "end": 7.6
+      },
+      {
+        "w": "cruz",
+        "start": 7.664,
+        "end": 7.92
+      },
+      {
+        "w": "mide",
+        "start": 7.96,
+        "end": 8.16
+      },
+      {
+        "w": "unos",
+        "start": 8.208,
+        "end": 8.4
+      },
+      {
+        "w": "16",
+        "start": 8.46,
+        "end": 8.96
+      },
+      {
+        "w": "metros.",
+        "start": 9.04,
+        "end": 9.68
+      }
+    ],
+    [
+      {
+        "w": "Curiosidad",
+        "start": 0,
+        "end": 0.72
+      },
+      {
+        "w": "dos:",
+        "start": 0.82,
+        "end": 1.68
+      },
+      {
+        "w": "Colombia",
+        "start": 1.724,
+        "end": 2.08
+      },
+      {
+        "w": "es",
+        "start": 2.133,
+        "end": 2.24
+      },
+      {
+        "w": "el",
+        "start": 2.267,
+        "end": 2.32
+      },
+      {
+        "w": "país",
+        "start": 2.4,
+        "end": 2.72
+      },
+      {
+        "w": "con",
+        "start": 2.76,
+        "end": 2.88
+      },
+      {
+        "w": "más",
+        "start": 2.98,
+        "end": 3.28
+      },
+      {
+        "w": "especies",
+        "start": 3.333,
+        "end": 3.76
+      },
+      {
+        "w": "de",
+        "start": 3.813,
+        "end": 3.92
+      },
+      {
+        "w": "aves",
+        "start": 3.973,
+        "end": 4.16
+      },
+      {
+        "w": "del",
+        "start": 4.2,
+        "end": 4.32
+      },
+      {
+        "w": "mundo:",
+        "start": 4.387,
+        "end": 5.2
+      },
+      {
+        "w": "casi",
+        "start": 5.264,
+        "end": 5.52
+      },
+      {
+        "w": "2.000.",
+        "start": 5.56,
+        "end": 6.16
+      },
+      {
+        "w": "Y",
+        "start": 6.4,
+        "end": 6.64
+      },
+      {
+        "w": "ha",
+        "start": 6.667,
+        "end": 6.72
+      },
+      {
+        "w": "ganado",
+        "start": 6.76,
+        "end": 7.12
+      },
+      {
+        "w": "varias",
+        "start": 7.177,
+        "end": 7.52
+      },
+      {
+        "w": "veces",
+        "start": 7.573,
+        "end": 7.84
+      },
+      {
+        "w": "el",
+        "start": 7.893,
+        "end": 8
+      },
+      {
+        "w": "conteo",
+        "start": 8.04,
+        "end": 8.32
+      },
+      {
+        "w": "mundial",
+        "start": 8.37,
+        "end": 8.72
+      },
+      {
+        "w": "de",
+        "start": 8.747,
+        "end": 8.8
+      },
+      {
+        "w": "aves,",
+        "start": 8.88,
+        "end": 9.6
+      },
+      {
+        "w": "el",
+        "start": 9.653,
+        "end": 9.76
+      },
+      {
+        "w": "Global",
+        "start": 9.829,
+        "end": 10.24
+      },
+      {
+        "w": "Big",
+        "start": 10.3,
+        "end": 10.48
+      },
+      {
+        "w": "Day.",
+        "start": 10.58,
+        "end": 10.96
+      }
+    ],
+    [
+      {
+        "w": "Curiosidad",
+        "start": 0,
+        "end": 0.64
+      },
+      {
+        "w": "tres:",
+        "start": 0.736,
+        "end": 1.2
+      },
+      {
+        "w": "en",
+        "start": 1.333,
+        "end": 1.6
+      },
+      {
+        "w": "Nariño,",
+        "start": 1.64,
+        "end": 2.24
+      },
+      {
+        "w": "el",
+        "start": 2.293,
+        "end": 2.4
+      },
+      {
+        "w": "Santuario",
+        "start": 2.464,
+        "end": 2.88
+      },
+      {
+        "w": "de",
+        "start": 2.933,
+        "end": 3.04
+      },
+      {
+        "w": "Las",
+        "start": 3.08,
+        "end": 3.2
+      },
+      {
+        "w": "Lajas",
+        "start": 3.24,
+        "end": 3.76
+      },
+      {
+        "w": "está",
+        "start": 3.808,
+        "end": 4
+      },
+      {
+        "w": "construido",
+        "start": 4.046,
+        "end": 4.64
+      },
+      {
+        "w": "dentro",
+        "start": 4.686,
+        "end": 4.96
+      },
+      {
+        "w": "de",
+        "start": 4.987,
+        "end": 5.04
+      },
+      {
+        "w": "un",
+        "start": 5.093,
+        "end": 5.2
+      },
+      {
+        "w": "cañón,",
+        "start": 5.253,
+        "end": 6
+      },
+      {
+        "w": "sobre",
+        "start": 6.053,
+        "end": 6.32
+      },
+      {
+        "w": "el",
+        "start": 6.347,
+        "end": 6.4
+      },
+      {
+        "w": "río",
+        "start": 6.44,
+        "end": 6.64
+      },
+      {
+        "w": "Guáitara,",
+        "start": 6.693,
+        "end": 7.52
+      },
+      {
+        "w": "como",
+        "start": 7.568,
+        "end": 7.76
+      },
+      {
+        "w": "si",
+        "start": 7.813,
+        "end": 7.92
+      },
+      {
+        "w": "fuera",
+        "start": 7.96,
+        "end": 8.16
+      },
+      {
+        "w": "un",
+        "start": 8.187,
+        "end": 8.24
+      },
+      {
+        "w": "puente.",
+        "start": 8.293,
+        "end": 8.96
+      },
+      {
+        "w": "Desde",
+        "start": 9,
+        "end": 9.2
+      },
+      {
+        "w": "el",
+        "start": 9.253,
+        "end": 9.36
+      },
+      {
+        "w": "fondo",
+        "start": 9.4,
+        "end": 9.6
+      },
+      {
+        "w": "del",
+        "start": 9.64,
+        "end": 9.76
+      },
+      {
+        "w": "cañón",
+        "start": 9.84,
+        "end": 10.24
+      },
+      {
+        "w": "mide",
+        "start": 10.28,
+        "end": 10.48
+      },
+      {
+        "w": "unos",
+        "start": 10.528,
+        "end": 10.72
+      },
+      {
+        "w": "100",
+        "start": 10.76,
+        "end": 10.88
+      },
+      {
+        "w": "metros.",
+        "start": 10.96,
+        "end": 11.52
+      }
+    ],
+    [
+      {
+        "w": "Curiosidad",
+        "start": 0,
+        "end": 0.64
+      },
+      {
+        "w": "cuatro:",
+        "start": 0.697,
+        "end": 1.28
+      },
+      {
+        "w": "cerca",
+        "start": 1.387,
+        "end": 1.92
+      },
+      {
+        "w": "de",
+        "start": 1.973,
+        "end": 2.08
+      },
+      {
+        "w": "Medellín",
+        "start": 2.12,
+        "end": 2.56
+      },
+      {
+        "w": "está",
+        "start": 2.608,
+        "end": 2.8
+      },
+      {
+        "w": "la",
+        "start": 2.827,
+        "end": 2.88
+      },
+      {
+        "w": "Piedra",
+        "start": 2.944,
+        "end": 3.28
+      },
+      {
+        "w": "del",
+        "start": 3.32,
+        "end": 3.44
+      },
+      {
+        "w": "Peñol,",
+        "start": 3.52,
+        "end": 4.4
+      },
+      {
+        "w": "una",
+        "start": 4.46,
+        "end": 4.64
+      },
+      {
+        "w": "roca",
+        "start": 4.72,
+        "end": 5.04
+      },
+      {
+        "w": "gigante",
+        "start": 5.1,
+        "end": 5.6
+      },
+      {
+        "w": "con",
+        "start": 5.64,
+        "end": 5.76
+      },
+      {
+        "w": "unos",
+        "start": 5.792,
+        "end": 5.92
+      },
+      {
+        "w": "700",
+        "start": 5.98,
+        "end": 6.56
+      },
+      {
+        "w": "escalones.",
+        "start": 6.627,
+        "end": 7.36
+      },
+      {
+        "w": "Desde",
+        "start": 7.48,
+        "end": 8.08
+      },
+      {
+        "w": "arriba",
+        "start": 8.133,
+        "end": 8.4
+      },
+      {
+        "w": "ves",
+        "start": 8.46,
+        "end": 8.64
+      },
+      {
+        "w": "el",
+        "start": 8.667,
+        "end": 8.72
+      },
+      {
+        "w": "embalse",
+        "start": 8.78,
+        "end": 9.2
+      },
+      {
+        "w": "de",
+        "start": 9.227,
+        "end": 9.28
+      },
+      {
+        "w": "Guatapé,",
+        "start": 9.307,
+        "end": 10
+      },
+      {
+        "w": "lleno",
+        "start": 10.048,
+        "end": 10.32
+      },
+      {
+        "w": "de",
+        "start": 10.347,
+        "end": 10.4
+      },
+      {
+        "w": "islas.",
+        "start": 10.507,
+        "end": 11.12
+      }
+    ],
+    [
+      {
+        "w": "Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "la",
+        "start": 0.133,
+        "end": 0.24
+      },
+      {
+        "w": "quinta:",
+        "start": 0.293,
+        "end": 0.72
+      },
+      {
+        "w": "cada",
+        "start": 0.848,
+        "end": 1.36
+      },
+      {
+        "w": "año,",
+        "start": 1.44,
+        "end": 1.84
+      },
+      {
+        "w": "miles",
+        "start": 1.893,
+        "end": 2.16
+      },
+      {
+        "w": "de",
+        "start": 2.187,
+        "end": 2.24
+      },
+      {
+        "w": "ballenas",
+        "start": 2.288,
+        "end": 2.72
+      },
+      {
+        "w": "jorobadas",
+        "start": 2.76,
+        "end": 3.28
+      },
+      {
+        "w": "viajan",
+        "start": 3.32,
+        "end": 3.68
+      },
+      {
+        "w": "unos",
+        "start": 3.744,
+        "end": 4
+      },
+      {
+        "w": "8.000",
+        "start": 4.12,
+        "end": 4.56
+      },
+      {
+        "w": "kilómetros",
+        "start": 4.62,
+        "end": 5.2
+      },
+      {
+        "w": "desde",
+        "start": 5.253,
+        "end": 5.52
+      },
+      {
+        "w": "la",
+        "start": 5.547,
+        "end": 5.6
+      },
+      {
+        "w": "Antártida",
+        "start": 5.64,
+        "end": 6.16
+      },
+      {
+        "w": "hasta",
+        "start": 6.227,
+        "end": 6.56
+      },
+      {
+        "w": "el",
+        "start": 6.587,
+        "end": 6.64
+      },
+      {
+        "w": "Pacífico",
+        "start": 6.68,
+        "end": 7.12
+      },
+      {
+        "w": "colombiano",
+        "start": 7.166,
+        "end": 7.76
+      },
+      {
+        "w": "para",
+        "start": 7.872,
+        "end": 8.32
+      },
+      {
+        "w": "tener",
+        "start": 8.4,
+        "end": 8.8
+      },
+      {
+        "w": "y",
+        "start": 8.88,
+        "end": 8.96
+      },
+      {
+        "w": "criar",
+        "start": 9.027,
+        "end": 9.36
+      },
+      {
+        "w": "a",
+        "start": 9.4,
+        "end": 9.44
+      },
+      {
+        "w": "sus",
+        "start": 9.48,
+        "end": 9.6
+      },
+      {
+        "w": "ballenatos.",
+        "start": 9.632,
+        "end": 10.4
+      },
+      {
+        "w": "Puedes",
+        "start": 10.6,
+        "end": 11.04
+      },
+      {
+        "w": "verlas",
+        "start": 11.08,
+        "end": 11.44
+      },
+      {
+        "w": "saltar",
+        "start": 11.472,
+        "end": 11.76
+      },
+      {
+        "w": "entre",
+        "start": 11.8,
+        "end": 12
+      },
+      {
+        "w": "julio",
+        "start": 12.06,
+        "end": 12.28
+      },
+      {
+        "w": "y",
+        "start": 12.3,
+        "end": 12.32
+      },
+      {
+        "w": "octubre.",
+        "start": 12.38,
+        "end": 13.04
+      }
+    ],
+    [
+      {
+        "w": "¿Cuál",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "w": "de",
+        "start": 0.293,
+        "end": 0.4
+      },
+      {
+        "w": "estas",
+        "start": 0.467,
+        "end": 0.8
+      },
+      {
+        "w": "ya",
+        "start": 0.827,
+        "end": 0.88
+      },
+      {
+        "w": "conocías?",
+        "start": 0.947,
+        "end": 1.68
+      },
+      {
+        "w": "Cuéntanos",
+        "start": 1.813,
+        "end": 2.4
+      },
+      {
+        "w": "en",
+        "start": 2.427,
+        "end": 2.48
+      },
+      {
+        "w": "los",
+        "start": 2.5,
+        "end": 2.56
+      },
+      {
+        "w": "comentarios.",
+        "start": 2.627,
+        "end": 3.44
+      },
+      {
+        "w": "Y",
+        "start": 3.64,
+        "end": 3.84
+      },
+      {
+        "w": "si",
+        "start": 3.893,
+        "end": 4
+      },
+      {
+        "w": "quieres",
+        "start": 4.04,
+        "end": 4.32
+      },
+      {
+        "w": "vivirlas,",
+        "start": 4.38,
+        "end": 5.28
+      },
+      {
+        "w": "en",
+        "start": 5.307,
+        "end": 5.36
+      },
+      {
+        "w": "Zentravelmed",
+        "start": 5.42,
+        "end": 6.16
+      },
+      {
+        "w": "te",
+        "start": 6.213,
+        "end": 6.32
+      },
+      {
+        "w": "ayudamos",
+        "start": 6.368,
+        "end": 6.8
+      },
+      {
+        "w": "a",
+        "start": 6.84,
+        "end": 6.88
+      },
+      {
+        "w": "planear",
+        "start": 6.928,
+        "end": 7.2
+      },
+      {
+        "w": "tu",
+        "start": 7.253,
+        "end": 7.36
+      },
+      {
+        "w": "viaje",
+        "start": 7.42,
+        "end": 7.76
+      },
+      {
+        "w": "por",
+        "start": 7.78,
+        "end": 7.84
+      },
+      {
+        "w": "Colombia.",
+        "start": 7.911,
+        "end": 8.56
+      },
+      {
+        "w": "¡Síguenos",
+        "start": 8.8,
+        "end": 9.44
+      },
+      {
+        "w": "para",
+        "start": 9.488,
+        "end": 9.68
+      },
+      {
+        "w": "más",
+        "start": 9.74,
+        "end": 9.92
+      },
+      {
+        "w": "curiosidades!",
+        "start": 9.96,
+        "end": 10.88
+      }
+    ]
+  ],
+  "voiceId": "yfUfwZTRubVrsUZWqzwp"
+}

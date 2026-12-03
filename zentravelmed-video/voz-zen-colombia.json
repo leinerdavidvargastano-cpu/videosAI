@@ -1,0 +1,50 @@
+{
+  "nota": "Zentravelmed · Curiosidades de viajes #2: Colombia (5 datos reales y verificados). Pedido directo del usuario (2026-12-03): 'cosas reales, no inventadas, sorprendentes'. Estilo D (fotos reales animadas), voz Lina, marca de agua. Ejecuta: npm run voz -- --video zen-colombia",
+  "voz": "yfUfwZTRubVrsUZWqzwp",
+  "voz_nombre": "Lina - Colombian Warm & Confident (voz fija de Zen Travel Medellín)",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pantalla": {
+    "Sen Trável Med": "Zentravelmed",
+    "ciento ochenta": "180",
+    "dieciséis": "16",
+    "dos mil": "2.000",
+    "cien": "100",
+    "setecientos": "700",
+    "ocho mil": "8.000"
+  },
+  "verificacion": "Comprobado el 2026-12-03. Catedral de Sal de Zipaquirá: dentro de una mina de sal, a unos 180 m bajo tierra (Colombia.travel, El Espectador; Wikipedia dice 200 m); cruz de unos 16 m. Aves: Colombia es el país con más especies, 1.968 según el Comité Colombiano de Registros Ornitológicos (casi 2.000, Audubon); Colombia ha ganado el Global Big Day varias veces (MinCIT 2023). Las Lajas: construido en el cañón del río Guáitara, cerca de Ipiales; unos 100 m desde el fondo del cañón (MasterClass 330 ft; Diario del Sur). Piedra del Peñol: más de 700 escalones según Semana (las fuentes dan entre 649 y 740) — se dice 'unos setecientos'. Ballenas jorobadas: unas 3.000 llegan cada año al Pacífico colombiano desde la Antártida, unos 8.000-8.500 km (Uniandes, WWF), para reproducirse y criar; temporada principal julio a octubre (Radio Nacional).",
+  "escenas": [
+    {
+      "pieza": "Gancho",
+      "texto": "¿Sabías que en Colombia hay una catedral a ciento ochenta metros bajo tierra… construida dentro de una mina de sal? Y no es lo más sorprendente de este país."
+    },
+    {
+      "pieza": "Zipaquirá",
+      "texto": "Curiosidad uno: la Catedral de Sal de Zipaquirá, cerca de Bogotá. Está hecha en los túneles de una mina de sal, y su cruz mide unos dieciséis metros."
+    },
+    {
+      "pieza": "Aves",
+      "texto": "Curiosidad dos: Colombia es el país con más especies de aves del mundo: casi dos mil. Y ha ganado varias veces el conteo mundial de aves, el Global Big Day."
+    },
+    {
+      "pieza": "Las Lajas",
+      "texto": "Curiosidad tres: en Nariño, el Santuario de Las Lajas está construido dentro de un cañón, sobre el río Guáitara, como si fuera un puente. Desde el fondo del cañón mide unos cien metros."
+    },
+    {
+      "pieza": "Peñol",
+      "texto": "Curiosidad cuatro: cerca de Medellín está la Piedra del Peñol, una roca gigante con unos setecientos escalones. Desde arriba ves el embalse de Guatapé, lleno de islas."
+    },
+    {
+      "pieza": "Ballenas",
+      "texto": "Y la quinta: cada año, miles de ballenas jorobadas viajan unos ocho mil kilómetros desde la Antártida hasta el Pacífico colombiano para tener y criar a sus ballenatos. Puedes verlas saltar entre julio y octubre."
+    },
+    {
+      "pieza": "Cierre",
+      "texto": "¿Cuál de estas ya conocías? Cuéntanos en los comentarios. Y si quieres vivirlas, en Sen Trável Med te ayudamos a planear tu viaje por Colombia. ¡Síguenos para más curiosidades!"
+    }
+  ]
+}
