@@ -1,0 +1,1788 @@
+{
+  "seconds": [
+    17.24,
+    12.75,
+    9.17,
+    12.59,
+    10.53,
+    13.01,
+    10.37,
+    13.4,
+    13.17,
+    10.68,
+    12.67,
+    17.71
+  ],
+  "words": [
+    [
+      {
+        "w": "¿Sabías",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "w": "que",
+        "start": 0.5,
+        "end": 0.56
+      },
+      {
+        "w": "existen",
+        "start": 0.627,
+        "end": 1.04
+      },
+      {
+        "w": "lugares",
+        "start": 1.11,
+        "end": 1.6
+      },
+      {
+        "w": "en",
+        "start": 1.653,
+        "end": 1.76
+      },
+      {
+        "w": "nuestro",
+        "start": 1.8,
+        "end": 2.08
+      },
+      {
+        "w": "planeta",
+        "start": 2.144,
+        "end": 2.64
+      },
+      {
+        "w": "donde",
+        "start": 2.72,
+        "end": 3.12
+      },
+      {
+        "w": "puedes",
+        "start": 3.177,
+        "end": 3.52
+      },
+      {
+        "w": "caminar",
+        "start": 3.56,
+        "end": 4
+      },
+      {
+        "w": "sobre",
+        "start": 4.04,
+        "end": 4.24
+      },
+      {
+        "w": "un",
+        "start": 4.293,
+        "end": 4.4
+      },
+      {
+        "w": "espejo",
+        "start": 4.48,
+        "end": 5.04
+      },
+      {
+        "w": "infinito,",
+        "start": 5.13,
+        "end": 6.32
+      },
+      {
+        "w": "contemplar",
+        "start": 6.373,
+        "end": 6.88
+      },
+      {
+        "w": "montañas",
+        "start": 6.928,
+        "end": 7.52
+      },
+      {
+        "w": "que",
+        "start": 7.54,
+        "end": 7.6
+      },
+      {
+        "w": "parecen",
+        "start": 7.664,
+        "end": 8.08
+      },
+      {
+        "w": "flotar",
+        "start": 8.133,
+        "end": 8.56
+      },
+      {
+        "w": "y",
+        "start": 8.8,
+        "end": 9.04
+      },
+      {
+        "w": "entrar",
+        "start": 9.097,
+        "end": 9.44
+      },
+      {
+        "w": "en",
+        "start": 9.467,
+        "end": 9.52
+      },
+      {
+        "w": "cuevas",
+        "start": 9.58,
+        "end": 10
+      },
+      {
+        "w": "completamente",
+        "start": 10.08,
+        "end": 11.12
+      },
+      {
+        "w": "azules?",
+        "start": 11.173,
+        "end": 11.84
+      },
+      {
+        "w": "Hoy",
+        "start": 12.02,
+        "end": 12.56
+      },
+      {
+        "w": "viajamos",
+        "start": 12.68,
+        "end": 13.44
+      },
+      {
+        "w": "por",
+        "start": 13.48,
+        "end": 13.6
+      },
+      {
+        "w": "10",
+        "start": 13.66,
+        "end": 13.841
+      },
+      {
+        "w": "países",
+        "start": 13.909,
+        "end": 14.32
+      },
+      {
+        "w": "con",
+        "start": 14.36,
+        "end": 14.48
+      },
+      {
+        "w": "experiencias",
+        "start": 14.537,
+        "end": 15.36
+      },
+      {
+        "w": "que",
+        "start": 15.4,
+        "end": 15.52
+      },
+      {
+        "w": "parecen",
+        "start": 15.6,
+        "end": 16.16
+      },
+      {
+        "w": "inventadas.",
+        "start": 16.217,
+        "end": 17.2
+      }
+    ],
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "Australia",
+        "start": 0.136,
+        "end": 0.64
+      },
+      {
+        "w": "existen",
+        "start": 0.693,
+        "end": 1.04
+      },
+      {
+        "w": "las",
+        "start": 1.08,
+        "end": 1.2
+      },
+      {
+        "w": "Cataratas",
+        "start": 1.24,
+        "end": 1.84
+      },
+      {
+        "w": "Horizontales.",
+        "start": 1.92,
+        "end": 2.96
+      },
+      {
+        "w": "No",
+        "start": 3.12,
+        "end": 3.44
+      },
+      {
+        "w": "son",
+        "start": 3.5,
+        "end": 3.68
+      },
+      {
+        "w": "cascadas",
+        "start": 3.728,
+        "end": 4.08
+      },
+      {
+        "w": "tradicionales:",
+        "start": 4.128,
+        "end": 5.28
+      },
+      {
+        "w": "las",
+        "start": 5.32,
+        "end": 5.44
+      },
+      {
+        "w": "enormes",
+        "start": 5.493,
+        "end": 5.84
+      },
+      {
+        "w": "mareas",
+        "start": 5.88,
+        "end": 6.32
+      },
+      {
+        "w": "empujan",
+        "start": 6.4,
+        "end": 6.88
+      },
+      {
+        "w": "el",
+        "start": 6.907,
+        "end": 6.96
+      },
+      {
+        "w": "agua",
+        "start": 7.024,
+        "end": 7.28
+      },
+      {
+        "w": "a",
+        "start": 7.44,
+        "end": 7.6
+      },
+      {
+        "w": "través",
+        "start": 7.657,
+        "end": 8
+      },
+      {
+        "w": "de",
+        "start": 8.027,
+        "end": 8.08
+      },
+      {
+        "w": "estrechos",
+        "start": 8.12,
+        "end": 8.56
+      },
+      {
+        "w": "desfiladeros,",
+        "start": 8.62,
+        "end": 9.76
+      },
+      {
+        "w": "creando",
+        "start": 9.8,
+        "end": 10.16
+      },
+      {
+        "w": "rápidos",
+        "start": 10.213,
+        "end": 10.64
+      },
+      {
+        "w": "que",
+        "start": 10.68,
+        "end": 10.8
+      },
+      {
+        "w": "parecen",
+        "start": 10.832,
+        "end": 11.28
+      },
+      {
+        "w": "cascadas",
+        "start": 11.344,
+        "end": 11.84
+      },
+      {
+        "w": "acostadas.",
+        "start": 11.893,
+        "end": 12.72
+      }
+    ],
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "Zhangjiajie",
+        "start": 0.227,
+        "end": 1.04
+      },
+      {
+        "w": "encontrarás",
+        "start": 1.12,
+        "end": 2
+      },
+      {
+        "w": "miles",
+        "start": 2.053,
+        "end": 2.32
+      },
+      {
+        "w": "de",
+        "start": 2.373,
+        "end": 2.48
+      },
+      {
+        "w": "columnas",
+        "start": 2.537,
+        "end": 2.96
+      },
+      {
+        "w": "gigantes",
+        "start": 3.02,
+        "end": 3.44
+      },
+      {
+        "w": "de",
+        "start": 3.467,
+        "end": 3.52
+      },
+      {
+        "w": "piedra",
+        "start": 3.584,
+        "end": 4
+      },
+      {
+        "w": "que",
+        "start": 4.08,
+        "end": 4.32
+      },
+      {
+        "w": "se",
+        "start": 4.373,
+        "end": 4.48
+      },
+      {
+        "w": "elevan",
+        "start": 4.56,
+        "end": 4.96
+      },
+      {
+        "w": "entre",
+        "start": 5,
+        "end": 5.2
+      },
+      {
+        "w": "la",
+        "start": 5.253,
+        "end": 5.36
+      },
+      {
+        "w": "niebla.",
+        "start": 5.42,
+        "end": 5.92
+      },
+      {
+        "w": "Algunas",
+        "start": 6.107,
+        "end": 6.72
+      },
+      {
+        "w": "parecen",
+        "start": 6.768,
+        "end": 7.2
+      },
+      {
+        "w": "montañas",
+        "start": 7.248,
+        "end": 7.76
+      },
+      {
+        "w": "suspendidas",
+        "start": 7.81,
+        "end": 8.48
+      },
+      {
+        "w": "en",
+        "start": 8.507,
+        "end": 8.56
+      },
+      {
+        "w": "el",
+        "start": 8.613,
+        "end": 8.72
+      },
+      {
+        "w": "aire.",
+        "start": 8.784,
+        "end": 9.12
+      }
+    ],
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "Bohol",
+        "start": 0.16,
+        "end": 0.64
+      },
+      {
+        "w": "existen",
+        "start": 0.747,
+        "end": 1.36
+      },
+      {
+        "w": "más",
+        "start": 1.42,
+        "end": 1.6
+      },
+      {
+        "w": "de",
+        "start": 1.653,
+        "end": 1.76
+      },
+      {
+        "w": "1.260",
+        "start": 1.84,
+        "end": 3.04
+      },
+      {
+        "w": "colinas",
+        "start": 3.12,
+        "end": 3.76
+      },
+      {
+        "w": "casi",
+        "start": 3.872,
+        "end": 4.32
+      },
+      {
+        "w": "idénticas.",
+        "start": 4.4,
+        "end": 5.52
+      },
+      {
+        "w": "Durante",
+        "start": 5.6,
+        "end": 6
+      },
+      {
+        "w": "la",
+        "start": 6.027,
+        "end": 6.08
+      },
+      {
+        "w": "temporada",
+        "start": 6.136,
+        "end": 6.64
+      },
+      {
+        "w": "seca,",
+        "start": 6.72,
+        "end": 7.28
+      },
+      {
+        "w": "el",
+        "start": 7.307,
+        "end": 7.36
+      },
+      {
+        "w": "pasto",
+        "start": 7.44,
+        "end": 7.92
+      },
+      {
+        "w": "cambia",
+        "start": 7.952,
+        "end": 8.16
+      },
+      {
+        "w": "de",
+        "start": 8.187,
+        "end": 8.24
+      },
+      {
+        "w": "verde",
+        "start": 8.293,
+        "end": 8.56
+      },
+      {
+        "w": "a",
+        "start": 8.6,
+        "end": 8.64
+      },
+      {
+        "w": "marrón",
+        "start": 8.68,
+        "end": 9.04
+      },
+      {
+        "w": "y",
+        "start": 9.24,
+        "end": 9.44
+      },
+      {
+        "w": "parecen",
+        "start": 9.504,
+        "end": 10
+      },
+      {
+        "w": "gigantescas",
+        "start": 10.08,
+        "end": 11.04
+      },
+      {
+        "w": "montañas",
+        "start": 11.104,
+        "end": 11.68
+      },
+      {
+        "w": "de",
+        "start": 11.707,
+        "end": 11.76
+      },
+      {
+        "w": "chocolate.",
+        "start": 11.832,
+        "end": 12.56
+      }
+    ],
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "las",
+        "start": 0.12,
+        "end": 0.24
+      },
+      {
+        "w": "montañas",
+        "start": 0.288,
+        "end": 0.72
+      },
+      {
+        "w": "de",
+        "start": 0.747,
+        "end": 0.8
+      },
+      {
+        "w": "Zao",
+        "start": 0.88,
+        "end": 1.2
+      },
+      {
+        "w": "aparecen",
+        "start": 1.293,
+        "end": 1.92
+      },
+      {
+        "w": "los",
+        "start": 1.96,
+        "end": 2.08
+      },
+      {
+        "w": "llamados",
+        "start": 2.112,
+        "end": 2.64
+      },
+      {
+        "w": "monstruos",
+        "start": 2.731,
+        "end": 3.44
+      },
+      {
+        "w": "de",
+        "start": 3.467,
+        "end": 3.52
+      },
+      {
+        "w": "nieve:",
+        "start": 3.58,
+        "end": 4.4
+      },
+      {
+        "w": "árboles",
+        "start": 4.44,
+        "end": 4.96
+      },
+      {
+        "w": "completamente",
+        "start": 5.034,
+        "end": 6
+      },
+      {
+        "w": "cubiertos",
+        "start": 6.06,
+        "end": 6.56
+      },
+      {
+        "w": "de",
+        "start": 6.587,
+        "end": 6.64
+      },
+      {
+        "w": "hielo",
+        "start": 6.68,
+        "end": 6.96
+      },
+      {
+        "w": "que",
+        "start": 7.08,
+        "end": 7.44
+      },
+      {
+        "w": "adquieren",
+        "start": 7.493,
+        "end": 7.84
+      },
+      {
+        "w": "formas",
+        "start": 7.886,
+        "end": 8.16
+      },
+      {
+        "w": "gigantescas",
+        "start": 8.22,
+        "end": 9.12
+      },
+      {
+        "w": "y",
+        "start": 9.24,
+        "end": 9.36
+      },
+      {
+        "w": "misteriosas.",
+        "start": 9.4,
+        "end": 10.48
+      }
+    ],
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "Deadvlei",
+        "start": 0.213,
+        "end": 0.88
+      },
+      {
+        "w": "puedes",
+        "start": 0.937,
+        "end": 1.28
+      },
+      {
+        "w": "caminar",
+        "start": 1.32,
+        "end": 1.68
+      },
+      {
+        "w": "entre",
+        "start": 1.72,
+        "end": 1.92
+      },
+      {
+        "w": "árboles",
+        "start": 1.96,
+        "end": 2.32
+      },
+      {
+        "w": "muertos",
+        "start": 2.373,
+        "end": 2.8
+      },
+      {
+        "w": "de",
+        "start": 2.827,
+        "end": 2.88
+      },
+      {
+        "w": "aproximadamente",
+        "start": 2.95,
+        "end": 3.92
+      },
+      {
+        "w": "900",
+        "start": 4.027,
+        "end": 4.8
+      },
+      {
+        "w": "años,",
+        "start": 4.896,
+        "end": 5.68
+      },
+      {
+        "w": "rodeados",
+        "start": 5.744,
+        "end": 6.4
+      },
+      {
+        "w": "de",
+        "start": 6.427,
+        "end": 6.48
+      },
+      {
+        "w": "dunas",
+        "start": 6.56,
+        "end": 6.96
+      },
+      {
+        "w": "rojizas.",
+        "start": 7.013,
+        "end": 7.76
+      },
+      {
+        "w": "El",
+        "start": 7.947,
+        "end": 8.32
+      },
+      {
+        "w": "clima",
+        "start": 8.373,
+        "end": 8.64
+      },
+      {
+        "w": "extremadamente",
+        "start": 8.697,
+        "end": 9.6
+      },
+      {
+        "w": "seco",
+        "start": 9.653,
+        "end": 10
+      },
+      {
+        "w": "ha",
+        "start": 10.133,
+        "end": 10.4
+      },
+      {
+        "w": "conservado",
+        "start": 10.46,
+        "end": 11.04
+      },
+      {
+        "w": "sus",
+        "start": 11.1,
+        "end": 11.28
+      },
+      {
+        "w": "troncos",
+        "start": 11.333,
+        "end": 11.76
+      },
+      {
+        "w": "durante",
+        "start": 11.82,
+        "end": 12.24
+      },
+      {
+        "w": "siglos.",
+        "start": 12.3,
+        "end": 12.96
+      }
+    ],
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "Perú",
+        "start": 0.14,
+        "end": 0.4
+      },
+      {
+        "w": "existe",
+        "start": 0.469,
+        "end": 0.88
+      },
+      {
+        "w": "una",
+        "start": 0.92,
+        "end": 1.04
+      },
+      {
+        "w": "montaña",
+        "start": 1.088,
+        "end": 1.44
+      },
+      {
+        "w": "que",
+        "start": 1.5,
+        "end": 1.68
+      },
+      {
+        "w": "parece",
+        "start": 1.737,
+        "end": 2.08
+      },
+      {
+        "w": "pintada",
+        "start": 2.144,
+        "end": 2.64
+      },
+      {
+        "w": "a",
+        "start": 2.68,
+        "end": 2.72
+      },
+      {
+        "w": "mano.",
+        "start": 2.8,
+        "end": 3.4
+      },
+      {
+        "w": "Vinicunca",
+        "start": 3.47,
+        "end": 4.16
+      },
+      {
+        "w": "muestra",
+        "start": 4.25,
+        "end": 4.88
+      },
+      {
+        "w": "franjas",
+        "start": 4.928,
+        "end": 5.28
+      },
+      {
+        "w": "naturales",
+        "start": 5.333,
+        "end": 5.84
+      },
+      {
+        "w": "de",
+        "start": 5.867,
+        "end": 5.92
+      },
+      {
+        "w": "diferentes",
+        "start": 5.971,
+        "end": 6.48
+      },
+      {
+        "w": "colores,",
+        "start": 6.54,
+        "end": 7.36
+      },
+      {
+        "w": "creadas",
+        "start": 7.413,
+        "end": 7.84
+      },
+      {
+        "w": "por",
+        "start": 7.9,
+        "end": 8.08
+      },
+      {
+        "w": "capas",
+        "start": 8.14,
+        "end": 8.48
+      },
+      {
+        "w": "de",
+        "start": 8.507,
+        "end": 8.56
+      },
+      {
+        "w": "minerales",
+        "start": 8.6,
+        "end": 9.2
+      },
+      {
+        "w": "y",
+        "start": 9.28,
+        "end": 9.36
+      },
+      {
+        "w": "sedimentos.",
+        "start": 9.42,
+        "end": 10.32
+      }
+    ],
+    [
+      {
+        "w": "El",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "lago",
+        "start": 0.12,
+        "end": 0.32
+      },
+      {
+        "w": "Natron",
+        "start": 0.4,
+        "end": 0.96
+      },
+      {
+        "w": "es",
+        "start": 1.013,
+        "end": 1.12
+      },
+      {
+        "w": "uno",
+        "start": 1.18,
+        "end": 1.36
+      },
+      {
+        "w": "de",
+        "start": 1.387,
+        "end": 1.44
+      },
+      {
+        "w": "los",
+        "start": 1.48,
+        "end": 1.6
+      },
+      {
+        "w": "grandes",
+        "start": 1.65,
+        "end": 2
+      },
+      {
+        "w": "refugios",
+        "start": 2.08,
+        "end": 2.56
+      },
+      {
+        "w": "de",
+        "start": 2.587,
+        "end": 2.64
+      },
+      {
+        "w": "reproducción",
+        "start": 2.69,
+        "end": 3.52
+      },
+      {
+        "w": "de",
+        "start": 3.573,
+        "end": 3.68
+      },
+      {
+        "w": "los",
+        "start": 3.72,
+        "end": 3.84
+      },
+      {
+        "w": "flamencos",
+        "start": 3.888,
+        "end": 4.4
+      },
+      {
+        "w": "enanos.",
+        "start": 4.453,
+        "end": 5.04
+      },
+      {
+        "w": "Millones",
+        "start": 5.168,
+        "end": 5.92
+      },
+      {
+        "w": "de",
+        "start": 5.947,
+        "end": 6
+      },
+      {
+        "w": "estas",
+        "start": 6.067,
+        "end": 6.4
+      },
+      {
+        "w": "aves",
+        "start": 6.427,
+        "end": 6.8
+      },
+      {
+        "w": "encuentran",
+        "start": 6.86,
+        "end": 7.44
+      },
+      {
+        "w": "aquí",
+        "start": 7.504,
+        "end": 7.76
+      },
+      {
+        "w": "un",
+        "start": 7.92,
+        "end": 8.24
+      },
+      {
+        "w": "ecosistema",
+        "start": 8.28,
+        "end": 8.96
+      },
+      {
+        "w": "extraordinario",
+        "start": 9.025,
+        "end": 10
+      },
+      {
+        "w": "en",
+        "start": 10.133,
+        "end": 10.4
+      },
+      {
+        "w": "medio",
+        "start": 10.453,
+        "end": 10.72
+      },
+      {
+        "w": "de",
+        "start": 10.747,
+        "end": 10.8
+      },
+      {
+        "w": "un",
+        "start": 10.853,
+        "end": 10.96
+      },
+      {
+        "w": "paisaje",
+        "start": 11.024,
+        "end": 11.6
+      },
+      {
+        "w": "casi",
+        "start": 11.728,
+        "end": 12.24
+      },
+      {
+        "w": "extraterrestre.",
+        "start": 12.304,
+        "end": 13.36
+      }
+    ],
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "Colombia",
+        "start": 0.133,
+        "end": 0.56
+      },
+      {
+        "w": "tenemos",
+        "start": 0.63,
+        "end": 1.12
+      },
+      {
+        "w": "Caño",
+        "start": 1.173,
+        "end": 1.44
+      },
+      {
+        "w": "Cristales,",
+        "start": 1.493,
+        "end": 2.48
+      },
+      {
+        "w": "un",
+        "start": 2.533,
+        "end": 2.64
+      },
+      {
+        "w": "río",
+        "start": 2.72,
+        "end": 2.96
+      },
+      {
+        "w": "que",
+        "start": 3.02,
+        "end": 3.2
+      },
+      {
+        "w": "parece",
+        "start": 3.257,
+        "end": 3.6
+      },
+      {
+        "w": "pintado",
+        "start": 3.664,
+        "end": 4.16
+      },
+      {
+        "w": "de",
+        "start": 4.24,
+        "end": 4.4
+      },
+      {
+        "w": "rojo,",
+        "start": 4.48,
+        "end": 5.04
+      },
+      {
+        "w": "verde",
+        "start": 5.107,
+        "end": 5.44
+      },
+      {
+        "w": "y",
+        "start": 5.52,
+        "end": 5.6
+      },
+      {
+        "w": "amarillo.",
+        "start": 5.653,
+        "end": 6.64
+      },
+      {
+        "w": "Sus",
+        "start": 6.74,
+        "end": 7.04
+      },
+      {
+        "w": "colores",
+        "start": 7.1,
+        "end": 7.52
+      },
+      {
+        "w": "aparecen",
+        "start": 7.573,
+        "end": 8.08
+      },
+      {
+        "w": "gracias",
+        "start": 8.15,
+        "end": 8.64
+      },
+      {
+        "w": "a",
+        "start": 8.68,
+        "end": 8.72
+      },
+      {
+        "w": "una",
+        "start": 8.78,
+        "end": 8.96
+      },
+      {
+        "w": "planta",
+        "start": 9.017,
+        "end": 9.36
+      },
+      {
+        "w": "acuática",
+        "start": 9.413,
+        "end": 9.92
+      },
+      {
+        "w": "que",
+        "start": 10.04,
+        "end": 10.4
+      },
+      {
+        "w": "florece",
+        "start": 10.46,
+        "end": 10.96
+      },
+      {
+        "w": "bajo",
+        "start": 11.024,
+        "end": 11.28
+      },
+      {
+        "w": "determinadas",
+        "start": 11.342,
+        "end": 12.16
+      },
+      {
+        "w": "condiciones.",
+        "start": 12.233,
+        "end": 13.12
+      }
+    ],
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "Islandia",
+        "start": 0.137,
+        "end": 0.64
+      },
+      {
+        "w": "puedes",
+        "start": 0.697,
+        "end": 1.04
+      },
+      {
+        "w": "entrar",
+        "start": 1.086,
+        "end": 1.36
+      },
+      {
+        "w": "en",
+        "start": 1.387,
+        "end": 1.44
+      },
+      {
+        "w": "cuevas",
+        "start": 1.48,
+        "end": 1.76
+      },
+      {
+        "w": "naturales",
+        "start": 1.827,
+        "end": 2.4
+      },
+      {
+        "w": "de",
+        "start": 2.427,
+        "end": 2.48
+      },
+      {
+        "w": "hielo",
+        "start": 2.56,
+        "end": 2.88
+      },
+      {
+        "w": "glaciar.",
+        "start": 2.928,
+        "end": 3.44
+      },
+      {
+        "w": "Sus",
+        "start": 3.58,
+        "end": 4
+      },
+      {
+        "w": "paredes",
+        "start": 4.053,
+        "end": 4.4
+      },
+      {
+        "w": "adquieren",
+        "start": 4.48,
+        "end": 4.8
+      },
+      {
+        "w": "tonalidades",
+        "start": 4.86,
+        "end": 5.52
+      },
+      {
+        "w": "azules",
+        "start": 5.573,
+        "end": 6
+      },
+      {
+        "w": "porque",
+        "start": 6.057,
+        "end": 6.4
+      },
+      {
+        "w": "el",
+        "start": 6.427,
+        "end": 6.48
+      },
+      {
+        "w": "hielo",
+        "start": 6.52,
+        "end": 6.8
+      },
+      {
+        "w": "compactado",
+        "start": 6.85,
+        "end": 7.44
+      },
+      {
+        "w": "ha",
+        "start": 7.547,
+        "end": 7.76
+      },
+      {
+        "w": "perdido",
+        "start": 7.792,
+        "end": 8.24
+      },
+      {
+        "w": "gran",
+        "start": 8.288,
+        "end": 8.48
+      },
+      {
+        "w": "parte",
+        "start": 8.547,
+        "end": 8.88
+      },
+      {
+        "w": "del",
+        "start": 8.92,
+        "end": 9.04
+      },
+      {
+        "w": "aire",
+        "start": 9.104,
+        "end": 9.36
+      },
+      {
+        "w": "que",
+        "start": 9.42,
+        "end": 9.6
+      },
+      {
+        "w": "contiene",
+        "start": 9.653,
+        "end": 10.08
+      },
+      {
+        "w": "la",
+        "start": 10.107,
+        "end": 10.16
+      },
+      {
+        "w": "nieve.",
+        "start": 10.22,
+        "end": 10.64
+      }
+    ],
+    [
+      {
+        "w": "Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "en",
+        "start": 0.107,
+        "end": 0.16
+      },
+      {
+        "w": "el",
+        "start": 0.213,
+        "end": 0.32
+      },
+      {
+        "w": "primer",
+        "start": 0.366,
+        "end": 0.64
+      },
+      {
+        "w": "lugar",
+        "start": 0.707,
+        "end": 1.04
+      },
+      {
+        "w": "está",
+        "start": 1.168,
+        "end": 1.68
+      },
+      {
+        "w": "el",
+        "start": 1.707,
+        "end": 1.76
+      },
+      {
+        "w": "Salar",
+        "start": 1.84,
+        "end": 2.16
+      },
+      {
+        "w": "de",
+        "start": 2.213,
+        "end": 2.32
+      },
+      {
+        "w": "Uyuni.",
+        "start": 2.373,
+        "end": 2.8
+      },
+      {
+        "w": "Durante",
+        "start": 2.92,
+        "end": 3.52
+      },
+      {
+        "w": "la",
+        "start": 3.547,
+        "end": 3.6
+      },
+      {
+        "w": "temporada",
+        "start": 3.656,
+        "end": 4.16
+      },
+      {
+        "w": "de",
+        "start": 4.187,
+        "end": 4.24
+      },
+      {
+        "w": "lluvias,",
+        "start": 4.293,
+        "end": 4.96
+      },
+      {
+        "w": "una",
+        "start": 5.02,
+        "end": 5.2
+      },
+      {
+        "w": "fina",
+        "start": 5.26,
+        "end": 5.52
+      },
+      {
+        "w": "capa",
+        "start": 5.6,
+        "end": 5.92
+      },
+      {
+        "w": "de",
+        "start": 5.947,
+        "end": 6
+      },
+      {
+        "w": "agua",
+        "start": 6.064,
+        "end": 6.32
+      },
+      {
+        "w": "convierte",
+        "start": 6.384,
+        "end": 6.88
+      },
+      {
+        "w": "el",
+        "start": 6.907,
+        "end": 6.96
+      },
+      {
+        "w": "suelo",
+        "start": 7.013,
+        "end": 7.28
+      },
+      {
+        "w": "en",
+        "start": 7.413,
+        "end": 7.68
+      },
+      {
+        "w": "un",
+        "start": 7.707,
+        "end": 7.76
+      },
+      {
+        "w": "espejo",
+        "start": 7.84,
+        "end": 8.24
+      },
+      {
+        "w": "gigantesco",
+        "start": 8.3,
+        "end": 9.04
+      },
+      {
+        "w": "que",
+        "start": 9.08,
+        "end": 9.2
+      },
+      {
+        "w": "refleja",
+        "start": 9.28,
+        "end": 9.68
+      },
+      {
+        "w": "el",
+        "start": 9.707,
+        "end": 9.76
+      },
+      {
+        "w": "cielo.",
+        "start": 9.84,
+        "end": 10.32
+      },
+      {
+        "w": "Es",
+        "start": 10.507,
+        "end": 10.88
+      },
+      {
+        "w": "como",
+        "start": 10.928,
+        "end": 11.12
+      },
+      {
+        "w": "caminar",
+        "start": 11.18,
+        "end": 11.6
+      },
+      {
+        "w": "entre",
+        "start": 11.64,
+        "end": 11.84
+      },
+      {
+        "w": "las",
+        "start": 11.88,
+        "end": 12
+      },
+      {
+        "w": "nubes.",
+        "start": 12.08,
+        "end": 12.64
+      }
+    ],
+    [
+      {
+        "w": "El",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "mundo",
+        "start": 0.213,
+        "end": 0.48
+      },
+      {
+        "w": "está",
+        "start": 0.544,
+        "end": 0.8
+      },
+      {
+        "w": "lleno",
+        "start": 0.864,
+        "end": 1.2
+      },
+      {
+        "w": "de",
+        "start": 1.227,
+        "end": 1.28
+      },
+      {
+        "w": "lugares",
+        "start": 1.35,
+        "end": 1.84
+      },
+      {
+        "w": "que",
+        "start": 1.88,
+        "end": 2
+      },
+      {
+        "w": "todavía",
+        "start": 2.04,
+        "end": 2.56
+      },
+      {
+        "w": "pueden",
+        "start": 2.606,
+        "end": 2.88
+      },
+      {
+        "w": "sorprenderte.",
+        "start": 2.94,
+        "end": 4.16
+      },
+      {
+        "w": "Y",
+        "start": 4.2,
+        "end": 4.24
+      },
+      {
+        "w": "lo",
+        "start": 4.267,
+        "end": 4.32
+      },
+      {
+        "w": "mejor",
+        "start": 4.387,
+        "end": 4.72
+      },
+      {
+        "w": "es",
+        "start": 4.827,
+        "end": 5.04
+      },
+      {
+        "w": "que",
+        "start": 5.08,
+        "end": 5.2
+      },
+      {
+        "w": "muchos",
+        "start": 5.257,
+        "end": 5.6
+      },
+      {
+        "w": "están",
+        "start": 5.68,
+        "end": 6.08
+      },
+      {
+        "w": "esperando",
+        "start": 6.133,
+        "end": 6.56
+      },
+      {
+        "w": "por",
+        "start": 6.62,
+        "end": 6.8
+      },
+      {
+        "w": "ti.",
+        "start": 6.88,
+        "end": 7.12
+      },
+      {
+        "w": "¿Cuál",
+        "start": 7.4,
+        "end": 7.84
+      },
+      {
+        "w": "de",
+        "start": 7.867,
+        "end": 7.92
+      },
+      {
+        "w": "estas",
+        "start": 7.987,
+        "end": 8.32
+      },
+      {
+        "w": "experiencias",
+        "start": 8.377,
+        "end": 9.2
+      },
+      {
+        "w": "vivirías",
+        "start": 9.26,
+        "end": 9.84
+      },
+      {
+        "w": "primero?",
+        "start": 9.89,
+        "end": 10.8
+      },
+      {
+        "w": "Cuéntanos",
+        "start": 10.827,
+        "end": 11.2
+      },
+      {
+        "w": "en",
+        "start": 11.227,
+        "end": 11.28
+      },
+      {
+        "w": "los",
+        "start": 11.32,
+        "end": 11.44
+      },
+      {
+        "w": "comentarios",
+        "start": 11.493,
+        "end": 12.08
+      },
+      {
+        "w": "y",
+        "start": 12.24,
+        "end": 12.4
+      },
+      {
+        "w": "comienza",
+        "start": 12.44,
+        "end": 12.88
+      },
+      {
+        "w": "a",
+        "start": 12.92,
+        "end": 12.96
+      },
+      {
+        "w": "planear",
+        "start": 13.008,
+        "end": 13.36
+      },
+      {
+        "w": "tu",
+        "start": 13.44,
+        "end": 13.6
+      },
+      {
+        "w": "próxima",
+        "start": 13.65,
+        "end": 14
+      },
+      {
+        "w": "aventura",
+        "start": 14.053,
+        "end": 14.48
+      },
+      {
+        "w": "con",
+        "start": 14.58,
+        "end": 14.88
+      },
+      {
+        "w": "Zentravelmed.",
+        "start": 14.94,
+        "end": 15.92
+      },
+      {
+        "w": "¡El",
+        "start": 16.12,
+        "end": 16.48
+      },
+      {
+        "w": "mundo",
+        "start": 16.547,
+        "end": 16.88
+      },
+      {
+        "w": "te",
+        "start": 16.933,
+        "end": 17.04
+      },
+      {
+        "w": "espera!",
+        "start": 17.109,
+        "end": 17.68
+      }
+    ]
+  ],
+  "voiceId": "uCQe5kObQIjtylU0HL3m"
+}
