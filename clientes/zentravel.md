@@ -11,3 +11,8 @@
 Plan de 5 capítulos: 1) fiordos ✅ (`Zen-Noruega-1`, GUION-ZEN-NORUEGA-1.md) · 2) sol de medianoche y auroras ✅ (`Zen-Noruega-2`, GUION-ZEN-NORUEGA-2.md) · 3) Svalbard · 4) rocas imposibles (Preikestolen, Kjeragbolten, Trolltunga) · 5) caminos de película (túnel de Lærdal, Carretera del Atlántico, tren de Flåm).
 Formato: estilo D, voz Lina, pastilla roja "🇳🇴 NORUEGA · CAP. N" bajo la marca de agua, colores NOR {rojo #BA0C2F, azul #00205B, hielo #CFEFFF}, cierre con avance del siguiente capítulo. Plantilla: `src/marathon/noruega1.tsx`.
 Ojo: la foto "205 Kilometer lang ist der Sognefjord" trae un arcoíris raro; no usarla.
+
+## Curiosidades de Turquía (2026-12-04)
+Pedido "otro pais otro video" sin país: elegí Turquía (no usada antes). `Zen-Turquia`, GUION-ZEN-TURQUIA.md, plantilla `src/marathon/turquia.tsx` (5 curiosidades, pastilla roja "🇹🇷 CURIOSIDADES · TURQUÍA").
+Países ya usados: Colombia, Noruega (cap. 1-2), Turquía; en Top 10: Australia, China, Filipinas, Japón, Namibia, Perú, Tanzania, Colombia, Islandia, Bolivia; Curiosidades #1: Venecia, Japón, Santorini.
+Ojo: el emoji 🧍 sale mal en el render (usar figuras SVG). No poner etiquetas Europa/Asia a los lados de una foto si no se sabe la orientación.
