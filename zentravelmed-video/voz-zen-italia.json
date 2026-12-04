@@ -1,0 +1,49 @@
+{
+ "nota": "Zentravelmed · Curiosidades de Italia (datos reales). ÚLTIMO capítulo de la serie de países. Pedido del usuario ('otro pais y el ultimo para terminar la serie', 2026-12-04). Estilo D, voz Lina, marca de agua. Ejecuta: npm run voz -- --video zen-italia",
+ "voz": "yfUfwZTRubVrsUZWqzwp",
+ "voz_nombre": "Lina - Colombian Warm & Confident (voz fija de Zen Travel Medellín)",
+ "modelo": "eleven_v3",
+ "ajustes": {
+  "stability": 0.5
+ },
+ "timestamps": true,
+ "pantalla": {
+  "Sen Trável Med": "Zentravelmed",
+  "cinco": "5",
+  "cuatro": "4",
+  "setenta y nueve": "79",
+  "sesenta y uno": "61",
+  "Fontana di Trevi": "Fontana di Trevi"
+ },
+ "verificacion": "Comprobado el 2026-12-04. Ciudad del Vaticano: el país más pequeño del mundo, enclave dentro de Roma, ~0,44 km² (Guinness) / ~0,49 km² (Wikipedia) → 'menos de medio kilómetro cuadrado'; soberanía reconocida por los Pactos de Letrán (1929). Torre de Pisa: empezó a inclinarse durante la construcción (iniciada en 1173) por el suelo blando; llegó a ~5,5° en 1990; tras las obras de 1993-2001 quedó en ~4° (3,97°) (Wikipedia; History.com; Smithsonian; Britannica). Pompeya: sepultada por la ceniza del Vesubio en el año 79 d. C.; excavaciones desde 1748 (History.com; Google Arts & Culture). Fontana di Trevi: las monedas se recogen y van a Caritas, ~1,4-1,86 millones de euros al año (Euronews; Wanted in Rome) → 'más de un millón de euros'. UNESCO: Italia es el país con más sitios Patrimonio Mundial, 61 en 2025 (UNESCO; Statista; Ministerio de Exteriores de Italia).",
+ "escenas": [
+  {
+   "pieza": "Gancho",
+   "texto": "¿Sabías que dentro de una ciudad de Italia hay… otro país entero? Y no es la única sorpresa."
+  },
+  {
+   "pieza": "Vaticano",
+   "texto": "Es el Vaticano, dentro de Roma: el país más pequeño del mundo. Mide menos de medio kilómetro cuadrado."
+  },
+  {
+   "pieza": "Pisa",
+   "texto": "La Torre de Pisa empezó a inclinarse mientras la construían, por el suelo blando. Llegó a unos cinco grados y medio… y, tras años de obras para salvarla, hoy está en unos cuatro."
+  },
+  {
+   "pieza": "Pompeya",
+   "texto": "En el año setenta y nueve, el Vesubio sepultó Pompeya bajo la ceniza. Por eso hoy puedes caminar por las calles de una ciudad romana de hace casi dos mil años."
+  },
+  {
+   "pieza": "Trevi",
+   "texto": "En la Fontana di Trevi, la gente lanza monedas para volver a Roma. Cada año se recoge más de un millón de euros… y todo va a la caridad."
+  },
+  {
+   "pieza": "UNESCO",
+   "texto": "Y ningún país del mundo tiene más sitios Patrimonio de la Humanidad que Italia: sesenta y uno."
+  },
+  {
+   "pieza": "Cierre",
+   "texto": "Con Italia cerramos nuestra serie de curiosidades. ¿Qué país te gustó más? Cuéntanos en los comentarios. En Sen Trável Med te ayudamos a planear tu próximo viaje. ¡Síguenos!"
+  }
+ ]
+}
