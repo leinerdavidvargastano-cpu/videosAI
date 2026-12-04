@@ -1,0 +1,19 @@
+{
+ "nota": "EdayCopy Digital · ¿Tinta o tóner? La diferencia (líquida vs polvo; inyección vs láser/fotocopiadora; para qué sirve cada una). Pedido del usuario (2026-12-04): 'hazme otro con la diferencia entre tinta y toner'. Fotos reales (Commons) + animaciones 2D/3D. Sin precios ni cifras de costo. Ejecuta: npm run voz -- --video eday-tinta-toner",
+ "voz": "uCQe5kObQIjtylU0HL3m",
+ "voz_nombre": "Brian C. - Professional Latin Narrator",
+ "modelo": "eleven_v3",
+ "ajustes": { "stability": 0.5 },
+ "timestamps": true,
+ "pantalla": { "Edai": "EdayCopy", "Copi": "" },
+ "verificacion": "Conceptos generales de impresión (2026-12-04): la tinta es líquida (colorantes o pigmentos en un líquido) y la usan las impresoras de inyección: el cabezal lanza gotas diminutas sobre el papel (Wikipedia 'Inkjet printing'; Britannica). El tóner es un polvo muy fino (plástico/polímero con pigmento) que usan las impresoras láser y fotocopiadoras: se adhiere por carga electrostática a un tambor, pasa al papel y el fusor lo derrite con calor y presión (Wikipedia 'Laser printing', 'Toner'; Britannica 'xerography'). La tinta puede secarse en el cabezal si la impresora no se usa (fabricantes como Epson/HP recomiendan usarla o limpiarla); el tóner es un polvo seco y no se seca. El láser/tóner está pensado para volumen y textos nítidos y suele salir más económico por página en volumen alto; la inyección destaca en fotos/color en bajo volumen (comparativas generales). Tinta y tóner no son intercambiables: cada equipo usa su consumible y su código (dato del cliente: busca el código exacto, video de tóner).",
+ "escenas": [
+  { "pieza": "Gancho", "texto": "¿Tinta o tóner? Parecen lo mismo… pero una es líquida, y el otro es polvo." },
+  { "pieza": "Tinta", "texto": "La tinta es líquida. La usan las impresoras de inyección: un cabezal lanza gotas diminutas sobre el papel, y la tinta se seca en la hoja." },
+  { "pieza": "Tóner", "texto": "El tóner es un polvo finísimo. Lo usan las fotocopiadoras y las impresoras láser: el polvo se pega a un tambor, pasa al papel… y el fusor lo derrite con calor para que quede fijo." },
+  { "pieza": "Para qué tinta", "texto": "La tinta va bien para fotos y para imprimir poco. Pero si no la usas seguido, se puede secar en el cabezal." },
+  { "pieza": "Para qué tóner", "texto": "El tóner no se seca. Es para imprimir mucho y rápido, con textos nítidos. Por eso, cuando imprimes en volumen, suele salir más económico por hoja." },
+  { "pieza": "Ojo", "texto": "Y ojo: no se pueden cambiar. Una máquina de tinta no usa tóner, ni al revés. Compra siempre el de tu modelo exacto." },
+  { "pieza": "Cierre", "texto": "En Edai Copi Digital tenemos tintas y tóner para tu máquina, y te ayudamos a escoger el equipo que de verdad necesitas. Escríbenos por WhatsApp." }
+ ]
+}

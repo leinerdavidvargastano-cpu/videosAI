@@ -66,6 +66,7 @@ import { EdayMPC3004, MiniEdayMPC3004 } from "./edaycopy/mpc3004";
 import { EdayComparar2701, MiniEdayComparar2701 } from "./edaycopy/comparar2701";
 import { EdayComprarAlquilar, MiniEdayComprarAlquilar } from "./edaycopy/comprarAlquilar";
 import { EdayProblemas, MiniEdayProblemas } from "./edaycopy/problemas";
+import { EdayTintaToner, MiniEdayTintaToner } from "./edaycopy/tintaToner";
 import { ZenOpiniones, MiniZenOpiniones } from "./marathon/opiniones";
 import { ZenCuriosidades1, MiniZenCuriosidades1 } from "./marathon/curiosidades1";
 import { ZenTop10, MiniZenTop10 } from "./marathon/top10";
@@ -205,6 +206,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="EdayCopy-M2701-vs-IM2702" component={withCover(EdayComparar2701.Component, MiniEdayComparar2701)} width={1080} height={1920} fps={30} durationInFrames={EdayComparar2701.total} />
       <Composition id="EdayCopy-Comprar-o-Alquilar" component={withCover(EdayComprarAlquilar.Component, MiniEdayComprarAlquilar)} width={1080} height={1920} fps={30} durationInFrames={EdayComprarAlquilar.total} />
       <Composition id="EdayCopy-Problemas" component={withCover(EdayProblemas.Component, MiniEdayProblemas)} width={1080} height={1920} fps={30} durationInFrames={EdayProblemas.total} />
+      <Composition id="EdayCopy-Tinta-o-Toner" component={withCover(EdayTintaToner.Component, MiniEdayTintaToner)} width={1080} height={1920} fps={30} durationInFrames={EdayTintaToner.total} />
       <Composition id="Zen-Opiniones-Google" component={withCover(ZenOpiniones.Component, MiniZenOpiniones)} width={1080} height={1920} fps={30} durationInFrames={ZenOpiniones.total} />
       <Composition id="Zen-Curiosidades-1" component={withCover(ZenCuriosidades1.Component, MiniZenCuriosidades1)} width={1080} height={1920} fps={30} durationInFrames={ZenCuriosidades1.total} />
       <Composition id="Zen-Top10" component={withCover(ZenTop10.Component, MiniZenTop10)} width={1080} height={1920} fps={30} durationInFrames={ZenTop10.total} />
@@ -233,6 +235,7 @@ export const RemotionRoot: React.FC = () => {
         <Still id="Miniatura-EdayComparar2701" component={MiniEdayComparar2701} width={1080} height={1920} />
         <Still id="Miniatura-EdayComprarAlquilar" component={MiniEdayComprarAlquilar} width={1080} height={1920} />
         <Still id="Miniatura-EdayProblemas" component={MiniEdayProblemas} width={1080} height={1920} />
+        <Still id="Miniatura-EdayTintaToner" component={MiniEdayTintaToner} width={1080} height={1920} />
         <Still id="Miniatura-ZenOpiniones" component={MiniZenOpiniones} width={1080} height={1920} />
         <Still id="Miniatura-ZenCuriosidades1" component={MiniZenCuriosidades1} width={1080} height={1920} />
         <Still id="Miniatura-ZenTop10" component={MiniZenTop10} width={1080} height={1920} />

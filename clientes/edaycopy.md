@@ -68,3 +68,4 @@ Transcripción tal cual (audio del cliente):
 
 ## Videos hechos (registro)
 - 2026-12-04 · «¿Tu fotocopiadora está fallando? Descubre por qué» (`EdayCopy-Problemas`, GUION-EDAY-PROBLEMAS.md): red/IP, software, firmware y hardware; prompt maestro del usuario. Se hizo sin clips propios (el usuario mencionó una carpeta local «problemas» que no se pudo abrir desde la nube); si los manda, se pueden meter en el gancho y el cierre. Pendiente de confirmar: meter la historia de la máquina donde otros decían «cambiar piezas y firmware» y Eduardo cambió una pieza pequeña.
+- 2026-12-04 · «¿Tinta o tóner?» (`EdayCopy-Tinta-o-Toner`, GUION-EDAY-TINTA-TONER.md): líquida vs polvo, inyección vs láser, para qué sirve cada una, no son intercambiables.
