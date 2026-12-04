@@ -1,0 +1,858 @@
+{
+  "seconds": [
+    6.03,
+    6.43,
+    10.61,
+    9.56,
+    8.59,
+    5.41,
+    10.76
+  ],
+  "words": [
+    [
+      {
+        "w": "¿Sabías",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "w": "que",
+        "start": 0.5,
+        "end": 0.56
+      },
+      {
+        "w": "dentro",
+        "start": 0.617,
+        "end": 0.96
+      },
+      {
+        "w": "de",
+        "start": 0.987,
+        "end": 1.04
+      },
+      {
+        "w": "una",
+        "start": 1.08,
+        "end": 1.2
+      },
+      {
+        "w": "ciudad",
+        "start": 1.257,
+        "end": 1.6
+      },
+      {
+        "w": "de",
+        "start": 1.627,
+        "end": 1.68
+      },
+      {
+        "w": "Italia",
+        "start": 1.749,
+        "end": 2.16
+      },
+      {
+        "w": "hay…",
+        "start": 2.26,
+        "end": 2.96
+      },
+      {
+        "w": "otro",
+        "start": 3.008,
+        "end": 3.2
+      },
+      {
+        "w": "país",
+        "start": 3.28,
+        "end": 3.6
+      },
+      {
+        "w": "entero?",
+        "start": 3.64,
+        "end": 4.48
+      },
+      {
+        "w": "Y",
+        "start": 4.52,
+        "end": 4.56
+      },
+      {
+        "w": "no",
+        "start": 4.613,
+        "end": 4.72
+      },
+      {
+        "w": "es",
+        "start": 4.773,
+        "end": 4.88
+      },
+      {
+        "w": "la",
+        "start": 4.907,
+        "end": 4.96
+      },
+      {
+        "w": "única",
+        "start": 5.027,
+        "end": 5.36
+      },
+      {
+        "w": "sorpresa.",
+        "start": 5.4,
+        "end": 6
+      }
+    ],
+    [
+      {
+        "w": "Es",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "el",
+        "start": 0.107,
+        "end": 0.16
+      },
+      {
+        "w": "Vaticano,",
+        "start": 0.2,
+        "end": 0.96
+      },
+      {
+        "w": "dentro",
+        "start": 1.006,
+        "end": 1.28
+      },
+      {
+        "w": "de",
+        "start": 1.307,
+        "end": 1.36
+      },
+      {
+        "w": "Roma:",
+        "start": 1.424,
+        "end": 2
+      },
+      {
+        "w": "el",
+        "start": 2.053,
+        "end": 2.16
+      },
+      {
+        "w": "país",
+        "start": 2.224,
+        "end": 2.48
+      },
+      {
+        "w": "más",
+        "start": 2.54,
+        "end": 2.72
+      },
+      {
+        "w": "pequeño",
+        "start": 2.787,
+        "end": 3.2
+      },
+      {
+        "w": "del",
+        "start": 3.24,
+        "end": 3.36
+      },
+      {
+        "w": "mundo.",
+        "start": 3.427,
+        "end": 4.04
+      },
+      {
+        "w": "Mide",
+        "start": 4.18,
+        "end": 4.56
+      },
+      {
+        "w": "menos",
+        "start": 4.613,
+        "end": 4.88
+      },
+      {
+        "w": "de",
+        "start": 4.907,
+        "end": 4.96
+      },
+      {
+        "w": "medio",
+        "start": 5.013,
+        "end": 5.28
+      },
+      {
+        "w": "kilómetro",
+        "start": 5.34,
+        "end": 5.76
+      },
+      {
+        "w": "cuadrado.",
+        "start": 5.813,
+        "end": 6.4
+      }
+    ],
+    [
+      {
+        "w": "La",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "Torre",
+        "start": 0.14,
+        "end": 0.4
+      },
+      {
+        "w": "de",
+        "start": 0.427,
+        "end": 0.48
+      },
+      {
+        "w": "Pisa",
+        "start": 0.56,
+        "end": 0.88
+      },
+      {
+        "w": "empezó",
+        "start": 0.987,
+        "end": 1.56
+      },
+      {
+        "w": "a",
+        "start": 1.58,
+        "end": 1.6
+      },
+      {
+        "w": "inclinarse",
+        "start": 1.632,
+        "end": 2.24
+      },
+      {
+        "w": "mientras",
+        "start": 2.284,
+        "end": 2.64
+      },
+      {
+        "w": "la",
+        "start": 2.667,
+        "end": 2.72
+      },
+      {
+        "w": "construían,",
+        "start": 2.766,
+        "end": 3.68
+      },
+      {
+        "w": "por",
+        "start": 3.7,
+        "end": 3.76
+      },
+      {
+        "w": "el",
+        "start": 3.813,
+        "end": 3.92
+      },
+      {
+        "w": "suelo",
+        "start": 3.947,
+        "end": 4.16
+      },
+      {
+        "w": "blando.",
+        "start": 4.213,
+        "end": 4.64
+      },
+      {
+        "w": "Llegó",
+        "start": 4.92,
+        "end": 5.36
+      },
+      {
+        "w": "a",
+        "start": 5.4,
+        "end": 5.44
+      },
+      {
+        "w": "unos",
+        "start": 5.488,
+        "end": 5.68
+      },
+      {
+        "w": "5",
+        "start": 5.72,
+        "end": 5.92
+      },
+      {
+        "w": "grados",
+        "start": 5.973,
+        "end": 6.24
+      },
+      {
+        "w": "y",
+        "start": 6.28,
+        "end": 6.32
+      },
+      {
+        "w": "medio…",
+        "start": 6.387,
+        "end": 7.12
+      },
+      {
+        "w": "y,",
+        "start": 7.14,
+        "end": 7.2
+      },
+      {
+        "w": "tras",
+        "start": 7.264,
+        "end": 7.52
+      },
+      {
+        "w": "años",
+        "start": 7.584,
+        "end": 7.84
+      },
+      {
+        "w": "de",
+        "start": 7.867,
+        "end": 7.92
+      },
+      {
+        "w": "obras",
+        "start": 7.973,
+        "end": 8.24
+      },
+      {
+        "w": "para",
+        "start": 8.288,
+        "end": 8.48
+      },
+      {
+        "w": "salvarla,",
+        "start": 8.549,
+        "end": 9.28
+      },
+      {
+        "w": "hoy",
+        "start": 9.32,
+        "end": 9.44
+      },
+      {
+        "w": "está",
+        "start": 9.488,
+        "end": 9.68
+      },
+      {
+        "w": "en",
+        "start": 9.733,
+        "end": 9.84
+      },
+      {
+        "w": "unos",
+        "start": 9.888,
+        "end": 10.08
+      },
+      {
+        "w": "4.",
+        "start": 10.126,
+        "end": 10.56
+      }
+    ],
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "el",
+        "start": 0.133,
+        "end": 0.24
+      },
+      {
+        "w": "año",
+        "start": 0.3,
+        "end": 0.48
+      },
+      {
+        "w": "79,",
+        "start": 0.52,
+        "end": 1.6
+      },
+      {
+        "w": "el",
+        "start": 1.653,
+        "end": 1.76
+      },
+      {
+        "w": "Vesubio",
+        "start": 1.8,
+        "end": 2.24
+      },
+      {
+        "w": "sepultó",
+        "start": 2.3,
+        "end": 2.8
+      },
+      {
+        "w": "Pompeya",
+        "start": 2.867,
+        "end": 3.28
+      },
+      {
+        "w": "bajo",
+        "start": 3.328,
+        "end": 3.52
+      },
+      {
+        "w": "la",
+        "start": 3.573,
+        "end": 3.68
+      },
+      {
+        "w": "ceniza.",
+        "start": 3.74,
+        "end": 4.72
+      },
+      {
+        "w": "Por",
+        "start": 4.74,
+        "end": 4.8
+      },
+      {
+        "w": "eso",
+        "start": 4.88,
+        "end": 5.12
+      },
+      {
+        "w": "hoy",
+        "start": 5.22,
+        "end": 5.52
+      },
+      {
+        "w": "puedes",
+        "start": 5.554,
+        "end": 5.76
+      },
+      {
+        "w": "caminar",
+        "start": 5.82,
+        "end": 6.16
+      },
+      {
+        "w": "por",
+        "start": 6.22,
+        "end": 6.4
+      },
+      {
+        "w": "las",
+        "start": 6.44,
+        "end": 6.56
+      },
+      {
+        "w": "calles",
+        "start": 6.62,
+        "end": 6.88
+      },
+      {
+        "w": "de",
+        "start": 6.907,
+        "end": 6.96
+      },
+      {
+        "w": "una",
+        "start": 7,
+        "end": 7.12
+      },
+      {
+        "w": "ciudad",
+        "start": 7.166,
+        "end": 7.44
+      },
+      {
+        "w": "romana",
+        "start": 7.5,
+        "end": 7.92
+      },
+      {
+        "w": "de",
+        "start": 7.947,
+        "end": 8
+      },
+      {
+        "w": "hace",
+        "start": 8.048,
+        "end": 8.24
+      },
+      {
+        "w": "casi",
+        "start": 8.32,
+        "end": 8.64
+      },
+      {
+        "w": "dos",
+        "start": 8.68,
+        "end": 8.8
+      },
+      {
+        "w": "mil",
+        "start": 8.84,
+        "end": 8.96
+      },
+      {
+        "w": "años.",
+        "start": 9.056,
+        "end": 9.52
+      }
+    ],
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "la",
+        "start": 0.107,
+        "end": 0.16
+      },
+      {
+        "w": "Fontana di Trevi,",
+        "start": 0.224,
+        "end": 1.52
+      },
+      {
+        "w": "la",
+        "start": 1.547,
+        "end": 1.6
+      },
+      {
+        "w": "gente",
+        "start": 1.653,
+        "end": 1.92
+      },
+      {
+        "w": "lanza",
+        "start": 2,
+        "end": 2.32
+      },
+      {
+        "w": "monedas",
+        "start": 2.38,
+        "end": 2.8
+      },
+      {
+        "w": "para",
+        "start": 2.832,
+        "end": 2.96
+      },
+      {
+        "w": "volver",
+        "start": 3.006,
+        "end": 3.28
+      },
+      {
+        "w": "a",
+        "start": 3.36,
+        "end": 3.44
+      },
+      {
+        "w": "Roma.",
+        "start": 3.504,
+        "end": 3.84
+      },
+      {
+        "w": "Cada",
+        "start": 4.04,
+        "end": 4.4
+      },
+      {
+        "w": "año",
+        "start": 4.48,
+        "end": 4.72
+      },
+      {
+        "w": "se",
+        "start": 4.773,
+        "end": 4.88
+      },
+      {
+        "w": "recoge",
+        "start": 4.92,
+        "end": 5.2
+      },
+      {
+        "w": "más",
+        "start": 5.26,
+        "end": 5.44
+      },
+      {
+        "w": "de",
+        "start": 5.493,
+        "end": 5.6
+      },
+      {
+        "w": "un",
+        "start": 5.627,
+        "end": 5.68
+      },
+      {
+        "w": "millón",
+        "start": 5.728,
+        "end": 6.08
+      },
+      {
+        "w": "de",
+        "start": 6.107,
+        "end": 6.16
+      },
+      {
+        "w": "euros…",
+        "start": 6.24,
+        "end": 7.04
+      },
+      {
+        "w": "y",
+        "start": 7.08,
+        "end": 7.12
+      },
+      {
+        "w": "todo",
+        "start": 7.2,
+        "end": 7.52
+      },
+      {
+        "w": "va",
+        "start": 7.573,
+        "end": 7.68
+      },
+      {
+        "w": "a",
+        "start": 7.72,
+        "end": 7.76
+      },
+      {
+        "w": "la",
+        "start": 7.813,
+        "end": 7.92
+      },
+      {
+        "w": "caridad.",
+        "start": 7.96,
+        "end": 8.56
+      }
+    ],
+    [
+      {
+        "w": "Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "ningún",
+        "start": 0.137,
+        "end": 0.48
+      },
+      {
+        "w": "país",
+        "start": 0.544,
+        "end": 0.8
+      },
+      {
+        "w": "del",
+        "start": 0.84,
+        "end": 0.96
+      },
+      {
+        "w": "mundo",
+        "start": 1.013,
+        "end": 1.28
+      },
+      {
+        "w": "tiene",
+        "start": 1.333,
+        "end": 1.6
+      },
+      {
+        "w": "más",
+        "start": 1.66,
+        "end": 1.84
+      },
+      {
+        "w": "sitios",
+        "start": 1.886,
+        "end": 2.16
+      },
+      {
+        "w": "Patrimonio",
+        "start": 2.2,
+        "end": 2.72
+      },
+      {
+        "w": "de",
+        "start": 2.747,
+        "end": 2.8
+      },
+      {
+        "w": "la",
+        "start": 2.827,
+        "end": 2.88
+      },
+      {
+        "w": "Humanidad",
+        "start": 2.92,
+        "end": 3.44
+      },
+      {
+        "w": "que",
+        "start": 3.46,
+        "end": 3.52
+      },
+      {
+        "w": "Italia:",
+        "start": 3.6,
+        "end": 4.4
+      },
+      {
+        "w": "61.",
+        "start": 4.46,
+        "end": 5.36
+      }
+    ],
+    [
+      {
+        "w": "Con",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "Italia",
+        "start": 0.217,
+        "end": 0.56
+      },
+      {
+        "w": "cerramos",
+        "start": 0.592,
+        "end": 1.04
+      },
+      {
+        "w": "nuestra",
+        "start": 1.07,
+        "end": 1.28
+      },
+      {
+        "w": "serie",
+        "start": 1.333,
+        "end": 1.6
+      },
+      {
+        "w": "de",
+        "start": 1.653,
+        "end": 1.76
+      },
+      {
+        "w": "curiosidades.",
+        "start": 1.8,
+        "end": 2.72
+      },
+      {
+        "w": "¿Qué",
+        "start": 2.84,
+        "end": 3.04
+      },
+      {
+        "w": "país",
+        "start": 3.104,
+        "end": 3.36
+      },
+      {
+        "w": "te",
+        "start": 3.413,
+        "end": 3.52
+      },
+      {
+        "w": "gustó",
+        "start": 3.568,
+        "end": 3.84
+      },
+      {
+        "w": "más?",
+        "start": 3.94,
+        "end": 4.48
+      },
+      {
+        "w": "Cuéntanos",
+        "start": 4.56,
+        "end": 5.04
+      },
+      {
+        "w": "en",
+        "start": 5.067,
+        "end": 5.12
+      },
+      {
+        "w": "los",
+        "start": 5.16,
+        "end": 5.28
+      },
+      {
+        "w": "comentarios.",
+        "start": 5.34,
+        "end": 6.56
+      },
+      {
+        "w": "En",
+        "start": 6.587,
+        "end": 6.64
+      },
+      {
+        "w": "Zentravelmed",
+        "start": 6.7,
+        "end": 7.76
+      },
+      {
+        "w": "te",
+        "start": 7.787,
+        "end": 7.84
+      },
+      {
+        "w": "ayudamos",
+        "start": 7.888,
+        "end": 8.32
+      },
+      {
+        "w": "a",
+        "start": 8.36,
+        "end": 8.4
+      },
+      {
+        "w": "planear",
+        "start": 8.448,
+        "end": 8.72
+      },
+      {
+        "w": "tu",
+        "start": 8.8,
+        "end": 8.96
+      },
+      {
+        "w": "próximo",
+        "start": 9.01,
+        "end": 9.36
+      },
+      {
+        "w": "viaje.",
+        "start": 9.4,
+        "end": 10.079
+      },
+      {
+        "w": "¡Síguenos!",
+        "start": 10.08,
+        "end": 10.72
+      }
+    ]
+  ],
+  "voiceId": "yfUfwZTRubVrsUZWqzwp"
+}
