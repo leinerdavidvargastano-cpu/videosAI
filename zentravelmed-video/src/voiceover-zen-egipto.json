@@ -1,0 +1,795 @@
+{
+  "seconds": [
+    7.71,
+    12.67,
+    9.8,
+    7.47,
+    8.59,
+    6.92
+  ],
+  "words": [
+    [
+      {
+        "w": "¿Sabías",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "w": "que",
+        "start": 0.36,
+        "end": 0.48
+      },
+      {
+        "w": "Cleopatra",
+        "start": 0.52,
+        "end": 1.12
+      },
+      {
+        "w": "vivió",
+        "start": 1.16,
+        "end": 1.44
+      },
+      {
+        "w": "más",
+        "start": 1.5,
+        "end": 1.68
+      },
+      {
+        "w": "cerca",
+        "start": 1.733,
+        "end": 2
+      },
+      {
+        "w": "de",
+        "start": 2.027,
+        "end": 2.08
+      },
+      {
+        "w": "la",
+        "start": 2.133,
+        "end": 2.24
+      },
+      {
+        "w": "llegada",
+        "start": 2.288,
+        "end": 2.56
+      },
+      {
+        "w": "del",
+        "start": 2.6,
+        "end": 2.72
+      },
+      {
+        "w": "hombre",
+        "start": 2.766,
+        "end": 3.04
+      },
+      {
+        "w": "a",
+        "start": 3.08,
+        "end": 3.12
+      },
+      {
+        "w": "la",
+        "start": 3.147,
+        "end": 3.2
+      },
+      {
+        "w": "Luna…",
+        "start": 3.28,
+        "end": 3.76
+      },
+      {
+        "w": "que",
+        "start": 3.78,
+        "end": 3.84
+      },
+      {
+        "w": "de",
+        "start": 3.867,
+        "end": 3.92
+      },
+      {
+        "w": "la",
+        "start": 3.973,
+        "end": 4.08
+      },
+      {
+        "w": "construcción",
+        "start": 4.126,
+        "end": 4.64
+      },
+      {
+        "w": "de",
+        "start": 4.693,
+        "end": 4.8
+      },
+      {
+        "w": "la",
+        "start": 4.827,
+        "end": 4.88
+      },
+      {
+        "w": "Gran",
+        "start": 4.928,
+        "end": 5.12
+      },
+      {
+        "w": "Pirámide?",
+        "start": 5.16,
+        "end": 5.96
+      },
+      {
+        "w": "Así",
+        "start": 6.053,
+        "end": 6.32
+      },
+      {
+        "w": "de",
+        "start": 6.373,
+        "end": 6.48
+      },
+      {
+        "w": "antiguo",
+        "start": 6.547,
+        "end": 6.96
+      },
+      {
+        "w": "es",
+        "start": 6.987,
+        "end": 7.04
+      },
+      {
+        "w": "Egipto.",
+        "start": 7.08,
+        "end": 7.68
+      }
+    ],
+    [
+      {
+        "w": "La",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "Gran",
+        "start": 0.128,
+        "end": 0.32
+      },
+      {
+        "w": "Pirámide",
+        "start": 0.36,
+        "end": 0.8
+      },
+      {
+        "w": "de",
+        "start": 0.827,
+        "end": 0.88
+      },
+      {
+        "w": "Guiza",
+        "start": 0.933,
+        "end": 1.36
+      },
+      {
+        "w": "medía",
+        "start": 1.46,
+        "end": 1.84
+      },
+      {
+        "w": "unos",
+        "start": 1.904,
+        "end": 2.16
+      },
+      {
+        "w": "146",
+        "start": 2.2,
+        "end": 3.04
+      },
+      {
+        "w": "metros,",
+        "start": 3.109,
+        "end": 4
+      },
+      {
+        "w": "y",
+        "start": 4.04,
+        "end": 4.08
+      },
+      {
+        "w": "fue",
+        "start": 4.12,
+        "end": 4.24
+      },
+      {
+        "w": "la",
+        "start": 4.267,
+        "end": 4.32
+      },
+      {
+        "w": "construcción",
+        "start": 4.366,
+        "end": 4.96
+      },
+      {
+        "w": "más",
+        "start": 5,
+        "end": 5.12
+      },
+      {
+        "w": "alta",
+        "start": 5.184,
+        "end": 5.44
+      },
+      {
+        "w": "del",
+        "start": 5.48,
+        "end": 5.6
+      },
+      {
+        "w": "mundo",
+        "start": 5.64,
+        "end": 5.84
+      },
+      {
+        "w": "durante",
+        "start": 5.89,
+        "end": 6.24
+      },
+      {
+        "w": "más",
+        "start": 6.3,
+        "end": 6.48
+      },
+      {
+        "w": "de",
+        "start": 6.507,
+        "end": 6.56
+      },
+      {
+        "w": "3.800",
+        "start": 6.624,
+        "end": 7.68
+      },
+      {
+        "w": "años.",
+        "start": 7.76,
+        "end": 8.16
+      },
+      {
+        "w": "Se",
+        "start": 8.427,
+        "end": 8.96
+      },
+      {
+        "w": "calcula",
+        "start": 9.006,
+        "end": 9.36
+      },
+      {
+        "w": "que",
+        "start": 9.38,
+        "end": 9.44
+      },
+      {
+        "w": "tiene",
+        "start": 9.493,
+        "end": 9.76
+      },
+      {
+        "w": "unos",
+        "start": 9.808,
+        "end": 10
+      },
+      {
+        "w": "2,3 millones de",
+        "start": 10.06,
+        "end": 11.6
+      },
+      {
+        "w": "bloques",
+        "start": 11.66,
+        "end": 12
+      },
+      {
+        "w": "de",
+        "start": 12.053,
+        "end": 12.16
+      },
+      {
+        "w": "piedra.",
+        "start": 12.208,
+        "end": 12.64
+      }
+    ],
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "Abu",
+        "start": 0.2,
+        "end": 0.32
+      },
+      {
+        "w": "Simbel,",
+        "start": 0.38,
+        "end": 1.04
+      },
+      {
+        "w": "dos",
+        "start": 1.08,
+        "end": 1.2
+      },
+      {
+        "w": "veces",
+        "start": 1.253,
+        "end": 1.52
+      },
+      {
+        "w": "al",
+        "start": 1.573,
+        "end": 1.68
+      },
+      {
+        "w": "año,",
+        "start": 1.76,
+        "end": 2.32
+      },
+      {
+        "w": "el",
+        "start": 2.373,
+        "end": 2.48
+      },
+      {
+        "w": "sol",
+        "start": 2.54,
+        "end": 2.72
+      },
+      {
+        "w": "de",
+        "start": 2.747,
+        "end": 2.8
+      },
+      {
+        "w": "la",
+        "start": 2.827,
+        "end": 2.88
+      },
+      {
+        "w": "mañana",
+        "start": 2.949,
+        "end": 3.36
+      },
+      {
+        "w": "entra",
+        "start": 3.427,
+        "end": 3.76
+      },
+      {
+        "w": "hasta",
+        "start": 3.8,
+        "end": 4
+      },
+      {
+        "w": "el",
+        "start": 4.053,
+        "end": 4.16
+      },
+      {
+        "w": "fondo",
+        "start": 4.2,
+        "end": 4.4
+      },
+      {
+        "w": "del",
+        "start": 4.44,
+        "end": 4.56
+      },
+      {
+        "w": "templo",
+        "start": 4.64,
+        "end": 5.04
+      },
+      {
+        "w": "e",
+        "start": 5.24,
+        "end": 5.44
+      },
+      {
+        "w": "ilumina",
+        "start": 5.493,
+        "end": 5.92
+      },
+      {
+        "w": "tres",
+        "start": 5.984,
+        "end": 6.24
+      },
+      {
+        "w": "de",
+        "start": 6.267,
+        "end": 6.32
+      },
+      {
+        "w": "sus",
+        "start": 6.38,
+        "end": 6.56
+      },
+      {
+        "w": "cuatro",
+        "start": 6.606,
+        "end": 6.88
+      },
+      {
+        "w": "estatuas.",
+        "start": 6.92,
+        "end": 8.16
+      },
+      {
+        "w": "La",
+        "start": 8.187,
+        "end": 8.24
+      },
+      {
+        "w": "cuarta",
+        "start": 8.32,
+        "end": 8.72
+      },
+      {
+        "w": "se",
+        "start": 8.773,
+        "end": 8.88
+      },
+      {
+        "w": "queda",
+        "start": 8.92,
+        "end": 9.12
+      },
+      {
+        "w": "en",
+        "start": 9.147,
+        "end": 9.2
+      },
+      {
+        "w": "la",
+        "start": 9.227,
+        "end": 9.28
+      },
+      {
+        "w": "sombra.",
+        "start": 9.34,
+        "end": 9.76
+      }
+    ],
+    [
+      {
+        "w": "Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "ese",
+        "start": 0.12,
+        "end": 0.24
+      },
+      {
+        "w": "templo",
+        "start": 0.304,
+        "end": 0.64
+      },
+      {
+        "w": "gigante",
+        "start": 0.7,
+        "end": 1.12
+      },
+      {
+        "w": "lo",
+        "start": 1.173,
+        "end": 1.28
+      },
+      {
+        "w": "cortaron",
+        "start": 1.328,
+        "end": 1.76
+      },
+      {
+        "w": "en",
+        "start": 1.787,
+        "end": 1.84
+      },
+      {
+        "w": "bloques…",
+        "start": 1.9,
+        "end": 2.4
+      },
+      {
+        "w": "y",
+        "start": 2.64,
+        "end": 2.88
+      },
+      {
+        "w": "lo",
+        "start": 2.933,
+        "end": 3.04
+      },
+      {
+        "w": "trasladaron",
+        "start": 3.088,
+        "end": 3.76
+      },
+      {
+        "w": "a",
+        "start": 3.8,
+        "end": 3.84
+      },
+      {
+        "w": "un",
+        "start": 3.867,
+        "end": 3.92
+      },
+      {
+        "w": "lugar",
+        "start": 3.973,
+        "end": 4.24
+      },
+      {
+        "w": "más",
+        "start": 4.3,
+        "end": 4.48
+      },
+      {
+        "w": "alto,",
+        "start": 4.544,
+        "end": 4.88
+      },
+      {
+        "w": "para",
+        "start": 4.976,
+        "end": 5.36
+      },
+      {
+        "w": "salvarlo",
+        "start": 5.417,
+        "end": 5.92
+      },
+      {
+        "w": "de",
+        "start": 5.947,
+        "end": 6
+      },
+      {
+        "w": "las",
+        "start": 6.04,
+        "end": 6.16
+      },
+      {
+        "w": "aguas",
+        "start": 6.24,
+        "end": 6.56
+      },
+      {
+        "w": "de",
+        "start": 6.587,
+        "end": 6.64
+      },
+      {
+        "w": "una",
+        "start": 6.68,
+        "end": 6.8
+      },
+      {
+        "w": "represa.",
+        "start": 6.86,
+        "end": 7.44
+      }
+    ],
+    [
+      {
+        "w": "Casi",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "w": "todo",
+        "start": 0.368,
+        "end": 0.56
+      },
+      {
+        "w": "Egipto",
+        "start": 0.64,
+        "end": 1.04
+      },
+      {
+        "w": "es",
+        "start": 1.067,
+        "end": 1.12
+      },
+      {
+        "w": "desierto:",
+        "start": 1.168,
+        "end": 2.08
+      },
+      {
+        "w": "cerca",
+        "start": 2.12,
+        "end": 2.32
+      },
+      {
+        "w": "del",
+        "start": 2.36,
+        "end": 2.48
+      },
+      {
+        "w": "95 %",
+        "start": 2.533,
+        "end": 3.76
+      },
+      {
+        "w": "de",
+        "start": 3.813,
+        "end": 3.92
+      },
+      {
+        "w": "los",
+        "start": 3.96,
+        "end": 4.08
+      },
+      {
+        "w": "egipcios",
+        "start": 4.16,
+        "end": 4.8
+      },
+      {
+        "w": "vive",
+        "start": 4.864,
+        "end": 5.12
+      },
+      {
+        "w": "junto",
+        "start": 5.16,
+        "end": 5.36
+      },
+      {
+        "w": "al",
+        "start": 5.413,
+        "end": 5.52
+      },
+      {
+        "w": "río",
+        "start": 5.56,
+        "end": 5.68
+      },
+      {
+        "w": "Nilo,",
+        "start": 5.76,
+        "end": 6.48
+      },
+      {
+        "w": "en",
+        "start": 6.507,
+        "end": 6.56
+      },
+      {
+        "w": "apenas",
+        "start": 6.617,
+        "end": 6.96
+      },
+      {
+        "w": "un",
+        "start": 7.013,
+        "end": 7.12
+      },
+      {
+        "w": "5 %",
+        "start": 7.173,
+        "end": 7.92
+      },
+      {
+        "w": "del",
+        "start": 7.96,
+        "end": 8.08
+      },
+      {
+        "w": "país.",
+        "start": 8.16,
+        "end": 8.56
+      }
+    ],
+    [
+      {
+        "w": "¿Cuál",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "w": "te",
+        "start": 0.293,
+        "end": 0.4
+      },
+      {
+        "w": "sorprendió",
+        "start": 0.46,
+        "end": 0.88
+      },
+      {
+        "w": "más?",
+        "start": 0.98,
+        "end": 1.48
+      },
+      {
+        "w": "En",
+        "start": 1.547,
+        "end": 1.68
+      },
+      {
+        "w": "Zentravelmed",
+        "start": 1.74,
+        "end": 2.56
+      },
+      {
+        "w": "te",
+        "start": 2.613,
+        "end": 2.72
+      },
+      {
+        "w": "ayudamos",
+        "start": 2.768,
+        "end": 3.2
+      },
+      {
+        "w": "a",
+        "start": 3.24,
+        "end": 3.28
+      },
+      {
+        "w": "planear",
+        "start": 3.328,
+        "end": 3.68
+      },
+      {
+        "w": "tu",
+        "start": 3.733,
+        "end": 3.84
+      },
+      {
+        "w": "viaje",
+        "start": 3.9,
+        "end": 4.16
+      },
+      {
+        "w": "a",
+        "start": 4.2,
+        "end": 4.24
+      },
+      {
+        "w": "Egipto.",
+        "start": 4.28,
+        "end": 4.96
+      },
+      {
+        "w": "¡Síguenos",
+        "start": 4.973,
+        "end": 5.44
+      },
+      {
+        "w": "para",
+        "start": 5.472,
+        "end": 5.6
+      },
+      {
+        "w": "más",
+        "start": 5.64,
+        "end": 5.76
+      },
+      {
+        "w": "curiosidades!",
+        "start": 5.82,
+        "end": 6.88
+      }
+    ]
+  ],
+  "voiceId": "yfUfwZTRubVrsUZWqzwp"
+}
