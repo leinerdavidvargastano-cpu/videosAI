@@ -1,0 +1,705 @@
+{
+  "seconds": [
+    7.31,
+    6.92,
+    8.75,
+    7.97,
+    9.48,
+    6.92
+  ],
+  "words": [
+    [
+      {
+        "w": "¿Sabías",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "w": "que",
+        "start": 0.42,
+        "end": 0.48
+      },
+      {
+        "w": "en",
+        "start": 0.507,
+        "end": 0.56
+      },
+      {
+        "w": "México",
+        "start": 0.617,
+        "end": 0.96
+      },
+      {
+        "w": "hay",
+        "start": 1,
+        "end": 1.12
+      },
+      {
+        "w": "una",
+        "start": 1.16,
+        "end": 1.28
+      },
+      {
+        "w": "ciudad",
+        "start": 1.337,
+        "end": 1.68
+      },
+      {
+        "w": "que",
+        "start": 1.7,
+        "end": 1.76
+      },
+      {
+        "w": "se",
+        "start": 1.84,
+        "end": 2
+      },
+      {
+        "w": "hunde…",
+        "start": 2.04,
+        "end": 2.8
+      },
+      {
+        "w": "varios",
+        "start": 2.857,
+        "end": 3.2
+      },
+      {
+        "w": "centímetros",
+        "start": 3.248,
+        "end": 4
+      },
+      {
+        "w": "cada",
+        "start": 4.08,
+        "end": 4.4
+      },
+      {
+        "w": "año?",
+        "start": 4.5,
+        "end": 4.88
+      },
+      {
+        "w": "Y",
+        "start": 5.16,
+        "end": 5.44
+      },
+      {
+        "w": "no",
+        "start": 5.493,
+        "end": 5.6
+      },
+      {
+        "w": "es",
+        "start": 5.653,
+        "end": 5.76
+      },
+      {
+        "w": "la",
+        "start": 5.787,
+        "end": 5.84
+      },
+      {
+        "w": "única",
+        "start": 5.893,
+        "end": 6.16
+      },
+      {
+        "w": "sorpresa.",
+        "start": 6.22,
+        "end": 7.28
+      }
+    ],
+    [
+      {
+        "w": "Es",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "Ciudad",
+        "start": 0.126,
+        "end": 0.4
+      },
+      {
+        "w": "de",
+        "start": 0.427,
+        "end": 0.48
+      },
+      {
+        "w": "México.",
+        "start": 0.56,
+        "end": 1.32
+      },
+      {
+        "w": "Se",
+        "start": 1.413,
+        "end": 1.6
+      },
+      {
+        "w": "construyó",
+        "start": 1.657,
+        "end": 2.24
+      },
+      {
+        "w": "sobre",
+        "start": 2.28,
+        "end": 2.48
+      },
+      {
+        "w": "un",
+        "start": 2.507,
+        "end": 2.56
+      },
+      {
+        "w": "antiguo",
+        "start": 2.613,
+        "end": 2.96
+      },
+      {
+        "w": "lago,",
+        "start": 3.04,
+        "end": 3.68
+      },
+      {
+        "w": "y",
+        "start": 3.72,
+        "end": 3.76
+      },
+      {
+        "w": "en",
+        "start": 3.787,
+        "end": 3.84
+      },
+      {
+        "w": "algunas",
+        "start": 3.89,
+        "end": 4.24
+      },
+      {
+        "w": "zonas",
+        "start": 4.28,
+        "end": 4.56
+      },
+      {
+        "w": "se",
+        "start": 4.613,
+        "end": 4.72
+      },
+      {
+        "w": "hunde",
+        "start": 4.76,
+        "end": 4.96
+      },
+      {
+        "w": "más",
+        "start": 5.02,
+        "end": 5.2
+      },
+      {
+        "w": "de",
+        "start": 5.253,
+        "end": 5.36
+      },
+      {
+        "w": "20",
+        "start": 5.413,
+        "end": 5.68
+      },
+      {
+        "w": "centímetros",
+        "start": 5.728,
+        "end": 6.32
+      },
+      {
+        "w": "al",
+        "start": 6.373,
+        "end": 6.48
+      },
+      {
+        "w": "año.",
+        "start": 6.56,
+        "end": 6.88
+      }
+    ],
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "Chichén",
+        "start": 0.107,
+        "end": 0.4
+      },
+      {
+        "w": "Itzá,",
+        "start": 0.453,
+        "end": 1.2
+      },
+      {
+        "w": "en",
+        "start": 1.227,
+        "end": 1.28
+      },
+      {
+        "w": "los",
+        "start": 1.32,
+        "end": 1.44
+      },
+      {
+        "w": "equinoccios",
+        "start": 1.48,
+        "end": 2
+      },
+      {
+        "w": "de",
+        "start": 2.027,
+        "end": 2.08
+      },
+      {
+        "w": "primavera",
+        "start": 2.128,
+        "end": 2.64
+      },
+      {
+        "w": "y",
+        "start": 2.68,
+        "end": 2.72
+      },
+      {
+        "w": "otoño,",
+        "start": 2.78,
+        "end": 3.6
+      },
+      {
+        "w": "la",
+        "start": 3.653,
+        "end": 3.76
+      },
+      {
+        "w": "luz",
+        "start": 3.82,
+        "end": 4
+      },
+      {
+        "w": "y",
+        "start": 4.04,
+        "end": 4.08
+      },
+      {
+        "w": "la",
+        "start": 4.133,
+        "end": 4.24
+      },
+      {
+        "w": "sombra",
+        "start": 4.3,
+        "end": 4.64
+      },
+      {
+        "w": "dibujan",
+        "start": 4.68,
+        "end": 5.04
+      },
+      {
+        "w": "una",
+        "start": 5.08,
+        "end": 5.2
+      },
+      {
+        "w": "serpiente",
+        "start": 5.28,
+        "end": 5.92
+      },
+      {
+        "w": "que",
+        "start": 5.94,
+        "end": 6
+      },
+      {
+        "w": "baja",
+        "start": 6.064,
+        "end": 6.32
+      },
+      {
+        "w": "por",
+        "start": 6.36,
+        "end": 6.48
+      },
+      {
+        "w": "la",
+        "start": 6.507,
+        "end": 6.56
+      },
+      {
+        "w": "escalera",
+        "start": 6.613,
+        "end": 7.04
+      },
+      {
+        "w": "de",
+        "start": 7.067,
+        "end": 7.12
+      },
+      {
+        "w": "la",
+        "start": 7.173,
+        "end": 7.28
+      },
+      {
+        "w": "pirámide",
+        "start": 7.34,
+        "end": 7.84
+      },
+      {
+        "w": "de",
+        "start": 7.867,
+        "end": 7.92
+      },
+      {
+        "w": "Kukulkán.",
+        "start": 7.96,
+        "end": 8.72
+      }
+    ],
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "Yucatán,",
+        "start": 0.12,
+        "end": 1.04
+      },
+      {
+        "w": "cientos",
+        "start": 1.08,
+        "end": 1.44
+      },
+      {
+        "w": "de",
+        "start": 1.467,
+        "end": 1.52
+      },
+      {
+        "w": "cenotes",
+        "start": 1.58,
+        "end": 2.08
+      },
+      {
+        "w": "forman",
+        "start": 2.128,
+        "end": 2.4
+      },
+      {
+        "w": "un",
+        "start": 2.427,
+        "end": 2.48
+      },
+      {
+        "w": "anillo",
+        "start": 2.533,
+        "end": 2.96
+      },
+      {
+        "w": "sobre",
+        "start": 3,
+        "end": 3.2
+      },
+      {
+        "w": "el",
+        "start": 3.227,
+        "end": 3.28
+      },
+      {
+        "w": "borde",
+        "start": 3.34,
+        "end": 3.6
+      },
+      {
+        "w": "del",
+        "start": 3.64,
+        "end": 3.76
+      },
+      {
+        "w": "cráter",
+        "start": 3.813,
+        "end": 4.16
+      },
+      {
+        "w": "de",
+        "start": 4.187,
+        "end": 4.24
+      },
+      {
+        "w": "Chicxulub:",
+        "start": 4.293,
+        "end": 5.44
+      },
+      {
+        "w": "el",
+        "start": 5.467,
+        "end": 5.52
+      },
+      {
+        "w": "del",
+        "start": 5.58,
+        "end": 5.76
+      },
+      {
+        "w": "asteroide",
+        "start": 5.8,
+        "end": 6.32
+      },
+      {
+        "w": "que",
+        "start": 6.34,
+        "end": 6.4
+      },
+      {
+        "w": "acabó",
+        "start": 6.464,
+        "end": 6.8
+      },
+      {
+        "w": "con",
+        "start": 6.84,
+        "end": 6.96
+      },
+      {
+        "w": "los",
+        "start": 6.98,
+        "end": 7.04
+      },
+      {
+        "w": "dinosaurios.",
+        "start": 7.093,
+        "end": 7.92
+      }
+    ],
+    [
+      {
+        "w": "Y",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "cada",
+        "start": 0.224,
+        "end": 0.48
+      },
+      {
+        "w": "año,",
+        "start": 0.56,
+        "end": 1.12
+      },
+      {
+        "w": "millones",
+        "start": 1.173,
+        "end": 1.6
+      },
+      {
+        "w": "de",
+        "start": 1.627,
+        "end": 1.68
+      },
+      {
+        "w": "mariposas",
+        "start": 1.72,
+        "end": 2.24
+      },
+      {
+        "w": "monarca",
+        "start": 2.3,
+        "end": 2.72
+      },
+      {
+        "w": "viajan",
+        "start": 2.78,
+        "end": 3.2
+      },
+      {
+        "w": "unos",
+        "start": 3.248,
+        "end": 3.44
+      },
+      {
+        "w": "4.000",
+        "start": 3.486,
+        "end": 4
+      },
+      {
+        "w": "kilómetros,",
+        "start": 4.06,
+        "end": 5.12
+      },
+      {
+        "w": "desde",
+        "start": 5.16,
+        "end": 5.36
+      },
+      {
+        "w": "Canadá",
+        "start": 5.42,
+        "end": 5.76
+      },
+      {
+        "w": "y",
+        "start": 5.8,
+        "end": 5.84
+      },
+      {
+        "w": "Estados",
+        "start": 5.89,
+        "end": 6.24
+      },
+      {
+        "w": "Unidos,",
+        "start": 6.309,
+        "end": 6.96
+      },
+      {
+        "w": "para",
+        "start": 7.008,
+        "end": 7.2
+      },
+      {
+        "w": "pasar",
+        "start": 7.253,
+        "end": 7.52
+      },
+      {
+        "w": "el",
+        "start": 7.547,
+        "end": 7.6
+      },
+      {
+        "w": "invierno",
+        "start": 7.64,
+        "end": 8.08
+      },
+      {
+        "w": "en",
+        "start": 8.107,
+        "end": 8.16
+      },
+      {
+        "w": "los",
+        "start": 8.2,
+        "end": 8.32
+      },
+      {
+        "w": "bosques",
+        "start": 8.38,
+        "end": 8.719
+      },
+      {
+        "w": "de",
+        "start": 8.72,
+        "end": 8.722
+      },
+      {
+        "w": "México.",
+        "start": 8.801,
+        "end": 9.441
+      }
+    ],
+    [
+      {
+        "w": "¿Cuál",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "te",
+        "start": 0.213,
+        "end": 0.32
+      },
+      {
+        "w": "sorprendió",
+        "start": 0.38,
+        "end": 0.8
+      },
+      {
+        "w": "más?",
+        "start": 0.9,
+        "end": 1.4
+      },
+      {
+        "w": "En",
+        "start": 1.467,
+        "end": 1.6
+      },
+      {
+        "w": "Zentravelmed",
+        "start": 1.66,
+        "end": 2.48
+      },
+      {
+        "w": "te",
+        "start": 2.56,
+        "end": 2.72
+      },
+      {
+        "w": "ayudamos",
+        "start": 2.768,
+        "end": 3.2
+      },
+      {
+        "w": "a",
+        "start": 3.24,
+        "end": 3.28
+      },
+      {
+        "w": "planear",
+        "start": 3.328,
+        "end": 3.68
+      },
+      {
+        "w": "tu",
+        "start": 3.733,
+        "end": 3.84
+      },
+      {
+        "w": "viaje",
+        "start": 3.9,
+        "end": 4.16
+      },
+      {
+        "w": "a",
+        "start": 4.2,
+        "end": 4.24
+      },
+      {
+        "w": "México.",
+        "start": 4.32,
+        "end": 5.04
+      },
+      {
+        "w": "¡Síguenos",
+        "start": 5.06,
+        "end": 5.44
+      },
+      {
+        "w": "para",
+        "start": 5.488,
+        "end": 5.68
+      },
+      {
+        "w": "más",
+        "start": 5.72,
+        "end": 5.84
+      },
+      {
+        "w": "curiosidades!",
+        "start": 5.9,
+        "end": 6.88
+      }
+    ]
+  ],
+  "voiceId": "yfUfwZTRubVrsUZWqzwp"
+}

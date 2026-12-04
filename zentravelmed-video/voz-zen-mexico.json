@@ -1,0 +1,44 @@
+{
+ "nota": "Zentravelmed · Curiosidades de México (datos reales). Pedido del usuario ('otro pais', 2026-12-04). Estilo D, voz Lina, marca de agua. Ejecuta: npm run voz -- --video zen-mexico",
+ "voz": "yfUfwZTRubVrsUZWqzwp",
+ "voz_nombre": "Lina - Colombian Warm & Confident (voz fija de Zen Travel Medellín)",
+ "modelo": "eleven_v3",
+ "ajustes": {
+  "stability": 0.5
+ },
+ "timestamps": true,
+ "pantalla": {
+  "Sen Trável Med": "Zentravelmed",
+  "veinte": "20",
+  "cuatro mil": "4.000",
+  "Chíchulub": "Chicxulub",
+  "Kukulcán": "Kukulkán"
+ },
+ "verificacion": "Comprobado el 2026-12-04. Ciudad de México se construyó sobre el antiguo lago de Texcoco; se hunde por la compactación del lecho del lago y el bombeo de agua; NASA (NISAR, 2026) ~25 cm/año en zonas críticas; estudios anteriores 35-50 cm/año (NASA JPL; Eos; Chaussard et al.) → 'en algunas zonas, más de 20 cm al año'. Chichén Itzá: en los equinoccios, la luz y la sombra forman triángulos en la alfarda de la escalera que parecen una serpiente que baja hasta la cabeza tallada (Exploratorium; NASA Sun-Earth Day; UC Berkeley). Anillo de cenotes de Yucatán: cientos (al menos ~900 en tierra) alineados sobre el borde del cráter de Chicxulub (UT Austin; NASA NTRS; Ramsar 'Anillo de Cenotes'); Chicxulub = impacto del asteroide ligado a la extinción de los dinosaurios. Mariposa monarca: millones viajan ~3.000-4.800 km (más citado ~4.000 km) desde Canadá y EE. UU. hasta los bosques de oyamel del centro de México; Reserva de la Biosfera Mariposa Monarca, UNESCO 2008 (Enciclopedia Canadiense; National Geographic; UNESCO).",
+ "escenas": [
+  {
+   "pieza": "Gancho",
+   "texto": "¿Sabías que en México hay una ciudad que se hunde… varios centímetros cada año? Y no es la única sorpresa."
+  },
+  {
+   "pieza": "Ciudad de México",
+   "texto": "Es Ciudad de México. Se construyó sobre un antiguo lago, y en algunas zonas se hunde más de veinte centímetros al año."
+  },
+  {
+   "pieza": "Chichén Itzá",
+   "texto": "En Chichén Itzá, en los equinoccios de primavera y otoño, la luz y la sombra dibujan una serpiente que baja por la escalera de la pirámide de Kukulcán."
+  },
+  {
+   "pieza": "Cenotes",
+   "texto": "En Yucatán, cientos de cenotes forman un anillo sobre el borde del cráter de Chíchulub: el del asteroide que acabó con los dinosaurios."
+  },
+  {
+   "pieza": "Mariposas",
+   "texto": "Y cada año, millones de mariposas monarca viajan unos cuatro mil kilómetros, desde Canadá y Estados Unidos, para pasar el invierno en los bosques de México."
+  },
+  {
+   "pieza": "Cierre",
+   "texto": "¿Cuál te sorprendió más? En Sen Trável Med te ayudamos a planear tu viaje a México. ¡Síguenos para más curiosidades!"
+  }
+ ]
+}
