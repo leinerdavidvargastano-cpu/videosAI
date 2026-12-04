@@ -1,0 +1,20 @@
+{
+ "nota": "EdayCopy Digital · Ricoh vs HP, duelo justo (historia real de cada marca, para qué negocio va cada una, EdayCopy trabaja las dos). Pedido del usuario (2026-12-04): 'otro video de ricoh y [HP] haz la competencia'; enfoque elegido: Duelo justo. Publicidad comparativa: solo datos verificables, sin denigrar. Sin precios. Ejecuta: npm run voz -- --video eday-ricoh-hp",
+ "voz": "uCQe5kObQIjtylU0HL3m",
+ "voz_nombre": "Brian C. - Professional Latin Narrator",
+ "modelo": "eleven_v3",
+ "ajustes": { "stability": 0.5 },
+ "timestamps": true,
+ "pantalla": { "Edai": "EdayCopy", "Copi": "" },
+ "verificacion": "Ricoh: fundada el 6 feb 1936 en Tokio como Riken Kankoshi (papel fotosensible); nombre Ricoh Company desde 1963; primera copiadora (diazo) Ricopy 101 en nov 1955 (ricoh.com/about/history/1936_1969; Wikipedia 'Ricoh'). HP: fundada en 1939 por Bill Hewlett y Dave Packard en el garaje de 367 Addison Ave, Palo Alto, California; el garaje es California Historical Landmark n.º 976 y está en el Registro Nacional de Lugares Históricos de EE. UU. (Britannica 'Hewlett-Packard'; hp.com historia). HP LaserJet lanzada en 1984; HP la describe como la impresora láser de escritorio más popular del mundo y su producto individual de más éxito (hp.com timeline 1980s). Fortalezas: Ricoh es conocida por multifuncionales/copiadoras de oficina y línea de producción (catálogo Ricoh); HP por impresoras de tinta y láser para casa y oficina (catálogo HP). Ambas venden equipos pequeños y grandes (Ricoh SP/P desktop; HP LaserJet Enterprise/PageWide). Dato cliente: EdayCopy distribuye Ricoh y HP.",
+ "escenas": [
+  { "pieza": "Gancho", "texto": "Ricoh contra HP. ¿Cuál es mejor? Vamos a compararlas… en un duelo justo." },
+  { "pieza": "Ricoh historia", "texto": "Ricoh nació en Tokio, Japón, en 1936, haciendo papel fotosensible. En 1955 lanzó su primera copiadora: la Ricopy 101." },
+  { "pieza": "Ricoh hoy", "texto": "Hoy es conocida por sus multifuncionales de oficina: copian, imprimen y escanean, todo el día." },
+  { "pieza": "HP historia", "texto": "HP nació en 1939, en un garaje de Palo Alto, California, con Bill Hewlett y Dave Packard. Ese garaje hoy es un sitio histórico." },
+  { "pieza": "HP hoy", "texto": "En 1984 lanzó la LaserJet, una de las impresoras láser más populares de la historia. Hoy HP es famosa por sus impresoras de tinta y láser, para la casa y la oficina." },
+  { "pieza": "Cuál", "texto": "¿Entonces cuál escoger? Depende de tu negocio. Las dos tienen equipos pequeños y grandes." },
+  { "pieza": "Ejemplos", "texto": "Si tu oficina saca muchas copias y escanea a diario, una multifuncional Ricoh puede ser lo tuyo. Si imprimes en casa o en un negocio pequeño, una impresora HP puede ser tu opción." },
+  { "pieza": "Cierre", "texto": "En Edai Copi Digital trabajamos las dos marcas, y te ayudamos a escoger la que de verdad necesitas. Escríbenos por WhatsApp." }
+ ]
+}
