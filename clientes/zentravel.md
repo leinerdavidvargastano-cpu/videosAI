@@ -6,3 +6,8 @@
 - Objetivo actual: posicionar la ficha de Google de Zen Travel. El usuario va a mandar por WhatsApp, a cada persona que conoce, un video que explica cómo dejar una opinión en la ficha de Google.
 - El video de reseñas es de Zen Travel, con un guion distinto a los de la serie: personal y cercano, porque se envía uno a uno por WhatsApp.
 - Regla de Google: se puede pedir la opinión, pero no pedir solo 5 estrellas ni dar algo a cambio. El video invita a contar la experiencia y calificar con estrellas.
+
+## Serie Noruega 🇳🇴 (2026-12-04)
+Plan de 5 capítulos: 1) fiordos ✅ (`Zen-Noruega-1`, GUION-ZEN-NORUEGA-1.md) · 2) sol de medianoche y auroras · 3) Svalbard · 4) rocas imposibles (Preikestolen, Kjeragbolten, Trolltunga) · 5) caminos de película (túnel de Lærdal, Carretera del Atlántico, tren de Flåm).
+Formato: estilo D, voz Lina, pastilla roja "🇳🇴 NORUEGA · CAP. N" bajo la marca de agua, colores NOR {rojo #BA0C2F, azul #00205B, hielo #CFEFFF}, cierre con avance del siguiente capítulo. Plantilla: `src/marathon/noruega1.tsx`.
+Ojo: la foto "205 Kilometer lang ist der Sognefjord" trae un arcoíris raro; no usarla.
