@@ -1,0 +1,881 @@
+{
+  "seconds": [
+    5.41,
+    11.96,
+    6.92,
+    9.95,
+    12.83,
+    6.69,
+    12.93,
+    8.52
+  ],
+  "words": [
+    [
+      {
+        "w": "Ricoh",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "w": "contra",
+        "start": 0.389,
+        "end": 0.8
+      },
+      {
+        "w": "HP.",
+        "start": 0.933,
+        "end": 1.28
+      },
+      {
+        "w": "¿Cuál",
+        "start": 1.44,
+        "end": 1.76
+      },
+      {
+        "w": "es",
+        "start": 1.787,
+        "end": 1.84
+      },
+      {
+        "w": "mejor?",
+        "start": 1.92,
+        "end": 2.4
+      },
+      {
+        "w": "Vamos",
+        "start": 2.56,
+        "end": 2.96
+      },
+      {
+        "w": "a",
+        "start": 3,
+        "end": 3.04
+      },
+      {
+        "w": "compararlas…",
+        "start": 3.097,
+        "end": 4
+      },
+      {
+        "w": "en",
+        "start": 4.08,
+        "end": 4.24
+      },
+      {
+        "w": "un",
+        "start": 4.293,
+        "end": 4.4
+      },
+      {
+        "w": "duelo",
+        "start": 4.48,
+        "end": 4.8
+      },
+      {
+        "w": "justo.",
+        "start": 4.893,
+        "end": 5.36
+      }
+    ],
+    [
+      {
+        "w": "Ricoh",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "w": "nació",
+        "start": 0.36,
+        "end": 0.64
+      },
+      {
+        "w": "en",
+        "start": 0.667,
+        "end": 0.72
+      },
+      {
+        "w": "Tokio,",
+        "start": 0.78,
+        "end": 1.36
+      },
+      {
+        "w": "Japón,",
+        "start": 1.44,
+        "end": 2
+      },
+      {
+        "w": "en",
+        "start": 2.053,
+        "end": 2.16
+      },
+      {
+        "w": "1936,",
+        "start": 2.24,
+        "end": 4
+      },
+      {
+        "w": "haciendo",
+        "start": 4.044,
+        "end": 4.4
+      },
+      {
+        "w": "papel",
+        "start": 4.453,
+        "end": 4.72
+      },
+      {
+        "w": "fotosensible.",
+        "start": 4.787,
+        "end": 5.6
+      },
+      {
+        "w": "En",
+        "start": 5.813,
+        "end": 6.24
+      },
+      {
+        "w": "1955",
+        "start": 7,
+        "end": 8.08
+      },
+      {
+        "w": "lanzó",
+        "start": 8.144,
+        "end": 8.52
+      },
+      {
+        "w": "su",
+        "start": 8.56,
+        "end": 8.64
+      },
+      {
+        "w": "primera",
+        "start": 8.7,
+        "end": 9.12
+      },
+      {
+        "w": "copiadora:",
+        "start": 9.18,
+        "end": 10.08
+      },
+      {
+        "w": "la",
+        "start": 10.133,
+        "end": 10.24
+      },
+      {
+        "w": "Ricopy",
+        "start": 10.32,
+        "end": 10.88
+      },
+      {
+        "w": "101.",
+        "start": 11.04,
+        "end": 11.92
+      }
+    ],
+    [
+      {
+        "w": "Hoy",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "w": "es",
+        "start": 0.347,
+        "end": 0.56
+      },
+      {
+        "w": "conocida",
+        "start": 0.613,
+        "end": 1.12
+      },
+      {
+        "w": "por",
+        "start": 1.18,
+        "end": 1.36
+      },
+      {
+        "w": "sus",
+        "start": 1.42,
+        "end": 1.6
+      },
+      {
+        "w": "multifuncionales",
+        "start": 1.657,
+        "end": 2.56
+      },
+      {
+        "w": "de",
+        "start": 2.587,
+        "end": 2.64
+      },
+      {
+        "w": "oficina:",
+        "start": 2.72,
+        "end": 3.68
+      },
+      {
+        "w": "copian,",
+        "start": 3.74,
+        "end": 4.24
+      },
+      {
+        "w": "imprimen",
+        "start": 4.293,
+        "end": 4.8
+      },
+      {
+        "w": "y",
+        "start": 4.92,
+        "end": 5.04
+      },
+      {
+        "w": "escanean,",
+        "start": 5.1,
+        "end": 5.76
+      },
+      {
+        "w": "todo",
+        "start": 5.888,
+        "end": 6.4
+      },
+      {
+        "w": "el",
+        "start": 6.427,
+        "end": 6.48
+      },
+      {
+        "w": "día.",
+        "start": 6.56,
+        "end": 6.88
+      }
+    ],
+    [
+      {
+        "w": "HP",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "w": "nació",
+        "start": 0.44,
+        "end": 0.72
+      },
+      {
+        "w": "en",
+        "start": 0.747,
+        "end": 0.8
+      },
+      {
+        "w": "1939,",
+        "start": 0.88,
+        "end": 2.64
+      },
+      {
+        "w": "en",
+        "start": 2.667,
+        "end": 2.72
+      },
+      {
+        "w": "un",
+        "start": 2.773,
+        "end": 2.88
+      },
+      {
+        "w": "garaje",
+        "start": 2.92,
+        "end": 3.28
+      },
+      {
+        "w": "de",
+        "start": 3.307,
+        "end": 3.36
+      },
+      {
+        "w": "Palo",
+        "start": 3.44,
+        "end": 3.76
+      },
+      {
+        "w": "Alto,",
+        "start": 3.824,
+        "end": 4.4
+      },
+      {
+        "w": "California,",
+        "start": 4.429,
+        "end": 5.04
+      },
+      {
+        "w": "con",
+        "start": 5.08,
+        "end": 5.2
+      },
+      {
+        "w": "Bill",
+        "start": 5.264,
+        "end": 5.52
+      },
+      {
+        "w": "Hewlett",
+        "start": 5.58,
+        "end": 6.08
+      },
+      {
+        "w": "y",
+        "start": 6.12,
+        "end": 6.16
+      },
+      {
+        "w": "Dave",
+        "start": 6.24,
+        "end": 6.56
+      },
+      {
+        "w": "Packard.",
+        "start": 6.624,
+        "end": 7.2
+      },
+      {
+        "w": "Ese",
+        "start": 7.36,
+        "end": 7.68
+      },
+      {
+        "w": "garaje",
+        "start": 7.72,
+        "end": 8.08
+      },
+      {
+        "w": "hoy",
+        "start": 8.18,
+        "end": 8.48
+      },
+      {
+        "w": "es",
+        "start": 8.533,
+        "end": 8.64
+      },
+      {
+        "w": "un",
+        "start": 8.693,
+        "end": 8.8
+      },
+      {
+        "w": "sitio",
+        "start": 8.867,
+        "end": 9.2
+      },
+      {
+        "w": "histórico.",
+        "start": 9.253,
+        "end": 9.92
+      }
+    ],
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "1984",
+        "start": 0.16,
+        "end": 1.6
+      },
+      {
+        "w": "lanzó",
+        "start": 1.712,
+        "end": 2.24
+      },
+      {
+        "w": "la",
+        "start": 2.293,
+        "end": 2.4
+      },
+      {
+        "w": "LaserJet,",
+        "start": 2.48,
+        "end": 3.52
+      },
+      {
+        "w": "una",
+        "start": 3.56,
+        "end": 3.68
+      },
+      {
+        "w": "de",
+        "start": 3.707,
+        "end": 3.76
+      },
+      {
+        "w": "las",
+        "start": 3.8,
+        "end": 3.92
+      },
+      {
+        "w": "impresoras",
+        "start": 3.966,
+        "end": 4.48
+      },
+      {
+        "w": "láser",
+        "start": 4.533,
+        "end": 4.88
+      },
+      {
+        "w": "más",
+        "start": 5,
+        "end": 5.36
+      },
+      {
+        "w": "populares",
+        "start": 5.413,
+        "end": 5.92
+      },
+      {
+        "w": "de",
+        "start": 5.947,
+        "end": 6
+      },
+      {
+        "w": "la",
+        "start": 6.027,
+        "end": 6.08
+      },
+      {
+        "w": "historia.",
+        "start": 6.133,
+        "end": 7
+      },
+      {
+        "w": "Hoy",
+        "start": 7.11,
+        "end": 7.44
+      },
+      {
+        "w": "HP",
+        "start": 7.68,
+        "end": 8.16
+      },
+      {
+        "w": "es",
+        "start": 8.24,
+        "end": 8.4
+      },
+      {
+        "w": "famosa",
+        "start": 8.44,
+        "end": 8.8
+      },
+      {
+        "w": "por",
+        "start": 8.84,
+        "end": 8.96
+      },
+      {
+        "w": "sus",
+        "start": 9.02,
+        "end": 9.2
+      },
+      {
+        "w": "impresoras",
+        "start": 9.246,
+        "end": 9.76
+      },
+      {
+        "w": "de",
+        "start": 9.787,
+        "end": 9.84
+      },
+      {
+        "w": "tinta",
+        "start": 9.92,
+        "end": 10.24
+      },
+      {
+        "w": "y",
+        "start": 10.28,
+        "end": 10.32
+      },
+      {
+        "w": "láser,",
+        "start": 10.373,
+        "end": 11.04
+      },
+      {
+        "w": "para",
+        "start": 11.072,
+        "end": 11.2
+      },
+      {
+        "w": "la",
+        "start": 11.227,
+        "end": 11.28
+      },
+      {
+        "w": "casa",
+        "start": 11.376,
+        "end": 11.76
+      },
+      {
+        "w": "y",
+        "start": 11.84,
+        "end": 11.92
+      },
+      {
+        "w": "la",
+        "start": 11.973,
+        "end": 12.08
+      },
+      {
+        "w": "oficina.",
+        "start": 12.133,
+        "end": 12.8
+      }
+    ],
+    [
+      {
+        "w": "¿Entonces",
+        "start": 0,
+        "end": 0.64
+      },
+      {
+        "w": "cuál",
+        "start": 0.693,
+        "end": 0.96
+      },
+      {
+        "w": "escoger?",
+        "start": 1.02,
+        "end": 1.6
+      },
+      {
+        "w": "Depende",
+        "start": 1.76,
+        "end": 2.48
+      },
+      {
+        "w": "de",
+        "start": 2.507,
+        "end": 2.56
+      },
+      {
+        "w": "tu",
+        "start": 2.64,
+        "end": 2.8
+      },
+      {
+        "w": "negocio.",
+        "start": 2.86,
+        "end": 3.36
+      },
+      {
+        "w": "Las",
+        "start": 3.48,
+        "end": 3.84
+      },
+      {
+        "w": "dos",
+        "start": 3.92,
+        "end": 4.16
+      },
+      {
+        "w": "tienen",
+        "start": 4.206,
+        "end": 4.48
+      },
+      {
+        "w": "equipos",
+        "start": 4.55,
+        "end": 5.04
+      },
+      {
+        "w": "pequeños",
+        "start": 5.12,
+        "end": 5.76
+      },
+      {
+        "w": "y",
+        "start": 5.88,
+        "end": 6
+      },
+      {
+        "w": "grandes.",
+        "start": 6.07,
+        "end": 6.64
+      }
+    ],
+    [
+      {
+        "w": "Si",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "tu",
+        "start": 0.133,
+        "end": 0.24
+      },
+      {
+        "w": "oficina",
+        "start": 0.293,
+        "end": 0.8
+      },
+      {
+        "w": "saca",
+        "start": 0.86,
+        "end": 1.12
+      },
+      {
+        "w": "muchas",
+        "start": 1.177,
+        "end": 1.52
+      },
+      {
+        "w": "copias",
+        "start": 1.58,
+        "end": 2.16
+      },
+      {
+        "w": "y",
+        "start": 2.2,
+        "end": 2.24
+      },
+      {
+        "w": "escanea",
+        "start": 2.3,
+        "end": 2.8
+      },
+      {
+        "w": "a",
+        "start": 2.84,
+        "end": 2.88
+      },
+      {
+        "w": "diario,",
+        "start": 2.907,
+        "end": 3.68
+      },
+      {
+        "w": "una",
+        "start": 3.74,
+        "end": 3.92
+      },
+      {
+        "w": "multifuncional",
+        "start": 3.977,
+        "end": 4.72
+      },
+      {
+        "w": "Ricoh",
+        "start": 4.8,
+        "end": 5.12
+      },
+      {
+        "w": "puede",
+        "start": 5.2,
+        "end": 5.6
+      },
+      {
+        "w": "ser",
+        "start": 5.64,
+        "end": 5.76
+      },
+      {
+        "w": "lo",
+        "start": 5.813,
+        "end": 5.92
+      },
+      {
+        "w": "tuyo.",
+        "start": 5.96,
+        "end": 6.4
+      },
+      {
+        "w": "Si",
+        "start": 6.64,
+        "end": 7.12
+      },
+      {
+        "w": "imprimes",
+        "start": 7.184,
+        "end": 7.68
+      },
+      {
+        "w": "en",
+        "start": 7.707,
+        "end": 7.76
+      },
+      {
+        "w": "casa",
+        "start": 7.84,
+        "end": 8.16
+      },
+      {
+        "w": "o",
+        "start": 8.24,
+        "end": 8.32
+      },
+      {
+        "w": "en",
+        "start": 8.373,
+        "end": 8.48
+      },
+      {
+        "w": "un",
+        "start": 8.507,
+        "end": 8.56
+      },
+      {
+        "w": "negocio",
+        "start": 8.62,
+        "end": 9.04
+      },
+      {
+        "w": "pequeño,",
+        "start": 9.093,
+        "end": 10
+      },
+      {
+        "w": "una",
+        "start": 10.04,
+        "end": 10.16
+      },
+      {
+        "w": "impresora",
+        "start": 10.206,
+        "end": 10.72
+      },
+      {
+        "w": "HP",
+        "start": 10.933,
+        "end": 11.36
+      },
+      {
+        "w": "puede",
+        "start": 11.44,
+        "end": 11.84
+      },
+      {
+        "w": "ser",
+        "start": 11.9,
+        "end": 12.08
+      },
+      {
+        "w": "tu",
+        "start": 12.133,
+        "end": 12.24
+      },
+      {
+        "w": "opción.",
+        "start": 12.32,
+        "end": 12.88
+      }
+    ],
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "EdayCopy",
+        "start": 0.133,
+        "end": 0.92
+      },
+      {
+        "w": "Digital",
+        "start": 0.955,
+        "end": 1.2
+      },
+      {
+        "w": "trabajamos",
+        "start": 1.28,
+        "end": 2.08
+      },
+      {
+        "w": "las",
+        "start": 2.16,
+        "end": 2.4
+      },
+      {
+        "w": "dos",
+        "start": 2.46,
+        "end": 2.64
+      },
+      {
+        "w": "marcas,",
+        "start": 2.68,
+        "end": 3.2
+      },
+      {
+        "w": "y",
+        "start": 3.4,
+        "end": 3.6
+      },
+      {
+        "w": "te",
+        "start": 3.627,
+        "end": 3.68
+      },
+      {
+        "w": "ayudamos",
+        "start": 3.728,
+        "end": 4.16
+      },
+      {
+        "w": "a",
+        "start": 4.2,
+        "end": 4.24
+      },
+      {
+        "w": "escoger",
+        "start": 4.28,
+        "end": 4.64
+      },
+      {
+        "w": "la",
+        "start": 4.747,
+        "end": 4.96
+      },
+      {
+        "w": "que",
+        "start": 5.02,
+        "end": 5.2
+      },
+      {
+        "w": "de",
+        "start": 5.227,
+        "end": 5.28
+      },
+      {
+        "w": "verdad",
+        "start": 5.349,
+        "end": 5.76
+      },
+      {
+        "w": "necesitas.",
+        "start": 5.813,
+        "end": 6.56
+      },
+      {
+        "w": "Escríbenos",
+        "start": 6.7,
+        "end": 7.6
+      },
+      {
+        "w": "por",
+        "start": 7.64,
+        "end": 7.76
+      },
+      {
+        "w": "WhatsApp.",
+        "start": 7.822,
+        "end": 8.48
+      }
+    ]
+  ],
+  "voiceId": "uCQe5kObQIjtylU0HL3m"
+}
