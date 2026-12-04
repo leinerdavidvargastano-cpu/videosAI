@@ -1,0 +1,46 @@
+{
+  "nota": "Zentravelmed · Serie Noruega, capítulo 1: los fiordos. Pedido del usuario (2026-12-03/04), plan aprobado ('haz el video'). Estilo D (fotos reales animadas), voz Lina, marca de agua, gancho al capítulo 2 (sol de medianoche). Ejecuta: npm run voz -- --video zen-noruega-1",
+  "voz": "yfUfwZTRubVrsUZWqzwp",
+  "voz_nombre": "Lina - Colombian Warm & Confident (voz fija de Zen Travel Medellín)",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pantalla": {
+    "Sen Trável Med": "Zentravelmed",
+    "mil trescientos": "1.300",
+    "doscientos cinco": "205",
+    "doscientos cincuenta": "250",
+    "Nerøyfiord": "Nærøyfjord",
+    "Gueirangerfiord": "Geirangerfjord",
+    "dos mil cinco": "2005"
+  },
+  "verificacion": "Comprobado el 2026-12-04. Sognefjord: unos 205 km de largo y 1.308 m de profundidad máxima, el más largo y profundo de Noruega (Wikipedia 'Sognefjord'; Visit Norway). Torre Eiffel ~330 m → 1.308 m ≈ casi 4 torres. Noruega tiene más de mil fiordos (Visit Norway; Wikipedia cuenta unos 1.190 con Svalbard). Los fiordos son valles excavados por glaciares en las eras de hielo e inundados por el mar (Live Science). Nærøyfjord: brazo del Sognefjord, unos 250 m en su punto más estrecho. Geirangerfjord y Nærøyfjord: Patrimonio de la Humanidad de la UNESCO ('West Norwegian Fjords') desde 2005 (whc.unesco.org/en/list/1195). Medellín–Manizales por carretera ~195-200 km ('casi').",
+  "escenas": [
+    {
+      "pieza": "Gancho",
+      "texto": "¿Sabías que en Noruega hay un fiordo de más de mil trescientos metros de profundidad? Es tan hondo que cabrían casi cuatro torres Eiffel, una encima de otra."
+    },
+    {
+      "pieza": "Qué es un fiordo",
+      "texto": "Noruega tiene más de mil fiordos. ¿Y qué es un fiordo? Un valle que los glaciares excavaron durante las eras de hielo… y que después el mar inundó."
+    },
+    {
+      "pieza": "Sognefjord",
+      "texto": "El más largo y profundo es el Sognefjord: unos doscientos cinco kilómetros de largo. Imagínate navegar casi de Medellín a Manizales… entre montañas."
+    },
+    {
+      "pieza": "Nærøyfjord",
+      "texto": "Uno de sus brazos, el Nerøyfiord, mide unos doscientos cincuenta metros en su parte más estrecha. Desde el barco, sientes las montañas casi encima."
+    },
+    {
+      "pieza": "UNESCO",
+      "texto": "Por eso el Nerøyfiord y el Gueirangerfiord son Patrimonio de la Humanidad de la UNESCO desde el dos mil cinco."
+    },
+    {
+      "pieza": "Cierre",
+      "texto": "¿Te gustaría navegar entre fiordos? En Sen Trável Med te ayudamos a planear tu viaje a Noruega. Y en el próximo capítulo: un lugar donde el sol no se oculta. ¡Síguenos!"
+    }
+  ]
+}

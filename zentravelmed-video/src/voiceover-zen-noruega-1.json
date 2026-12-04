@@ -1,0 +1,760 @@
+{
+  "seconds": [
+    9.72,
+    9.17,
+    11,
+    9.64,
+    6.19,
+    10.53
+  ],
+  "words": [
+    [
+      {
+        "w": "¿Sabías",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "w": "que",
+        "start": 0.52,
+        "end": 0.64
+      },
+      {
+        "w": "en",
+        "start": 0.667,
+        "end": 0.72
+      },
+      {
+        "w": "Noruega",
+        "start": 0.76,
+        "end": 1.2
+      },
+      {
+        "w": "hay",
+        "start": 1.28,
+        "end": 1.52
+      },
+      {
+        "w": "un",
+        "start": 1.547,
+        "end": 1.6
+      },
+      {
+        "w": "fiordo",
+        "start": 1.68,
+        "end": 2.08
+      },
+      {
+        "w": "de",
+        "start": 2.133,
+        "end": 2.24
+      },
+      {
+        "w": "más",
+        "start": 2.28,
+        "end": 2.4
+      },
+      {
+        "w": "de",
+        "start": 2.453,
+        "end": 2.56
+      },
+      {
+        "w": "1.300",
+        "start": 2.62,
+        "end": 3.52
+      },
+      {
+        "w": "metros",
+        "start": 3.577,
+        "end": 3.92
+      },
+      {
+        "w": "de",
+        "start": 3.947,
+        "end": 4
+      },
+      {
+        "w": "profundidad?",
+        "start": 4.04,
+        "end": 4.88
+      },
+      {
+        "w": "Es",
+        "start": 4.933,
+        "end": 5.04
+      },
+      {
+        "w": "tan",
+        "start": 5.1,
+        "end": 5.28
+      },
+      {
+        "w": "hondo",
+        "start": 5.32,
+        "end": 5.6
+      },
+      {
+        "w": "que",
+        "start": 5.66,
+        "end": 5.84
+      },
+      {
+        "w": "cabrían",
+        "start": 5.88,
+        "end": 6.4
+      },
+      {
+        "w": "casi",
+        "start": 6.448,
+        "end": 6.64
+      },
+      {
+        "w": "cuatro",
+        "start": 6.709,
+        "end": 7.12
+      },
+      {
+        "w": "torres",
+        "start": 7.18,
+        "end": 7.52
+      },
+      {
+        "w": "Eiffel,",
+        "start": 7.6,
+        "end": 8.16
+      },
+      {
+        "w": "una",
+        "start": 8.22,
+        "end": 8.4
+      },
+      {
+        "w": "encima",
+        "start": 8.46,
+        "end": 8.88
+      },
+      {
+        "w": "de",
+        "start": 8.907,
+        "end": 8.96
+      },
+      {
+        "w": "otra.",
+        "start": 9.04,
+        "end": 9.68
+      }
+    ],
+    [
+      {
+        "w": "Noruega",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "w": "tiene",
+        "start": 0.453,
+        "end": 0.72
+      },
+      {
+        "w": "más",
+        "start": 0.76,
+        "end": 0.88
+      },
+      {
+        "w": "de",
+        "start": 0.96,
+        "end": 1.12
+      },
+      {
+        "w": "mil",
+        "start": 1.16,
+        "end": 1.28
+      },
+      {
+        "w": "fiordos.",
+        "start": 1.36,
+        "end": 2.08
+      },
+      {
+        "w": "¿Y",
+        "start": 2.16,
+        "end": 2.32
+      },
+      {
+        "w": "qué",
+        "start": 2.38,
+        "end": 2.56
+      },
+      {
+        "w": "es",
+        "start": 2.613,
+        "end": 2.72
+      },
+      {
+        "w": "un",
+        "start": 2.747,
+        "end": 2.8
+      },
+      {
+        "w": "fiordo?",
+        "start": 2.88,
+        "end": 3.36
+      },
+      {
+        "w": "Un",
+        "start": 3.6,
+        "end": 4.08
+      },
+      {
+        "w": "valle",
+        "start": 4.14,
+        "end": 4.4
+      },
+      {
+        "w": "que",
+        "start": 4.44,
+        "end": 4.56
+      },
+      {
+        "w": "los",
+        "start": 4.6,
+        "end": 4.72
+      },
+      {
+        "w": "glaciares",
+        "start": 4.747,
+        "end": 5.28
+      },
+      {
+        "w": "excavaron",
+        "start": 5.333,
+        "end": 5.84
+      },
+      {
+        "w": "durante",
+        "start": 5.89,
+        "end": 6.24
+      },
+      {
+        "w": "las",
+        "start": 6.28,
+        "end": 6.4
+      },
+      {
+        "w": "eras",
+        "start": 6.453,
+        "end": 6.64
+      },
+      {
+        "w": "de",
+        "start": 6.667,
+        "end": 6.72
+      },
+      {
+        "w": "hielo…",
+        "start": 6.76,
+        "end": 7.52
+      },
+      {
+        "w": "y",
+        "start": 7.56,
+        "end": 7.6
+      },
+      {
+        "w": "que",
+        "start": 7.62,
+        "end": 7.68
+      },
+      {
+        "w": "después",
+        "start": 7.74,
+        "end": 8.16
+      },
+      {
+        "w": "el",
+        "start": 8.24,
+        "end": 8.4
+      },
+      {
+        "w": "mar",
+        "start": 8.46,
+        "end": 8.64
+      },
+      {
+        "w": "inundó.",
+        "start": 8.693,
+        "end": 9.12
+      }
+    ],
+    [
+      {
+        "w": "El",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "más",
+        "start": 0.22,
+        "end": 0.4
+      },
+      {
+        "w": "largo",
+        "start": 0.453,
+        "end": 0.72
+      },
+      {
+        "w": "y",
+        "start": 0.76,
+        "end": 0.8
+      },
+      {
+        "w": "profundo",
+        "start": 0.848,
+        "end": 1.36
+      },
+      {
+        "w": "es",
+        "start": 1.52,
+        "end": 1.84
+      },
+      {
+        "w": "el",
+        "start": 1.893,
+        "end": 2
+      },
+      {
+        "w": "Sognefjord:",
+        "start": 2.08,
+        "end": 3.44
+      },
+      {
+        "w": "unos",
+        "start": 3.504,
+        "end": 3.76
+      },
+      {
+        "w": "205",
+        "start": 3.82,
+        "end": 4.56
+      },
+      {
+        "w": "kilómetros",
+        "start": 4.62,
+        "end": 5.2
+      },
+      {
+        "w": "de",
+        "start": 5.227,
+        "end": 5.28
+      },
+      {
+        "w": "largo.",
+        "start": 5.347,
+        "end": 5.76
+      },
+      {
+        "w": "Imagínate",
+        "start": 5.968,
+        "end": 7.12
+      },
+      {
+        "w": "navegar",
+        "start": 7.168,
+        "end": 7.6
+      },
+      {
+        "w": "casi",
+        "start": 7.664,
+        "end": 7.92
+      },
+      {
+        "w": "de",
+        "start": 7.973,
+        "end": 8.08
+      },
+      {
+        "w": "Medellín",
+        "start": 8.12,
+        "end": 8.56
+      },
+      {
+        "w": "a",
+        "start": 8.6,
+        "end": 8.64
+      },
+      {
+        "w": "Manizales…",
+        "start": 8.68,
+        "end": 9.76
+      },
+      {
+        "w": "entre",
+        "start": 9.813,
+        "end": 10.08
+      },
+      {
+        "w": "montañas.",
+        "start": 10.144,
+        "end": 10.96
+      }
+    ],
+    [
+      {
+        "w": "Uno",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "de",
+        "start": 0.187,
+        "end": 0.24
+      },
+      {
+        "w": "sus",
+        "start": 0.3,
+        "end": 0.48
+      },
+      {
+        "w": "brazos,",
+        "start": 0.544,
+        "end": 1.2
+      },
+      {
+        "w": "el",
+        "start": 1.253,
+        "end": 1.36
+      },
+      {
+        "w": "Nærøyfjord,",
+        "start": 1.4,
+        "end": 2.32
+      },
+      {
+        "w": "mide",
+        "start": 2.4,
+        "end": 2.64
+      },
+      {
+        "w": "unos",
+        "start": 2.688,
+        "end": 2.88
+      },
+      {
+        "w": "250",
+        "start": 2.94,
+        "end": 3.84
+      },
+      {
+        "w": "metros",
+        "start": 3.909,
+        "end": 4.32
+      },
+      {
+        "w": "en",
+        "start": 4.347,
+        "end": 4.4
+      },
+      {
+        "w": "su",
+        "start": 4.453,
+        "end": 4.56
+      },
+      {
+        "w": "parte",
+        "start": 4.6,
+        "end": 4.8
+      },
+      {
+        "w": "más",
+        "start": 4.86,
+        "end": 5.04
+      },
+      {
+        "w": "estrecha.",
+        "start": 5.08,
+        "end": 5.68
+      },
+      {
+        "w": "Desde",
+        "start": 5.827,
+        "end": 6.56
+      },
+      {
+        "w": "el",
+        "start": 6.587,
+        "end": 6.64
+      },
+      {
+        "w": "barco,",
+        "start": 6.7,
+        "end": 7.36
+      },
+      {
+        "w": "sientes",
+        "start": 7.4,
+        "end": 7.84
+      },
+      {
+        "w": "las",
+        "start": 7.88,
+        "end": 8
+      },
+      {
+        "w": "montañas",
+        "start": 8.048,
+        "end": 8.56
+      },
+      {
+        "w": "casi",
+        "start": 8.64,
+        "end": 8.96
+      },
+      {
+        "w": "encima.",
+        "start": 9.02,
+        "end": 9.6
+      }
+    ],
+    [
+      {
+        "w": "Por",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "eso",
+        "start": 0.14,
+        "end": 0.32
+      },
+      {
+        "w": "el",
+        "start": 0.373,
+        "end": 0.48
+      },
+      {
+        "w": "Nærøyfjord",
+        "start": 0.52,
+        "end": 1.28
+      },
+      {
+        "w": "y",
+        "start": 1.32,
+        "end": 1.36
+      },
+      {
+        "w": "el",
+        "start": 1.413,
+        "end": 1.52
+      },
+      {
+        "w": "Geirangerfjord",
+        "start": 1.56,
+        "end": 2.48
+      },
+      {
+        "w": "son",
+        "start": 2.6,
+        "end": 2.96
+      },
+      {
+        "w": "Patrimonio",
+        "start": 3.02,
+        "end": 3.52
+      },
+      {
+        "w": "de",
+        "start": 3.547,
+        "end": 3.6
+      },
+      {
+        "w": "la",
+        "start": 3.627,
+        "end": 3.68
+      },
+      {
+        "w": "Humanidad",
+        "start": 3.72,
+        "end": 4.16
+      },
+      {
+        "w": "de",
+        "start": 4.213,
+        "end": 4.32
+      },
+      {
+        "w": "la",
+        "start": 4.347,
+        "end": 4.4
+      },
+      {
+        "w": "UNESCO",
+        "start": 4.469,
+        "end": 4.88
+      },
+      {
+        "w": "desde",
+        "start": 4.92,
+        "end": 5.12
+      },
+      {
+        "w": "el",
+        "start": 5.147,
+        "end": 5.2
+      },
+      {
+        "w": "2005.",
+        "start": 5.24,
+        "end": 6.16
+      }
+    ],
+    [
+      {
+        "w": "¿Te",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "gustaría",
+        "start": 0.128,
+        "end": 0.56
+      },
+      {
+        "w": "navegar",
+        "start": 0.608,
+        "end": 0.96
+      },
+      {
+        "w": "entre",
+        "start": 1,
+        "end": 1.2
+      },
+      {
+        "w": "fiordos?",
+        "start": 1.253,
+        "end": 2.16
+      },
+      {
+        "w": "En",
+        "start": 2.213,
+        "end": 2.32
+      },
+      {
+        "w": "Zentravelmed",
+        "start": 2.36,
+        "end": 3.28
+      },
+      {
+        "w": "te",
+        "start": 3.333,
+        "end": 3.44
+      },
+      {
+        "w": "ayudamos",
+        "start": 3.488,
+        "end": 3.92
+      },
+      {
+        "w": "a",
+        "start": 3.98,
+        "end": 4.04
+      },
+      {
+        "w": "planear",
+        "start": 4.064,
+        "end": 4.32
+      },
+      {
+        "w": "tu",
+        "start": 4.373,
+        "end": 4.48
+      },
+      {
+        "w": "viaje",
+        "start": 4.52,
+        "end": 4.72
+      },
+      {
+        "w": "a",
+        "start": 4.76,
+        "end": 4.8
+      },
+      {
+        "w": "Noruega.",
+        "start": 4.84,
+        "end": 5.36
+      },
+      {
+        "w": "Y",
+        "start": 5.56,
+        "end": 5.76
+      },
+      {
+        "w": "en",
+        "start": 5.787,
+        "end": 5.84
+      },
+      {
+        "w": "el",
+        "start": 5.867,
+        "end": 5.92
+      },
+      {
+        "w": "próximo",
+        "start": 5.98,
+        "end": 6.4
+      },
+      {
+        "w": "capítulo:",
+        "start": 6.44,
+        "end": 7.04
+      },
+      {
+        "w": "un",
+        "start": 7.227,
+        "end": 7.6
+      },
+      {
+        "w": "lugar",
+        "start": 7.667,
+        "end": 8
+      },
+      {
+        "w": "donde",
+        "start": 8.027,
+        "end": 8.16
+      },
+      {
+        "w": "el",
+        "start": 8.187,
+        "end": 8.24
+      },
+      {
+        "w": "sol",
+        "start": 8.32,
+        "end": 8.56
+      },
+      {
+        "w": "no",
+        "start": 8.64,
+        "end": 8.8
+      },
+      {
+        "w": "se",
+        "start": 8.853,
+        "end": 8.96
+      },
+      {
+        "w": "oculta.",
+        "start": 9.013,
+        "end": 9.52
+      },
+      {
+        "w": "¡Síguenos!",
+        "start": 9.68,
+        "end": 10.48
+      }
+    ]
+  ],
+  "voiceId": "yfUfwZTRubVrsUZWqzwp"
+}
