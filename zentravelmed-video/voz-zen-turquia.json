@@ -1,0 +1,49 @@
+{
+ "nota": "Zentravelmed · Curiosidades de Turquía (5 datos reales). Pedido del usuario ('otro pais otro video', 2026-12-04). Estilo D, voz Lina, marca de agua. Ejecuta: npm run voz -- --video zen-turquia",
+ "voz": "yfUfwZTRubVrsUZWqzwp",
+ "voz_nombre": "Lina - Colombian Warm & Confident (voz fija de Zen Travel Medellín)",
+ "modelo": "eleven_v3",
+ "ajustes": {
+  "stability": 0.5
+ },
+ "timestamps": true,
+ "pantalla": {
+  "Sen Trável Med": "Zentravelmed",
+  "ochenta y cinco": "85",
+  "veinte mil": "20.000",
+  "Pamukale": "Pamukkale",
+  "Derinkuyú": "Derinkuyu",
+  "sesenta": "60"
+ },
+ "verificacion": "Comprobado el 2026-12-04. Estambul está a ambos lados del Bósforo, en Europa y Asia (Britannica). Derinkuyu (Capadocia): ~85 m de profundidad, se estima que podía refugiar hasta ~20.000 personas con su ganado y provisiones (Wikipedia; History.com). Chimeneas de hadas: toba volcánica (ceniza volcánica consolidada) esculpida por la erosión; Göreme y Capadocia, UNESCO 1985 (whc.unesco.org/en/list/357; Live Science). Globos al amanecer en Göreme: fotos de Wikimedia. Pamukkale: el agua termal sobresaturada de carbonato de calcio lo deposita al salir y forma terrazas de travertino blanco; 'Pamukkale' = castillo de algodón; UNESCO 1988 con Hierápolis (Wikipedia; NASA Earth Observatory; whc.unesco.org/en/list/485). Gran Bazar: uno de los mercados cubiertos más grandes y antiguos del mundo, ~61-66 calles techadas y entre ~2.500 y más de 4.000 tiendas según el límite que se cuente (Ministerio de Cultura de Turquía; Wikipedia; Istanbul.com).",
+ "escenas": [
+  {
+   "pieza": "Gancho",
+   "texto": "¿Sabías que hay una ciudad donde puedes desayunar en Europa… y almorzar en Asia? Está en Turquía. Y no es lo único sorprendente."
+  },
+  {
+   "pieza": "Estambul",
+   "texto": "Es Estambul: el estrecho del Bósforo la parte en dos. Una orilla está en Europa… y la otra, en Asia."
+  },
+  {
+   "pieza": "Derinkuyu",
+   "texto": "En Capadocia hay una ciudad bajo tierra: Derinkuyú. Baja unos ochenta y cinco metros, y se calcula que podía refugiar hasta veinte mil personas… con sus animales."
+  },
+  {
+   "pieza": "Capadocia",
+   "texto": "Arriba, la ceniza de antiguos volcanes, gastada por la erosión, formó las chimeneas de hadas. Y al amanecer, el cielo se llena de globos."
+  },
+  {
+   "pieza": "Pamukkale",
+   "texto": "En Pamukale, el agua termal deja carbonato de calcio y forma terrazas blancas. Por eso su nombre significa castillo de algodón."
+  },
+  {
+   "pieza": "Gran Bazar",
+   "texto": "Y en Estambul está el Gran Bazar, uno de los mercados cubiertos más grandes y antiguos del mundo: más de sesenta calles techadas… y miles de tiendas."
+  },
+  {
+   "pieza": "Cierre",
+   "texto": "¿Cuál te sorprendió más? En Sen Trável Med te ayudamos a planear tu viaje a Turquía. ¡Síguenos para más curiosidades!"
+  }
+ ]
+}

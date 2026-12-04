@@ -1,0 +1,813 @@
+{
+  "seconds": [
+    7.47,
+    7.63,
+    9.72,
+    9.09,
+    8.12,
+    9.09,
+    7.08
+  ],
+  "words": [
+    [
+      {
+        "w": "¿Sabías",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "w": "que",
+        "start": 0.44,
+        "end": 0.56
+      },
+      {
+        "w": "hay",
+        "start": 0.58,
+        "end": 0.64
+      },
+      {
+        "w": "una",
+        "start": 0.68,
+        "end": 0.8
+      },
+      {
+        "w": "ciudad",
+        "start": 0.846,
+        "end": 1.12
+      },
+      {
+        "w": "donde",
+        "start": 1.16,
+        "end": 1.36
+      },
+      {
+        "w": "puedes",
+        "start": 1.417,
+        "end": 1.76
+      },
+      {
+        "w": "desayunar",
+        "start": 1.8,
+        "end": 2.32
+      },
+      {
+        "w": "en",
+        "start": 2.347,
+        "end": 2.4
+      },
+      {
+        "w": "Europa…",
+        "start": 2.469,
+        "end": 3.04
+      },
+      {
+        "w": "y",
+        "start": 3.08,
+        "end": 3.12
+      },
+      {
+        "w": "almorzar",
+        "start": 3.2,
+        "end": 3.68
+      },
+      {
+        "w": "en",
+        "start": 3.707,
+        "end": 3.76
+      },
+      {
+        "w": "Asia?",
+        "start": 3.824,
+        "end": 4.48
+      },
+      {
+        "w": "Está",
+        "start": 4.54,
+        "end": 4.72
+      },
+      {
+        "w": "en",
+        "start": 4.747,
+        "end": 4.8
+      },
+      {
+        "w": "Turquía.",
+        "start": 4.84,
+        "end": 5.68
+      },
+      {
+        "w": "Y",
+        "start": 5.72,
+        "end": 5.76
+      },
+      {
+        "w": "no",
+        "start": 5.813,
+        "end": 5.92
+      },
+      {
+        "w": "es",
+        "start": 5.973,
+        "end": 6.08
+      },
+      {
+        "w": "lo",
+        "start": 6.133,
+        "end": 6.24
+      },
+      {
+        "w": "único",
+        "start": 6.293,
+        "end": 6.56
+      },
+      {
+        "w": "sorprendente.",
+        "start": 6.6,
+        "end": 7.44
+      }
+    ],
+    [
+      {
+        "w": "Es",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "Estambul:",
+        "start": 0.2,
+        "end": 1.28
+      },
+      {
+        "w": "el",
+        "start": 1.307,
+        "end": 1.36
+      },
+      {
+        "w": "estrecho",
+        "start": 1.42,
+        "end": 1.92
+      },
+      {
+        "w": "del",
+        "start": 1.94,
+        "end": 2
+      },
+      {
+        "w": "Bósforo",
+        "start": 2.08,
+        "end": 2.56
+      },
+      {
+        "w": "la",
+        "start": 2.613,
+        "end": 2.72
+      },
+      {
+        "w": "parte",
+        "start": 2.773,
+        "end": 3.04
+      },
+      {
+        "w": "en",
+        "start": 3.067,
+        "end": 3.12
+      },
+      {
+        "w": "dos.",
+        "start": 3.22,
+        "end": 3.96
+      },
+      {
+        "w": "Una",
+        "start": 4.07,
+        "end": 4.4
+      },
+      {
+        "w": "orilla",
+        "start": 4.453,
+        "end": 4.8
+      },
+      {
+        "w": "está",
+        "start": 4.832,
+        "end": 4.96
+      },
+      {
+        "w": "en",
+        "start": 4.987,
+        "end": 5.04
+      },
+      {
+        "w": "Europa…",
+        "start": 5.12,
+        "end": 6
+      },
+      {
+        "w": "y",
+        "start": 6.04,
+        "end": 6.08
+      },
+      {
+        "w": "la",
+        "start": 6.133,
+        "end": 6.24
+      },
+      {
+        "w": "otra,",
+        "start": 6.304,
+        "end": 6.64
+      },
+      {
+        "w": "en",
+        "start": 6.747,
+        "end": 6.96
+      },
+      {
+        "w": "Asia.",
+        "start": 7.024,
+        "end": 7.6
+      }
+    ],
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "Capadocia",
+        "start": 0.14,
+        "end": 0.64
+      },
+      {
+        "w": "hay",
+        "start": 0.68,
+        "end": 0.8
+      },
+      {
+        "w": "una",
+        "start": 0.84,
+        "end": 0.96
+      },
+      {
+        "w": "ciudad",
+        "start": 1.006,
+        "end": 1.28
+      },
+      {
+        "w": "bajo",
+        "start": 1.312,
+        "end": 1.44
+      },
+      {
+        "w": "tierra:",
+        "start": 1.52,
+        "end": 2.08
+      },
+      {
+        "w": "Derinkuyu.",
+        "start": 2.12,
+        "end": 2.8
+      },
+      {
+        "w": "Baja",
+        "start": 2.96,
+        "end": 3.36
+      },
+      {
+        "w": "unos",
+        "start": 3.408,
+        "end": 3.6
+      },
+      {
+        "w": "85",
+        "start": 3.64,
+        "end": 4.24
+      },
+      {
+        "w": "metros,",
+        "start": 4.309,
+        "end": 4.8
+      },
+      {
+        "w": "y",
+        "start": 4.96,
+        "end": 5.12
+      },
+      {
+        "w": "se",
+        "start": 5.173,
+        "end": 5.28
+      },
+      {
+        "w": "calcula",
+        "start": 5.337,
+        "end": 5.8
+      },
+      {
+        "w": "que",
+        "start": 5.83,
+        "end": 5.92
+      },
+      {
+        "w": "podía",
+        "start": 5.94,
+        "end": 6.16
+      },
+      {
+        "w": "refugiar",
+        "start": 6.2,
+        "end": 6.56
+      },
+      {
+        "w": "hasta",
+        "start": 6.6,
+        "end": 6.8
+      },
+      {
+        "w": "20.000",
+        "start": 6.853,
+        "end": 7.28
+      },
+      {
+        "w": "personas…",
+        "start": 7.36,
+        "end": 8.08
+      },
+      {
+        "w": "con",
+        "start": 8.22,
+        "end": 8.64
+      },
+      {
+        "w": "sus",
+        "start": 8.7,
+        "end": 8.88
+      },
+      {
+        "w": "animales.",
+        "start": 8.944,
+        "end": 9.68
+      }
+    ],
+    [
+      {
+        "w": "Arriba,",
+        "start": 0,
+        "end": 0.72
+      },
+      {
+        "w": "la",
+        "start": 0.773,
+        "end": 0.88
+      },
+      {
+        "w": "ceniza",
+        "start": 0.94,
+        "end": 1.36
+      },
+      {
+        "w": "de",
+        "start": 1.387,
+        "end": 1.44
+      },
+      {
+        "w": "antiguos",
+        "start": 1.48,
+        "end": 1.84
+      },
+      {
+        "w": "volcanes,",
+        "start": 1.92,
+        "end": 2.8
+      },
+      {
+        "w": "gastada",
+        "start": 2.864,
+        "end": 3.36
+      },
+      {
+        "w": "por",
+        "start": 3.4,
+        "end": 3.52
+      },
+      {
+        "w": "la",
+        "start": 3.547,
+        "end": 3.6
+      },
+      {
+        "w": "erosión,",
+        "start": 3.648,
+        "end": 4.4
+      },
+      {
+        "w": "formó",
+        "start": 4.464,
+        "end": 4.8
+      },
+      {
+        "w": "las",
+        "start": 4.82,
+        "end": 4.88
+      },
+      {
+        "w": "chimeneas",
+        "start": 4.928,
+        "end": 5.44
+      },
+      {
+        "w": "de",
+        "start": 5.493,
+        "end": 5.6
+      },
+      {
+        "w": "hadas.",
+        "start": 5.64,
+        "end": 6
+      },
+      {
+        "w": "Y",
+        "start": 6.24,
+        "end": 6.48
+      },
+      {
+        "w": "al",
+        "start": 6.507,
+        "end": 6.56
+      },
+      {
+        "w": "amanecer,",
+        "start": 6.613,
+        "end": 7.52
+      },
+      {
+        "w": "el",
+        "start": 7.547,
+        "end": 7.6
+      },
+      {
+        "w": "cielo",
+        "start": 7.68,
+        "end": 8
+      },
+      {
+        "w": "se",
+        "start": 8.053,
+        "end": 8.16
+      },
+      {
+        "w": "llena",
+        "start": 8.2,
+        "end": 8.4
+      },
+      {
+        "w": "de",
+        "start": 8.427,
+        "end": 8.48
+      },
+      {
+        "w": "globos.",
+        "start": 8.544,
+        "end": 9.04
+      }
+    ],
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "Pamukkale,",
+        "start": 0.22,
+        "end": 1.2
+      },
+      {
+        "w": "el",
+        "start": 1.227,
+        "end": 1.28
+      },
+      {
+        "w": "agua",
+        "start": 1.328,
+        "end": 1.52
+      },
+      {
+        "w": "termal",
+        "start": 1.584,
+        "end": 1.92
+      },
+      {
+        "w": "deja",
+        "start": 1.968,
+        "end": 2.16
+      },
+      {
+        "w": "carbonato",
+        "start": 2.217,
+        "end": 2.72
+      },
+      {
+        "w": "de",
+        "start": 2.773,
+        "end": 2.88
+      },
+      {
+        "w": "calcio",
+        "start": 2.944,
+        "end": 3.28
+      },
+      {
+        "w": "y",
+        "start": 3.32,
+        "end": 3.36
+      },
+      {
+        "w": "forma",
+        "start": 3.413,
+        "end": 3.68
+      },
+      {
+        "w": "terrazas",
+        "start": 3.744,
+        "end": 4.24
+      },
+      {
+        "w": "blancas.",
+        "start": 4.307,
+        "end": 5.2
+      },
+      {
+        "w": "Por",
+        "start": 5.24,
+        "end": 5.36
+      },
+      {
+        "w": "eso",
+        "start": 5.4,
+        "end": 5.52
+      },
+      {
+        "w": "su",
+        "start": 5.573,
+        "end": 5.68
+      },
+      {
+        "w": "nombre",
+        "start": 5.726,
+        "end": 6
+      },
+      {
+        "w": "significa",
+        "start": 6.064,
+        "end": 6.64
+      },
+      {
+        "w": "castillo",
+        "start": 6.736,
+        "end": 7.36
+      },
+      {
+        "w": "de",
+        "start": 7.387,
+        "end": 7.44
+      },
+      {
+        "w": "algodón.",
+        "start": 7.48,
+        "end": 8.08
+      }
+    ],
+    [
+      {
+        "w": "Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "en",
+        "start": 0.107,
+        "end": 0.16
+      },
+      {
+        "w": "Estambul",
+        "start": 0.2,
+        "end": 0.64
+      },
+      {
+        "w": "está",
+        "start": 0.704,
+        "end": 0.96
+      },
+      {
+        "w": "el",
+        "start": 0.987,
+        "end": 1.04
+      },
+      {
+        "w": "Gran",
+        "start": 1.104,
+        "end": 1.36
+      },
+      {
+        "w": "Bazar,",
+        "start": 1.4,
+        "end": 2.08
+      },
+      {
+        "w": "uno",
+        "start": 2.12,
+        "end": 2.24
+      },
+      {
+        "w": "de",
+        "start": 2.293,
+        "end": 2.4
+      },
+      {
+        "w": "los",
+        "start": 2.42,
+        "end": 2.48
+      },
+      {
+        "w": "mercados",
+        "start": 2.544,
+        "end": 2.96
+      },
+      {
+        "w": "cubiertos",
+        "start": 3,
+        "end": 3.52
+      },
+      {
+        "w": "más",
+        "start": 3.58,
+        "end": 3.76
+      },
+      {
+        "w": "grandes",
+        "start": 3.81,
+        "end": 4.16
+      },
+      {
+        "w": "y",
+        "start": 4.2,
+        "end": 4.24
+      },
+      {
+        "w": "antiguos",
+        "start": 4.3,
+        "end": 4.72
+      },
+      {
+        "w": "del",
+        "start": 4.74,
+        "end": 4.8
+      },
+      {
+        "w": "mundo:",
+        "start": 4.867,
+        "end": 5.44
+      },
+      {
+        "w": "más",
+        "start": 5.5,
+        "end": 5.68
+      },
+      {
+        "w": "de",
+        "start": 5.707,
+        "end": 5.76
+      },
+      {
+        "w": "60",
+        "start": 5.84,
+        "end": 6.32
+      },
+      {
+        "w": "calles",
+        "start": 6.38,
+        "end": 6.72
+      },
+      {
+        "w": "techadas…",
+        "start": 6.768,
+        "end": 7.36
+      },
+      {
+        "w": "y",
+        "start": 7.56,
+        "end": 7.76
+      },
+      {
+        "w": "miles",
+        "start": 7.84,
+        "end": 8.24
+      },
+      {
+        "w": "de",
+        "start": 8.267,
+        "end": 8.32
+      },
+      {
+        "w": "tiendas.",
+        "start": 8.4,
+        "end": 9.04
+      }
+    ],
+    [
+      {
+        "w": "¿Cuál",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "te",
+        "start": 0.187,
+        "end": 0.24
+      },
+      {
+        "w": "sorprendió",
+        "start": 0.3,
+        "end": 0.8
+      },
+      {
+        "w": "más?",
+        "start": 0.9,
+        "end": 1.4
+      },
+      {
+        "w": "En",
+        "start": 1.467,
+        "end": 1.6
+      },
+      {
+        "w": "Zentravelmed",
+        "start": 1.66,
+        "end": 2.48
+      },
+      {
+        "w": "te",
+        "start": 2.56,
+        "end": 2.72
+      },
+      {
+        "w": "ayudamos",
+        "start": 2.768,
+        "end": 3.28
+      },
+      {
+        "w": "a",
+        "start": 3.36,
+        "end": 3.44
+      },
+      {
+        "w": "planear",
+        "start": 3.472,
+        "end": 3.76
+      },
+      {
+        "w": "tu",
+        "start": 3.813,
+        "end": 3.92
+      },
+      {
+        "w": "viaje",
+        "start": 3.98,
+        "end": 4.24
+      },
+      {
+        "w": "a",
+        "start": 4.3,
+        "end": 4.36
+      },
+      {
+        "w": "Turquía.",
+        "start": 4.39,
+        "end": 4.96
+      },
+      {
+        "w": "¡Síguenos",
+        "start": 5.04,
+        "end": 5.52
+      },
+      {
+        "w": "para",
+        "start": 5.552,
+        "end": 5.68
+      },
+      {
+        "w": "más",
+        "start": 5.76,
+        "end": 6
+      },
+      {
+        "w": "curiosidades!",
+        "start": 6.04,
+        "end": 7.04
+      }
+    ]
+  ],
+  "voiceId": "yfUfwZTRubVrsUZWqzwp"
+}
