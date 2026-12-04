@@ -14,6 +14,6 @@ Ojo: la foto "205 Kilometer lang ist der Sognefjord" trae un arcoíris raro; no 
 
 ## Curiosidades de Turquía (2026-12-04)
 Pedido "otro pais otro video" sin país: elegí Turquía (no usada antes). `Zen-Turquia`, GUION-ZEN-TURQUIA.md, plantilla `src/marathon/turquia.tsx` (5 curiosidades, pastilla roja "🇹🇷 CURIOSIDADES · TURQUÍA").
-Países ya usados: Colombia, Noruega (cap. 1-2), Turquía, Egipto (`Zen-Egipto`, GUION-ZEN-EGIPTO.md), México (`Zen-Mexico`, GUION-ZEN-MEXICO.md); en Top 10: Australia, China, Filipinas, Japón, Namibia, Perú, Tanzania, Colombia, Islandia, Bolivia; Curiosidades #1: Venecia, Japón, Santorini.
+Países ya usados: Colombia, Noruega (cap. 1-2), Turquía, Egipto (`Zen-Egipto`, GUION-ZEN-EGIPTO.md), México (`Zen-Mexico`, GUION-ZEN-MEXICO.md), Italia (`Zen-Italia`, GUION-ZEN-ITALIA.md — ÚLTIMO capítulo, la serie de países quedó CERRADA); en Top 10: Australia, China, Filipinas, Japón, Namibia, Perú, Tanzania, Colombia, Islandia, Bolivia; Curiosidades #1: Venecia, Japón, Santorini.
 Ojo: el emoji 🧍 sale mal en el render (usar figuras SVG). No poner etiquetas Europa/Asia a los lados de una foto si no se sabe la orientación.
 Ojo (Egipto): las marcas de palabra deben ir sin "…" ni signos ("luna", no "luna…"): `bare()` los quita y si no coincide `at()` devuelve 0 y puede romper `interpolate` (rango no creciente). Si una toma falla al renderizar stills, el bucle de vista previa la salta sin avisar: revisar los huecos en la hoja.
