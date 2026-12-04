@@ -1,0 +1,993 @@
+{
+  "seconds": [
+    8.12,
+    10.11,
+    9.4,
+    8.67,
+    11.39,
+    6.77,
+    14.21
+  ],
+  "words": [
+    [
+      {
+        "w": "¿Te",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "imaginas",
+        "start": 0.128,
+        "end": 0.56
+      },
+      {
+        "w": "que",
+        "start": 0.58,
+        "end": 0.64
+      },
+      {
+        "w": "a",
+        "start": 0.68,
+        "end": 0.72
+      },
+      {
+        "w": "medianoche…",
+        "start": 0.76,
+        "end": 1.76
+      },
+      {
+        "w": "todavía",
+        "start": 1.8,
+        "end": 2.24
+      },
+      {
+        "w": "brille",
+        "start": 2.293,
+        "end": 2.56
+      },
+      {
+        "w": "el",
+        "start": 2.587,
+        "end": 2.64
+      },
+      {
+        "w": "sol?",
+        "start": 2.72,
+        "end": 3.04
+      },
+      {
+        "w": "En",
+        "start": 3.28,
+        "end": 3.76
+      },
+      {
+        "w": "el",
+        "start": 3.813,
+        "end": 3.92
+      },
+      {
+        "w": "norte",
+        "start": 3.96,
+        "end": 4.24
+      },
+      {
+        "w": "de",
+        "start": 4.293,
+        "end": 4.4
+      },
+      {
+        "w": "Noruega",
+        "start": 4.44,
+        "end": 4.96
+      },
+      {
+        "w": "pasa",
+        "start": 5.024,
+        "end": 5.28
+      },
+      {
+        "w": "cada",
+        "start": 5.328,
+        "end": 5.52
+      },
+      {
+        "w": "verano:",
+        "start": 5.58,
+        "end": 6.64
+      },
+      {
+        "w": "es",
+        "start": 6.693,
+        "end": 6.8
+      },
+      {
+        "w": "el",
+        "start": 6.853,
+        "end": 6.96
+      },
+      {
+        "w": "sol",
+        "start": 7.02,
+        "end": 7.2
+      },
+      {
+        "w": "de",
+        "start": 7.227,
+        "end": 7.28
+      },
+      {
+        "w": "medianoche.",
+        "start": 7.32,
+        "end": 8.08
+      }
+    ],
+    [
+      {
+        "w": "Pasa",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "w": "al",
+        "start": 0.293,
+        "end": 0.4
+      },
+      {
+        "w": "norte",
+        "start": 0.44,
+        "end": 0.8
+      },
+      {
+        "w": "del",
+        "start": 0.84,
+        "end": 0.96
+      },
+      {
+        "w": "Círculo",
+        "start": 1,
+        "end": 1.36
+      },
+      {
+        "w": "Polar",
+        "start": 1.427,
+        "end": 1.76
+      },
+      {
+        "w": "Ártico.",
+        "start": 1.8,
+        "end": 2.4
+      },
+      {
+        "w": "En",
+        "start": 2.587,
+        "end": 2.96
+      },
+      {
+        "w": "verano,",
+        "start": 3,
+        "end": 3.76
+      },
+      {
+        "w": "la",
+        "start": 3.787,
+        "end": 3.84
+      },
+      {
+        "w": "Tierra",
+        "start": 3.92,
+        "end": 4.24
+      },
+      {
+        "w": "inclina",
+        "start": 4.288,
+        "end": 4.72
+      },
+      {
+        "w": "el",
+        "start": 4.747,
+        "end": 4.8
+      },
+      {
+        "w": "polo",
+        "start": 4.848,
+        "end": 5.04
+      },
+      {
+        "w": "norte",
+        "start": 5.08,
+        "end": 5.36
+      },
+      {
+        "w": "hacia",
+        "start": 5.387,
+        "end": 5.52
+      },
+      {
+        "w": "el",
+        "start": 5.547,
+        "end": 5.6
+      },
+      {
+        "w": "Sol,",
+        "start": 5.68,
+        "end": 6.48
+      },
+      {
+        "w": "y",
+        "start": 6.52,
+        "end": 6.56
+      },
+      {
+        "w": "allá",
+        "start": 6.62,
+        "end": 6.88
+      },
+      {
+        "w": "el",
+        "start": 6.933,
+        "end": 7.04
+      },
+      {
+        "w": "sol",
+        "start": 7.1,
+        "end": 7.28
+      },
+      {
+        "w": "da",
+        "start": 7.333,
+        "end": 7.44
+      },
+      {
+        "w": "vueltas",
+        "start": 7.493,
+        "end": 7.92
+      },
+      {
+        "w": "por",
+        "start": 7.96,
+        "end": 8.08
+      },
+      {
+        "w": "el",
+        "start": 8.107,
+        "end": 8.16
+      },
+      {
+        "w": "cielo…",
+        "start": 8.213,
+        "end": 9.12
+      },
+      {
+        "w": "sin",
+        "start": 9.16,
+        "end": 9.28
+      },
+      {
+        "w": "ocultarse.",
+        "start": 9.333,
+        "end": 10.08
+      }
+    ],
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "Tromsø,",
+        "start": 0.213,
+        "end": 1.04
+      },
+      {
+        "w": "el",
+        "start": 1.067,
+        "end": 1.12
+      },
+      {
+        "w": "sol",
+        "start": 1.18,
+        "end": 1.36
+      },
+      {
+        "w": "de",
+        "start": 1.413,
+        "end": 1.52
+      },
+      {
+        "w": "medianoche",
+        "start": 1.56,
+        "end": 2.08
+      },
+      {
+        "w": "dura",
+        "start": 2.16,
+        "end": 2.4
+      },
+      {
+        "w": "desde",
+        "start": 2.453,
+        "end": 2.72
+      },
+      {
+        "w": "mediados",
+        "start": 2.768,
+        "end": 3.2
+      },
+      {
+        "w": "de",
+        "start": 3.227,
+        "end": 3.28
+      },
+      {
+        "w": "mayo",
+        "start": 3.344,
+        "end": 3.6
+      },
+      {
+        "w": "hasta",
+        "start": 3.653,
+        "end": 3.92
+      },
+      {
+        "w": "finales",
+        "start": 3.98,
+        "end": 4.32
+      },
+      {
+        "w": "de",
+        "start": 4.373,
+        "end": 4.48
+      },
+      {
+        "w": "julio.",
+        "start": 4.54,
+        "end": 4.96
+      },
+      {
+        "w": "Y",
+        "start": 5.32,
+        "end": 5.68
+      },
+      {
+        "w": "en",
+        "start": 5.733,
+        "end": 5.84
+      },
+      {
+        "w": "el",
+        "start": 5.867,
+        "end": 5.92
+      },
+      {
+        "w": "Cabo",
+        "start": 5.98,
+        "end": 6.4
+      },
+      {
+        "w": "Norte,",
+        "start": 6.44,
+        "end": 7.2
+      },
+      {
+        "w": "¡más",
+        "start": 7.22,
+        "end": 7.36
+      },
+      {
+        "w": "de",
+        "start": 7.413,
+        "end": 7.52
+      },
+      {
+        "w": "dos",
+        "start": 7.58,
+        "end": 7.76
+      },
+      {
+        "w": "meses",
+        "start": 7.827,
+        "end": 8.16
+      },
+      {
+        "w": "y",
+        "start": 8.2,
+        "end": 8.24
+      },
+      {
+        "w": "medio",
+        "start": 8.293,
+        "end": 8.56
+      },
+      {
+        "w": "sin",
+        "start": 8.62,
+        "end": 8.8
+      },
+      {
+        "w": "noche!",
+        "start": 8.867,
+        "end": 9.36
+      }
+    ],
+    [
+      {
+        "w": "Pero",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "en",
+        "start": 0.133,
+        "end": 0.24
+      },
+      {
+        "w": "invierno",
+        "start": 0.28,
+        "end": 0.72
+      },
+      {
+        "w": "pasa",
+        "start": 0.8,
+        "end": 1.12
+      },
+      {
+        "w": "lo",
+        "start": 1.147,
+        "end": 1.2
+      },
+      {
+        "w": "contrario:",
+        "start": 1.256,
+        "end": 2.32
+      },
+      {
+        "w": "en",
+        "start": 2.373,
+        "end": 2.48
+      },
+      {
+        "w": "Tromsø,",
+        "start": 2.56,
+        "end": 3.28
+      },
+      {
+        "w": "de",
+        "start": 3.307,
+        "end": 3.36
+      },
+      {
+        "w": "finales",
+        "start": 3.42,
+        "end": 3.84
+      },
+      {
+        "w": "de",
+        "start": 3.867,
+        "end": 3.92
+      },
+      {
+        "w": "noviembre",
+        "start": 3.98,
+        "end": 4.48
+      },
+      {
+        "w": "a",
+        "start": 4.52,
+        "end": 4.56
+      },
+      {
+        "w": "mediados",
+        "start": 4.608,
+        "end": 4.96
+      },
+      {
+        "w": "de",
+        "start": 4.987,
+        "end": 5.04
+      },
+      {
+        "w": "enero,",
+        "start": 5.093,
+        "end": 5.6
+      },
+      {
+        "w": "el",
+        "start": 5.653,
+        "end": 5.76
+      },
+      {
+        "w": "sol",
+        "start": 5.82,
+        "end": 6
+      },
+      {
+        "w": "no",
+        "start": 6.107,
+        "end": 6.32
+      },
+      {
+        "w": "sale.",
+        "start": 6.416,
+        "end": 6.88
+      },
+      {
+        "w": "Es",
+        "start": 7.093,
+        "end": 7.52
+      },
+      {
+        "w": "la",
+        "start": 7.573,
+        "end": 7.68
+      },
+      {
+        "w": "noche",
+        "start": 7.747,
+        "end": 8.08
+      },
+      {
+        "w": "polar.",
+        "start": 8.147,
+        "end": 8.64
+      }
+    ],
+    [
+      {
+        "w": "Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "esa",
+        "start": 0.14,
+        "end": 0.32
+      },
+      {
+        "w": "oscuridad",
+        "start": 0.4,
+        "end": 1.04
+      },
+      {
+        "w": "trae",
+        "start": 1.067,
+        "end": 1.28
+      },
+      {
+        "w": "el",
+        "start": 1.307,
+        "end": 1.36
+      },
+      {
+        "w": "mejor",
+        "start": 1.44,
+        "end": 1.84
+      },
+      {
+        "w": "espectáculo:",
+        "start": 1.897,
+        "end": 2.96
+      },
+      {
+        "w": "la",
+        "start": 3.013,
+        "end": 3.12
+      },
+      {
+        "w": "aurora",
+        "start": 3.18,
+        "end": 3.52
+      },
+      {
+        "w": "boreal.",
+        "start": 3.584,
+        "end": 4.36
+      },
+      {
+        "w": "Partículas",
+        "start": 4.416,
+        "end": 4.96
+      },
+      {
+        "w": "que",
+        "start": 5,
+        "end": 5.12
+      },
+      {
+        "w": "vienen",
+        "start": 5.147,
+        "end": 5.36
+      },
+      {
+        "w": "del",
+        "start": 5.42,
+        "end": 5.6
+      },
+      {
+        "w": "Sol",
+        "start": 5.66,
+        "end": 5.84
+      },
+      {
+        "w": "chocan",
+        "start": 5.893,
+        "end": 6.24
+      },
+      {
+        "w": "con",
+        "start": 6.28,
+        "end": 6.4
+      },
+      {
+        "w": "el",
+        "start": 6.427,
+        "end": 6.48
+      },
+      {
+        "w": "oxígeno",
+        "start": 6.56,
+        "end": 6.961
+      },
+      {
+        "w": "del",
+        "start": 7.02,
+        "end": 7.2
+      },
+      {
+        "w": "aire,",
+        "start": 7.248,
+        "end": 7.52
+      },
+      {
+        "w": "a",
+        "start": 7.6,
+        "end": 7.68
+      },
+      {
+        "w": "unos",
+        "start": 7.728,
+        "end": 7.92
+      },
+      {
+        "w": "100",
+        "start": 7.96,
+        "end": 8.08
+      },
+      {
+        "w": "kilómetros",
+        "start": 8.14,
+        "end": 8.64
+      },
+      {
+        "w": "de",
+        "start": 8.667,
+        "end": 8.72
+      },
+      {
+        "w": "altura…",
+        "start": 8.777,
+        "end": 9.44
+      },
+      {
+        "w": "y",
+        "start": 9.48,
+        "end": 9.52
+      },
+      {
+        "w": "el",
+        "start": 9.573,
+        "end": 9.68
+      },
+      {
+        "w": "cielo",
+        "start": 9.76,
+        "end": 10.08
+      },
+      {
+        "w": "se",
+        "start": 10.16,
+        "end": 10.32
+      },
+      {
+        "w": "pinta",
+        "start": 10.36,
+        "end": 10.64
+      },
+      {
+        "w": "de",
+        "start": 10.693,
+        "end": 10.8
+      },
+      {
+        "w": "verde.",
+        "start": 10.867,
+        "end": 11.36
+      }
+    ],
+    [
+      {
+        "w": "La",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "temporada",
+        "start": 0.136,
+        "end": 0.64
+      },
+      {
+        "w": "de",
+        "start": 0.667,
+        "end": 0.72
+      },
+      {
+        "w": "auroras",
+        "start": 0.76,
+        "end": 1.2
+      },
+      {
+        "w": "va",
+        "start": 1.28,
+        "end": 1.44
+      },
+      {
+        "w": "más",
+        "start": 1.5,
+        "end": 1.68
+      },
+      {
+        "w": "o",
+        "start": 1.72,
+        "end": 1.76
+      },
+      {
+        "w": "menos",
+        "start": 1.813,
+        "end": 2.08
+      },
+      {
+        "w": "de",
+        "start": 2.107,
+        "end": 2.16
+      },
+      {
+        "w": "septiembre",
+        "start": 2.208,
+        "end": 2.64
+      },
+      {
+        "w": "a",
+        "start": 2.68,
+        "end": 2.72
+      },
+      {
+        "w": "marzo,",
+        "start": 2.8,
+        "end": 3.6
+      },
+      {
+        "w": "y",
+        "start": 3.64,
+        "end": 3.68
+      },
+      {
+        "w": "Tromsø",
+        "start": 3.733,
+        "end": 4.16
+      },
+      {
+        "w": "es",
+        "start": 4.32,
+        "end": 4.64
+      },
+      {
+        "w": "uno",
+        "start": 4.68,
+        "end": 4.8
+      },
+      {
+        "w": "de",
+        "start": 4.853,
+        "end": 4.96
+      },
+      {
+        "w": "los",
+        "start": 5,
+        "end": 5.12
+      },
+      {
+        "w": "mejores",
+        "start": 5.17,
+        "end": 5.52
+      },
+      {
+        "w": "lugares",
+        "start": 5.57,
+        "end": 5.92
+      },
+      {
+        "w": "para",
+        "start": 5.952,
+        "end": 6.08
+      },
+      {
+        "w": "verlas.",
+        "start": 6.14,
+        "end": 6.72
+      }
+    ],
+    [
+      {
+        "w": "Verano",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "w": "sin",
+        "start": 0.46,
+        "end": 0.64
+      },
+      {
+        "w": "noche",
+        "start": 0.72,
+        "end": 1.12
+      },
+      {
+        "w": "o",
+        "start": 1.24,
+        "end": 1.36
+      },
+      {
+        "w": "invierno",
+        "start": 1.44,
+        "end": 1.92
+      },
+      {
+        "w": "con",
+        "start": 1.96,
+        "end": 2.08
+      },
+      {
+        "w": "auroras:",
+        "start": 2.14,
+        "end": 3.119
+      },
+      {
+        "w": "¿cuál",
+        "start": 3.12,
+        "end": 3.28
+      },
+      {
+        "w": "escogerías",
+        "start": 3.34,
+        "end": 3.92
+      },
+      {
+        "w": "tú?",
+        "start": 4,
+        "end": 4.24
+      },
+      {
+        "w": "En",
+        "start": 4.507,
+        "end": 5.04
+      },
+      {
+        "w": "Zentravelmed",
+        "start": 5.1,
+        "end": 6
+      },
+      {
+        "w": "te",
+        "start": 6.133,
+        "end": 6.4
+      },
+      {
+        "w": "ayudamos",
+        "start": 6.432,
+        "end": 6.88
+      },
+      {
+        "w": "a",
+        "start": 6.92,
+        "end": 6.96
+      },
+      {
+        "w": "planear",
+        "start": 7.008,
+        "end": 7.36
+      },
+      {
+        "w": "tu",
+        "start": 7.413,
+        "end": 7.52
+      },
+      {
+        "w": "viaje",
+        "start": 7.56,
+        "end": 7.76
+      },
+      {
+        "w": "a",
+        "start": 7.8,
+        "end": 7.84
+      },
+      {
+        "w": "Noruega.",
+        "start": 7.88,
+        "end": 8.4
+      },
+      {
+        "w": "Y",
+        "start": 8.6,
+        "end": 8.8
+      },
+      {
+        "w": "en",
+        "start": 8.827,
+        "end": 8.88
+      },
+      {
+        "w": "el",
+        "start": 8.907,
+        "end": 8.96
+      },
+      {
+        "w": "próximo",
+        "start": 9.02,
+        "end": 9.44
+      },
+      {
+        "w": "capítulo:",
+        "start": 9.48,
+        "end": 10.08
+      },
+      {
+        "w": "unas",
+        "start": 10.208,
+        "end": 10.72
+      },
+      {
+        "w": "islas",
+        "start": 10.773,
+        "end": 11.04
+      },
+      {
+        "w": "del",
+        "start": 11.08,
+        "end": 11.2
+      },
+      {
+        "w": "Ártico",
+        "start": 11.24,
+        "end": 11.68
+      },
+      {
+        "w": "donde",
+        "start": 11.72,
+        "end": 11.92
+      },
+      {
+        "w": "viven",
+        "start": 11.96,
+        "end": 12.32
+      },
+      {
+        "w": "osos",
+        "start": 12.373,
+        "end": 12.56
+      },
+      {
+        "w": "polares.",
+        "start": 12.62,
+        "end": 13.52
+      },
+      {
+        "w": "¡Síguenos!",
+        "start": 13.54,
+        "end": 14.16
+      }
+    ]
+  ],
+  "voiceId": "yfUfwZTRubVrsUZWqzwp"
+}
