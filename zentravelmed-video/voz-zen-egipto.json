@@ -1,0 +1,45 @@
+{
+ "nota": "Zentravelmed · Curiosidades de Egipto (datos reales). Pedido del usuario ('otro pais', 2026-12-04). Estilo D, voz Lina, marca de agua. Ejecuta: npm run voz -- --video zen-egipto",
+ "voz": "yfUfwZTRubVrsUZWqzwp",
+ "voz_nombre": "Lina - Colombian Warm & Confident (voz fija de Zen Travel Medellín)",
+ "modelo": "eleven_v3",
+ "ajustes": {
+  "stability": 0.5
+ },
+ "timestamps": true,
+ "pantalla": {
+  "Sen Trável Med": "Zentravelmed",
+  "ciento cuarenta y seis": "146",
+  "tres mil ochocientos": "3.800",
+  "dos millones trescientos mil": "2,3 millones de",
+  "noventa y cinco por ciento": "95 %",
+  "cinco por ciento": "5 %"
+ },
+ "verificacion": "Comprobado el 2026-12-04. Gran Pirámide (Keops): ~2560 a. C.; Cleopatra murió en el 30 a. C. (~2.500 años después) y el Apolo 11 llegó a la Luna en 1969 (~2.000 años después de ella) → vivió más cerca de la Luna que de la pirámide (WorldAtlas; aritmética con fechas de Britannica). Altura original ~146,6 m (Wikipedia; Britannica ~147 m); fue la estructura más alta hecha por humanos durante más de 3.800 años, hasta la aguja de la catedral de Lincoln (~1311) (Wikipedia); ~2,3 millones de bloques, cifra estimada (Britannica). Abu Simbel: ~22 de febrero y ~22 de octubre el sol naciente ilumina el santuario: 3 de 4 estatuas (Ramsés II, Amón-Ra, Ra-Horajti); Ptah queda en sombra (Ahram Online; The National). El templo se cortó en bloques y se trasladó a un lugar más alto (1964-1968) para salvarlo de las aguas del lago Nasser de la represa de Asuán; campaña de la UNESCO (Wikipedia; Live Science; UNESCO 'Nubian Monuments' 1979). ~95 % de los egipcios vive a menos de 20 km del Nilo y su delta, ~5 % del territorio (CIA World Factbook; Wikipedia 'Geography of Egypt').",
+ "escenas": [
+  {
+   "pieza": "Gancho",
+   "texto": "¿Sabías que Cleopatra vivió más cerca de la llegada del hombre a la Luna… que de la construcción de la Gran Pirámide? Así de antiguo es Egipto."
+  },
+  {
+   "pieza": "Gran Pirámide",
+   "texto": "La Gran Pirámide de Guiza medía unos ciento cuarenta y seis metros, y fue la construcción más alta del mundo durante más de tres mil ochocientos años. Se calcula que tiene unos dos millones trescientos mil bloques de piedra."
+  },
+  {
+   "pieza": "Abu Simbel sol",
+   "texto": "En Abu Simbel, dos veces al año, el sol de la mañana entra hasta el fondo del templo e ilumina tres de sus cuatro estatuas. La cuarta se queda en la sombra."
+  },
+  {
+   "pieza": "Abu Simbel mudanza",
+   "texto": "Y ese templo gigante lo cortaron en bloques… y lo trasladaron a un lugar más alto, para salvarlo de las aguas de una represa."
+  },
+  {
+   "pieza": "Nilo",
+   "texto": "Casi todo Egipto es desierto: cerca del noventa y cinco por ciento de los egipcios vive junto al río Nilo, en apenas un cinco por ciento del país."
+  },
+  {
+   "pieza": "Cierre",
+   "texto": "¿Cuál te sorprendió más? En Sen Trável Med te ayudamos a planear tu viaje a Egipto. ¡Síguenos para más curiosidades!"
+  }
+ ]
+}
