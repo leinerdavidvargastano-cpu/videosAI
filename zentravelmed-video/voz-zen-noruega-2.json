@@ -1,0 +1,46 @@
+{
+ "nota": "Zentravelmed · Serie Noruega, capítulo 2: sol de medianoche, noche polar y auroras. Pedido del usuario ('capitulo 2', 2026-12-04). Estilo D, voz Lina, marca de agua, gancho al capítulo 3 (Svalbard). Ejecuta: npm run voz -- --video zen-noruega-2",
+ "voz": "yfUfwZTRubVrsUZWqzwp",
+ "voz_nombre": "Lina - Colombian Warm & Confident (voz fija de Zen Travel Medellín)",
+ "modelo": "eleven_v3",
+ "ajustes": {
+  "stability": 0.5
+ },
+ "timestamps": true,
+ "pantalla": {
+  "Sen Trável Med": "Zentravelmed",
+  "Trómso": "Tromsø",
+  "cien": "100"
+ },
+ "verificacion": "Comprobado el 2026-12-04. Sol de medianoche: ocurre al norte del Círculo Polar Ártico porque el eje de la Tierra se inclina hacia el Sol en verano (Visit Norway). Tromsø: sol de medianoche ~18/19 mayo – 25/26 julio (Visit Tromsø; NordNorge). Cabo Norte: 14 mayo – 29 julio, ~76-77 días (Visit Norway) → 'más de dos meses y medio'. Noche polar en Tromsø: ~27 noviembre – 15 enero (Visit Tromsø; Hurtigruten). Aurora: partículas cargadas del viento solar excitan el oxígeno; el verde aparece a ~100-200 km de altura (NASA science.nasa.gov/sun/auroras). Temporada de auroras en el norte de Noruega: finales de agosto/septiembre a finales de marzo/inicios de abril (Visit Norway; Visit Tromsø); Tromsø está bajo el óvalo auroral (Hurtigruten).",
+ "escenas": [
+  {
+   "pieza": "Gancho",
+   "texto": "¿Te imaginas que a medianoche… todavía brille el sol? En el norte de Noruega pasa cada verano: es el sol de medianoche."
+  },
+  {
+   "pieza": "Por qué",
+   "texto": "Pasa al norte del Círculo Polar Ártico. En verano, la Tierra inclina el polo norte hacia el Sol, y allá el sol da vueltas por el cielo… sin ocultarse."
+  },
+  {
+   "pieza": "Tromsø y Cabo Norte",
+   "texto": "En Trómso, el sol de medianoche dura desde mediados de mayo hasta finales de julio. Y en el Cabo Norte, ¡más de dos meses y medio sin noche!"
+  },
+  {
+   "pieza": "Noche polar",
+   "texto": "Pero en invierno pasa lo contrario: en Trómso, de finales de noviembre a mediados de enero, el sol no sale. Es la noche polar."
+  },
+  {
+   "pieza": "Auroras",
+   "texto": "Y esa oscuridad trae el mejor espectáculo: la aurora boreal. Partículas que vienen del Sol chocan con el oxígeno del aire, a unos cien kilómetros de altura… y el cielo se pinta de verde."
+  },
+  {
+   "pieza": "Temporada",
+   "texto": "La temporada de auroras va más o menos de septiembre a marzo, y Trómso es uno de los mejores lugares para verlas."
+  },
+  {
+   "pieza": "Cierre",
+   "texto": "Verano sin noche o invierno con auroras: ¿cuál escogerías tú? En Sen Trável Med te ayudamos a planear tu viaje a Noruega. Y en el próximo capítulo: unas islas del Ártico donde viven osos polares. ¡Síguenos!"
+  }
+ ]
+}
