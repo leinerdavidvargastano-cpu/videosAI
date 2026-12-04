@@ -1,0 +1,19 @@
+{
+ "nota": "EdayCopy Digital · ¿Tu fotocopiadora está fallando? Descubre por qué (red/IP, software, firmware, hardware). Prompt maestro del usuario (2026-12-04), guion aprobado ('hazlo'). Sin clips del usuario: fotos reales de máquinas + animaciones 2D/3D. Sin precios ni soluciones universales. Ejecuta: npm run voz -- --video eday-problemas",
+ "voz": "uCQe5kObQIjtylU0HL3m",
+ "voz_nombre": "Brian C. - Professional Latin Narrator",
+ "modelo": "eleven_v3",
+ "ajustes": { "stability": 0.5 },
+ "timestamps": true,
+ "pantalla": { "Edai": "EdayCopy", "Copi": "", "i pe": "IP" },
+ "verificacion": "Conceptos generales de redes e impresión (2026-12-04): si la impresora recibe la IP por DHCP, al cambiar el router puede recibir otra dirección (o el router nuevo usa otra red) y los computadores configurados con la IP/puerto anterior la ven sin conexión; la solución típica es revisar la IP, la configuración de red y el puerto/controlador (o reservar una IP fija) — se muestra solo como idea, sin pasos por marca. Firmware = software integrado en el equipo que controla sus funciones; las actualizaciones deben seguir las indicaciones del fabricante. Fallas de hardware típicas: rodillos de alimentación desgastados (atascos, doble alimentación), fusor (copias que se borran/manchan, arrugas), tambor/unidad de imagen (líneas, manchas, sombras), sensores. Dato del cliente: identificar el origen evita cambiar piezas o actualizar firmware sin necesidad.",
+ "escenas": [
+  { "pieza": "Gancho", "texto": "¿Alguna vez tu fotocopiadora dejó de funcionar de un momento a otro? ¡Ojo! No todas las fallas tienen el mismo origen." },
+  { "pieza": "IP y red", "texto": "¿Cambiaste el módem o el router y tu fotocopiadora dejó de imprimir? Si la máquina recibía su dirección i pe automáticamente, puede que haya cambiado. Los computadores siguen buscando la dirección anterior… y la máquina queda sin comunicación." },
+  { "pieza": "Software", "texto": "No siempre es culpa de la fotocopiadora. También existen fallas de software: controladores incorrectos, configuraciones dañadas, trabajos de impresión bloqueados o problemas de comunicación con la red." },
+  { "pieza": "Firmware", "texto": "El firmware es el software integrado que controla muchas funciones de la máquina. Una versión incompatible, una actualización fallida o una configuración incorrecta pueden causar fallas. Por eso, cualquier actualización debe seguir las indicaciones del fabricante." },
+  { "pieza": "Hardware", "texto": "Por otro lado, están las fallas de hardware: componentes físicos como rodillos, fusores, tambores, sensores y mecanismos internos que necesitan revisión o mantenimiento técnico." },
+  { "pieza": "Diferencia", "texto": "Aprender a diferenciar estas fallas evita diagnósticos equivocados y permite encontrar la solución adecuada." },
+  { "pieza": "Cierre", "texto": "En Edai Copi Digital sabemos que tu negocio no puede detenerse. Te ayudamos con soluciones, soporte y asesoría para tus equipos de impresión. Cuéntanos en los comentarios qué problema tiene tu fotocopiadora, o escríbenos por WhatsApp." }
+ ]
+}

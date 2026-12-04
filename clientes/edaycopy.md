@@ -65,3 +65,6 @@ Transcripción tal cual (audio del cliente):
 - **Cómo escoger la máquina para tu negocio:** no es lo mismo una impresora que una fotocopiadora (multifuncional). Hay muchas gamas: oficina básica, oficina de alto volumen, color y producción.
 - **La línea Pro** es para publicidad y producción: papel grueso, alto volumen y calidad de color (ver "tipos de máquina" arriba: Pro y Fiery).
 - **Ideas de video:** "¿qué significa cada parte de tu fotocopiadora?"; "¿impresora o fotocopiadora? cómo escoger para tu negocio"; "la Pro, la máquina de la publicidad". Cada máquina de la serie debe decir para qué negocio sirve y para cuál no.
+
+## Videos hechos (registro)
+- 2026-12-04 · «¿Tu fotocopiadora está fallando? Descubre por qué» (`EdayCopy-Problemas`, GUION-EDAY-PROBLEMAS.md): red/IP, software, firmware y hardware; prompt maestro del usuario. Se hizo sin clips propios (el usuario mencionó una carpeta local «problemas» que no se pudo abrir desde la nube); si los manda, se pueden meter en el gancho y el cierre. Pendiente de confirmar: meter la historia de la máquina donde otros decían «cambiar piezas y firmware» y Eduardo cambió una pieza pequeña.

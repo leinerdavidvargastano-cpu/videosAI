@@ -1,0 +1,998 @@
+{
+  "seconds": [
+    7.81,
+    15.31,
+    11.96,
+    17.08,
+    12.43,
+    6.92,
+    14.84
+  ],
+  "words": [
+    [
+      {
+        "w": "¿Alguna",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "w": "vez",
+        "start": 0.46,
+        "end": 0.64
+      },
+      {
+        "w": "tu",
+        "start": 0.693,
+        "end": 0.8
+      },
+      {
+        "w": "fotocopiadora",
+        "start": 0.84,
+        "end": 1.6
+      },
+      {
+        "w": "dejó",
+        "start": 1.68,
+        "end": 2.08
+      },
+      {
+        "w": "de",
+        "start": 2.107,
+        "end": 2.16
+      },
+      {
+        "w": "funcionar",
+        "start": 2.21,
+        "end": 2.72
+      },
+      {
+        "w": "de",
+        "start": 2.827,
+        "end": 3.04
+      },
+      {
+        "w": "un",
+        "start": 3.093,
+        "end": 3.2
+      },
+      {
+        "w": "momento",
+        "start": 3.26,
+        "end": 3.68
+      },
+      {
+        "w": "a",
+        "start": 3.72,
+        "end": 3.76
+      },
+      {
+        "w": "otro?",
+        "start": 3.824,
+        "end": 4.56
+      },
+      {
+        "w": "¡Ojo!",
+        "start": 4.6,
+        "end": 5.04
+      },
+      {
+        "w": "No",
+        "start": 5.173,
+        "end": 5.44
+      },
+      {
+        "w": "todas",
+        "start": 5.493,
+        "end": 5.76
+      },
+      {
+        "w": "las",
+        "start": 5.8,
+        "end": 5.92
+      },
+      {
+        "w": "fallas",
+        "start": 5.968,
+        "end": 6.32
+      },
+      {
+        "w": "tienen",
+        "start": 6.377,
+        "end": 6.72
+      },
+      {
+        "w": "el",
+        "start": 6.747,
+        "end": 6.8
+      },
+      {
+        "w": "mismo",
+        "start": 6.853,
+        "end": 7.12
+      },
+      {
+        "w": "origen.",
+        "start": 7.2,
+        "end": 7.76
+      }
+    ],
+    [
+      {
+        "w": "¿Cambiaste",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "w": "el",
+        "start": 0.533,
+        "end": 0.64
+      },
+      {
+        "w": "módem",
+        "start": 0.68,
+        "end": 1.12
+      },
+      {
+        "w": "o",
+        "start": 1.16,
+        "end": 1.2
+      },
+      {
+        "w": "el",
+        "start": 1.227,
+        "end": 1.28
+      },
+      {
+        "w": "router",
+        "start": 1.36,
+        "end": 1.84
+      },
+      {
+        "w": "y",
+        "start": 1.88,
+        "end": 1.92
+      },
+      {
+        "w": "tu",
+        "start": 1.973,
+        "end": 2.08
+      },
+      {
+        "w": "fotocopiadora",
+        "start": 2.14,
+        "end": 2.88
+      },
+      {
+        "w": "dejó",
+        "start": 2.94,
+        "end": 3.2
+      },
+      {
+        "w": "de",
+        "start": 3.227,
+        "end": 3.28
+      },
+      {
+        "w": "imprimir?",
+        "start": 3.342,
+        "end": 3.92
+      },
+      {
+        "w": "Si",
+        "start": 4.133,
+        "end": 4.56
+      },
+      {
+        "w": "la",
+        "start": 4.587,
+        "end": 4.64
+      },
+      {
+        "w": "máquina",
+        "start": 4.693,
+        "end": 5.04
+      },
+      {
+        "w": "recibía",
+        "start": 5.093,
+        "end": 5.52
+      },
+      {
+        "w": "su",
+        "start": 5.573,
+        "end": 5.68
+      },
+      {
+        "w": "dirección",
+        "start": 5.736,
+        "end": 6.24
+      },
+      {
+        "w": "IP",
+        "start": 6.4,
+        "end": 6.96
+      },
+      {
+        "w": "automáticamente,",
+        "start": 7.04,
+        "end": 8.56
+      },
+      {
+        "w": "puede",
+        "start": 8.613,
+        "end": 8.88
+      },
+      {
+        "w": "que",
+        "start": 8.92,
+        "end": 9.04
+      },
+      {
+        "w": "haya",
+        "start": 9.088,
+        "end": 9.28
+      },
+      {
+        "w": "cambiado.",
+        "start": 9.333,
+        "end": 9.841
+      },
+      {
+        "w": "Los",
+        "start": 9.98,
+        "end": 10.4
+      },
+      {
+        "w": "computadores",
+        "start": 10.446,
+        "end": 11.04
+      },
+      {
+        "w": "siguen",
+        "start": 11.08,
+        "end": 11.36
+      },
+      {
+        "w": "buscando",
+        "start": 11.392,
+        "end": 11.76
+      },
+      {
+        "w": "la",
+        "start": 11.787,
+        "end": 11.84
+      },
+      {
+        "w": "dirección",
+        "start": 11.888,
+        "end": 12.32
+      },
+      {
+        "w": "anterior…",
+        "start": 12.373,
+        "end": 13.04
+      },
+      {
+        "w": "y",
+        "start": 13.08,
+        "end": 13.12
+      },
+      {
+        "w": "la",
+        "start": 13.173,
+        "end": 13.28
+      },
+      {
+        "w": "máquina",
+        "start": 13.36,
+        "end": 13.76
+      },
+      {
+        "w": "queda",
+        "start": 13.827,
+        "end": 14.16
+      },
+      {
+        "w": "sin",
+        "start": 14.2,
+        "end": 14.32
+      },
+      {
+        "w": "comunicación.",
+        "start": 14.38,
+        "end": 15.28
+      }
+    ],
+    [
+      {
+        "w": "No",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "siempre",
+        "start": 0.13,
+        "end": 0.48
+      },
+      {
+        "w": "es",
+        "start": 0.533,
+        "end": 0.64
+      },
+      {
+        "w": "culpa",
+        "start": 0.707,
+        "end": 1.04
+      },
+      {
+        "w": "de",
+        "start": 1.067,
+        "end": 1.12
+      },
+      {
+        "w": "la",
+        "start": 1.147,
+        "end": 1.2
+      },
+      {
+        "w": "fotocopiadora.",
+        "start": 1.26,
+        "end": 2.16
+      },
+      {
+        "w": "También",
+        "start": 2.23,
+        "end": 2.72
+      },
+      {
+        "w": "existen",
+        "start": 2.787,
+        "end": 3.28
+      },
+      {
+        "w": "fallas",
+        "start": 3.328,
+        "end": 3.6
+      },
+      {
+        "w": "de",
+        "start": 3.653,
+        "end": 3.76
+      },
+      {
+        "w": "software:",
+        "start": 3.822,
+        "end": 4.64
+      },
+      {
+        "w": "controladores",
+        "start": 4.69,
+        "end": 5.36
+      },
+      {
+        "w": "incorrectos,",
+        "start": 5.416,
+        "end": 6.16
+      },
+      {
+        "w": "configuraciones",
+        "start": 6.222,
+        "end": 7.04
+      },
+      {
+        "w": "dañadas,",
+        "start": 7.12,
+        "end": 7.96
+      },
+      {
+        "w": "trabajos",
+        "start": 8,
+        "end": 8.32
+      },
+      {
+        "w": "de",
+        "start": 8.347,
+        "end": 8.4
+      },
+      {
+        "w": "impresión",
+        "start": 8.446,
+        "end": 8.88
+      },
+      {
+        "w": "bloqueados",
+        "start": 8.926,
+        "end": 9.6
+      },
+      {
+        "w": "o",
+        "start": 9.68,
+        "end": 9.76
+      },
+      {
+        "w": "problemas",
+        "start": 9.816,
+        "end": 10.32
+      },
+      {
+        "w": "de",
+        "start": 10.347,
+        "end": 10.4
+      },
+      {
+        "w": "comunicación",
+        "start": 10.46,
+        "end": 11.2
+      },
+      {
+        "w": "con",
+        "start": 11.24,
+        "end": 11.36
+      },
+      {
+        "w": "la",
+        "start": 11.387,
+        "end": 11.44
+      },
+      {
+        "w": "red.",
+        "start": 11.54,
+        "end": 11.92
+      }
+    ],
+    [
+      {
+        "w": "El",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "firmware",
+        "start": 0.213,
+        "end": 0.64
+      },
+      {
+        "w": "es",
+        "start": 0.773,
+        "end": 1.04
+      },
+      {
+        "w": "el",
+        "start": 1.093,
+        "end": 1.2
+      },
+      {
+        "w": "software",
+        "start": 1.244,
+        "end": 1.6
+      },
+      {
+        "w": "integrado",
+        "start": 1.646,
+        "end": 2.08
+      },
+      {
+        "w": "que",
+        "start": 2.14,
+        "end": 2.32
+      },
+      {
+        "w": "controla",
+        "start": 2.36,
+        "end": 2.8
+      },
+      {
+        "w": "muchas",
+        "start": 2.88,
+        "end": 3.36
+      },
+      {
+        "w": "funciones",
+        "start": 3.408,
+        "end": 3.84
+      },
+      {
+        "w": "de",
+        "start": 3.867,
+        "end": 3.92
+      },
+      {
+        "w": "la",
+        "start": 3.947,
+        "end": 4
+      },
+      {
+        "w": "máquina.",
+        "start": 4.08,
+        "end": 4.8
+      },
+      {
+        "w": "Una",
+        "start": 4.88,
+        "end": 5.12
+      },
+      {
+        "w": "versión",
+        "start": 5.16,
+        "end": 5.44
+      },
+      {
+        "w": "incompatible,",
+        "start": 5.495,
+        "end": 6.48
+      },
+      {
+        "w": "una",
+        "start": 6.54,
+        "end": 6.72
+      },
+      {
+        "w": "actualización",
+        "start": 6.766,
+        "end": 7.44
+      },
+      {
+        "w": "fallida",
+        "start": 7.488,
+        "end": 7.92
+      },
+      {
+        "w": "o",
+        "start": 8.12,
+        "end": 8.32
+      },
+      {
+        "w": "una",
+        "start": 8.38,
+        "end": 8.56
+      },
+      {
+        "w": "configuración",
+        "start": 8.613,
+        "end": 9.28
+      },
+      {
+        "w": "incorrecta",
+        "start": 9.328,
+        "end": 9.92
+      },
+      {
+        "w": "pueden",
+        "start": 10.023,
+        "end": 10.64
+      },
+      {
+        "w": "causar",
+        "start": 10.688,
+        "end": 11.12
+      },
+      {
+        "w": "fallas.",
+        "start": 11.168,
+        "end": 12.08
+      },
+      {
+        "w": "Por",
+        "start": 12.1,
+        "end": 12.16
+      },
+      {
+        "w": "eso,",
+        "start": 12.22,
+        "end": 12.48
+      },
+      {
+        "w": "cualquier",
+        "start": 12.528,
+        "end": 12.96
+      },
+      {
+        "w": "actualización",
+        "start": 12.994,
+        "end": 13.68
+      },
+      {
+        "w": "debe",
+        "start": 13.792,
+        "end": 14.24
+      },
+      {
+        "w": "seguir",
+        "start": 14.297,
+        "end": 14.64
+      },
+      {
+        "w": "las",
+        "start": 14.74,
+        "end": 15.04
+      },
+      {
+        "w": "indicaciones",
+        "start": 15.107,
+        "end": 16
+      },
+      {
+        "w": "del",
+        "start": 16.04,
+        "end": 16.16
+      },
+      {
+        "w": "fabricante.",
+        "start": 16.217,
+        "end": 17.04
+      }
+    ],
+    [
+      {
+        "w": "Por",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "otro",
+        "start": 0.144,
+        "end": 0.4
+      },
+      {
+        "w": "lado,",
+        "start": 0.448,
+        "end": 0.8
+      },
+      {
+        "w": "están",
+        "start": 0.853,
+        "end": 1.12
+      },
+      {
+        "w": "las",
+        "start": 1.18,
+        "end": 1.36
+      },
+      {
+        "w": "fallas",
+        "start": 1.424,
+        "end": 1.76
+      },
+      {
+        "w": "de",
+        "start": 1.813,
+        "end": 1.92
+      },
+      {
+        "w": "hardware:",
+        "start": 1.973,
+        "end": 2.88
+      },
+      {
+        "w": "componentes",
+        "start": 2.928,
+        "end": 3.52
+      },
+      {
+        "w": "físicos",
+        "start": 3.6,
+        "end": 4.08
+      },
+      {
+        "w": "como",
+        "start": 4.128,
+        "end": 4.32
+      },
+      {
+        "w": "rodillos,",
+        "start": 4.38,
+        "end": 5.12
+      },
+      {
+        "w": "fusores,",
+        "start": 5.18,
+        "end": 5.84
+      },
+      {
+        "w": "tambores,",
+        "start": 5.94,
+        "end": 6.88
+      },
+      {
+        "w": "sensores",
+        "start": 6.94,
+        "end": 7.52
+      },
+      {
+        "w": "y",
+        "start": 7.64,
+        "end": 7.76
+      },
+      {
+        "w": "mecanismos",
+        "start": 7.813,
+        "end": 8.48
+      },
+      {
+        "w": "internos",
+        "start": 8.537,
+        "end": 9.04
+      },
+      {
+        "w": "que",
+        "start": 9.14,
+        "end": 9.44
+      },
+      {
+        "w": "necesitan",
+        "start": 9.493,
+        "end": 10
+      },
+      {
+        "w": "revisión",
+        "start": 10.08,
+        "end": 10.64
+      },
+      {
+        "w": "o",
+        "start": 10.76,
+        "end": 10.88
+      },
+      {
+        "w": "mantenimiento",
+        "start": 10.937,
+        "end": 11.76
+      },
+      {
+        "w": "técnico.",
+        "start": 11.824,
+        "end": 12.4
+      }
+    ],
+    [
+      {
+        "w": "Aprender",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "w": "a",
+        "start": 0.52,
+        "end": 0.56
+      },
+      {
+        "w": "diferenciar",
+        "start": 0.6,
+        "end": 1.12
+      },
+      {
+        "w": "estas",
+        "start": 1.173,
+        "end": 1.44
+      },
+      {
+        "w": "fallas",
+        "start": 1.488,
+        "end": 1.92
+      },
+      {
+        "w": "evita",
+        "start": 2.053,
+        "end": 2.56
+      },
+      {
+        "w": "diagnósticos",
+        "start": 2.613,
+        "end": 3.28
+      },
+      {
+        "w": "equivocados",
+        "start": 3.32,
+        "end": 4.08
+      },
+      {
+        "w": "y",
+        "start": 4.28,
+        "end": 4.48
+      },
+      {
+        "w": "permite",
+        "start": 4.54,
+        "end": 4.96
+      },
+      {
+        "w": "encontrar",
+        "start": 5.008,
+        "end": 5.44
+      },
+      {
+        "w": "la",
+        "start": 5.493,
+        "end": 5.6
+      },
+      {
+        "w": "solución",
+        "start": 5.68,
+        "end": 6.24
+      },
+      {
+        "w": "adecuada.",
+        "start": 6.304,
+        "end": 6.88
+      }
+    ],
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "EdayCopy",
+        "start": 0.213,
+        "end": 0.8
+      },
+      {
+        "w": "Digital",
+        "start": 0.86,
+        "end": 1.28
+      },
+      {
+        "w": "sabemos",
+        "start": 1.4,
+        "end": 1.92
+      },
+      {
+        "w": "que",
+        "start": 1.96,
+        "end": 2.08
+      },
+      {
+        "w": "tu",
+        "start": 2.133,
+        "end": 2.24
+      },
+      {
+        "w": "negocio",
+        "start": 2.31,
+        "end": 2.8
+      },
+      {
+        "w": "no",
+        "start": 2.88,
+        "end": 3.04
+      },
+      {
+        "w": "puede",
+        "start": 3.107,
+        "end": 3.44
+      },
+      {
+        "w": "detenerse.",
+        "start": 3.48,
+        "end": 4.48
+      },
+      {
+        "w": "Te",
+        "start": 4.507,
+        "end": 4.56
+      },
+      {
+        "w": "ayudamos",
+        "start": 4.592,
+        "end": 5.04
+      },
+      {
+        "w": "con",
+        "start": 5.08,
+        "end": 5.2
+      },
+      {
+        "w": "soluciones,",
+        "start": 5.24,
+        "end": 6.08
+      },
+      {
+        "w": "soporte",
+        "start": 6.16,
+        "end": 6.64
+      },
+      {
+        "w": "y",
+        "start": 6.68,
+        "end": 6.72
+      },
+      {
+        "w": "asesoría",
+        "start": 6.747,
+        "end": 7.28
+      },
+      {
+        "w": "para",
+        "start": 7.36,
+        "end": 7.68
+      },
+      {
+        "w": "tus",
+        "start": 7.74,
+        "end": 7.92
+      },
+      {
+        "w": "equipos",
+        "start": 7.98,
+        "end": 8.4
+      },
+      {
+        "w": "de",
+        "start": 8.427,
+        "end": 8.48
+      },
+      {
+        "w": "impresión.",
+        "start": 8.526,
+        "end": 9.52
+      },
+      {
+        "w": "Cuéntanos",
+        "start": 9.547,
+        "end": 9.92
+      },
+      {
+        "w": "en",
+        "start": 9.947,
+        "end": 10
+      },
+      {
+        "w": "los",
+        "start": 10.04,
+        "end": 10.16
+      },
+      {
+        "w": "comentarios",
+        "start": 10.213,
+        "end": 10.8
+      },
+      {
+        "w": "qué",
+        "start": 10.86,
+        "end": 11.04
+      },
+      {
+        "w": "problema",
+        "start": 11.093,
+        "end": 11.52
+      },
+      {
+        "w": "tiene",
+        "start": 11.587,
+        "end": 11.92
+      },
+      {
+        "w": "tu",
+        "start": 11.947,
+        "end": 12
+      },
+      {
+        "w": "fotocopiadora,",
+        "start": 12.06,
+        "end": 13.28
+      },
+      {
+        "w": "o",
+        "start": 13.32,
+        "end": 13.36
+      },
+      {
+        "w": "escríbenos",
+        "start": 13.4,
+        "end": 14
+      },
+      {
+        "w": "por",
+        "start": 14.04,
+        "end": 14.16
+      },
+      {
+        "w": "WhatsApp.",
+        "start": 14.222,
+        "end": 14.8
+      }
+    ]
+  ],
+  "voiceId": "uCQe5kObQIjtylU0HL3m"
+}
