@@ -1,0 +1,20 @@
+{
+ "nota": "EdayCopy Digital · Publicidad: '¿la mejor empresa de fotocopiadoras en Medellín? 5 razones y tú decides'. Pedido del usuario (2026-12-05): 'publicidad somos la mejor empresa de fotocopiadoras en medellín'. Para no afirmar un superlativo que no se puede comprobar (Estatuto del Consumidor, Ley 1480: la publicidad debe ser veraz y comprobable), se dan razones con datos del cliente y el espectador decide. Sin precios. Ejecuta: npm run voz -- --video eday-razones",
+ "voz": "uCQe5kObQIjtylU0HL3m",
+ "voz_nombre": "Brian C. - Professional Latin Narrator",
+ "modelo": "eleven_v3",
+ "ajustes": { "stability": 0.5 },
+ "timestamps": true,
+ "pantalla": { "Edai": "EdayCopy", "Copi": "" },
+ "verificacion": "Todo es dato del cliente (clientes/edaycopy.md): más de 6 años; alquilan, venden, mantenimiento y reparación en Medellín; distribuyen Ricoh, HP, Epson, Toshiba y más; servicio técnico en Medellín, Bogotá, Cali, Barranquilla, Cartagena y Montería; máquina que llegó de Bogotá porque allá nadie la pudo reparar y Eduardo Vargas la dejó funcionando (reseña en Google); política de cartucho con su chip y no recarga; empresa que les compra hace varios años y los recomienda.",
+ "escenas": [
+  { "pieza": "Gancho", "texto": "¿Cuál es la mejor empresa de fotocopiadoras en Medellín? No te lo vamos a decir nosotros… te vamos a dar cinco razones, y tú decides." },
+  { "pieza": "Razón 1", "texto": "Uno: más de seis años alquilando, vendiendo y reparando fotocopiadoras en Medellín." },
+  { "pieza": "Razón 2", "texto": "Dos: trabajamos Ricoh, HP, Epson, Toshiba y más, para que escojas la que de verdad necesitas." },
+  { "pieza": "Razón 3", "texto": "Tres: técnicos de verdad. Una máquina llegó desde Bogotá porque allá nadie la pudo reparar… y Eduardo Vargas la dejó funcionando." },
+  { "pieza": "Razón 4", "texto": "Cuatro: queremos que tu máquina dure. Te recomendamos el cartucho con su chip, no recargas que la dañan." },
+  { "pieza": "Razón 5", "texto": "Cinco: llegamos a Medellín, Bogotá, Cali, Barranquilla, Cartagena y Montería." },
+  { "pieza": "Confianza", "texto": "Por eso hay empresas que nos compran desde hace años… y nos recomiendan." },
+  { "pieza": "Cierre", "texto": "Alquiler, venta y mantenimiento. Edai Copi Digital. Escríbenos por WhatsApp… y juzga tú." }
+ ]
+}
