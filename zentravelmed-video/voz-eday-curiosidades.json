@@ -1,0 +1,61 @@
+{
+ "nota": "EdayCopy Digital · Curiosidades: cómo funciona una fotocopiadora (xerografía paso a paso) + 4 curiosidades verificadas. Pedido del usuario (2026-12-05): 'un video de curiosidades de fotocopiadoras explícame cómo funciona una fotocopiadora'. Sin precios. Ejecuta: npm run voz -- --video eday-curiosidades · Voz hecha con Higgsfield (sin timestamps): tiempos de palabras estimados por pausas con scratchpad tools/align.py.",
+ "voz": "higgsfield-seed_audio-holden-3c9d6053-6334-592c-8997-4e325286af3f",
+ "voz_nombre": "Holden (Higgsfield seed_audio, elegida por el usuario 2026-12-05; ElevenLabs sin créditos)",
+ "modelo": "eleven_v3",
+ "ajustes": {
+  "stability": 0.5
+ },
+ "timestamps": true,
+ "pantalla": {
+  "Edai": "EdayCopy",
+  "Copi": ""
+ },
+ "verificacion": "Proceso xerográfico (carga del tambor fotoconductor, exposición: las zonas claras reflejan luz y pierden carga, el tóner se pega a la imagen cargada, se transfiere al papel, el fusor lo funde con calor y presión, el tambor se limpia): conceptos generales (Britannica 'xerography'; Xerox 'The story of xerography'). Primera copia xerográfica: 22 oct 1938 en Astoria, Queens, decía '10-22-38 Astoria', Chester Carlson con Otto Kornei (APS News oct 2003; The Henry Ford). Más de 20 empresas lo rechazaron (APS; Xerox). Xerox 914, 1959: primera copiadora de oficina automática en papel común con éxito comercial (The Henry Ford; computinghistory.org.uk). 'Xerografía' del griego xeros 'seco' + graphia 'escritura' (Merriam-Webster; etymonline). Puntos amarillos (Machine Identification Code): muchas impresoras/copiadoras láser a color imprimen una matriz de puntos amarillos casi invisibles que puede codificar número de serie, fecha y hora (EFF).",
+ "escenas": [
+  {
+   "pieza": "Gancho",
+   "texto": "Cada vez que sacas una fotocopia pasa algo increíble: electricidad, luz… y un polvo que se derrite. Te explico cómo funciona."
+  },
+  {
+   "pieza": "Carga",
+   "texto": "Primero, un tambor especial se carga de electricidad estática."
+  },
+  {
+   "pieza": "Luz",
+   "texto": "Luego, una luz ilumina tu documento. Lo blanco refleja la luz hacia el tambor y borra la carga. Lo negro no refleja, y ahí la carga se queda: es un dibujo invisible de tu hoja."
+  },
+  {
+   "pieza": "Tóner",
+   "texto": "El tóner, un polvo finísimo, se pega solo donde quedó carga… como un imán."
+  },
+  {
+   "pieza": "Papel",
+   "texto": "El papel pasa por el tambor y se lleva el polvo. Y el fusor lo derrite con calor y presión. Por eso la hoja sale calientita."
+  },
+  {
+   "pieza": "Limpieza",
+   "texto": "Al final, el tambor se limpia y queda listo para la siguiente copia."
+  },
+  {
+   "pieza": "Curiosidad 1",
+   "texto": "Curiosidad: la primera fotocopia de la historia decía: diez, veintidós, treinta y ocho, Astoria. La hizo Chester Carlson en Nueva York, en mil novecientos treinta y ocho."
+  },
+  {
+   "pieza": "Curiosidad 2",
+   "texto": "Más de veinte empresas rechazaron su invento. Hasta que en mil novecientos cincuenta y nueve llegó la Xerox novecientos catorce, la primera copiadora de oficina automática en papel normal."
+  },
+  {
+   "pieza": "Curiosidad 3",
+   "texto": "Por eso se llama xerografía: en griego, escritura seca."
+  },
+  {
+   "pieza": "Curiosidad 4",
+   "texto": "Y muchas impresoras láser a color dejan puntitos amarillos casi invisibles en cada hoja, con datos como el número de serie y la fecha."
+  },
+  {
+   "pieza": "Cierre",
+   "texto": "¿Tu fotocopiadora falla en alguno de estos pasos? En Edai Copi Digital la revisamos. Escríbenos por WhatsApp."
+  }
+ ]
+}

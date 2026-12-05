@@ -136,3 +136,8 @@ Lo que se ha aprendido haciendo cada video, para que el próximo salga mejor y m
 - **Wikimedia**: bajar en tamaños estándar de miniatura (`/thumb/a/ab/Archivo/1920px-Archivo`, si falla 1280 o 960); el archivo original da **429**. Dejar 3–4 s entre descargas. **Openverse** limita las búsquedas anónimas (se bloquea ~10 h tras unas 20 búsquedas seguidas): buscar pocas y con términos simples.
 - Fotos panorámicas en vertical: para ver un lugar entero (la caldera de Santorini) usar `contain` sobre un fondo del mismo color, no `cover`.
 - Earshot para sonidos nuevos (`public/sfx/zen/`: agua, volcán, aeropuerto, llave); recortarlos a 4 s con ffmpeg.
+
+## 2026-12-05 · Si se acaba la cuota de ElevenLabs
+- La voz se puede generar con Higgsfield (`generate_audio_batch`, modelo seed_audio, voz preset). Admite 2 trabajos a la vez y cuesta ~0,9 créditos por escena.
+- Higgsfield no da tiempos por palabra: `tools/align.py` los estima a partir de los silencios. Revisa en la hoja de vistas previas que chips y subtítulos coincidan con la voz.
+- Escribe los años y los números en palabras («mil novecientos cincuenta y nueve») para que la voz los lea bien en español.
