@@ -30,6 +30,15 @@ Texto original, tal como lo pasó el usuario:
 |---|---|---|
 | Estas son las N cosas más importantes de X, y la número K te va a volar la cabeza. | estos son las 7 cosas mas importantes y la cuarta te va a volar la cabeza y nadie lo hace | TanoSoft: Estas son las 5 cosas que tienes que saber de las APIs, y la cuarta te va a volar la cabeza. |
 
+### Curiosidad que se resuelve al final (2026-12-06, aprobadas por el usuario)
+
+Reemplazan a «quédate hasta el final, te tengo un regalo» (prohibida, suena rara). Van en los primeros ~8 s; cambiar las palabras en cada video.
+
+- «Y lo más raro de esta historia no es eso… ya vas a ver.»
+- «Hay un truco que casi nadie usa, y te lo muestro antes de terminar.»
+- «¿Sabes cómo terminó? Nadie se lo esperaba.»
+- «Guarda esa pregunta, que la respuesta te va a sorprender.»
+
 ## Ganchos de cierre (el próximo video)
 
 Van al final de todos los videos para que la gente siga la página y vea el siguiente.

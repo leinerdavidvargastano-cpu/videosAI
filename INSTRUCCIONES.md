@@ -11,6 +11,16 @@ Todo lo que el usuario ha pedido, en un solo lugar. Se aplica a **todos** los vi
   - **Serie para aprender programación**: APIs, SQL, algoritmo, condicionales…
   - El video de curiosidades anuncia al final el próximo tema de la serie de programación, y al revés. Excepción pedida por el usuario (2026-11-29): después del video del bug va otra curiosidad (el primer mensaje de internet). Si el usuario elige el próximo tema, manda su elección. Las historias no van en lista con números, pero sí llevan regalo, llamado a seguir, venta y gancho al próximo video.
 
+## Atrapar la atención en 2 segundos (2026-12-06)
+
+La meta es **audiencia**: que la gente vea lo que sea, pero que **se quede viendo**.
+
+- **Los primeros 2 segundos deciden todo**: si no los atrapas ahí, pasan al siguiente video. Se abre con una **pregunta o una curiosidad**, nunca con una intro lenta ni con el logo.
+- **Retener con curiosidad, no pidiéndolo**: no decir literalmente «quédate» o «no te vayas»; que quieran quedarse porque algo quedó sin responder. (2026-12-06) La frase «quédate hasta el final, te tengo un regalo» **queda prohibida**: suena rara. En su lugar se siembra una curiosidad que solo se resuelve al final (ver punto 2 de «Estructura de cada video»).
+- **Dejar al espectador en el aire** (estilo meme): cortar antes del desenlace para que lo terminen en los comentarios. Ejemplo: alguien lanza un balón y el video se corta antes de que caiga; nadie sabe qué pasó y en los comentarios lo discuten. Comentarios buenos o malos sirven: lo importante es que hablen.
+- **Fórmula: risa → dato → curiosidad → vendes.**
+- **Una marca para cada empresa**: no solo TanoSoft; también **EdayCopy Digital** y **ZenTravelMed**, cada una reconocible de un video a otro.
+
 ## Cuando el usuario manda información (2026-12-01)
 
 - Si el usuario manda un audio, una transcripción o datos de un cliente **sin pedir un video**, solo se **guardan** (en `clientes/<marca>.md`) y se le cuenta qué se guardó. **No se hace un video** a menos que lo pida. («No quería que me hicieras un video, solo que guardaras en memoria esos datos.»)
@@ -45,7 +55,11 @@ Todo lo que el usuario ha pedido, en un solo lugar. Se aplica a **todos** los vi
 ## Estructura de cada video (misma sintaxis, palabras distintas)
 
 1. **Gancho** (2–3 s) del banco `ganchos.md`: lista con número («las 5 cosas… la cuarta te va a volar la cabeza»), «¿cuál es la diferencia…?», «si vas a hacer X, mira este video», etc.
-2. **Promesa del regalo** en los primeros ~8 s («quédate hasta el final, te tengo un regalo»).
+2. **Curiosidad que se resuelve al final** en los primeros ~8 s (2026-12-06; reemplaza a «quédate hasta el final, te tengo un regalo», que suena raro). Nunca pedir que se queden ni anunciar «un regalo»: se deja una pregunta abierta, y el regalo llega al final como sorpresa. Ejemplos (cambiar las palabras en cada video):
+   - «Y lo más raro de esta historia no es eso… ya vas a ver.»
+   - «Hay un truco que casi nadie usa, y te lo muestro antes de terminar.»
+   - «¿Sabes cómo terminó? Nadie se lo esperaba.»
+   - «Guarda esa pregunta, que la respuesta te va a sorprender.»
 3. **Contenido** en puntos con número, cada ejemplo en su propio ambiente. Uno de los puntos debe sorprender de verdad.
 4. **Llamado a seguir** a mitad del video («sigue la página para aprender más»).
 5. **El regalo**: algo útil y comprobado, para tomar captura (2–3 s extra en pantalla).
