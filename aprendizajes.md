@@ -257,3 +257,18 @@ Lo que se ha aprendido haciendo cada video, para que el próximo salga mejor y m
   - música: «Tropical beach – Cinematic» de szegvari (freesound 595776). Dura 72 s; se repitió tres veces con `acrossfade` de 3 s y se bajó 5,5 dB;
   - ambientes: selva amazónica de felix.blume, olas, ciudad y ballenas. Van recortados en `public/sfx/colombia/` y entran con fundido por región.
 - **Duración:** 2.608 caracteres de voz (19 escenas) → **2:20** con el aire final.
+
+## Física, pixel art, Blender y estilos de película (instalación, 2026-12-09)
+
+Detalle de cada repo y su revisión en [recursos.md](recursos.md#3d-física-y-efectos-5-repos-2026-12-09).
+
+- **Remotion no reproduce el video en orden:** cada cuadro se puede renderizar solo y en varios hilos a la vez. Todo lo que «avanza con el tiempo» (física, partículas) hay que calcularlo **desde el cuadro 0 hasta el cuadro actual, con paso fijo** (`1/fps`) y semilla fija. Así el cuadro 40 sale igual siempre. Comprobado en Node: Rapier (una pelota cayendo, 15 pasos de 1/30 s) y PixelFX (`fire/torch`, 20 pasos) dan el mismo resultado al repetir.
+- **Rapier en Remotion:** no dejar que `<Physics>` corra solo con el reloj del navegador. Dos caminos:
+  1. Calcular la simulación con `@dimforge/rapier3d-compat` (`await RAPIER.init()`, `world.timestep = 1/30`, `world.step()` N veces) dentro de un `useMemo`. Se guardan las posiciones de cada cuadro y se pintan con @react-three/fiber según `useCurrentFrame()`. Es lo más seguro.
+  2. `<Physics paused>` y avanzar a mano. Hay que probarlo antes de usarlo en un video.
+  Si la escena es larga, conviene guardar las posiciones en un JSON una vez y no recalcular en cada cuadro.
+- **PixelFX en Remotion:** `createFx(efecto, {x, y, seed})`, luego `fx.update(1/fps)` tantas veces como el cuadro, después `fx.draw(frame, "back"/"front")` y `composite(frame, imageData.data, null)` para dejar el fondo transparente. Se pinta en un `<canvas>` pequeño (por ejemplo 160×284) y se agranda con `image-rendering: pixelated`. Como es JS sin tipos, TypeScript pide un `declare module "pixelfx"` la primera vez que se importe. Para ver un efecto antes de usarlo: `cd C:\Users\eduar\pixelfx && node tools/render.mjs fire/torch` (deja `records/fire/torch/contact.png`); buscar con `node tools/list.mjs explosion`.
+- **El índice de PyPI de `mcp` llega vacío** desde este PC (`curl https://pypi.org/simple/mcp/` → 200 con 0 bytes); otros paquetes bajan bien. Arreglo: pedir la URL de la rueda a `https://pypi.org/pypi/mcp/json`, bajarla de `files.pythonhosted.org`, comprobar el SHA-256 e instalar el archivo `.whl`. Sirve también para el extra `mcp` de Earshot que quedó pendiente.
+- **Skills con licencia no comercial (Lemo Opuscar) van en `~/.claude/skills/`**, no en `.claude/skills/` del repo, porque el repo es público y sus guías no se pueden repartir. Las películas que salgan sí son nuestras.
+- **Skills que se actualizan solas:** antes de instalar, leer el `setup.sh`. Lemo Opuscar hace `git reset --hard` a la última versión cada vez que se usa, salvo en una copia que no marcó él. Se clonó a mano para que quede fija.
+- **Repos traducidos:** si un repo dice ser traducción de otro (pixelfx-zh de patch-gg/pixelfx), comparar el código con `diff -rq`. Si es igual, instalar el original.

@@ -139,3 +139,56 @@ Pedido por el usuario («instala esto también», imagen en `referencias/4-repos
 - **HyperFrames:** las estadísticas anónimas de uso (PostHog) quedaron desactivadas con `npx hyperframes telemetry disable`; además, la red del entorno no deja pasar a PostHog.
 - **Blender en la nube:** `uv venv /opt/blender-venv --python 3.13 && VIRTUAL_ENV=/opt/blender-venv uv pip install bpy==5.3.0` (~1 GB, no queda entre sesiones). Solo funciona el motor **Cycles** por CPU: EEVEE necesita tarjeta gráfica y aquí no hay. Prueba: imagen de 540×960 con 32 muestras en ~8 s, con reflejos en el agua, sombras suaves y metal. Para un video entero es lento (horas), así que sirve para **planos clave, fondos y miniaturas**, no para renderizar 2.500 cuadros.
 - **Blender MCP en tu computador:** si quieres manejar Blender desde Claude Code en tu PC, se instala el add-on `addon.py` del repo en Blender y el servidor con `uvx blender-mcp` en la configuración de MCP (instrucciones en el README del repo).
+
+## 3D, física y efectos: 5 repos (2026-12-09)
+
+Pedido por el usuario: revisar e instalar Blender MCP, three.js, React Three Rapier, Lemo Opuscar y PixelFX para hacer mejores videos. Los cinco existen y se revisaron antes de instalar (dueño, licencia, qué instalan, scripts de instalación y a qué sitios se conectan). No se encontró nada malicioso.
+
+| Repo | Versión fijada | Licencia | Qué es | Dónde quedó |
+|---|---|---|---|---|
+| [mrdoob/three.js](https://github.com/mrdoob/three.js) | `three@0.187.0` (exacta) | MIT | La librería 3D de la web, base del kit de muñequitos (`src/tanosoft/led/kit3d.tsx`) | Ya estaba en `zentravelmed-video`. Se cambió `^0.187.0` por `0.187.0` exacta, que es también la última publicada |
+| [pmndrs/react-three-rapier](https://github.com/pmndrs/react-three-rapier) | `@react-three/rapier@2.2.0` (exacta) | MIT (motor Rapier: Apache 2.0) | Física real dentro de @react-three/fiber: cosas que caen, rebotan, chocan y se apilan | Dependencia npm de `zentravelmed-video` |
+| [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) (antes `blender-mcp`) | commit `7bb4106` (v2.5.2) | GPL-3.0 (antes MIT) | Conecta Claude Code con **Blender 5.3 abierto en tu PC**: crear y mover objetos, materiales, luces y renderizar por código | Servidor en `C:\Users\eduar\blender-mcp\.venv` (`mcp-for-blender.exe`). Conectado como servidor MCP `blender` (ver abajo) |
+| [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | commit `439b98a` (v2.0.0) | Código MIT; guías CC BY-NC 4.0 con permiso extra | 99 estilos de película hechos en código (óleo, acuarela, ukiyo-e, plano técnico, maqueta…): cada uno con su guía y una película de muestra | Skill en `~/.claude/skills/lemo-opuscar`; biblioteca en `C:\Users\eduar\lemo-opuscar` |
+| [bayshier/pixelfx-zh](https://github.com/bayshier/pixelfx-zh) → se instaló el original [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx) | commit `5294518` (v0.3.0) | MIT (la fuente Patch Pixel no) | 244 efectos de pixel art en código: fuego, explosiones, rayos, magia, golpes, monedas, transiciones | Dependencia npm `pixelfx` (desde GitHub) en `zentravelmed-video`; skill en `~/.claude/skills/pixelfx`; copia con herramientas en `C:\Users\eduar\pixelfx` |
+
+### three.js y React Three Rapier
+
+- **Revisión:** three.js es de mrdoob (más de 120.000 estrellas). React Three Rapier es de pmndrs, los mismos de @react-three/fiber. Ninguno trae scripts de instalación (`postinstall`). Rapier trae su motor en WebAssembly dentro del paquete (`@dimforge/rapier3d-compat@0.19.2`), sin descargas aparte.
+- **Compatibilidad:** `@react-three/rapier@2.2.0` pide React 19, @react-three/fiber `^9.0.4` y three `>=0.159`. El proyecto tiene React 19.3.1, fiber 9.8.2 y three 0.187.0, y npm no avisó de conflictos.
+- **Para qué sirve:** escenas donde la física hace la animación: monedas o cajas que caen y se apilan, logos que se rompen en piezas, muñequitos que tumban fichas de dominó, pelotas que rebotan en un gancho. Se ve natural sin animar cada cuadro a mano.
+- **Ojo con Remotion:** ver [aprendizajes.md](aprendizajes.md). La física hay que calcularla desde el cuadro 0 con paso fijo; no se puede dejar correr en tiempo real.
+
+### Blender MCP (mcp-for-blender)
+
+- **Revisión:** de Siddharth Ahuja (más de 38.000 estrellas). El repo dice que es el único oficial y que no reparte ZIP desde otras cuentas. La licencia cambió de MIT a **GPL-3.0**; para usarlo como herramienta no importa, solo si se copiara su código.
+- **Cosas a saber antes de usarlo:**
+  - **Estadísticas:** sin permiso tuyo solo manda un registro anónimo (qué herramienta, si funcionó, versión). Para apagarlo del todo: `DISABLE_TELEMETRY=true` en la configuración del servidor. Mandar tus indicaciones, capturas y escenas está **apagado** de fábrica y así hay que dejarlo.
+  - **Ejecuta código Python dentro de Blender** (`execute_code`): es como se hacen las escenas, pero significa que Claude puede hacer cualquier cosa dentro de Blender.
+  - **Servicios externos opcionales:** Poly Haven (texturas y modelos gratis, CC0), Sketchfab y generadores de 3D con IA (Hyper3D, Meshy, Tripo, Hunyuan, World Labs). Solo se usan si se activan en el add-on y algunos piden clave propia.
+  - **No usar el instalador de una línea** (`irm … | iex`) ni `mcp-for-blender update`: bajan siempre la última versión, sin revisar.
+- **Instalación:** el paquete `mcp` no bajaba desde el índice de PyPI (la página `pypi.org/simple/mcp/` llega vacía, el mismo fallo de red que tuvo Earshot). Se bajó la rueda oficial `mcp-1.30.0` desde `files.pythonhosted.org`, se comprobó su SHA-256 con el de PyPI y se instaló junto con `mcp-for-blender @ git+https://github.com/ahujasid/mcp-for-blender@7bb4106…` en un entorno aparte (`C:\Users\eduar\blender-mcp\.venv`).
+- **Conexión (2026-12-09, con permiso del usuario):**
+  1. **Add-on:** `mcp-for-blender.exe install-addon` lo copió a `%APPDATA%\Blender Foundation\Blender\5.3\scripts\addons\blender_mcp.py`, igual byte a byte al revisado. Se activó y se guardó en las preferencias con `blender.exe --background --python-expr` (`addon_enable` + `save_userpref`). El permiso para mandar datos (`telemetry_consent`) quedó en **False**. En Windows, `install-addon` falla al imprimir una flecha si no se pone `PYTHONUTF8=1`.
+  2. **Servidor en Claude Code:** en este PC no hay programa `claude` aparte (la app lo trae dentro), así que se agregó a mano lo mismo que haría `claude mcp add --scope user`: la entrada `blender` en `mcpServers` de `C:\Users\eduar\.claude.json`, con `DISABLE_TELEMETRY=true` y `PYTHONUTF8=1`. La copia anterior quedó en `.claude.json.bak-blender`.
+  3. **Prueba:** el servidor respondió al saludo de MCP y ofrece 12 herramientas (`get_scene_info`, `execute_blender_code`, `look`, `search_assets`, `import_asset`, `generate_3d`…).
+- **Cómo se usa:** abrir Blender (el add-on arranca solo su servidor; si no, tecla `N` en la vista 3D → pestaña **MCP for Blender** → **Start MCP Server**). Después, en una sesión **nueva** de Claude Code, pedir la escena: «en Blender, haz una mesa de madera con una impresora encima y luz de atardecer». Solo una sesión a la vez debe usar Blender.
+- **Para qué sirve en los videos:** fondos, objetos y planos 3D con luz y materiales de verdad (Cycles o EEVEE con tu tarjeta), miniaturas, y modelos que después se exportan en `.glb` para usarlos en Remotion con three.js.
+
+### Lemo Opuscar
+
+- **Revisión:** de Lemomo (LemoLab, empresa SecondFirst Pty Ltd, Australia). Proyecto nuevo (septiembre de 2026) pero muy visto (unas 27.000 estrellas). La skill es un `SKILL.md` y un `setup.sh` que clona la biblioteca, instala paquetes de Node (`playwright-core`, `three`), el navegador sin ventana de Playwright y un entorno de Python (numpy, scipy, pillow…). Los recursos grandes se bajan de las *releases* de GitHub del propio repo. Las voces opcionales usan Kokoro (local) o edge-tts (en línea, de Microsoft). Las imágenes con IA (estilos marcados ✦) usan Codex, solo si lo tienes.
+- **Licencia, lo importante:**
+  - Las **películas que hagas son tuyas**, también las comerciales y para clientes, sin dar crédito.
+  - Las guías (`.md`) son CC BY-NC 4.0, pero hay un permiso extra para usarlas y adaptarlas en tus propias películas, incluso de clientes. **No se pueden repartir ni vender**: por eso la skill quedó en `~/.claude/skills/` y **no en el repo público**.
+  - **Clawd** (el muñequito naranja de Anthropic) y las marcas que salen en las muestras no tienen licencia: no copiarlos.
+- **Versión fija:** el `setup.sh` original se actualiza solo con `git reset --hard` cada vez que se usa, pero únicamente en una copia que él mismo marcó (`lemo.managed`). La biblioteca se clonó a mano en `C:\Users\eduar\lemo-opuscar`, en el commit revisado y sin esa marca, así que no se actualiza sola. Para actualizar: revisar el repo y hacer `git -C C:\Users\eduar\lemo-opuscar checkout <commit>`.
+- **Paquetes:** se instaló el nivel básico (`sh ~/.claude/skills/lemo-opuscar/scripts/setup.sh deps`: paquetes de Node, navegador de Playwright y entorno de Python en `C:\Users\eduar\lemo-opuscar\.venv`). Voz y música (`deps voice music`) quedan para cuando una película las necesite; nuestras voces ya salen de ElevenLabs.
+- **Para qué sirve:** cuando un video pida un look distinto al de siempre (cuadro al óleo, acuarela, grabado, plano técnico, satélite, despiece de producto). Se puede usar solo la guía de estilo como referencia para hacerlo en Remotion, o dejar que la skill haga la película completa. Uso: pedir «haz un video de 40 s en estilo acuarela sobre…» o escribir `/lemo-opuscar`.
+
+### PixelFX
+
+- **Revisión:** `bayshier/pixelfx-zh` (164 estrellas, de una persona, noviembre de 2026) es una **traducción al chino** de [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx) (organización Patch, unas 12.000 estrellas). Se compararon las dos copias: el código (`src/`, `tools/`) es idéntico; solo cambia el `SKILL.md`, traducido. Por eso **se instaló el original**: mismo código, mantenido por sus autores y con la skill en inglés. El código no usa dependencias ni internet; solo `esbuild` para la galería.
+- **Licencia:** MIT. La fuente Patch Pixel de la galería es de Patch y **no** se puede usar.
+- **Instalación:** no está en npm (el nombre `pixelfx` no existe allí), así que va desde GitHub fijada: `npm install github:patch-gg/pixelfx#5294518…`. La skill está en `~/.claude/skills/pixelfx` y la copia con herramientas en `C:\Users\eduar\pixelfx`. Prueba: `node tools/render.mjs fire/torch` hizo su hoja de contactos.
+- **Para qué sirve:** efectos de videojuego retro para los videos de programación de TanoSoft (una explosión cuando falla el código, monedas cuando se vende, rayos y golpes en los cortes) y para la serie de curiosidades sobre videojuegos. Con paleta propia se pinta con los colores de cada marca.
