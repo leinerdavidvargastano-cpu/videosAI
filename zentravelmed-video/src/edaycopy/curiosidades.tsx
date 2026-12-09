@@ -9,7 +9,7 @@ import { sans, serif } from "../fonts";
 import voice from "../voiceover-eday-curiosidades.json";
 import { orbit, Toy } from "../tanosoft/led/kit3d";
 import { World } from "../tanosoft/serie/escenarios";
-import { makeSerieVideo, SerieShot } from "../tanosoft/serie/SerieTemplate";
+import { makeSerieVideo, NO_SFX, SerieShot, SFX_KIND } from "../tanosoft/serie/SerieTemplate";
 import { CMYK, EDAY_CONTACT, EdayLogo } from "./components/Copier";
 import { Copier3D, INK, outline, TECH, Text3D } from "./insumos";
 import { Credit, FotoBg } from "../estilos/fotos";
@@ -154,7 +154,8 @@ const Carga: React.FC = () => {
       <Paso n={1} t="cargar" />
       <Drum charge={c} spin={f * 0.03} />
       <Center top={420} style={big(66, DRUML)}>el tambor</Center>
-      <Chip text="⚡ electricidad estática" x={540} y={1300} a={at(1, "electricidad") - 4} bg={CMYK.y} size={52} />
+      <Chip text="⚡ electricidad estática" x={540} y={1240} a={at(1, "electricidad") - 4} bg={CMYK.y} size={52} />
+      <Chip text="🎈 como frotar un globo en el pelo" x={540} y={560} a={at(1, "globo") - 4} bg="#FFFFFF" size={46} rot={-3} />
     </LAB>
   );
 };
@@ -252,6 +253,7 @@ const Fusor: React.FC = () => {
         <text x={px} y={910} textAnchor="middle" fontFamily="sans-serif" fontWeight={900} fontSize={64} fill={fused ? "#111" : "#666"} letterSpacing={8} opacity={fused ? 1 : 0.6}>ABC</text>
       </svg>
       <div style={{ position: "absolute", left: 540, top: 720, translate: "-50% 0", fontSize: 90 }}>🔥</div>
+      <Chip text="🧺 como una plancha" x={540} y={555} a={at(4, "plancha", t0) - 4} bg="#FFFFFF" size={50} rot={3} />
       <Chip text="🔥 calor + presión" x={540} y={460} a={at(4, "calor", t0) - 4} bg={RED} fg="#FFFFFF" size={52} />
       <Chip text="♨️ la hoja sale calientita" x={540} y={1330} a={at(4, "calientita", t0) - 6} bg={CMYK.y} size={52} />
     </LAB>
@@ -403,18 +405,24 @@ const Datos: React.FC = () => {
 };
 
 // ---------- Scene 11 · Close ----------
-const M10 = ["en", "escríbenos"];
+const M10 = ["y", "escríbenos"];
 const T10 = startsAt(10, M10);
-const Pasos: React.FC = () => {
+const Pregunta: React.FC = () => {
   const f = useCurrentFrame();
-  const steps = ["⚡ carga", "💡 luz", "🌫️ tóner", "📄 papel", "🔥 fusor", "✨ limpieza"];
+  const datos = ["📄 la primera copia", "🚫 los 20 «NO»", "🇬🇷 xerografía", "🟡 los puntitos"];
+  const typed = "el de los puntitos 🟡".slice(0, Math.max(0, Math.floor((f - at(10, "escríbelo") - 6) / 2)));
   return (
     <LAB>
-      <Center top={300} style={big(70)}>¿tu fotocopiadora</Center>
-      <Center top={390} style={big(72, CMYK.y)}>falla en algún paso?</Center>
-      {steps.map((s, k) => (
-        <div key={k} style={{ position: "absolute", left: k % 2 ? 790 : 290, top: 640 + Math.floor(k / 2) * 190, translate: "-50% -50%", scale: String(pop(f, 4 + k * 4, 9)), background: k === 4 ? RED : "#FFFFFF", borderRadius: 20, width: 400, padding: "22px 0", textAlign: "center", ...label(50, k === 4 ? "#FFFFFF" : INK), boxShadow: "0 10px 26px rgba(0,0,0,0.4)" }}>{s}</div>
+      <Center top={250} style={big(66)}>💬 ¿cuál de estos datos</Center>
+      <Center top={340} style={big(76, CMYK.y)}>no sabías?</Center>
+      {datos.map((d, k) => (
+        <div key={k} style={{ position: "absolute", left: k % 2 ? 790 : 290, top: 560 + Math.floor(k / 2) * 170, translate: "-50% -50%", scale: String(pop(f, 4 + k * 4, 9)), background: "#FFFFFF", borderRadius: 20, width: 420, padding: "22px 0", textAlign: "center", ...label(46, INK), boxShadow: "0 10px 26px rgba(0,0,0,0.4)" }}>{d}</div>
       ))}
+      <div style={{ position: "absolute", left: 90, right: 90, top: 940, scale: String(pop(f, at(10, "escríbelo") - 2, 10)), background: "#FFFFFF", borderRadius: 34, padding: "26px 34px", boxShadow: "0 14px 34px rgba(0,0,0,0.45)" }}>
+        <div style={label(36, "#7A7F8C")}>Escribe un comentario…</div>
+        <div style={{ ...label(52, INK), minHeight: 64, marginTop: 8 }}>{typed}<span style={{ opacity: f % 16 < 8 ? 1 : 0 }}>|</span></div>
+      </div>
+      <Center top={1250} style={{ ...big(56, CMYK.m), opacity: pop(f, at(10, "comentarios") - 2, 8) }}>👇 en los comentarios</Center>
     </LAB>
   );
 };
@@ -485,7 +493,7 @@ const Base = makeSerieVideo({
     {
       name: "Cierre",
       shots: [
-        { C: Pasos, w: T10[1] / RATE },
+        { C: Pregunta, w: T10[1] / RATE },
         { C: Revisamos, w: (T10[2] - T10[1]) / RATE },
         { C: Whats, w: CLOSE_S - T10[2] / RATE },
       ],
@@ -527,12 +535,16 @@ const SFX: { at: number; file: string; vol: number; dur?: number }[] = [
   { at: wordFrame(10, "whatsapp") + 4, file: "whatsapp", vol: 0.6 },
 ];
 
+// Sound design is done after the render with the Real SFX skill (render with --props='{"noSfx":true}').
+// CUES lists every moment with its kind, for scripts/export-cues.ts.
+export const CURIOSIDADES_CUES = [...Base.cues, ...SFX.map((x) => ({ t: x.at / 30, type: SFX_KIND[x.file] ?? "whoosh", from: x.file }))];
+
 export const EdayCuriosidades = {
   total: Base.total,
   Component: () => (
     <AbsoluteFill>
       <Base.Component />
-      {SFX.map((x, k) => (
+      {!NO_SFX && SFX.map((x, k) => (
         <Sequence key={k} from={x.at} durationInFrames={x.dur ?? 240} layout="none" name={`SFX ${x.file}`}>
           <Audio src={staticFile(`sfx/eday/${x.file}.wav`)} volume={x.vol} />
         </Sequence>

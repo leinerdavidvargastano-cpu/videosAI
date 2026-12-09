@@ -1,0 +1,949 @@
+{
+  "seconds": [
+    6.53,
+    8.36,
+    5.64,
+    8.2,
+    9.09,
+    8.91,
+    15.88,
+    6.03,
+    5.64
+  ],
+  "words": [
+    [
+      {
+        "w": "\u00bfQu\u00e9",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "t\u00f3ner",
+        "start": 0.24,
+        "end": 0.56
+      },
+      {
+        "w": "le",
+        "start": 0.613,
+        "end": 0.72
+      },
+      {
+        "w": "pongo",
+        "start": 0.8,
+        "end": 1.12
+      },
+      {
+        "w": "a",
+        "start": 1.16,
+        "end": 1.2
+      },
+      {
+        "w": "mi",
+        "start": 1.253,
+        "end": 1.36
+      },
+      {
+        "w": "fotocopiadora?",
+        "start": 1.42,
+        "end": 2.52
+      },
+      {
+        "w": "Hay",
+        "start": 2.59,
+        "end": 2.8
+      },
+      {
+        "w": "cuatro",
+        "start": 2.846,
+        "end": 3.12
+      },
+      {
+        "w": "tipos\u2026",
+        "start": 3.2,
+        "end": 3.84
+      },
+      {
+        "w": "y",
+        "start": 3.88,
+        "end": 3.92
+      },
+      {
+        "w": "escoger",
+        "start": 4,
+        "end": 4.48
+      },
+      {
+        "w": "mal",
+        "start": 4.56,
+        "end": 4.8
+      },
+      {
+        "w": "te",
+        "start": 4.933,
+        "end": 5.2
+      },
+      {
+        "w": "puede",
+        "start": 5.267,
+        "end": 5.6
+      },
+      {
+        "w": "salir",
+        "start": 5.667,
+        "end": 6
+      },
+      {
+        "w": "caro.",
+        "start": 6.06,
+        "end": 6.48
+      }
+    ],
+    [
+      {
+        "w": "Lo",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "primero:",
+        "start": 0.22,
+        "end": 0.84
+      },
+      {
+        "w": "el",
+        "start": 0.907,
+        "end": 1.04
+      },
+      {
+        "w": "c\u00f3digo.",
+        "start": 1.131,
+        "end": 1.96
+      },
+      {
+        "w": "Cada",
+        "start": 2.1,
+        "end": 2.4
+      },
+      {
+        "w": "m\u00e1quina",
+        "start": 2.48,
+        "end": 2.96
+      },
+      {
+        "w": "usa",
+        "start": 3.04,
+        "end": 3.28
+      },
+      {
+        "w": "un",
+        "start": 3.307,
+        "end": 3.36
+      },
+      {
+        "w": "t\u00f3ner",
+        "start": 3.4,
+        "end": 3.76
+      },
+      {
+        "w": "con",
+        "start": 3.8,
+        "end": 3.92
+      },
+      {
+        "w": "un",
+        "start": 3.947,
+        "end": 4
+      },
+      {
+        "w": "c\u00f3digo",
+        "start": 4.069,
+        "end": 4.48
+      },
+      {
+        "w": "exacto.",
+        "start": 4.573,
+        "end": 5.4
+      },
+      {
+        "w": "Lo",
+        "start": 5.493,
+        "end": 5.68
+      },
+      {
+        "w": "encuentras",
+        "start": 5.72,
+        "end": 6.16
+      },
+      {
+        "w": "en",
+        "start": 6.187,
+        "end": 6.24
+      },
+      {
+        "w": "el",
+        "start": 6.267,
+        "end": 6.32
+      },
+      {
+        "w": "cartucho",
+        "start": 6.368,
+        "end": 6.8
+      },
+      {
+        "w": "viejo",
+        "start": 6.88,
+        "end": 7.28
+      },
+      {
+        "w": "o",
+        "start": 7.36,
+        "end": 7.44
+      },
+      {
+        "w": "en",
+        "start": 7.493,
+        "end": 7.6
+      },
+      {
+        "w": "el",
+        "start": 7.627,
+        "end": 7.68
+      },
+      {
+        "w": "manual.",
+        "start": 7.749,
+        "end": 8.32
+      }
+    ],
+    [
+      {
+        "w": "Uno:",
+        "start": 0,
+        "end": 0.64
+      },
+      {
+        "w": "el",
+        "start": 0.693,
+        "end": 0.8
+      },
+      {
+        "w": "original.",
+        "start": 0.871,
+        "end": 1.76
+      },
+      {
+        "w": "Lo",
+        "start": 1.867,
+        "end": 2.08
+      },
+      {
+        "w": "fabrica",
+        "start": 2.137,
+        "end": 2.56
+      },
+      {
+        "w": "la",
+        "start": 2.587,
+        "end": 2.64
+      },
+      {
+        "w": "misma",
+        "start": 2.72,
+        "end": 3.12
+      },
+      {
+        "w": "marca",
+        "start": 3.187,
+        "end": 3.52
+      },
+      {
+        "w": "de",
+        "start": 3.547,
+        "end": 3.6
+      },
+      {
+        "w": "tu",
+        "start": 3.653,
+        "end": 3.76
+      },
+      {
+        "w": "m\u00e1quina.",
+        "start": 3.813,
+        "end": 4.24
+      },
+      {
+        "w": "Es",
+        "start": 4.373,
+        "end": 4.64
+      },
+      {
+        "w": "el",
+        "start": 4.693,
+        "end": 4.8
+      },
+      {
+        "w": "m\u00e1s",
+        "start": 4.88,
+        "end": 5.12
+      },
+      {
+        "w": "seguro.",
+        "start": 5.177,
+        "end": 5.6
+      }
+    ],
+    [
+      {
+        "w": "Dos:",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "w": "el",
+        "start": 0.56,
+        "end": 0.72
+      },
+      {
+        "w": "compatible.",
+        "start": 0.8,
+        "end": 1.88
+      },
+      {
+        "w": "Es",
+        "start": 1.973,
+        "end": 2.16
+      },
+      {
+        "w": "nuevo,",
+        "start": 2.213,
+        "end": 2.56
+      },
+      {
+        "w": "pero",
+        "start": 2.624,
+        "end": 2.88
+      },
+      {
+        "w": "lo",
+        "start": 2.933,
+        "end": 3.04
+      },
+      {
+        "w": "hace",
+        "start": 3.104,
+        "end": 3.36
+      },
+      {
+        "w": "otra",
+        "start": 3.408,
+        "end": 3.6
+      },
+      {
+        "w": "empresa.",
+        "start": 3.66,
+        "end": 4.32
+      },
+      {
+        "w": "Hay",
+        "start": 4.38,
+        "end": 4.56
+      },
+      {
+        "w": "buenos",
+        "start": 4.624,
+        "end": 5.04
+      },
+      {
+        "w": "y",
+        "start": 5.08,
+        "end": 5.12
+      },
+      {
+        "w": "malos,",
+        "start": 5.18,
+        "end": 5.68
+      },
+      {
+        "w": "as\u00ed",
+        "start": 5.78,
+        "end": 6.08
+      },
+      {
+        "w": "que",
+        "start": 6.12,
+        "end": 6.24
+      },
+      {
+        "w": "c\u00f3mpralo",
+        "start": 6.293,
+        "end": 6.8
+      },
+      {
+        "w": "donde",
+        "start": 6.853,
+        "end": 7.12
+      },
+      {
+        "w": "te",
+        "start": 7.173,
+        "end": 7.28
+      },
+      {
+        "w": "den",
+        "start": 7.34,
+        "end": 7.52
+      },
+      {
+        "w": "garant\u00eda.",
+        "start": 7.577,
+        "end": 8.16
+      }
+    ],
+    [
+      {
+        "w": "Tres:",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "w": "el",
+        "start": 0.48,
+        "end": 0.8
+      },
+      {
+        "w": "remanufacturado.",
+        "start": 0.86,
+        "end": 1.92
+      },
+      {
+        "w": "Es",
+        "start": 2.107,
+        "end": 2.48
+      },
+      {
+        "w": "un",
+        "start": 2.507,
+        "end": 2.56
+      },
+      {
+        "w": "cartucho",
+        "start": 2.608,
+        "end": 3.04
+      },
+      {
+        "w": "original",
+        "start": 3.102,
+        "end": 3.6
+      },
+      {
+        "w": "usado:",
+        "start": 3.707,
+        "end": 4.64
+      },
+      {
+        "w": "lo",
+        "start": 4.693,
+        "end": 4.8
+      },
+      {
+        "w": "desarman,",
+        "start": 4.853,
+        "end": 5.6
+      },
+      {
+        "w": "lo",
+        "start": 5.627,
+        "end": 5.68
+      },
+      {
+        "w": "limpian,",
+        "start": 5.76,
+        "end": 6.48
+      },
+      {
+        "w": "le",
+        "start": 6.533,
+        "end": 6.64
+      },
+      {
+        "w": "cambian",
+        "start": 6.688,
+        "end": 7.12
+      },
+      {
+        "w": "piezas",
+        "start": 7.16,
+        "end": 7.68
+      },
+      {
+        "w": "y",
+        "start": 7.76,
+        "end": 7.84
+      },
+      {
+        "w": "lo",
+        "start": 7.893,
+        "end": 8
+      },
+      {
+        "w": "vuelven",
+        "start": 8.048,
+        "end": 8.4
+      },
+      {
+        "w": "a",
+        "start": 8.44,
+        "end": 8.48
+      },
+      {
+        "w": "llenar.",
+        "start": 8.512,
+        "end": 9.04
+      }
+    ],
+    [
+      {
+        "w": "Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "cuatro:",
+        "start": 0.149,
+        "end": 0.64
+      },
+      {
+        "w": "el",
+        "start": 0.8,
+        "end": 1.12
+      },
+      {
+        "w": "recargado.",
+        "start": 1.2,
+        "end": 2.28
+      },
+      {
+        "w": "Solo",
+        "start": 2.368,
+        "end": 2.72
+      },
+      {
+        "w": "le",
+        "start": 2.747,
+        "end": 2.8
+      },
+      {
+        "w": "echan",
+        "start": 2.88,
+        "end": 3.2
+      },
+      {
+        "w": "polvo",
+        "start": 3.26,
+        "end": 3.52
+      },
+      {
+        "w": "nuevo,",
+        "start": 3.587,
+        "end": 4.08
+      },
+      {
+        "w": "y",
+        "start": 4.12,
+        "end": 4.16
+      },
+      {
+        "w": "las",
+        "start": 4.2,
+        "end": 4.32
+      },
+      {
+        "w": "piezas",
+        "start": 4.38,
+        "end": 4.72
+      },
+      {
+        "w": "gastadas",
+        "start": 4.768,
+        "end": 5.2
+      },
+      {
+        "w": "se",
+        "start": 5.253,
+        "end": 5.36
+      },
+      {
+        "w": "quedan",
+        "start": 5.408,
+        "end": 5.68
+      },
+      {
+        "w": "adentro.",
+        "start": 5.733,
+        "end": 6.24
+      },
+      {
+        "w": "Por",
+        "start": 6.36,
+        "end": 6.72
+      },
+      {
+        "w": "eso",
+        "start": 6.76,
+        "end": 6.88
+      },
+      {
+        "w": "las",
+        "start": 6.92,
+        "end": 7.04
+      },
+      {
+        "w": "copias",
+        "start": 7.1,
+        "end": 7.52
+      },
+      {
+        "w": "pueden",
+        "start": 7.6,
+        "end": 8.08
+      },
+      {
+        "w": "salir",
+        "start": 8.147,
+        "end": 8.48
+      },
+      {
+        "w": "mal.",
+        "start": 8.56,
+        "end": 8.88
+      }
+    ],
+    [
+      {
+        "w": "Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "f\u00edjate",
+        "start": 0.16,
+        "end": 0.64
+      },
+      {
+        "w": "en",
+        "start": 0.747,
+        "end": 0.96
+      },
+      {
+        "w": "el",
+        "start": 0.987,
+        "end": 1.04
+      },
+      {
+        "w": "rendimiento.",
+        "start": 1.104,
+        "end": 1.84
+      },
+      {
+        "w": "El",
+        "start": 2,
+        "end": 2.32
+      },
+      {
+        "w": "t\u00f3ner",
+        "start": 2.36,
+        "end": 2.56
+      },
+      {
+        "w": "original",
+        "start": 2.613,
+        "end": 3.04
+      },
+      {
+        "w": "de",
+        "start": 3.067,
+        "end": 3.12
+      },
+      {
+        "w": "una",
+        "start": 3.18,
+        "end": 3.36
+      },
+      {
+        "w": "Ricoh",
+        "start": 3.44,
+        "end": 3.76
+      },
+      {
+        "w": "IM",
+        "start": 3.893,
+        "end": 4.16
+      },
+      {
+        "w": "430",
+        "start": 4.217,
+        "end": 5.12
+      },
+      {
+        "w": "da",
+        "start": 5.333,
+        "end": 5.76
+      },
+      {
+        "w": "unas",
+        "start": 5.824,
+        "end": 6.08
+      },
+      {
+        "w": "17.000",
+        "start": 6.16,
+        "end": 7.12
+      },
+      {
+        "w": "copias\u2026",
+        "start": 7.2,
+        "end": 8.16
+      },
+      {
+        "w": "pero",
+        "start": 8.192,
+        "end": 8.32
+      },
+      {
+        "w": "contadas",
+        "start": 8.368,
+        "end": 8.8
+      },
+      {
+        "w": "con",
+        "start": 8.84,
+        "end": 8.96
+      },
+      {
+        "w": "hojas",
+        "start": 9.013,
+        "end": 9.28
+      },
+      {
+        "w": "de",
+        "start": 9.307,
+        "end": 9.36
+      },
+      {
+        "w": "texto,",
+        "start": 9.44,
+        "end": 10.08
+      },
+      {
+        "w": "con",
+        "start": 10.14,
+        "end": 10.32
+      },
+      {
+        "w": "solo",
+        "start": 10.368,
+        "end": 10.56
+      },
+      {
+        "w": "el",
+        "start": 10.613,
+        "end": 10.72
+      },
+      {
+        "w": "5 %",
+        "start": 10.787,
+        "end": 11.68
+      },
+      {
+        "w": "de",
+        "start": 11.733,
+        "end": 11.84
+      },
+      {
+        "w": "la",
+        "start": 11.893,
+        "end": 12
+      },
+      {
+        "w": "hoja",
+        "start": 12.053,
+        "end": 12.24
+      },
+      {
+        "w": "impreso.",
+        "start": 12.28,
+        "end": 12.8
+      },
+      {
+        "w": "Si",
+        "start": 12.907,
+        "end": 13.12
+      },
+      {
+        "w": "sacas",
+        "start": 13.18,
+        "end": 13.44
+      },
+      {
+        "w": "im\u00e1genes,",
+        "start": 13.511,
+        "end": 14.32
+      },
+      {
+        "w": "rinde",
+        "start": 14.36,
+        "end": 14.72
+      },
+      {
+        "w": "mucho",
+        "start": 14.8,
+        "end": 15.2
+      },
+      {
+        "w": "menos.",
+        "start": 15.28,
+        "end": 15.84
+      }
+    ],
+    [
+      {
+        "w": "\u00bfY",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "t\u00fa",
+        "start": 0.213,
+        "end": 0.32
+      },
+      {
+        "w": "cu\u00e1l",
+        "start": 0.4,
+        "end": 0.64
+      },
+      {
+        "w": "usas:",
+        "start": 0.693,
+        "end": 1.36
+      },
+      {
+        "w": "original,",
+        "start": 1.431,
+        "end": 2.08
+      },
+      {
+        "w": "compatible",
+        "start": 2.16,
+        "end": 2.96
+      },
+      {
+        "w": "o",
+        "start": 3.04,
+        "end": 3.12
+      },
+      {
+        "w": "recargado?",
+        "start": 3.2,
+        "end": 3.84
+      },
+      {
+        "w": "Cu\u00e9ntanos",
+        "start": 3.973,
+        "end": 4.72
+      },
+      {
+        "w": "en",
+        "start": 4.8,
+        "end": 4.96
+      },
+      {
+        "w": "los",
+        "start": 5,
+        "end": 5.12
+      },
+      {
+        "w": "comentarios.",
+        "start": 5.18,
+        "end": 6
+      }
+    ],
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "EdayCopy",
+        "start": 0.213,
+        "end": 0.96
+      },
+      {
+        "w": "Digital",
+        "start": 0.99,
+        "end": 1.2
+      },
+      {
+        "w": "te",
+        "start": 1.253,
+        "end": 1.36
+      },
+      {
+        "w": "decimos",
+        "start": 1.4,
+        "end": 1.84
+      },
+      {
+        "w": "cu\u00e1l",
+        "start": 1.893,
+        "end": 2.08
+      },
+      {
+        "w": "es",
+        "start": 2.133,
+        "end": 2.24
+      },
+      {
+        "w": "el",
+        "start": 2.267,
+        "end": 2.32
+      },
+      {
+        "w": "correcto",
+        "start": 2.37,
+        "end": 2.84
+      },
+      {
+        "w": "para",
+        "start": 2.864,
+        "end": 2.96
+      },
+      {
+        "w": "tu",
+        "start": 3.013,
+        "end": 3.12
+      },
+      {
+        "w": "m\u00e1quina.",
+        "start": 3.173,
+        "end": 3.88
+      },
+      {
+        "w": "Escr\u00edbenos",
+        "start": 3.95,
+        "end": 4.72
+      },
+      {
+        "w": "por",
+        "start": 4.76,
+        "end": 4.88
+      },
+      {
+        "w": "WhatsApp.",
+        "start": 4.951,
+        "end": 5.6
+      }
+    ]
+  ],
+  "voiceId": "uCQe5kObQIjtylU0HL3m"
+}

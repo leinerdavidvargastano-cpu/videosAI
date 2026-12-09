@@ -141,3 +141,10 @@ Lo que se ha aprendido haciendo cada video, para que el próximo salga mejor y m
 - La voz se puede generar con Higgsfield (`generate_audio_batch`, modelo seed_audio, voz preset). Admite 2 trabajos a la vez y cuesta ~0,9 créditos por escena.
 - Higgsfield no da tiempos por palabra: `tools/align.py` los estima a partir de los silencios. Revisa en la hoja de vistas previas que chips y subtítulos coincidan con la voz.
 - Escribe los años y los números en palabras («mil novecientos cincuenta y nueve») para que la voz los lea bien en español.
+
+## 2026-12-09 · Efectos de sonido reales (skill real-sfx) en Remotion
+- Renderizar el video **sin efectos** con `--props='{"noSfx":true}'` (`NO_SFX` en `SerieTemplate.tsx`, solo voz y música) y sacar las marcas de cada efecto con `node scripts/export-cues.mjs BUNDLE COMPOSICION salida.json CHROME` (cada composición tiene `defaultProps={{cues: …}}`).
+- real-sfx: `from_cues.py … --ui library --shift 0.1` (el render llega 0,1 s antes), `mix.py … --voice-safe`, y `critique.py` al menos 3 rondas.
+- Los golpes (hit, sello, latido) chocaban con el bajo de la música: highpass 200 Hz y sello −4 dB. Poner whoosh solo en una de cada dos transiciones y rotar los ids.
+- **Límite:** la carpeta `sonidos/` tiene solo 6 whooshes, así que la nota de «variedad» queda baja. Para subirla hay que agregar más whooshes/swipes reales a `sonidos/`.
+- Pregunta para comentar: chips con opciones + comentario que se escribe solo (usar `Array.from` para no partir emojis).

@@ -1,1155 +1,1290 @@
 {
   "seconds": [
-    10.2,
-    5.14,
-    15.41,
-    6.17,
-    9.86,
-    6.02,
-    12.31,
-    12.41,
-    4.73,
-    11.09,
-    8.76
+    9.56,
+    6.77,
+    12.93,
+    6.84,
+    10.11,
+    3.97,
+    12.67,
+    12.04,
+    4.44,
+    9.56,
+    9.33
   ],
   "words": [
     [
       {
-        "w": "Cada",
-        "start": 0.0,
-        "end": 0.406
-      },
-      {
-        "w": "vez",
-        "start": 0.406,
-        "end": 0.632
-      },
-      {
-        "w": "que",
-        "start": 0.632,
-        "end": 1.014
-      },
-      {
-        "w": "sacas",
-        "start": 1.014,
-        "end": 1.443
-      },
-      {
-        "w": "una",
-        "start": 1.443,
-        "end": 1.825
-      },
-      {
-        "w": "fotocopia",
-        "start": 1.825,
-        "end": 2.815
+        "w": "¿Qué",
+        "start": 0,
+        "end": 0.16
       },
       {
         "w": "pasa",
-        "start": 2.815,
-        "end": 3.221
+        "start": 0.24,
+        "end": 0.56
       },
       {
-        "w": "algo",
-        "start": 3.221,
-        "end": 3.626
+        "w": "dentro",
+        "start": 0.606,
+        "end": 0.88
       },
       {
-        "w": "increíble:",
-        "start": 3.626,
-        "end": 4.484
+        "w": "de",
+        "start": 0.933,
+        "end": 1.04
       },
       {
-        "w": "electricidad,",
-        "start": 4.484,
-        "end": 5.568
+        "w": "una",
+        "start": 1.1,
+        "end": 1.28
+      },
+      {
+        "w": "fotocopiadora",
+        "start": 1.34,
+        "end": 2.16
+      },
+      {
+        "w": "cuando",
+        "start": 2.229,
+        "end": 2.64
+      },
+      {
+        "w": "sacas",
+        "start": 2.72,
+        "end": 3.12
+      },
+      {
+        "w": "una",
+        "start": 3.16,
+        "end": 3.28
+      },
+      {
+        "w": "copia?",
+        "start": 3.36,
+        "end": 4.28
+      },
+      {
+        "w": "Electricidad,",
+        "start": 4.338,
+        "end": 5.28
       },
       {
         "w": "luz…",
-        "start": 5.568,
-        "end": 5.818
+        "start": 5.52,
+        "end": 6.56
       },
       {
         "w": "y",
-        "start": 5.818,
-        "end": 5.997
+        "start": 6.6,
+        "end": 6.64
       },
       {
         "w": "un",
-        "start": 5.997,
-        "end": 6.2
+        "start": 6.693,
+        "end": 6.8
       },
       {
         "w": "polvo",
-        "start": 6.2,
-        "end": 6.629
+        "start": 6.86,
+        "end": 7.2
       },
       {
         "w": "que",
-        "start": 6.629,
-        "end": 7.011
+        "start": 7.22,
+        "end": 7.28
       },
       {
         "w": "se",
-        "start": 7.011,
-        "end": 7.214
+        "start": 7.333,
+        "end": 7.44
       },
       {
         "w": "derrite.",
-        "start": 7.214,
-        "end": 7.869
+        "start": 7.48,
+        "end": 8.2
       },
       {
         "w": "Te",
-        "start": 7.869,
-        "end": 8.072
+        "start": 8.267,
+        "end": 8.4
+      },
+      {
+        "w": "lo",
+        "start": 8.427,
+        "end": 8.48
       },
       {
         "w": "explico",
-        "start": 8.072,
-        "end": 8.703
+        "start": 8.54,
+        "end": 8.96
       },
       {
-        "w": "cómo",
-        "start": 8.703,
-        "end": 9.109
-      },
-      {
-        "w": "funciona.",
-        "start": 9.109,
-        "end": 9.943
+        "w": "fácil.",
+        "start": 9.027,
+        "end": 9.52
       }
     ],
     [
       {
         "w": "Primero,",
-        "start": 0.0,
-        "end": 0.237
+        "start": 0,
+        "end": 0.72
       },
       {
         "w": "un",
-        "start": 0.892,
-        "end": 1.094
+        "start": 0.773,
+        "end": 0.88
+      },
+      {
+        "w": "rodillo",
+        "start": 0.94,
+        "end": 1.28
+      },
+      {
+        "w": "llamado",
+        "start": 1.328,
+        "end": 1.68
       },
       {
         "w": "tambor",
-        "start": 1.094,
-        "end": 1.546
-      },
-      {
-        "w": "especial",
-        "start": 1.546,
-        "end": 2.355
+        "start": 1.76,
+        "end": 2.24
       },
       {
         "w": "se",
-        "start": 2.355,
-        "end": 2.558
+        "start": 2.373,
+        "end": 2.64
       },
       {
         "w": "carga",
-        "start": 2.558,
-        "end": 2.986
+        "start": 2.693,
+        "end": 2.96
       },
       {
         "w": "de",
-        "start": 2.986,
-        "end": 3.188
+        "start": 2.987,
+        "end": 3.04
       },
       {
         "w": "electricidad",
-        "start": 3.188,
-        "end": 4.247
+        "start": 3.093,
+        "end": 3.76
       },
       {
-        "w": "estática.",
-        "start": 4.247,
-        "end": 5.08
+        "w": "estática,",
+        "start": 3.824,
+        "end": 4.64
+      },
+      {
+        "w": "como",
+        "start": 4.672,
+        "end": 4.8
+      },
+      {
+        "w": "cuando",
+        "start": 4.846,
+        "end": 5.12
+      },
+      {
+        "w": "frotas",
+        "start": 5.16,
+        "end": 5.6
+      },
+      {
+        "w": "un",
+        "start": 5.627,
+        "end": 5.68
+      },
+      {
+        "w": "globo",
+        "start": 5.74,
+        "end": 6
+      },
+      {
+        "w": "en",
+        "start": 6.027,
+        "end": 6.08
+      },
+      {
+        "w": "tu",
+        "start": 6.133,
+        "end": 6.24
+      },
+      {
+        "w": "pelo.",
+        "start": 6.32,
+        "end": 6.72
       }
     ],
     [
       {
         "w": "Luego,",
-        "start": 0.0,
-        "end": 0.053
+        "start": 0,
+        "end": 0.56
       },
       {
         "w": "una",
-        "start": 0.793,
-        "end": 1.209
+        "start": 0.64,
+        "end": 0.88
       },
       {
         "w": "luz",
-        "start": 1.209,
-        "end": 1.455
+        "start": 0.94,
+        "end": 1.12
       },
       {
         "w": "ilumina",
-        "start": 1.455,
-        "end": 2.312
+        "start": 1.173,
+        "end": 1.6
       },
       {
         "w": "tu",
-        "start": 2.312,
-        "end": 2.532
-      },
-      {
-        "w": "documento.",
-        "start": 2.532,
-        "end": 3.466
-      },
-      {
-        "w": "Lo",
-        "start": 3.896,
-        "end": 4.026
-      },
-      {
-        "w": "blanco",
-        "start": 4.026,
-        "end": 4.316
-      },
-      {
-        "w": "refleja",
-        "start": 4.316,
-        "end": 4.722
-      },
-      {
-        "w": "la",
-        "start": 4.722,
-        "end": 4.852
-      },
-      {
-        "w": "luz",
-        "start": 4.852,
-        "end": 4.997
-      },
-      {
-        "w": "hacia",
-        "start": 4.997,
-        "end": 5.372
-      },
-      {
-        "w": "el",
-        "start": 5.372,
-        "end": 5.502
-      },
-      {
-        "w": "tambor",
-        "start": 5.502,
-        "end": 5.792
-      },
-      {
-        "w": "y",
-        "start": 5.792,
-        "end": 5.907
-      },
-      {
-        "w": "borra",
-        "start": 5.907,
-        "end": 6.182
-      },
-      {
-        "w": "la",
-        "start": 6.182,
-        "end": 6.312
-      },
-      {
-        "w": "carga.",
-        "start": 6.312,
-        "end": 6.602
-      },
-      {
-        "w": "Lo",
-        "start": 7.053,
-        "end": 7.205
-      },
-      {
-        "w": "negro",
-        "start": 7.205,
-        "end": 7.527
-      },
-      {
-        "w": "no",
-        "start": 7.527,
-        "end": 7.679
-      },
-      {
-        "w": "refleja,",
-        "start": 7.679,
-        "end": 8.17
-      },
-      {
-        "w": "y",
-        "start": 8.795,
-        "end": 9.104
-      },
-      {
-        "w": "ahí",
-        "start": 9.104,
-        "end": 9.762
-      },
-      {
-        "w": "la",
-        "start": 9.762,
-        "end": 10.111
-      },
-      {
-        "w": "carga",
-        "start": 10.111,
-        "end": 10.85
-      },
-      {
-        "w": "se",
-        "start": 10.85,
-        "end": 11.199
-      },
-      {
-        "w": "queda:",
-        "start": 11.199,
-        "end": 12.246
-      },
-      {
-        "w": "es",
-        "start": 12.982,
-        "end": 13.146
-      },
-      {
-        "w": "un",
-        "start": 13.146,
-        "end": 13.309
-      },
-      {
-        "w": "dibujo",
-        "start": 13.309,
-        "end": 13.8
-      },
-      {
-        "w": "invisible",
-        "start": 13.8,
-        "end": 14.474
-      },
-      {
-        "w": "de",
-        "start": 14.474,
-        "end": 14.637
-      },
-      {
-        "w": "tu",
-        "start": 14.637,
-        "end": 14.801
+        "start": 1.653,
+        "end": 1.76
       },
       {
         "w": "hoja.",
-        "start": 14.801,
-        "end": 15.147
-      }
-    ],
-    [
-      {
-        "w": "El",
-        "start": 0.12,
-        "end": 0.383
+        "start": 1.813,
+        "end": 2.16
       },
       {
-        "w": "tóner,",
-        "start": 0.383,
-        "end": 0.969
+        "w": "Lo",
+        "start": 2.427,
+        "end": 2.96
       },
       {
-        "w": "un",
-        "start": 1.138,
-        "end": 1.316
+        "w": "blanco",
+        "start": 3.017,
+        "end": 3.36
       },
       {
-        "w": "polvo",
-        "start": 1.316,
-        "end": 1.692
-      },
-      {
-        "w": "finísimo,",
-        "start": 1.692,
-        "end": 2.425
-      },
-      {
-        "w": "se",
-        "start": 2.831,
-        "end": 2.998
-      },
-      {
-        "w": "pega",
-        "start": 2.998,
-        "end": 3.333
-      },
-      {
-        "w": "solo",
-        "start": 3.333,
-        "end": 3.667
-      },
-      {
-        "w": "donde",
-        "start": 3.667,
-        "end": 4.021
-      },
-      {
-        "w": "quedó",
-        "start": 4.021,
-        "end": 4.503
-      },
-      {
-        "w": "carga…",
-        "start": 4.503,
-        "end": 4.877
-      },
-      {
-        "w": "como",
-        "start": 5.127,
-        "end": 5.509
-      },
-      {
-        "w": "un",
-        "start": 5.509,
-        "end": 5.7
-      },
-      {
-        "w": "imán.",
-        "start": 5.7,
-        "end": 6.104
-      }
-    ],
-    [
-      {
-        "w": "El",
-        "start": 0.12,
-        "end": 0.312
-      },
-      {
-        "w": "papel",
-        "start": 0.312,
-        "end": 0.72
-      },
-      {
-        "w": "pasa",
-        "start": 0.72,
-        "end": 1.105
-      },
-      {
-        "w": "por",
-        "start": 1.105,
-        "end": 1.319
-      },
-      {
-        "w": "el",
-        "start": 1.319,
-        "end": 1.512
-      },
-      {
-        "w": "tambor",
-        "start": 1.512,
-        "end": 1.941
-      },
-      {
-        "w": "y",
-        "start": 1.941,
-        "end": 2.112
-      },
-      {
-        "w": "se",
-        "start": 2.112,
-        "end": 2.304
-      },
-      {
-        "w": "lleva",
-        "start": 2.304,
-        "end": 2.711
-      },
-      {
-        "w": "el",
-        "start": 2.711,
-        "end": 2.904
-      },
-      {
-        "w": "polvo.",
-        "start": 2.904,
-        "end": 3.333
-      },
-      {
-        "w": "Y",
-        "start": 3.923,
-        "end": 4.097
-      },
-      {
-        "w": "el",
-        "start": 4.097,
-        "end": 4.293
-      },
-      {
-        "w": "fusor",
-        "start": 4.293,
-        "end": 4.708
-      },
-      {
-        "w": "lo",
-        "start": 4.708,
-        "end": 4.904
-      },
-      {
-        "w": "derrite",
-        "start": 4.904,
-        "end": 5.515
-      },
-      {
-        "w": "con",
-        "start": 5.515,
-        "end": 5.734
-      },
-      {
-        "w": "calor",
-        "start": 5.734,
-        "end": 6.148
-      },
-      {
-        "w": "y",
-        "start": 6.148,
-        "end": 6.322
-      },
-      {
-        "w": "presión.",
-        "start": 6.322,
-        "end": 6.956
-      },
-      {
-        "w": "Por",
-        "start": 7.659,
-        "end": 7.842
-      },
-      {
-        "w": "eso",
-        "start": 7.842,
-        "end": 8.151
+        "w": "rebota",
+        "start": 3.4,
+        "end": 3.76
       },
       {
         "w": "la",
-        "start": 8.151,
-        "end": 8.315
+        "start": 3.813,
+        "end": 3.92
+      },
+      {
+        "w": "luz",
+        "start": 4,
+        "end": 4.24
+      },
+      {
+        "w": "hacia",
+        "start": 4.307,
+        "end": 4.64
+      },
+      {
+        "w": "el",
+        "start": 4.667,
+        "end": 4.72
+      },
+      {
+        "w": "tambor",
+        "start": 4.784,
+        "end": 5.2
+      },
+      {
+        "w": "y",
+        "start": 5.4,
+        "end": 5.6
+      },
+      {
+        "w": "borra",
+        "start": 5.66,
+        "end": 6
+      },
+      {
+        "w": "la",
+        "start": 6.027,
+        "end": 6.08
+      },
+      {
+        "w": "carga.",
+        "start": 6.147,
+        "end": 6.56
+      },
+      {
+        "w": "Lo",
+        "start": 6.773,
+        "end": 7.2
+      },
+      {
+        "w": "negro",
+        "start": 7.253,
+        "end": 7.52
+      },
+      {
+        "w": "no",
+        "start": 7.627,
+        "end": 7.84
+      },
+      {
+        "w": "rebota,",
+        "start": 7.9,
+        "end": 8.64
+      },
+      {
+        "w": "y",
+        "start": 8.68,
+        "end": 8.72
+      },
+      {
+        "w": "ahí",
+        "start": 8.773,
+        "end": 8.96
+      },
+      {
+        "w": "la",
+        "start": 9.013,
+        "end": 9.12
+      },
+      {
+        "w": "carga",
+        "start": 9.187,
+        "end": 9.52
+      },
+      {
+        "w": "se",
+        "start": 9.573,
+        "end": 9.68
+      },
+      {
+        "w": "queda:",
+        "start": 9.733,
+        "end": 10.4
+      },
+      {
+        "w": "es",
+        "start": 10.453,
+        "end": 10.56
+      },
+      {
+        "w": "como",
+        "start": 10.592,
+        "end": 10.72
+      },
+      {
+        "w": "un",
+        "start": 10.773,
+        "end": 10.88
+      },
+      {
+        "w": "dibujo",
+        "start": 10.92,
+        "end": 11.36
+      },
+      {
+        "w": "invisible",
+        "start": 11.44,
+        "end": 12.16
+      },
+      {
+        "w": "de",
+        "start": 12.187,
+        "end": 12.24
+      },
+      {
+        "w": "tu",
+        "start": 12.32,
+        "end": 12.48
+      },
+      {
+        "w": "hoja.",
+        "start": 12.533,
+        "end": 12.88
+      }
+    ],
+    [
+      {
+        "w": "Ahí",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "entra",
+        "start": 0.227,
+        "end": 0.56
+      },
+      {
+        "w": "el",
+        "start": 0.693,
+        "end": 0.96
+      },
+      {
+        "w": "tóner,",
+        "start": 1.04,
+        "end": 1.92
+      },
+      {
+        "w": "un",
+        "start": 1.973,
+        "end": 2.08
+      },
+      {
+        "w": "polvo",
+        "start": 2.16,
+        "end": 2.48
+      },
+      {
+        "w": "finísimo",
+        "start": 2.58,
+        "end": 3.28
+      },
+      {
+        "w": "que",
+        "start": 3.34,
+        "end": 3.52
+      },
+      {
+        "w": "se",
+        "start": 3.573,
+        "end": 3.68
+      },
+      {
+        "w": "pega",
+        "start": 3.72,
+        "end": 4
+      },
+      {
+        "w": "solo",
+        "start": 4.096,
+        "end": 4.48
+      },
+      {
+        "w": "donde",
+        "start": 4.533,
+        "end": 4.8
+      },
+      {
+        "w": "quedó",
+        "start": 4.848,
+        "end": 5.12
+      },
+      {
+        "w": "carga…",
+        "start": 5.187,
+        "end": 6
+      },
+      {
+        "w": "como",
+        "start": 6.032,
+        "end": 6.16
+      },
+      {
+        "w": "un",
+        "start": 6.213,
+        "end": 6.32
+      },
+      {
+        "w": "imán.",
+        "start": 6.4,
+        "end": 6.8
+      }
+    ],
+    [
+      {
+        "w": "El",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "papel",
+        "start": 0.147,
+        "end": 0.48
+      },
+      {
+        "w": "pasa",
+        "start": 0.544,
+        "end": 0.8
+      },
+      {
+        "w": "por",
+        "start": 0.84,
+        "end": 0.96
+      },
+      {
+        "w": "el",
+        "start": 0.987,
+        "end": 1.04
+      },
+      {
+        "w": "tambor",
+        "start": 1.104,
+        "end": 1.52
+      },
+      {
+        "w": "y",
+        "start": 1.64,
+        "end": 1.76
+      },
+      {
+        "w": "se",
+        "start": 1.813,
+        "end": 1.92
+      },
+      {
+        "w": "lleva",
+        "start": 1.968,
+        "end": 2.24
+      },
+      {
+        "w": "el",
+        "start": 2.267,
+        "end": 2.32
+      },
+      {
+        "w": "polvo.",
+        "start": 2.38,
+        "end": 2.8
+      },
+      {
+        "w": "Y",
+        "start": 3.04,
+        "end": 3.28
+      },
+      {
+        "w": "el",
+        "start": 3.307,
+        "end": 3.36
+      },
+      {
+        "w": "fusor,",
+        "start": 3.44,
+        "end": 3.92
+      },
+      {
+        "w": "que",
+        "start": 3.96,
+        "end": 4.08
+      },
+      {
+        "w": "es",
+        "start": 4.133,
+        "end": 4.24
+      },
+      {
+        "w": "como",
+        "start": 4.288,
+        "end": 4.48
+      },
+      {
+        "w": "una",
+        "start": 4.54,
+        "end": 4.72
+      },
+      {
+        "w": "plancha,",
+        "start": 4.784,
+        "end": 5.52
+      },
+      {
+        "w": "lo",
+        "start": 5.573,
+        "end": 5.68
+      },
+      {
+        "w": "derrite",
+        "start": 5.72,
+        "end": 6.08
+      },
+      {
+        "w": "con",
+        "start": 6.14,
+        "end": 6.32
+      },
+      {
+        "w": "calor",
+        "start": 6.387,
+        "end": 6.72
+      },
+      {
+        "w": "y",
+        "start": 6.76,
+        "end": 6.8
+      },
+      {
+        "w": "presión.",
+        "start": 6.848,
+        "end": 7.44
+      },
+      {
+        "w": "Por",
+        "start": 7.56,
+        "end": 7.92
+      },
+      {
+        "w": "eso",
+        "start": 7.98,
+        "end": 8.16
+      },
+      {
+        "w": "la",
+        "start": 8.267,
+        "end": 8.48
       },
       {
         "w": "hoja",
-        "start": 8.315,
-        "end": 8.643
+        "start": 8.56,
+        "end": 8.88
       },
       {
         "w": "sale",
-        "start": 8.643,
-        "end": 8.971
+        "start": 8.944,
+        "end": 9.2
       },
       {
         "w": "calientita.",
-        "start": 8.971,
-        "end": 9.809
+        "start": 9.26,
+        "end": 10.08
       }
     ],
     [
       {
         "w": "Al",
-        "start": 0.0,
-        "end": 0.078
+        "start": 0,
+        "end": 0.08
       },
       {
         "w": "final,",
-        "start": 0.078,
-        "end": 0.253
+        "start": 0.147,
+        "end": 0.72
       },
       {
         "w": "el",
-        "start": 0.922,
-        "end": 1.123
+        "start": 0.747,
+        "end": 0.8
       },
       {
         "w": "tambor",
-        "start": 1.123,
-        "end": 1.572
+        "start": 0.848,
+        "end": 1.12
       },
       {
         "w": "se",
-        "start": 1.572,
-        "end": 1.774
+        "start": 1.173,
+        "end": 1.28
       },
       {
         "w": "limpia",
-        "start": 1.774,
-        "end": 2.378
+        "start": 1.344,
+        "end": 1.76
       },
       {
         "w": "y",
-        "start": 2.378,
-        "end": 2.556
+        "start": 1.88,
+        "end": 2
       },
       {
         "w": "queda",
-        "start": 2.556,
-        "end": 3.137
+        "start": 2.053,
+        "end": 2.32
       },
       {
         "w": "listo",
-        "start": 3.137,
-        "end": 3.563
+        "start": 2.368,
+        "end": 2.64
       },
       {
         "w": "para",
-        "start": 3.563,
-        "end": 3.965
+        "start": 2.688,
+        "end": 2.88
       },
       {
         "w": "la",
-        "start": 3.965,
-        "end": 4.167
+        "start": 2.907,
+        "end": 2.96
       },
       {
         "w": "siguiente",
-        "start": 4.167,
-        "end": 5.15
+        "start": 3.008,
+        "end": 3.44
       },
       {
         "w": "copia.",
-        "start": 5.15,
-        "end": 5.755
+        "start": 3.52,
+        "end": 3.92
       }
     ],
     [
       {
-        "w": "Curiosidad:",
-        "start": 0.12,
-        "end": 1.062
+        "w": "Dato",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "w": "curioso:",
+        "start": 0.3,
+        "end": 1.04
       },
       {
         "w": "la",
-        "start": 1.062,
-        "end": 1.247
+        "start": 1.12,
+        "end": 1.28
       },
       {
         "w": "primera",
-        "start": 1.247,
-        "end": 1.821
+        "start": 1.33,
+        "end": 1.68
       },
       {
         "w": "fotocopia",
-        "start": 1.821,
-        "end": 2.721
+        "start": 1.74,
+        "end": 2.32
       },
       {
         "w": "de",
-        "start": 2.721,
-        "end": 2.905
+        "start": 2.347,
+        "end": 2.4
       },
       {
         "w": "la",
-        "start": 2.905,
-        "end": 3.089
+        "start": 2.427,
+        "end": 2.48
       },
       {
         "w": "historia",
-        "start": 3.089,
-        "end": 3.826
+        "start": 2.533,
+        "end": 2.96
       },
       {
         "w": "decía:",
-        "start": 3.826,
-        "end": 4.379
+        "start": 3.02,
+        "end": 3.8
       },
       {
         "w": "diez,",
-        "start": 4.379,
-        "end": 4.768
+        "start": 3.89,
+        "end": 4.64
       },
       {
         "w": "veintidós,",
-        "start": 4.768,
-        "end": 5.548
+        "start": 4.667,
+        "end": 5.121
       },
       {
         "w": "treinta",
-        "start": 5.548,
-        "end": 6.122
+        "start": 5.26,
+        "end": 5.84
       },
       {
         "w": "y",
-        "start": 6.122,
-        "end": 6.285
+        "start": 5.92,
+        "end": 6
       },
       {
         "w": "ocho,",
-        "start": 6.285,
-        "end": 6.674
+        "start": 6.08,
+        "end": 6.56
       },
       {
         "w": "Astoria.",
-        "start": 6.674,
-        "end": 7.411
+        "start": 6.64,
+        "end": 7.52
       },
       {
         "w": "La",
-        "start": 7.411,
-        "end": 7.596
+        "start": 7.627,
+        "end": 7.84
       },
       {
         "w": "hizo",
-        "start": 7.596,
-        "end": 7.964
+        "start": 7.904,
+        "end": 8.16
       },
       {
         "w": "Chester",
-        "start": 7.964,
-        "end": 8.396
+        "start": 8.23,
+        "end": 8.72
       },
       {
         "w": "Carlson",
-        "start": 8.396,
-        "end": 8.828
+        "start": 8.79,
+        "end": 9.28
       },
       {
         "w": "en",
-        "start": 8.828,
-        "end": 9.013
+        "start": 9.36,
+        "end": 9.52
       },
       {
         "w": "Nueva",
-        "start": 9.013,
-        "end": 9.544
+        "start": 9.56,
+        "end": 9.84
       },
       {
         "w": "York,",
-        "start": 9.544,
-        "end": 9.792
+        "start": 9.904,
+        "end": 10.24
       },
       {
         "w": "en",
-        "start": 9.792,
-        "end": 9.976
+        "start": 10.373,
+        "end": 10.64
       },
       {
         "w": "mil",
-        "start": 9.976,
-        "end": 10.182
+        "start": 10.7,
+        "end": 10.88
       },
       {
         "w": "novecientos",
-        "start": 10.182,
-        "end": 11.124
+        "start": 10.96,
+        "end": 11.68
       },
       {
         "w": "treinta",
-        "start": 11.124,
-        "end": 11.698
+        "start": 11.74,
+        "end": 12.08
       },
       {
         "w": "y",
-        "start": 11.698,
-        "end": 11.861
+        "start": 12.16,
+        "end": 12.24
       },
       {
         "w": "ocho.",
-        "start": 11.861,
-        "end": 12.251
+        "start": 12.32,
+        "end": 12.64
       }
     ],
     [
       {
         "w": "Más",
-        "start": 0.12,
-        "end": 0.303
+        "start": 0,
+        "end": 0.16
       },
       {
         "w": "de",
-        "start": 0.303,
-        "end": 0.467
+        "start": 0.213,
+        "end": 0.32
       },
       {
         "w": "veinte",
-        "start": 0.467,
-        "end": 0.96
+        "start": 0.373,
+        "end": 0.64
       },
       {
         "w": "empresas",
-        "start": 0.96,
-        "end": 1.49
+        "start": 0.702,
+        "end": 1.2
       },
       {
         "w": "rechazaron",
-        "start": 1.49,
-        "end": 2.185
+        "start": 1.307,
+        "end": 1.92
       },
       {
         "w": "su",
-        "start": 2.185,
-        "end": 2.349
+        "start": 1.973,
+        "end": 2.08
       },
       {
         "w": "invento.",
-        "start": 2.349,
-        "end": 2.88
+        "start": 2.137,
+        "end": 2.84
       },
       {
         "w": "Hasta",
-        "start": 3.685,
-        "end": 3.989
+        "start": 2.98,
+        "end": 3.28
       },
       {
         "w": "que",
-        "start": 3.989,
-        "end": 4.26
+        "start": 3.3,
+        "end": 3.36
       },
       {
         "w": "en",
-        "start": 4.26,
-        "end": 4.403
+        "start": 3.387,
+        "end": 3.44
       },
       {
         "w": "mil",
-        "start": 4.403,
-        "end": 4.563
+        "start": 3.48,
+        "end": 3.6
       },
       {
         "w": "novecientos",
-        "start": 4.563,
-        "end": 5.298
+        "start": 3.653,
+        "end": 4.16
       },
       {
         "w": "cincuenta",
-        "start": 5.298,
-        "end": 5.889
+        "start": 4.24,
+        "end": 4.56
       },
       {
         "w": "y",
-        "start": 5.889,
-        "end": 6.016
+        "start": 4.64,
+        "end": 4.72
       },
       {
         "w": "nueve",
-        "start": 6.016,
-        "end": 6.43
+        "start": 4.74,
+        "end": 4.88
       },
       {
         "w": "llegó",
-        "start": 6.43,
-        "end": 6.733
+        "start": 5.024,
+        "end": 5.68
       },
       {
         "w": "la",
-        "start": 6.733,
-        "end": 6.877
+        "start": 5.733,
+        "end": 5.84
       },
       {
         "w": "Xerox",
-        "start": 6.877,
-        "end": 7.181
+        "start": 5.92,
+        "end": 6.32
       },
       {
         "w": "novecientos",
-        "start": 7.181,
-        "end": 7.915
+        "start": 6.4,
+        "end": 7.12
       },
       {
         "w": "catorce,",
-        "start": 7.915,
-        "end": 8.379
+        "start": 7.2,
+        "end": 8.16
       },
       {
         "w": "la",
-        "start": 8.838,
-        "end": 8.978
+        "start": 8.187,
+        "end": 8.24
       },
       {
         "w": "primera",
-        "start": 8.978,
-        "end": 9.414
+        "start": 8.3,
+        "end": 8.72
       },
       {
         "w": "copiadora",
-        "start": 9.414,
-        "end": 10.096
+        "start": 8.78,
+        "end": 9.28
       },
       {
         "w": "de",
-        "start": 10.096,
-        "end": 10.236
+        "start": 9.307,
+        "end": 9.36
       },
       {
         "w": "oficina",
-        "start": 10.236,
-        "end": 10.779
+        "start": 9.413,
+        "end": 9.76
       },
       {
         "w": "automática",
-        "start": 10.779,
-        "end": 11.585
+        "start": 9.813,
+        "end": 10.56
       },
       {
         "w": "en",
-        "start": 11.585,
-        "end": 11.725
+        "start": 10.667,
+        "end": 10.88
       },
       {
         "w": "papel",
-        "start": 11.725,
-        "end": 12.02
+        "start": 10.96,
+        "end": 11.36
       },
       {
         "w": "normal.",
-        "start": 12.02,
-        "end": 12.348
+        "start": 11.44,
+        "end": 12
       }
     ],
     [
       {
         "w": "Por",
-        "start": 0.0,
-        "end": 0.19
+        "start": 0,
+        "end": 0.08
       },
       {
         "w": "eso",
-        "start": 0.19,
-        "end": 0.511
+        "start": 0.16,
+        "end": 0.4
       },
       {
         "w": "se",
-        "start": 0.511,
-        "end": 0.681
+        "start": 0.48,
+        "end": 0.64
       },
       {
         "w": "llama",
-        "start": 0.681,
-        "end": 1.041
+        "start": 0.707,
+        "end": 1.04
       },
       {
         "w": "xerografía:",
-        "start": 1.041,
-        "end": 1.911
+        "start": 1.16,
+        "end": 2.24
       },
       {
         "w": "en",
-        "start": 2.658,
-        "end": 2.828
+        "start": 2.267,
+        "end": 2.32
       },
       {
         "w": "griego,",
-        "start": 2.828,
-        "end": 3.358
+        "start": 2.38,
+        "end": 2.8
       },
       {
         "w": "escritura",
-        "start": 3.613,
-        "end": 4.318
+        "start": 2.914,
+        "end": 3.84
       },
       {
         "w": "seca.",
-        "start": 4.318,
-        "end": 4.68
+        "start": 3.92,
+        "end": 4.4
       }
     ],
     [
       {
         "w": "Y",
-        "start": 0.12,
-        "end": 0.304
+        "start": 0,
+        "end": 0.08
       },
       {
         "w": "muchas",
-        "start": 0.304,
-        "end": 0.768
+        "start": 0.137,
+        "end": 0.48
       },
       {
         "w": "impresoras",
-        "start": 0.768,
-        "end": 1.648
+        "start": 0.526,
+        "end": 1.04
       },
       {
         "w": "láser",
-        "start": 1.648,
-        "end": 2.087
+        "start": 1.12,
+        "end": 1.44
       },
       {
         "w": "a",
-        "start": 2.087,
-        "end": 2.271
+        "start": 1.52,
+        "end": 1.6
       },
       {
         "w": "color",
-        "start": 2.271,
-        "end": 2.711
+        "start": 1.68,
+        "end": 2.08
       },
       {
         "w": "dejan",
-        "start": 2.711,
-        "end": 3.151
+        "start": 2.24,
+        "end": 2.72
       },
       {
         "w": "puntitos",
-        "start": 3.151,
-        "end": 3.823
+        "start": 2.784,
+        "end": 3.28
       },
       {
         "w": "amarillos",
-        "start": 3.823,
-        "end": 4.679
+        "start": 3.333,
+        "end": 3.92
       },
       {
         "w": "casi",
-        "start": 4.679,
-        "end": 5.094
+        "start": 4,
+        "end": 4.32
       },
       {
         "w": "invisibles",
-        "start": 5.094,
-        "end": 5.974
+        "start": 4.373,
+        "end": 5.04
       },
       {
         "w": "en",
-        "start": 5.974,
-        "end": 6.182
+        "start": 5.12,
+        "end": 5.28
       },
       {
         "w": "cada",
-        "start": 6.182,
-        "end": 6.598
+        "start": 5.36,
+        "end": 5.68
       },
       {
         "w": "hoja,",
-        "start": 6.598,
-        "end": 7.038
+        "start": 5.76,
+        "end": 6.48
       },
       {
         "w": "con",
-        "start": 7.798,
-        "end": 7.993
+        "start": 6.52,
+        "end": 6.64
       },
       {
         "w": "datos",
-        "start": 7.993,
-        "end": 8.364
+        "start": 6.693,
+        "end": 6.96
       },
       {
         "w": "como",
-        "start": 8.364,
-        "end": 8.715
+        "start": 7.024,
+        "end": 7.28
       },
       {
         "w": "el",
-        "start": 8.715,
-        "end": 8.89
+        "start": 7.387,
+        "end": 7.6
       },
       {
         "w": "número",
-        "start": 8.89,
-        "end": 9.416
+        "start": 7.646,
+        "end": 7.92
       },
       {
         "w": "de",
-        "start": 9.416,
-        "end": 9.591
+        "start": 7.973,
+        "end": 8.08
       },
       {
         "w": "serie",
-        "start": 9.591,
-        "end": 10.097
+        "start": 8.147,
+        "end": 8.48
       },
       {
         "w": "y",
-        "start": 10.097,
-        "end": 10.252
+        "start": 8.64,
+        "end": 8.8
       },
       {
         "w": "la",
-        "start": 10.252,
-        "end": 10.427
+        "start": 8.853,
+        "end": 8.96
       },
       {
         "w": "fecha.",
-        "start": 10.427,
-        "end": 10.818
+        "start": 9.027,
+        "end": 9.52
       }
     ],
     [
       {
-        "w": "¿Tu",
-        "start": 0.0,
-        "end": 0.156
-      },
-      {
-        "w": "fotocopiadora",
-        "start": 0.156,
-        "end": 1.12
-      },
-      {
-        "w": "falla",
-        "start": 1.12,
-        "end": 1.417
-      },
-      {
-        "w": "en",
-        "start": 1.417,
-        "end": 1.557
-      },
-      {
-        "w": "alguno",
-        "start": 1.557,
-        "end": 1.977
+        "w": "¿Cuál",
+        "start": 0,
+        "end": 0.16
       },
       {
         "w": "de",
-        "start": 1.977,
-        "end": 2.117
+        "start": 0.187,
+        "end": 0.24
       },
       {
         "w": "estos",
-        "start": 2.117,
-        "end": 2.413
+        "start": 0.293,
+        "end": 0.56
       },
       {
-        "w": "pasos?",
-        "start": 2.413,
-        "end": 2.725
+        "w": "datos",
+        "start": 0.627,
+        "end": 0.96
       },
       {
-        "w": "En",
-        "start": 3.734,
-        "end": 3.908
+        "w": "no",
+        "start": 1.067,
+        "end": 1.28
+      },
+      {
+        "w": "sabías?",
+        "start": 1.36,
+        "end": 2
+      },
+      {
+        "w": "Escríbelo",
+        "start": 2.12,
+        "end": 2.76
+      },
+      {
+        "w": "en",
+        "start": 2.773,
+        "end": 2.8
+      },
+      {
+        "w": "los",
+        "start": 2.82,
+        "end": 2.88
+      },
+      {
+        "w": "comentarios.",
+        "start": 2.947,
+        "end": 3.84
+      },
+      {
+        "w": "Y",
+        "start": 3.92,
+        "end": 4
+      },
+      {
+        "w": "si",
+        "start": 4.053,
+        "end": 4.16
+      },
+      {
+        "w": "tu",
+        "start": 4.187,
+        "end": 4.24
+      },
+      {
+        "w": "fotocopiadora",
+        "start": 4.3,
+        "end": 5.04
+      },
+      {
+        "w": "falla,",
+        "start": 5.088,
+        "end": 5.44
+      },
+      {
+        "w": "en",
+        "start": 5.52,
+        "end": 5.68
       },
       {
         "w": "EdayCopy",
-        "start": 3.908,
-        "end": 4.738
+        "start": 5.733,
+        "end": 6.4
       },
       {
         "w": "Digital",
-        "start": 4.738,
-        "end": 5.281
+        "start": 6.43,
+        "end": 6.64
       },
       {
         "w": "la",
-        "start": 5.281,
-        "end": 5.455
+        "start": 6.72,
+        "end": 6.88
       },
       {
         "w": "revisamos.",
-        "start": 5.455,
-        "end": 6.191
+        "start": 6.947,
+        "end": 7.88
       },
       {
         "w": "Escríbenos",
-        "start": 7.051,
-        "end": 7.825
+        "start": 7.93,
+        "end": 8.48
       },
       {
         "w": "por",
-        "start": 7.825,
-        "end": 8.029
+        "start": 8.5,
+        "end": 8.56
       },
       {
         "w": "WhatsApp.",
-        "start": 8.029,
-        "end": 8.5
+        "start": 8.622,
+        "end": 9.28
       }
     ]
   ],
-  "voiceId": "higgsfield-seed_audio-holden-3c9d6053-6334-592c-8997-4e325286af3f"
+  "voiceId": "uCQe5kObQIjtylU0HL3m"
 }

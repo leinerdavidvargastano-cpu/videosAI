@@ -12,7 +12,7 @@ import { iris } from "@remotion/transitions/iris";
 import { pushCut } from "@remotion/transitions/push-cut";
 import { slide } from "@remotion/transitions/slide";
 import { wipe } from "@remotion/transitions/wipe";
-import { AbsoluteFill, Easing, interpolate, Sequence, staticFile, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Easing, getInputProps, interpolate, Sequence, staticFile, useCurrentFrame } from "remotion";
 import { Captions, Word } from "../../atascos/Captions";
 import { sans, serif } from "../../fonts";
 import { TanoMark } from "../gitgithub";
@@ -149,6 +149,24 @@ const BrandBug: React.FC = () => (
 
 type VoiceManifest = { seconds: (number | null)[]; words?: Word[][] };
 
+// Render with --props='{"noSfx":true}' to leave out every in-code sound effect (voice and music stay):
+// the Real SFX skill then places real sounds from the cue list (`cues`, in seconds, with Real SFX kinds).
+export const NO_SFX = (() => {
+  try {
+    return getInputProps()?.noSfx === true;
+  } catch {
+    return false;
+  }
+})();
+// Real SFX kind for each transition and for the project's own sound files (public/sfx/eday).
+const TRANS_KIND: Record<string, string> = { cut: "click", flash: "hit", tear: "glitch", drop: "pop" };
+export const SFX_KIND: Record<string, string> = {
+  zoom: "whoosh", chisporroteo: "glitch", encendido: "click", polvo: "whoosh", escaner: "whoosh", burbuja: "pop",
+  golpe: "hit", papel: "paper", tap: "click", riser: "riser", teclas: "key", camara: "camera", sello: "hit",
+  lapiz: "paper", alerta: "error", llave: "click", whatsapp: "chime", latido: "thump", monedas: "coins",
+  telefono: "chime", camion: "whoosh",
+};
+
 export const makeSerieVideo = ({
   voice,
   voiceFolder,
@@ -253,14 +271,14 @@ export const makeSerieVideo = ({
       <Captions words={words} fps={FPS} highlight={brand?.highlight ?? "#F3CF6A"} boxed boxBg={brand?.captionBox ?? "rgba(27,18,32,0.78)"} />
 
       <Audio name="Música" src={staticFile(music)} loop volume={musicVolume} />
-      {flat.map((s, k) =>
+      {!NO_SFX && flat.map((s, k) =>
         k === 0 ? null : (
           <Sequence key={`sfx${k}`} name="SFX transición" from={s.at} durationInFrames={14} layout="none">
             <Audio src={staticFile(SFX[s.t])} volume={0.28} />
           </Sequence>
         ),
       )}
-      {steps.map((st, i) =>
+      {!NO_SFX && steps.map((st, i) =>
         st.n ? (
           <Sequence key={`hit${i}`} from={starts[i] + 1} durationInFrames={20} layout="none">
             <Audio src={staticFile("sfx/subdrop_1.wav")} volume={0.35} />
@@ -275,5 +293,9 @@ export const makeSerieVideo = ({
     </AbsoluteFill>
   );
 
-  return { Component, total, starts, durations };
+  const cues = [
+    ...flat.slice(1).map((s) => ({ t: s.at / FPS, type: TRANS_KIND[s.t] ?? "wipe", from: `transition ${s.t}` })),
+    ...steps.flatMap((st, i) => (st.n ? [{ t: (starts[i] + 1) / FPS, type: "drop", from: "number" }] : [])),
+  ];
+  return { Component, total, starts, durations, cues };
 };

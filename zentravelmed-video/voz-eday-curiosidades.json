@@ -1,7 +1,7 @@
 {
- "nota": "EdayCopy Digital · Curiosidades: cómo funciona una fotocopiadora (xerografía paso a paso) + 4 curiosidades verificadas. Pedido del usuario (2026-12-05): 'un video de curiosidades de fotocopiadoras explícame cómo funciona una fotocopiadora'. Sin precios. Ejecuta: npm run voz -- --video eday-curiosidades · Voz hecha con Higgsfield (sin timestamps): tiempos de palabras estimados por pausas con scratchpad tools/align.py.",
- "voz": "higgsfield-seed_audio-holden-3c9d6053-6334-592c-8997-4e325286af3f",
- "voz_nombre": "Holden (Higgsfield seed_audio, elegida por el usuario 2026-12-05; ElevenLabs sin créditos)",
+ "nota": "EdayCopy Digital · ¿Cómo funciona una fotocopiadora? Explicado fácil + 4 curiosidades + pregunta para comentar. v2 (2026-12-09): voz ElevenLabs Brian, lenguaje sencillo con comparaciones (globo, imán, plancha). Ejecuta: npm run voz -- --video eday-curiosidades",
+ "voz": "uCQe5kObQIjtylU0HL3m",
+ "voz_nombre": "Brian C. - Professional Latin Narrator",
  "modelo": "eleven_v3",
  "ajustes": {
   "stability": 0.5
@@ -15,23 +15,23 @@
  "escenas": [
   {
    "pieza": "Gancho",
-   "texto": "Cada vez que sacas una fotocopia pasa algo increíble: electricidad, luz… y un polvo que se derrite. Te explico cómo funciona."
+   "texto": "¿Qué pasa dentro de una fotocopiadora cuando sacas una copia? Electricidad, luz… y un polvo que se derrite. Te lo explico fácil."
   },
   {
    "pieza": "Carga",
-   "texto": "Primero, un tambor especial se carga de electricidad estática."
+   "texto": "Primero, un rodillo llamado tambor se carga de electricidad estática, como cuando frotas un globo en tu pelo."
   },
   {
    "pieza": "Luz",
-   "texto": "Luego, una luz ilumina tu documento. Lo blanco refleja la luz hacia el tambor y borra la carga. Lo negro no refleja, y ahí la carga se queda: es un dibujo invisible de tu hoja."
+   "texto": "Luego, una luz ilumina tu hoja. Lo blanco rebota la luz hacia el tambor y borra la carga. Lo negro no rebota, y ahí la carga se queda: es como un dibujo invisible de tu hoja."
   },
   {
    "pieza": "Tóner",
-   "texto": "El tóner, un polvo finísimo, se pega solo donde quedó carga… como un imán."
+   "texto": "Ahí entra el tóner, un polvo finísimo que se pega solo donde quedó carga… como un imán."
   },
   {
    "pieza": "Papel",
-   "texto": "El papel pasa por el tambor y se lleva el polvo. Y el fusor lo derrite con calor y presión. Por eso la hoja sale calientita."
+   "texto": "El papel pasa por el tambor y se lleva el polvo. Y el fusor, que es como una plancha, lo derrite con calor y presión. Por eso la hoja sale calientita."
   },
   {
    "pieza": "Limpieza",
@@ -39,7 +39,7 @@
   },
   {
    "pieza": "Curiosidad 1",
-   "texto": "Curiosidad: la primera fotocopia de la historia decía: diez, veintidós, treinta y ocho, Astoria. La hizo Chester Carlson en Nueva York, en mil novecientos treinta y ocho."
+   "texto": "Dato curioso: la primera fotocopia de la historia decía: diez, veintidós, treinta y ocho, Astoria. La hizo Chester Carlson en Nueva York, en mil novecientos treinta y ocho."
   },
   {
    "pieza": "Curiosidad 2",
@@ -55,7 +55,7 @@
   },
   {
    "pieza": "Cierre",
-   "texto": "¿Tu fotocopiadora falla en alguno de estos pasos? En Edai Copi Digital la revisamos. Escríbenos por WhatsApp."
+   "texto": "¿Cuál de estos datos no sabías? Escríbelo en los comentarios. Y si tu fotocopiadora falla, en Edai Copi Digital la revisamos. Escríbenos por WhatsApp."
   }
  ]
 }
