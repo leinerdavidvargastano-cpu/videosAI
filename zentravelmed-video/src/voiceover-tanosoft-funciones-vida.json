@@ -1,0 +1,1429 @@
+{
+  "seconds": [
+    7.2,
+    16.32,
+    14.96,
+    7.28,
+    14.72,
+    12.48,
+    13.84,
+    8.48,
+    11.28
+  ],
+  "words": [
+    [
+      {
+        "w": "¿Sabías",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "w": "que",
+        "start": 0.5,
+        "end": 0.56
+      },
+      {
+        "w": "preparar",
+        "start": 0.617,
+        "end": 1.04
+      },
+      {
+        "w": "un",
+        "start": 1.067,
+        "end": 1.12
+      },
+      {
+        "w": "café,",
+        "start": 1.216,
+        "end": 1.92
+      },
+      {
+        "w": "usar",
+        "start": 1.968,
+        "end": 2.16
+      },
+      {
+        "w": "un",
+        "start": 2.213,
+        "end": 2.32
+      },
+      {
+        "w": "ascensor",
+        "start": 2.36,
+        "end": 2.88
+      },
+      {
+        "w": "y",
+        "start": 3,
+        "end": 3.12
+      },
+      {
+        "w": "pagar",
+        "start": 3.187,
+        "end": 3.52
+      },
+      {
+        "w": "en",
+        "start": 3.573,
+        "end": 3.68
+      },
+      {
+        "w": "el",
+        "start": 3.707,
+        "end": 3.76
+      },
+      {
+        "w": "supermercado",
+        "start": 3.827,
+        "end": 4.64
+      },
+      {
+        "w": "tienen",
+        "start": 4.731,
+        "end": 5.28
+      },
+      {
+        "w": "algo",
+        "start": 5.328,
+        "end": 5.52
+      },
+      {
+        "w": "en",
+        "start": 5.573,
+        "end": 5.68
+      },
+      {
+        "w": "común",
+        "start": 5.74,
+        "end": 6
+      },
+      {
+        "w": "con",
+        "start": 6.04,
+        "end": 6.16
+      },
+      {
+        "w": "la",
+        "start": 6.213,
+        "end": 6.32
+      },
+      {
+        "w": "programación?",
+        "start": 6.36,
+        "end": 7.2
+      }
+    ],
+    [
+      {
+        "w": "Uno:",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "w": "la",
+        "start": 0.56,
+        "end": 0.88
+      },
+      {
+        "w": "cafetería.",
+        "start": 0.96,
+        "end": 1.76
+      },
+      {
+        "w": "Tú",
+        "start": 2.04,
+        "end": 2.4
+      },
+      {
+        "w": "pides",
+        "start": 2.44,
+        "end": 2.8
+      },
+      {
+        "w": "un",
+        "start": 2.827,
+        "end": 2.88
+      },
+      {
+        "w": "café",
+        "start": 2.976,
+        "end": 3.36
+      },
+      {
+        "w": "y",
+        "start": 3.48,
+        "end": 3.6
+      },
+      {
+        "w": "el",
+        "start": 3.653,
+        "end": 3.76
+      },
+      {
+        "w": "barista",
+        "start": 3.8,
+        "end": 4.24
+      },
+      {
+        "w": "sigue",
+        "start": 4.293,
+        "end": 4.56
+      },
+      {
+        "w": "sus",
+        "start": 4.6,
+        "end": 4.72
+      },
+      {
+        "w": "pasos:",
+        "start": 4.8,
+        "end": 5.68
+      },
+      {
+        "w": "moler,",
+        "start": 5.76,
+        "end": 6.48
+      },
+      {
+        "w": "echar",
+        "start": 6.52,
+        "end": 6.8
+      },
+      {
+        "w": "el",
+        "start": 6.827,
+        "end": 6.88
+      },
+      {
+        "w": "agua,",
+        "start": 6.96,
+        "end": 7.36
+      },
+      {
+        "w": "servir.",
+        "start": 7.44,
+        "end": 8
+      },
+      {
+        "w": "Tú",
+        "start": 8.24,
+        "end": 8.56
+      },
+      {
+        "w": "no",
+        "start": 8.587,
+        "end": 8.64
+      },
+      {
+        "w": "le",
+        "start": 8.667,
+        "end": 8.72
+      },
+      {
+        "w": "explicas",
+        "start": 8.76,
+        "end": 9.2
+      },
+      {
+        "w": "nada,",
+        "start": 9.264,
+        "end": 9.68
+      },
+      {
+        "w": "solo",
+        "start": 9.744,
+        "end": 10
+      },
+      {
+        "w": "pides.",
+        "start": 10.04,
+        "end": 10.56
+      },
+      {
+        "w": "Eso",
+        "start": 10.76,
+        "end": 11.12
+      },
+      {
+        "w": "es",
+        "start": 11.147,
+        "end": 11.2
+      },
+      {
+        "w": "una",
+        "start": 11.24,
+        "end": 11.36
+      },
+      {
+        "w": "función:",
+        "start": 11.43,
+        "end": 12.16
+      },
+      {
+        "w": "un",
+        "start": 12.213,
+        "end": 12.32
+      },
+      {
+        "w": "bloque",
+        "start": 12.377,
+        "end": 12.72
+      },
+      {
+        "w": "de",
+        "start": 12.773,
+        "end": 12.88
+      },
+      {
+        "w": "pasos",
+        "start": 12.96,
+        "end": 13.36
+      },
+      {
+        "w": "con",
+        "start": 13.42,
+        "end": 13.6
+      },
+      {
+        "w": "un",
+        "start": 13.627,
+        "end": 13.68
+      },
+      {
+        "w": "nombre,",
+        "start": 13.749,
+        "end": 14.161
+      },
+      {
+        "w": "que",
+        "start": 14.24,
+        "end": 14.48
+      },
+      {
+        "w": "hace",
+        "start": 14.528,
+        "end": 14.72
+      },
+      {
+        "w": "una",
+        "start": 14.76,
+        "end": 14.88
+      },
+      {
+        "w": "tarea",
+        "start": 14.973,
+        "end": 15.44
+      },
+      {
+        "w": "específica.",
+        "start": 15.5,
+        "end": 16.32
+      }
+    ],
+    [
+      {
+        "w": "Dos:",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "w": "el",
+        "start": 0.56,
+        "end": 0.88
+      },
+      {
+        "w": "ascensor.",
+        "start": 0.92,
+        "end": 1.52
+      },
+      {
+        "w": "Presionas",
+        "start": 1.664,
+        "end": 2.56
+      },
+      {
+        "w": "el",
+        "start": 2.587,
+        "end": 2.64
+      },
+      {
+        "w": "cinco",
+        "start": 2.707,
+        "end": 3.04
+      },
+      {
+        "w": "y",
+        "start": 3.2,
+        "end": 3.36
+      },
+      {
+        "w": "llegas.",
+        "start": 3.424,
+        "end": 4.24
+      },
+      {
+        "w": "No",
+        "start": 4.347,
+        "end": 4.56
+      },
+      {
+        "w": "sabes",
+        "start": 4.62,
+        "end": 4.96
+      },
+      {
+        "w": "cómo",
+        "start": 4.992,
+        "end": 5.12
+      },
+      {
+        "w": "se",
+        "start": 5.173,
+        "end": 5.28
+      },
+      {
+        "w": "mueven",
+        "start": 5.32,
+        "end": 5.6
+      },
+      {
+        "w": "los",
+        "start": 5.64,
+        "end": 5.76
+      },
+      {
+        "w": "cables",
+        "start": 5.829,
+        "end": 6.24
+      },
+      {
+        "w": "ni",
+        "start": 6.32,
+        "end": 6.48
+      },
+      {
+        "w": "el",
+        "start": 6.507,
+        "end": 6.56
+      },
+      {
+        "w": "motor,",
+        "start": 6.64,
+        "end": 7.28
+      },
+      {
+        "w": "y",
+        "start": 7.32,
+        "end": 7.36
+      },
+      {
+        "w": "no",
+        "start": 7.44,
+        "end": 7.6
+      },
+      {
+        "w": "te",
+        "start": 7.653,
+        "end": 7.76
+      },
+      {
+        "w": "hace",
+        "start": 7.808,
+        "end": 8
+      },
+      {
+        "w": "falta.",
+        "start": 8.067,
+        "end": 8.48
+      },
+      {
+        "w": "Con",
+        "start": 8.62,
+        "end": 9.04
+      },
+      {
+        "w": "las",
+        "start": 9.08,
+        "end": 9.2
+      },
+      {
+        "w": "funciones",
+        "start": 9.264,
+        "end": 9.84
+      },
+      {
+        "w": "pasa",
+        "start": 9.888,
+        "end": 10.08
+      },
+      {
+        "w": "igual:",
+        "start": 10.133,
+        "end": 10.72
+      },
+      {
+        "w": "llamas",
+        "start": 10.773,
+        "end": 11.12
+      },
+      {
+        "w": "una",
+        "start": 11.18,
+        "end": 11.36
+      },
+      {
+        "w": "que",
+        "start": 11.4,
+        "end": 11.52
+      },
+      {
+        "w": "escribió",
+        "start": 11.573,
+        "end": 12.08
+      },
+      {
+        "w": "otra",
+        "start": 12.144,
+        "end": 12.4
+      },
+      {
+        "w": "persona",
+        "start": 12.47,
+        "end": 12.96
+      },
+      {
+        "w": "y",
+        "start": 13.12,
+        "end": 13.28
+      },
+      {
+        "w": "la",
+        "start": 13.333,
+        "end": 13.44
+      },
+      {
+        "w": "usas",
+        "start": 13.547,
+        "end": 14
+      },
+      {
+        "w": "sin",
+        "start": 14.08,
+        "end": 14.32
+      },
+      {
+        "w": "abrirla.",
+        "start": 14.373,
+        "end": 14.96
+      }
+    ],
+    [
+      {
+        "w": "Si",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "ya",
+        "start": 0.133,
+        "end": 0.24
+      },
+      {
+        "w": "te",
+        "start": 0.293,
+        "end": 0.4
+      },
+      {
+        "w": "imaginas",
+        "start": 0.448,
+        "end": 0.88
+      },
+      {
+        "w": "dónde",
+        "start": 0.96,
+        "end": 1.28
+      },
+      {
+        "w": "más",
+        "start": 1.32,
+        "end": 1.44
+      },
+      {
+        "w": "hay",
+        "start": 1.48,
+        "end": 1.6
+      },
+      {
+        "w": "funciones,",
+        "start": 1.656,
+        "end": 2.4
+      },
+      {
+        "w": "sigue",
+        "start": 2.453,
+        "end": 2.72
+      },
+      {
+        "w": "a",
+        "start": 2.76,
+        "end": 2.8
+      },
+      {
+        "w": "TanoSoft.",
+        "start": 2.84,
+        "end": 3.52
+      },
+      {
+        "w": "El",
+        "start": 3.707,
+        "end": 4.08
+      },
+      {
+        "w": "tercer",
+        "start": 4.126,
+        "end": 4.4
+      },
+      {
+        "w": "ejemplo",
+        "start": 4.46,
+        "end": 4.88
+      },
+      {
+        "w": "lo",
+        "start": 4.96,
+        "end": 5.12
+      },
+      {
+        "w": "ves",
+        "start": 5.18,
+        "end": 5.36
+      },
+      {
+        "w": "cada",
+        "start": 5.424,
+        "end": 5.68
+      },
+      {
+        "w": "vez",
+        "start": 5.74,
+        "end": 5.92
+      },
+      {
+        "w": "que",
+        "start": 5.96,
+        "end": 6.08
+      },
+      {
+        "w": "haces",
+        "start": 6.12,
+        "end": 6.32
+      },
+      {
+        "w": "mercado.",
+        "start": 6.39,
+        "end": 6.96
+      }
+    ],
+    [
+      {
+        "w": "Tres:",
+        "start": 0,
+        "end": 0.72
+      },
+      {
+        "w": "la",
+        "start": 0.773,
+        "end": 0.88
+      },
+      {
+        "w": "caja",
+        "start": 0.96,
+        "end": 1.28
+      },
+      {
+        "w": "del",
+        "start": 1.32,
+        "end": 1.44
+      },
+      {
+        "w": "supermercado.",
+        "start": 1.493,
+        "end": 2.56
+      },
+      {
+        "w": "Recibe",
+        "start": 2.64,
+        "end": 3.04
+      },
+      {
+        "w": "los",
+        "start": 3.08,
+        "end": 3.2
+      },
+      {
+        "w": "precios,",
+        "start": 3.27,
+        "end": 3.92
+      },
+      {
+        "w": "los",
+        "start": 3.96,
+        "end": 4.08
+      },
+      {
+        "w": "suma",
+        "start": 4.16,
+        "end": 4.48
+      },
+      {
+        "w": "y",
+        "start": 4.6,
+        "end": 4.72
+      },
+      {
+        "w": "te",
+        "start": 4.773,
+        "end": 4.88
+      },
+      {
+        "w": "devuelve",
+        "start": 4.924,
+        "end": 5.28
+      },
+      {
+        "w": "el",
+        "start": 5.307,
+        "end": 5.36
+      },
+      {
+        "w": "total.",
+        "start": 5.44,
+        "end": 6
+      },
+      {
+        "w": "En",
+        "start": 6.107,
+        "end": 6.32
+      },
+      {
+        "w": "código",
+        "start": 6.377,
+        "end": 6.72
+      },
+      {
+        "w": "se",
+        "start": 6.773,
+        "end": 6.88
+      },
+      {
+        "w": "ve",
+        "start": 6.907,
+        "end": 6.96
+      },
+      {
+        "w": "así:",
+        "start": 7.04,
+        "end": 7.52
+      },
+      {
+        "w": "la",
+        "start": 7.547,
+        "end": 7.6
+      },
+      {
+        "w": "función",
+        "start": 7.66,
+        "end": 8.08
+      },
+      {
+        "w": "sumar",
+        "start": 8.14,
+        "end": 8.48
+      },
+      {
+        "w": "recibe",
+        "start": 8.58,
+        "end": 9.12
+      },
+      {
+        "w": "a",
+        "start": 9.28,
+        "end": 9.44
+      },
+      {
+        "w": "y",
+        "start": 9.56,
+        "end": 9.68
+      },
+      {
+        "w": "b,",
+        "start": 9.84,
+        "end": 10.12
+      },
+      {
+        "w": "y",
+        "start": 10.18,
+        "end": 10.24
+      },
+      {
+        "w": "devuelve",
+        "start": 10.302,
+        "end": 10.8
+      },
+      {
+        "w": "a",
+        "start": 10.96,
+        "end": 11.12
+      },
+      {
+        "w": "más",
+        "start": 11.18,
+        "end": 11.36
+      },
+      {
+        "w": "b.",
+        "start": 11.48,
+        "end": 11.76
+      },
+      {
+        "w": "Le",
+        "start": 11.813,
+        "end": 11.92
+      },
+      {
+        "w": "pasas",
+        "start": 11.98,
+        "end": 12.32
+      },
+      {
+        "w": "diez",
+        "start": 12.38,
+        "end": 12.64
+      },
+      {
+        "w": "y",
+        "start": 12.68,
+        "end": 12.72
+      },
+      {
+        "w": "veinte,",
+        "start": 12.773,
+        "end": 13.36
+      },
+      {
+        "w": "y",
+        "start": 13.42,
+        "end": 13.48
+      },
+      {
+        "w": "te",
+        "start": 13.52,
+        "end": 13.6
+      },
+      {
+        "w": "devuelve",
+        "start": 13.653,
+        "end": 14.08
+      },
+      {
+        "w": "treinta.",
+        "start": 14.14,
+        "end": 14.72
+      }
+    ],
+    [
+      {
+        "w": "¿Y",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "para",
+        "start": 0.208,
+        "end": 0.4
+      },
+      {
+        "w": "qué",
+        "start": 0.44,
+        "end": 0.56
+      },
+      {
+        "w": "sirven?",
+        "start": 0.62,
+        "end": 1.44
+      },
+      {
+        "w": "Para",
+        "start": 1.52,
+        "end": 1.84
+      },
+      {
+        "w": "organizar",
+        "start": 1.893,
+        "end": 2.4
+      },
+      {
+        "w": "el",
+        "start": 2.427,
+        "end": 2.48
+      },
+      {
+        "w": "código,",
+        "start": 2.56,
+        "end": 3.36
+      },
+      {
+        "w": "no",
+        "start": 3.413,
+        "end": 3.52
+      },
+      {
+        "w": "repetir",
+        "start": 3.573,
+        "end": 3.92
+      },
+      {
+        "w": "instrucciones",
+        "start": 3.973,
+        "end": 4.8
+      },
+      {
+        "w": "y",
+        "start": 4.92,
+        "end": 5.04
+      },
+      {
+        "w": "que",
+        "start": 5.08,
+        "end": 5.2
+      },
+      {
+        "w": "un",
+        "start": 5.227,
+        "end": 5.28
+      },
+      {
+        "w": "programa",
+        "start": 5.333,
+        "end": 5.76
+      },
+      {
+        "w": "grande",
+        "start": 5.817,
+        "end": 6.16
+      },
+      {
+        "w": "sea",
+        "start": 6.26,
+        "end": 6.56
+      },
+      {
+        "w": "fácil",
+        "start": 6.627,
+        "end": 6.96
+      },
+      {
+        "w": "de",
+        "start": 7.013,
+        "end": 7.12
+      },
+      {
+        "w": "arreglar:",
+        "start": 7.147,
+        "end": 8.08
+      },
+      {
+        "w": "si",
+        "start": 8.133,
+        "end": 8.24
+      },
+      {
+        "w": "cambias",
+        "start": 8.288,
+        "end": 8.64
+      },
+      {
+        "w": "la",
+        "start": 8.667,
+        "end": 8.72
+      },
+      {
+        "w": "función,",
+        "start": 8.78,
+        "end": 9.52
+      },
+      {
+        "w": "se",
+        "start": 9.573,
+        "end": 9.68
+      },
+      {
+        "w": "arregla",
+        "start": 9.707,
+        "end": 10.08
+      },
+      {
+        "w": "en",
+        "start": 10.213,
+        "end": 10.48
+      },
+      {
+        "w": "todas",
+        "start": 10.573,
+        "end": 11.04
+      },
+      {
+        "w": "partes",
+        "start": 11.097,
+        "end": 11.44
+      },
+      {
+        "w": "donde",
+        "start": 11.467,
+        "end": 11.6
+      },
+      {
+        "w": "la",
+        "start": 11.653,
+        "end": 11.76
+      },
+      {
+        "w": "usas.",
+        "start": 11.84,
+        "end": 12.48
+      }
+    ],
+    [
+      {
+        "w": "Te",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "dejo",
+        "start": 0.133,
+        "end": 0.32
+      },
+      {
+        "w": "un",
+        "start": 0.373,
+        "end": 0.48
+      },
+      {
+        "w": "truco",
+        "start": 0.533,
+        "end": 0.8
+      },
+      {
+        "w": "para",
+        "start": 0.848,
+        "end": 1.04
+      },
+      {
+        "w": "hoy:",
+        "start": 1.08,
+        "end": 1.36
+      },
+      {
+        "w": "en",
+        "start": 1.547,
+        "end": 1.92
+      },
+      {
+        "w": "tu",
+        "start": 1.947,
+        "end": 2
+      },
+      {
+        "w": "computador,",
+        "start": 2.046,
+        "end": 2.72
+      },
+      {
+        "w": "presiona",
+        "start": 2.768,
+        "end": 3.2
+      },
+      {
+        "w": "F12,",
+        "start": 3.4,
+        "end": 4.64
+      },
+      {
+        "w": "abre",
+        "start": 4.688,
+        "end": 4.88
+      },
+      {
+        "w": "la",
+        "start": 4.933,
+        "end": 5.04
+      },
+      {
+        "w": "consola,",
+        "start": 5.088,
+        "end": 5.92
+      },
+      {
+        "w": "escribe",
+        "start": 5.973,
+        "end": 6.32
+      },
+      {
+        "w": "la",
+        "start": 6.347,
+        "end": 6.4
+      },
+      {
+        "w": "función",
+        "start": 6.46,
+        "end": 6.88
+      },
+      {
+        "w": "sumar",
+        "start": 6.96,
+        "end": 7.36
+      },
+      {
+        "w": "y",
+        "start": 7.52,
+        "end": 7.68
+      },
+      {
+        "w": "llámala",
+        "start": 7.76,
+        "end": 8.24
+      },
+      {
+        "w": "con",
+        "start": 8.28,
+        "end": 8.4
+      },
+      {
+        "w": "tus",
+        "start": 8.44,
+        "end": 8.56
+      },
+      {
+        "w": "números.",
+        "start": 8.63,
+        "end": 9.44
+      },
+      {
+        "w": "Es",
+        "start": 9.547,
+        "end": 9.76
+      },
+      {
+        "w": "tu",
+        "start": 9.787,
+        "end": 9.84
+      },
+      {
+        "w": "primera",
+        "start": 9.89,
+        "end": 10.24
+      },
+      {
+        "w": "función",
+        "start": 10.31,
+        "end": 10.8
+      },
+      {
+        "w": "funcionando.",
+        "start": 10.87,
+        "end": 11.84
+      },
+      {
+        "w": "Tómale",
+        "start": 12,
+        "end": 12.4
+      },
+      {
+        "w": "pantallazo",
+        "start": 12.464,
+        "end": 13.04
+      },
+      {
+        "w": "a",
+        "start": 13.08,
+        "end": 13.12
+      },
+      {
+        "w": "los",
+        "start": 13.14,
+        "end": 13.2
+      },
+      {
+        "w": "pasos.",
+        "start": 13.26,
+        "end": 13.84
+      }
+    ],
+    [
+      {
+        "w": "Con",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "funciones",
+        "start": 0.136,
+        "end": 0.64
+      },
+      {
+        "w": "así",
+        "start": 0.72,
+        "end": 0.96
+      },
+      {
+        "w": "armamos",
+        "start": 1.06,
+        "end": 1.68
+      },
+      {
+        "w": "programas",
+        "start": 1.744,
+        "end": 2.32
+      },
+      {
+        "w": "completos.",
+        "start": 2.37,
+        "end": 3.04
+      },
+      {
+        "w": "Si",
+        "start": 3.173,
+        "end": 3.44
+      },
+      {
+        "w": "tu",
+        "start": 3.493,
+        "end": 3.6
+      },
+      {
+        "w": "negocio",
+        "start": 3.65,
+        "end": 4
+      },
+      {
+        "w": "necesita",
+        "start": 4.062,
+        "end": 4.56
+      },
+      {
+        "w": "uno",
+        "start": 4.62,
+        "end": 4.8
+      },
+      {
+        "w": "hecho",
+        "start": 4.867,
+        "end": 5.2
+      },
+      {
+        "w": "a",
+        "start": 5.24,
+        "end": 5.28
+      },
+      {
+        "w": "su",
+        "start": 5.307,
+        "end": 5.36
+      },
+      {
+        "w": "medida,",
+        "start": 5.429,
+        "end": 6.16
+      },
+      {
+        "w": "en",
+        "start": 6.213,
+        "end": 6.32
+      },
+      {
+        "w": "TanoSoft",
+        "start": 6.4,
+        "end": 7.04
+      },
+      {
+        "w": "lo",
+        "start": 7.147,
+        "end": 7.36
+      },
+      {
+        "w": "construimos.",
+        "start": 7.417,
+        "end": 8.48
+      }
+    ],
+    [
+      {
+        "w": "¿Qué",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "otra",
+        "start": 0.144,
+        "end": 0.4
+      },
+      {
+        "w": "cosa",
+        "start": 0.48,
+        "end": 0.8
+      },
+      {
+        "w": "de",
+        "start": 0.827,
+        "end": 0.88
+      },
+      {
+        "w": "tu",
+        "start": 0.933,
+        "end": 1.04
+      },
+      {
+        "w": "día",
+        "start": 1.1,
+        "end": 1.28
+      },
+      {
+        "w": "a",
+        "start": 1.32,
+        "end": 1.36
+      },
+      {
+        "w": "día",
+        "start": 1.42,
+        "end": 1.6
+      },
+      {
+        "w": "funciona",
+        "start": 1.671,
+        "end": 2.24
+      },
+      {
+        "w": "como",
+        "start": 2.288,
+        "end": 2.48
+      },
+      {
+        "w": "una",
+        "start": 2.52,
+        "end": 2.64
+      },
+      {
+        "w": "función?",
+        "start": 2.71,
+        "end": 3.28
+      },
+      {
+        "w": "Te",
+        "start": 3.467,
+        "end": 3.84
+      },
+      {
+        "w": "leo",
+        "start": 3.88,
+        "end": 4
+      },
+      {
+        "w": "en",
+        "start": 4.027,
+        "end": 4.08
+      },
+      {
+        "w": "los",
+        "start": 4.12,
+        "end": 4.24
+      },
+      {
+        "w": "comentarios.",
+        "start": 4.293,
+        "end": 5.04
+      },
+      {
+        "w": "Y",
+        "start": 5.08,
+        "end": 5.12
+      },
+      {
+        "w": "en",
+        "start": 5.147,
+        "end": 5.2
+      },
+      {
+        "w": "el",
+        "start": 5.227,
+        "end": 5.28
+      },
+      {
+        "w": "próximo",
+        "start": 5.34,
+        "end": 5.76
+      },
+      {
+        "w": "video:",
+        "start": 5.827,
+        "end": 6.24
+      },
+      {
+        "w": "la",
+        "start": 6.373,
+        "end": 6.64
+      },
+      {
+        "w": "programación",
+        "start": 6.69,
+        "end": 7.36
+      },
+      {
+        "w": "orientada",
+        "start": 7.417,
+        "end": 7.92
+      },
+      {
+        "w": "a",
+        "start": 7.96,
+        "end": 8
+      },
+      {
+        "w": "objetos,",
+        "start": 8.07,
+        "end": 8.72
+      },
+      {
+        "w": "explicada",
+        "start": 8.789,
+        "end": 9.44
+      },
+      {
+        "w": "con",
+        "start": 9.54,
+        "end": 9.84
+      },
+      {
+        "w": "un",
+        "start": 9.92,
+        "end": 10.08
+      },
+      {
+        "w": "molde",
+        "start": 10.14,
+        "end": 10.4
+      },
+      {
+        "w": "de",
+        "start": 10.427,
+        "end": 10.48
+      },
+      {
+        "w": "galletas.",
+        "start": 10.52,
+        "end": 11.28
+      }
+    ]
+  ],
+  "voiceId": "uCQe5kObQIjtylU0HL3m"
+}

@@ -1,7 +1,7 @@
 // TanoSoft · "Git y GitHub": what they are, how they differ and why TanoSoft uses them.
 // Animated, hard-cut shots on the marathon template (voice + synced captions + music).
 import React from "react";
-import { AbsoluteFill, Easing, interpolate, random, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Easing, Img, interpolate, random, staticFile, useCurrentFrame } from "remotion";
 import { AnimatedBackground } from "../components/AnimatedBackground";
 import { Person } from "../components/Person";
 import { sans, serif } from "../fonts";
@@ -62,27 +62,25 @@ export const Centered: React.FC<{ top: number; children: React.ReactNode }> = ({
 );
 
 // ---------- Brand ----------
+// Real TanoSoft logo since 2026-12-08 (tanosoft.onrender.com/img/logo-icono.png): the wine "TS" mark on a
+// white rounded tile, so it reads on dark and light backgrounds alike (the mark itself is dark wine).
 export const TanoMark: React.FC<{ size: number }> = ({ size }) => (
   <div
     style={{
       width: size,
       height: size,
-      borderRadius: size * 0.28,
-      background: `linear-gradient(135deg, ${T.rose} 0%, ${T.wine} 100%)`,
+      borderRadius: size * 0.26,
+      background: "#FFFFFF",
       border: `${Math.max(3, size * 0.03)}px solid ${T.beige}`,
       boxSizing: "border-box",
       display: "flex",
       alignItems: "center",
       justifyContent: "center",
-      color: T.beige,
-      fontFamily: mono,
-      fontWeight: 900,
-      fontSize: size * 0.4,
-      letterSpacing: -size * 0.02,
-      boxShadow: `0 0 ${size * 0.3}px rgba(196,80,106,0.5)`,
+      overflow: "hidden",
+      boxShadow: `0 ${size * 0.06}px ${size * 0.25}px rgba(0,0,0,0.35)`,
     }}
   >
-    {"</>"}
+    <Img src={staticFile("logo-tanosoft-icono.png")} style={{ width: "112%", height: "112%", objectFit: "contain" }} />
   </div>
 );
 

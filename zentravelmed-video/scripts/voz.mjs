@@ -12,6 +12,23 @@ import { spawnSync } from "node:child_process";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
+// Local VoiceStudio on CPU can take more than 5 minutes per scene, longer than fetch's
+// headers timeout, so local requests use node:http with no timeout.
+import { request as httpRequest } from "node:http";
+const slowFetch = (url, { method, headers, body }) =>
+  new Promise((resolve, reject) => {
+    const req = httpRequest(url, { method, headers, timeout: 0 }, (res) => {
+      const chunks = [];
+      res.on("data", (c) => chunks.push(c));
+      res.on("end", () => {
+        const buf = Buffer.concat(chunks);
+        resolve({ ok: res.statusCode >= 200 && res.statusCode < 300, status: res.statusCode, text: async () => buf.toString("utf8"), json: async () => JSON.parse(buf.toString("utf8")), arrayBuffer: async () => buf });
+      });
+    });
+    req.on("error", reject);
+    req.end(body);
+  });
+
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 
 function readEnv() {
@@ -27,7 +44,12 @@ function readEnv() {
 }
 
 const env = readEnv();
-const key = env.ELEVENLABS_API_KEY;
+// `--local` (or VOZ_BASE_URL) sends the requests to VoiceStudio's ElevenLabs-compatible API on this
+// computer instead of ElevenLabs: free, no credits. Its voice ids are VoiceStudio's (default, or a
+// profile from `npm run voz -- --local --voces`); "voz_local" in the voz-*.json picks one.
+const local = process.argv.includes("--local");
+const base = env.VOZ_BASE_URL || (local ? "http://127.0.0.1:3900/elevenlabs" : "https://api.elevenlabs.io");
+const key = local ? "local" : env.ELEVENLABS_API_KEY;
 if (!key) {
   console.error(
     "Falta ELEVENLABS_API_KEY. Copia .env.example como .env y pega tu clave de https://elevenlabs.io/app/settings/api-keys",
@@ -39,7 +61,7 @@ if (!key) {
 const voiceId = env.ELEVENLABS_VOICE_ID || "EXAVITQu4vr4xnSDxMaL";
 
 if (process.argv.includes("--voces")) {
-  const r = await fetch("https://api.elevenlabs.io/v1/voices", { headers: { "xi-api-key": key } });
+  const r = await fetch(`${base}/v1/voices`, { headers: local ? {} : { "xi-api-key": key } });
   if (!r.ok) {
     console.error(`ElevenLabs respondió ${r.status}: ${(await r.text()).slice(0, 300)}`);
     process.exit(1);
@@ -54,7 +76,7 @@ if (process.argv.includes("--voces")) {
 
 // `--video NAME` uses voz-NAME.json, public/voiceover/NAME/ and src/voiceover-NAME.json.
 // Without it: voz.json, public/voiceover/ and src/voiceover.json (the ZenTravelMed ad).
-const args = process.argv.slice(2);
+const args = process.argv.slice(2).filter((a) => a !== "--local");
 const videoFlag = args.indexOf("--video");
 const video = videoFlag >= 0 ? args[videoFlag + 1] : null;
 if (videoFlag >= 0 && !/^[a-z0-9-]+$/.test(video ?? "")) {
@@ -84,12 +106,12 @@ for (const [i, escena] of config.escenas.entries()) {
   // With "timestamps": true the API also returns when each character is spoken,
   // which becomes word timings for synced captions (manifest.words[i]).
   const withTimes = config.timestamps === true;
-  const r = await fetch(
-    `https://api.elevenlabs.io/v1/text-to-speech/${config.voz || voiceId}${withTimes ? "/with-timestamps" : ""}`,
+  const r = await (local ? slowFetch : fetch)(
+    `${base}/v1/text-to-speech/${(local ? config.voz_local : config.voz) || (local ? "default" : voiceId)}${withTimes ? "/with-timestamps" : ""}`,
     {
       method: "POST",
-      headers: { "xi-api-key": key, "Content-Type": "application/json", Accept: withTimes ? "application/json" : "audio/mpeg" },
-      body: JSON.stringify({ text: escena.texto, model_id: config.modelo, voice_settings: config.ajustes }),
+      headers: { ...(local ? {} : { "xi-api-key": key }), "Content-Type": "application/json", Accept: withTimes ? "application/json" : "audio/mpeg" },
+      body: JSON.stringify({ text: escena.texto, model_id: config.modelo, voice_settings: config.ajustes, ...(local ? { language_code: "es" } : {}) }),
     },
   );
   if (!r.ok) {

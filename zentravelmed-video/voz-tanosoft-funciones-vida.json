@@ -1,0 +1,52 @@
+{
+  "nota": "TanoSoft · Las funciones en la vida cotidiana (prompt del usuario, 2026-12-09). Estilo D: fotos reales (barista, botones de ascensor, escáner de supermercado, programador) + 2D/3D. 3 ejemplos; sorpresa en el 2.º (ascensor). Regalo: truco de la consola. Próximo: POO con un molde de galletas. Ejecuta: npm run voz -- --video tanosoft-funciones-vida",
+  "voz": "uCQe5kObQIjtylU0HL3m",
+  "voz_nombre": "Brian C. - Professional Latin Narrator (voz fija de la serie TanoSoft)",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pantalla": {
+    "fánshon": "function",
+    "efe doce": "F12"
+  },
+  "escenas": [
+    {
+      "pieza": "Gancho",
+      "texto": "¿Sabías que preparar un café, usar un ascensor y pagar en el supermercado tienen algo en común con la programación?"
+    },
+    {
+      "pieza": "1 · El café",
+      "texto": "Uno: la cafetería. Tú pides un café y el barista sigue sus pasos: moler, echar el agua, servir. Tú no le explicas nada, solo pides. Eso es una función: un bloque de pasos con un nombre, que hace una tarea específica."
+    },
+    {
+      "pieza": "2 · El ascensor",
+      "texto": "Dos: el ascensor. Presionas el cinco y llegas. No sabes cómo se mueven los cables ni el motor, y no te hace falta. Con las funciones pasa igual: llamas una que escribió otra persona y la usas sin abrirla."
+    },
+    {
+      "pieza": "Seguir",
+      "texto": "Si ya te imaginas dónde más hay funciones, sigue a TanoSoft. El tercer ejemplo lo ves cada vez que haces mercado."
+    },
+    {
+      "pieza": "3 · El supermercado",
+      "texto": "Tres: la caja del supermercado. Recibe los precios, los suma y te devuelve el total. En código se ve así: la función sumar recibe a y b, y devuelve a más b. Le pasas diez y veinte, y te devuelve treinta."
+    },
+    {
+      "pieza": "Por qué importan",
+      "texto": "¿Y para qué sirven? Para organizar el código, no repetir instrucciones y que un programa grande sea fácil de arreglar: si cambias la función, se arregla en todas partes donde la usas."
+    },
+    {
+      "pieza": "Regalo",
+      "texto": "Te dejo un truco para hoy: en tu computador, presiona efe doce, abre la consola, escribe la función sumar y llámala con tus números. Es tu primera función funcionando. Tómale pantallazo a los pasos."
+    },
+    {
+      "pieza": "Venta",
+      "texto": "Con funciones así armamos programas completos. Si tu negocio necesita uno hecho a su medida, en TanoSoft lo construimos."
+    },
+    {
+      "pieza": "Comentarios y próximo",
+      "texto": "¿Qué otra cosa de tu día a día funciona como una función? Te leo en los comentarios. Y en el próximo video: la programación orientada a objetos, explicada con un molde de galletas."
+    }
+  ]
+}

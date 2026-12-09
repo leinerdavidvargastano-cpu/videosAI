@@ -85,6 +85,7 @@ Frases de venta ya usadas: Funciones → «Una función hace el trabajo una vez 
 | Imagina que estás programando y, después de horas de trabajo, haces un cambio que daña absolutamente todo. ¿Y si pudieras regresar a una versión anterior? (texto del usuario) | TanoSoft · Git y GitHub, los dos aliados |
 | ¿Cómo logra una página web cambiar de contenido, actualizar un contador y responder a tus clics sin recargar toda la página? (texto del usuario) | TanoSoft · React |
 | ¿Copias y pegas el mismo código una y otra vez? Hay una forma de escribirlo una vez y usarlo siempre: las funciones. | TanoSoft · Las funciones |
+| ¿Sabías que preparar un café, usar un ascensor y pagar en el supermercado tienen algo en común con la programación? | TanoSoft · Las funciones en la vida cotidiana |
 | ¿Impresora o fotocopiadora? Si elegís mal, terminás pagando de más en cada hoja. | EdayCopy · Impresora |
 | ¿Qué es mejor? Estas dos fotocopiadoras pequeñas imprimen igual de rápido… pero una cuesta más. | EdayCopy · M 2701 vs IM 2702 |
 | ¿Comprar una fotocopiadora es de verdad más barato que alquilarla? | EdayCopy · Comprar o alquilar |

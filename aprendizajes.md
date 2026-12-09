@@ -220,3 +220,17 @@ Lo que se ha aprendido haciendo cada video, para que el próximo salga mejor y m
 - **La nota «al final» y el contador del estilo C** ocupan la esquina de arriba a la derecha (y 130–420). Los títulos grandes van de y 470 hacia abajo para no chocar.
 - **`Stretch` con dos palabras se partía en dos líneas** («MIL / USOS»); al kit se le agregó `whiteSpace: "nowrap"`.
 - **Duración:** 1.454 caracteres de voz → **1:36** con el regalo quieto (90 cuadros) y el aire final.
+
+## Las funciones en la vida cotidiana (TanoSoft, estilo D fotos reales + 3D, 2026-12-09)
+
+- **El mismo tema, otro ángulo:** ya había un video de funciones (licuadora, estilo C). Este sale del prompt del usuario con tres ejemplos de la calle (café, ascensor, supermercado) y no repite ni frases ni la licuadora.
+- **Fotos libres sin bloqueo de Wikimedia:** si se bajan varias seguidas, Wikimedia devuelve archivos de 3 KB (límite de peticiones). Funciona pedirlas por `commons.wikimedia.org/wiki/Special:FilePath/NOMBRE?width=1800`, con un `User-Agent` propio y 8 s entre una y otra. También sirve la API de Openverse con `license=cc0,pdm`. Las fotos van en `public/funciones-vida/` (en `.gitignore`).
+- **Fotos con marcas:** se descartaron la taza con estampado de una marca y el panel de ascensor con el logo del fabricante. En la del escáner se ve la marca del aparato: aceptable, pero mejor buscar una sin logo si hay tiempo.
+- **La foto no tiene el botón que dice la voz:** el panel real no muestra el 5. Se hace zoom a un botón (el `transformOrigin` del zoom es el mismo punto del botón, así no se corre) y encima se dibujan el aro dorado y un «5» grande cuando el dedo lo presiona.
+- **`Photo` con Ken Burns:** un componente que acerca la foto despacio (`scale` de 1,05 a 1,18) hacia un punto (`x`, `y` en %). Con `blur` y `dim` la misma foto sirve de fondo para los muñecos 3D (`Stage` con `floor={null}`).
+- **Pesos de los planos contra la voz:** en el primer armado del supermercado, la voz ya decía «recibe a y b» y el código apenas se escribía. Se revisó con cuadros sueltos y se cambiaron los pesos (caja 6,2, código 4,6, consola 2,6, esquema 1,8) y la velocidad de escritura (3 letras por cuadro).
+- **Títulos debajo de la nota del regalo:** los títulos grandes que empiezan en y 330 chocan con la nota «al final» de arriba a la derecha. En este video van de y 440 hacia abajo.
+- **El anuncio del próximo video (POO) es un componente compartido:** `Proximo` (molde `class Galleta` y tres galletas) vive en `funcionesVida.tsx` y el video de asistencia lo importa de ahí.
+- **Código del regalo probado:** `function sumar(a,b){return a+b;}`, `sumar(10, 20)` → 30 y `sumar(5, 7)` → 12, corrido en Node antes de ponerlo en pantalla. Escrito en una sola línea, como en el prompt, cabe en la consola dibujada sin partirse.
+- **Cuota de ElevenLabs agotada:** cambiar la clave dentro de la misma cuenta no da más créditos; funcionó la clave de otra cuenta, puesta por el usuario en `.env`. Plan B gratis: VoiceStudio con CosyVoice (`npm run voz -- --local`), unos 2 min por escena en CPU.
+- **Duración:** 1.532 caracteres de voz → **1:37** con el regalo quieto (100 cuadros) y el aire final.
