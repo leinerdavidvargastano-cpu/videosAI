@@ -126,3 +126,4 @@ Los videos se estaban viendo iguales. Desde ahora:
 - **GitHub es el manual para aprender a hacer estos videos** (2026-11-29): además del código, se sube el cómo (pasos, comandos, recursos) y lo aprendido en cada video, en [aprendizajes.md](aprendizajes.md). Se actualiza con cada video.
 - Los .mp4 renderizados quedan en `zentravelmed-video/out/` (no van a GitHub por su tamaño).
 - Ganchos nuevos del usuario: tal cual en `ganchos.md`, y se suben a GitHub.
+- **Descripción para publicar** (2026-12-09): con cada video se entrega un texto corto listo para pegar al publicarlo (2 a 4 líneas que despierten curiosidad, la pregunta para comentarios, el contacto de la marca y unos hashtags). Va en el mensaje final y al final del guion (`GUION-*.md`).

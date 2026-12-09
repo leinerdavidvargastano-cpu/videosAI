@@ -25,3 +25,17 @@ Pedido del usuario: «hazme un video de Zen Travel Medellín con un efecto de ca
 ## Verificación
 
 Comprobado el 2026-12-09. No hay cifras en el guion. 1) Reservas separadas: comprar por tu cuenta vuelo, hotel, traslado y tours en sitios distintos da una reserva, un pago y una confirmación por cada cosa (así funcionan las aerolíneas, Booking/Airbnb y las agencias de tours). 2) Tarifas sin maleta de bodega: las tarifas más baratas de muchas aerolíneas no la incluyen; por ejemplo, la tarifa básica XS de Avianca (https://www.avianca.com/es/informacion-y-ayuda/equipaje/), la Basic de LATAM (https://www.latamairlines.com/co/es/experiencia/prepara-tu-viaje/equipaje) y la tarifa básica de Wingo (https://www.wingo.com/es/informacion-de-viaje/equipaje) incluyen solo el artículo personal o el equipaje de mano. Por eso la voz dice 'muchas veces', no 'siempre'. 3) Lista del regalo: el nombre del tiquete debe coincidir con el documento de identidad (condición de las aerolíneas para embarcar), el equipaje incluido depende de la tarifa (punto 2), las reservas tienen políticas de cancelación distintas, cada país pide sus documentos de entrada (pasaporte, visa, vacunas según el destino; Cancillería: https://www.cancilleria.gov.co/servicios/viajeros) y hay que resolver el traslado del aeropuerto al alojamiento. 4) Venta: 'te cotiza una persona, a tu comodidad y como tú lo deseas' (frase fija de Zen) y 'Viajes hechos por personas' (lema de la página www.zentravelmed.com).
+
+## Descripción para publicar
+
+¿Planear un paseo tú solo se siente como un trabajo de tiempo completo? 😅
+Vuelo, hotel, traslado y tours en cuatro páginas distintas… y lo más complicado pasa cuando ya estás allá.
+
+Guarda la lista de las 5 cosas que debes revisar antes de pagar cualquier reserva.
+¿Tú qué harías si llegas al aeropuerto y tu vuelo dice CANCELADO? Te leemos en los comentarios 👇
+
+En Zen Travel Medellín una persona te cotiza todo junto, a tu comodidad y como tú lo deseas.
+WhatsApp +57 320 216 4066
+www.zentravelmed.com
+
+#viajes #ZenTravelMedellin #Medellin #tipsdeviaje #viajarbarato #paseo #Colombia
