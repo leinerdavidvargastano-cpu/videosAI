@@ -1,0 +1,1413 @@
+{
+  "seconds": [
+    8.32,
+    8.24,
+    12.56,
+    9.36,
+    5.52,
+    11.2,
+    10.88,
+    5.52,
+    15.36,
+    7.76,
+    4.48,
+    3.12
+  ],
+  "words": [
+    [
+      {
+        "w": "¿Por",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "qué",
+        "start": 0.12,
+        "end": 0.24
+      },
+      {
+        "w": "planear",
+        "start": 0.288,
+        "end": 0.64
+      },
+      {
+        "w": "un",
+        "start": 0.667,
+        "end": 0.72
+      },
+      {
+        "w": "paseo",
+        "start": 0.76,
+        "end": 1.12
+      },
+      {
+        "w": "tú",
+        "start": 1.173,
+        "end": 1.28
+      },
+      {
+        "w": "solito",
+        "start": 1.34,
+        "end": 1.76
+      },
+      {
+        "w": "se",
+        "start": 1.813,
+        "end": 1.92
+      },
+      {
+        "w": "siente",
+        "start": 1.96,
+        "end": 2.32
+      },
+      {
+        "w": "como",
+        "start": 2.352,
+        "end": 2.48
+      },
+      {
+        "w": "un",
+        "start": 2.533,
+        "end": 2.64
+      },
+      {
+        "w": "trabajo",
+        "start": 2.7,
+        "end": 3.12
+      },
+      {
+        "w": "de",
+        "start": 3.173,
+        "end": 3.28
+      },
+      {
+        "w": "tiempo",
+        "start": 3.314,
+        "end": 3.52
+      },
+      {
+        "w": "completo?",
+        "start": 3.582,
+        "end": 4.48
+      },
+      {
+        "w": "Veinte",
+        "start": 4.533,
+        "end": 4.8
+      },
+      {
+        "w": "pestañas",
+        "start": 4.84,
+        "end": 5.36
+      },
+      {
+        "w": "abiertas…",
+        "start": 5.413,
+        "end": 6.32
+      },
+      {
+        "w": "y",
+        "start": 6.467,
+        "end": 6.48
+      },
+      {
+        "w": "todavía",
+        "start": 6.54,
+        "end": 6.96
+      },
+      {
+        "w": "cero",
+        "start": 7.04,
+        "end": 7.36
+      },
+      {
+        "w": "reservas.",
+        "start": 7.417,
+        "end": 8.32
+      }
+    ],
+    [
+      {
+        "w": "Y",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "ojo,",
+        "start": 0.24,
+        "end": 0.8
+      },
+      {
+        "w": "que",
+        "start": 0.84,
+        "end": 0.96
+      },
+      {
+        "w": "lo",
+        "start": 0.987,
+        "end": 1.04
+      },
+      {
+        "w": "más",
+        "start": 1.12,
+        "end": 1.36
+      },
+      {
+        "w": "complicado",
+        "start": 1.41,
+        "end": 2
+      },
+      {
+        "w": "no",
+        "start": 2.053,
+        "end": 2.16
+      },
+      {
+        "w": "pasa",
+        "start": 2.24,
+        "end": 2.56
+      },
+      {
+        "w": "mientras",
+        "start": 2.604,
+        "end": 2.96
+      },
+      {
+        "w": "lo",
+        "start": 2.987,
+        "end": 3.04
+      },
+      {
+        "w": "planeas…",
+        "start": 3.107,
+        "end": 4.16
+      },
+      {
+        "w": "pasa",
+        "start": 4.208,
+        "end": 4.4
+      },
+      {
+        "w": "cuando",
+        "start": 4.446,
+        "end": 4.72
+      },
+      {
+        "w": "ya",
+        "start": 4.8,
+        "end": 4.96
+      },
+      {
+        "w": "estás",
+        "start": 5.02,
+        "end": 5.36
+      },
+      {
+        "w": "allá.",
+        "start": 5.4,
+        "end": 5.76
+      },
+      {
+        "w": "Ahorita",
+        "start": 6.027,
+        "end": 6.8
+      },
+      {
+        "w": "llegamos",
+        "start": 6.848,
+        "end": 7.2
+      },
+      {
+        "w": "a",
+        "start": 7.24,
+        "end": 7.28
+      },
+      {
+        "w": "eso.",
+        "start": 7.36,
+        "end": 8.24
+      }
+    ],
+    [
+      {
+        "w": "Uno:",
+        "start": 0,
+        "end": 1.04
+      },
+      {
+        "w": "todo",
+        "start": 1.104,
+        "end": 1.36
+      },
+      {
+        "w": "está",
+        "start": 1.424,
+        "end": 1.68
+      },
+      {
+        "w": "regado.",
+        "start": 1.74,
+        "end": 2.24
+      },
+      {
+        "w": "El",
+        "start": 2.48,
+        "end": 2.96
+      },
+      {
+        "w": "vuelo",
+        "start": 3.024,
+        "end": 3.36
+      },
+      {
+        "w": "en",
+        "start": 3.387,
+        "end": 3.44
+      },
+      {
+        "w": "una",
+        "start": 3.48,
+        "end": 3.6
+      },
+      {
+        "w": "página,",
+        "start": 3.68,
+        "end": 4.4
+      },
+      {
+        "w": "el",
+        "start": 4.453,
+        "end": 4.56
+      },
+      {
+        "w": "hotel",
+        "start": 4.6,
+        "end": 4.8
+      },
+      {
+        "w": "en",
+        "start": 4.853,
+        "end": 4.96
+      },
+      {
+        "w": "otra,",
+        "start": 5.024,
+        "end": 5.76
+      },
+      {
+        "w": "el",
+        "start": 5.787,
+        "end": 5.84
+      },
+      {
+        "w": "traslado",
+        "start": 5.92,
+        "end": 6.48
+      },
+      {
+        "w": "en",
+        "start": 6.533,
+        "end": 6.64
+      },
+      {
+        "w": "otra",
+        "start": 6.72,
+        "end": 7.04
+      },
+      {
+        "w": "y",
+        "start": 7.16,
+        "end": 7.28
+      },
+      {
+        "w": "los",
+        "start": 7.34,
+        "end": 7.52
+      },
+      {
+        "w": "tours",
+        "start": 7.587,
+        "end": 7.92
+      },
+      {
+        "w": "en",
+        "start": 7.973,
+        "end": 8.08
+      },
+      {
+        "w": "otra.",
+        "start": 8.144,
+        "end": 8.48
+      },
+      {
+        "w": "Cada",
+        "start": 8.88,
+        "end": 9.44
+      },
+      {
+        "w": "cosa",
+        "start": 9.504,
+        "end": 9.76
+      },
+      {
+        "w": "es",
+        "start": 9.787,
+        "end": 9.84
+      },
+      {
+        "w": "una",
+        "start": 9.88,
+        "end": 10
+      },
+      {
+        "w": "reserva,",
+        "start": 10.07,
+        "end": 10.72
+      },
+      {
+        "w": "un",
+        "start": 10.773,
+        "end": 10.88
+      },
+      {
+        "w": "pago",
+        "start": 10.96,
+        "end": 11.28
+      },
+      {
+        "w": "y",
+        "start": 11.36,
+        "end": 11.44
+      },
+      {
+        "w": "un",
+        "start": 11.467,
+        "end": 11.52
+      },
+      {
+        "w": "correo",
+        "start": 11.577,
+        "end": 11.92
+      },
+      {
+        "w": "distinto.",
+        "start": 11.968,
+        "end": 12.56
+      }
+    ],
+    [
+      {
+        "w": "Dos:",
+        "start": 0,
+        "end": 0.8
+      },
+      {
+        "w": "las",
+        "start": 0.84,
+        "end": 0.96
+      },
+      {
+        "w": "piezas",
+        "start": 1.04,
+        "end": 1.52
+      },
+      {
+        "w": "no",
+        "start": 1.573,
+        "end": 1.68
+      },
+      {
+        "w": "siempre",
+        "start": 1.74,
+        "end": 2.16
+      },
+      {
+        "w": "encajan.",
+        "start": 2.213,
+        "end": 3.04
+      },
+      {
+        "w": "Tu",
+        "start": 3.147,
+        "end": 3.36
+      },
+      {
+        "w": "vuelo",
+        "start": 3.392,
+        "end": 3.6
+      },
+      {
+        "w": "aterriza",
+        "start": 3.64,
+        "end": 4.08
+      },
+      {
+        "w": "de",
+        "start": 4.107,
+        "end": 4.16
+      },
+      {
+        "w": "noche,",
+        "start": 4.227,
+        "end": 4.88
+      },
+      {
+        "w": "el",
+        "start": 4.933,
+        "end": 5.04
+      },
+      {
+        "w": "hotel",
+        "start": 5.093,
+        "end": 5.36
+      },
+      {
+        "w": "queda",
+        "start": 5.413,
+        "end": 5.68
+      },
+      {
+        "w": "lejos",
+        "start": 5.787,
+        "end": 6.16
+      },
+      {
+        "w": "del",
+        "start": 6.18,
+        "end": 6.24
+      },
+      {
+        "w": "aeropuerto…",
+        "start": 6.28,
+        "end": 7.52
+      },
+      {
+        "w": "y",
+        "start": 7.56,
+        "end": 7.6
+      },
+      {
+        "w": "nadie",
+        "start": 7.7,
+        "end": 8.08
+      },
+      {
+        "w": "te",
+        "start": 8.133,
+        "end": 8.24
+      },
+      {
+        "w": "dijo",
+        "start": 8.288,
+        "end": 8.48
+      },
+      {
+        "w": "cómo",
+        "start": 8.544,
+        "end": 8.8
+      },
+      {
+        "w": "llegar.",
+        "start": 8.869,
+        "end": 9.36
+      }
+    ],
+    [
+      {
+        "w": "Si",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "esto",
+        "start": 0.144,
+        "end": 0.4
+      },
+      {
+        "w": "ya",
+        "start": 0.453,
+        "end": 0.56
+      },
+      {
+        "w": "te",
+        "start": 0.613,
+        "end": 0.72
+      },
+      {
+        "w": "pasó,",
+        "start": 0.78,
+        "end": 1.28
+      },
+      {
+        "w": "sigue",
+        "start": 1.333,
+        "end": 1.6
+      },
+      {
+        "w": "a",
+        "start": 1.64,
+        "end": 1.68
+      },
+      {
+        "w": "Zen Travel Medellín:",
+        "start": 1.74,
+        "end": 3.04
+      },
+      {
+        "w": "aquí",
+        "start": 3.088,
+        "end": 3.28
+      },
+      {
+        "w": "te",
+        "start": 3.333,
+        "end": 3.44
+      },
+      {
+        "w": "contamos",
+        "start": 3.488,
+        "end": 3.92
+      },
+      {
+        "w": "cómo",
+        "start": 3.984,
+        "end": 4.24
+      },
+      {
+        "w": "viajar",
+        "start": 4.28,
+        "end": 4.64
+      },
+      {
+        "w": "sin",
+        "start": 4.68,
+        "end": 4.8
+      },
+      {
+        "w": "enredos.",
+        "start": 4.853,
+        "end": 5.52
+      }
+    ],
+    [
+      {
+        "w": "Tres,",
+        "start": 0,
+        "end": 0.64
+      },
+      {
+        "w": "y",
+        "start": 0.72,
+        "end": 0.8
+      },
+      {
+        "w": "esta",
+        "start": 0.864,
+        "end": 1.12
+      },
+      {
+        "w": "casi",
+        "start": 1.184,
+        "end": 1.44
+      },
+      {
+        "w": "nadie",
+        "start": 1.48,
+        "end": 1.76
+      },
+      {
+        "w": "la",
+        "start": 1.787,
+        "end": 1.84
+      },
+      {
+        "w": "ve",
+        "start": 1.867,
+        "end": 1.92
+      },
+      {
+        "w": "venir:",
+        "start": 1.987,
+        "end": 2.8
+      },
+      {
+        "w": "lo",
+        "start": 2.853,
+        "end": 2.96
+      },
+      {
+        "w": "barato",
+        "start": 3,
+        "end": 3.52
+      },
+      {
+        "w": "puede",
+        "start": 3.56,
+        "end": 3.76
+      },
+      {
+        "w": "salir",
+        "start": 3.813,
+        "end": 4.08
+      },
+      {
+        "w": "caro.",
+        "start": 4.14,
+        "end": 4.48
+      },
+      {
+        "w": "La",
+        "start": 4.747,
+        "end": 5.28
+      },
+      {
+        "w": "tarifa",
+        "start": 5.34,
+        "end": 5.68
+      },
+      {
+        "w": "más",
+        "start": 5.74,
+        "end": 5.92
+      },
+      {
+        "w": "económica",
+        "start": 5.989,
+        "end": 6.56
+      },
+      {
+        "w": "muchas",
+        "start": 6.606,
+        "end": 6.88
+      },
+      {
+        "w": "veces",
+        "start": 6.947,
+        "end": 7.28
+      },
+      {
+        "w": "no",
+        "start": 7.36,
+        "end": 7.52
+      },
+      {
+        "w": "incluye",
+        "start": 7.568,
+        "end": 8
+      },
+      {
+        "w": "la",
+        "start": 8.027,
+        "end": 8.08
+      },
+      {
+        "w": "maleta",
+        "start": 8.107,
+        "end": 8.48
+      },
+      {
+        "w": "de",
+        "start": 8.507,
+        "end": 8.56
+      },
+      {
+        "w": "bodega…",
+        "start": 8.6,
+        "end": 9.6
+      },
+      {
+        "w": "y",
+        "start": 9.64,
+        "end": 9.68
+      },
+      {
+        "w": "la",
+        "start": 9.733,
+        "end": 9.84
+      },
+      {
+        "w": "terminas",
+        "start": 9.897,
+        "end": 10.32
+      },
+      {
+        "w": "pagando",
+        "start": 10.36,
+        "end": 10.64
+      },
+      {
+        "w": "aparte.",
+        "start": 10.707,
+        "end": 11.2
+      }
+    ],
+    [
+      {
+        "w": "Cuatro,",
+        "start": 0,
+        "end": 0.64
+      },
+      {
+        "w": "lo",
+        "start": 0.693,
+        "end": 0.8
+      },
+      {
+        "w": "que",
+        "start": 0.82,
+        "end": 0.88
+      },
+      {
+        "w": "te",
+        "start": 0.933,
+        "end": 1.04
+      },
+      {
+        "w": "decía",
+        "start": 1.1,
+        "end": 1.36
+      },
+      {
+        "w": "al",
+        "start": 1.387,
+        "end": 1.44
+      },
+      {
+        "w": "principio:",
+        "start": 1.496,
+        "end": 2.56
+      },
+      {
+        "w": "cuando",
+        "start": 2.606,
+        "end": 2.88
+      },
+      {
+        "w": "algo",
+        "start": 2.928,
+        "end": 3.12
+      },
+      {
+        "w": "falla",
+        "start": 3.2,
+        "end": 3.6
+      },
+      {
+        "w": "allá,",
+        "start": 3.66,
+        "end": 4.32
+      },
+      {
+        "w": "estás",
+        "start": 4.38,
+        "end": 4.8
+      },
+      {
+        "w": "solo.",
+        "start": 4.848,
+        "end": 5.12
+      },
+      {
+        "w": "Llegas",
+        "start": 5.68,
+        "end": 6.48
+      },
+      {
+        "w": "al",
+        "start": 6.533,
+        "end": 6.64
+      },
+      {
+        "w": "aeropuerto,",
+        "start": 6.68,
+        "end": 7.52
+      },
+      {
+        "w": "miras",
+        "start": 7.56,
+        "end": 7.84
+      },
+      {
+        "w": "la",
+        "start": 7.867,
+        "end": 7.92
+      },
+      {
+        "w": "pantalla…",
+        "start": 7.982,
+        "end": 8.96
+      },
+      {
+        "w": "y",
+        "start": 9,
+        "end": 9.04
+      },
+      {
+        "w": "tu",
+        "start": 9.093,
+        "end": 9.2
+      },
+      {
+        "w": "vuelo",
+        "start": 9.248,
+        "end": 9.52
+      },
+      {
+        "w": "dice:",
+        "start": 9.584,
+        "end": 9.92
+      },
+      {
+        "w": "cancelado.",
+        "start": 10.011,
+        "end": 10.88
+      }
+    ],
+    [
+      {
+        "w": "¿Tú",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "qué",
+        "start": 0.18,
+        "end": 0.24
+      },
+      {
+        "w": "harías",
+        "start": 0.28,
+        "end": 0.64
+      },
+      {
+        "w": "en",
+        "start": 0.667,
+        "end": 0.72
+      },
+      {
+        "w": "ese",
+        "start": 0.78,
+        "end": 0.96
+      },
+      {
+        "w": "momento?",
+        "start": 1.02,
+        "end": 1.76
+      },
+      {
+        "w": "Cuéntanos",
+        "start": 1.867,
+        "end": 2.4
+      },
+      {
+        "w": "en",
+        "start": 2.427,
+        "end": 2.48
+      },
+      {
+        "w": "los",
+        "start": 2.52,
+        "end": 2.64
+      },
+      {
+        "w": "comentarios…",
+        "start": 2.7,
+        "end": 3.76
+      },
+      {
+        "w": "o",
+        "start": 3.8,
+        "end": 3.84
+      },
+      {
+        "w": "cuéntanos",
+        "start": 3.893,
+        "end": 4.48
+      },
+      {
+        "w": "qué",
+        "start": 4.52,
+        "end": 4.64
+      },
+      {
+        "w": "te",
+        "start": 4.693,
+        "end": 4.8
+      },
+      {
+        "w": "pasó",
+        "start": 4.86,
+        "end": 5.08
+      },
+      {
+        "w": "a",
+        "start": 5.1,
+        "end": 5.12
+      },
+      {
+        "w": "ti.",
+        "start": 5.2,
+        "end": 5.52
+      }
+    ],
+    [
+      {
+        "w": "Antes",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "w": "de",
+        "start": 0.267,
+        "end": 0.32
+      },
+      {
+        "w": "pagar",
+        "start": 0.373,
+        "end": 0.64
+      },
+      {
+        "w": "cualquier",
+        "start": 0.68,
+        "end": 1.04
+      },
+      {
+        "w": "reserva,",
+        "start": 1.11,
+        "end": 1.68
+      },
+      {
+        "w": "revisa",
+        "start": 1.747,
+        "end": 2.28
+      },
+      {
+        "w": "estas",
+        "start": 2.313,
+        "end": 2.48
+      },
+      {
+        "w": "cinco",
+        "start": 2.52,
+        "end": 2.72
+      },
+      {
+        "w": "cosas:",
+        "start": 2.813,
+        "end": 3.52
+      },
+      {
+        "w": "que",
+        "start": 3.54,
+        "end": 3.6
+      },
+      {
+        "w": "el",
+        "start": 3.627,
+        "end": 3.68
+      },
+      {
+        "w": "nombre",
+        "start": 3.726,
+        "end": 4
+      },
+      {
+        "w": "sea",
+        "start": 4.04,
+        "end": 4.16
+      },
+      {
+        "w": "igual",
+        "start": 4.213,
+        "end": 4.48
+      },
+      {
+        "w": "al",
+        "start": 4.507,
+        "end": 4.56
+      },
+      {
+        "w": "de",
+        "start": 4.587,
+        "end": 4.64
+      },
+      {
+        "w": "tu",
+        "start": 4.693,
+        "end": 4.8
+      },
+      {
+        "w": "documento,",
+        "start": 4.864,
+        "end": 5.76
+      },
+      {
+        "w": "qué",
+        "start": 5.8,
+        "end": 5.92
+      },
+      {
+        "w": "equipaje",
+        "start": 5.973,
+        "end": 6.48
+      },
+      {
+        "w": "incluye",
+        "start": 6.512,
+        "end": 6.8
+      },
+      {
+        "w": "la",
+        "start": 6.827,
+        "end": 6.88
+      },
+      {
+        "w": "tarifa,",
+        "start": 6.96,
+        "end": 7.76
+      },
+      {
+        "w": "si",
+        "start": 7.787,
+        "end": 7.84
+      },
+      {
+        "w": "la",
+        "start": 7.893,
+        "end": 8
+      },
+      {
+        "w": "puedes",
+        "start": 8.046,
+        "end": 8.32
+      },
+      {
+        "w": "cancelar,",
+        "start": 8.377,
+        "end": 9.12
+      },
+      {
+        "w": "qué",
+        "start": 9.16,
+        "end": 9.28
+      },
+      {
+        "w": "papeles",
+        "start": 9.32,
+        "end": 9.76
+      },
+      {
+        "w": "te",
+        "start": 9.787,
+        "end": 9.84
+      },
+      {
+        "w": "pide",
+        "start": 9.92,
+        "end": 10.16
+      },
+      {
+        "w": "el",
+        "start": 10.187,
+        "end": 10.24
+      },
+      {
+        "w": "destino",
+        "start": 10.3,
+        "end": 10.72
+      },
+      {
+        "w": "y",
+        "start": 10.88,
+        "end": 11.04
+      },
+      {
+        "w": "cómo",
+        "start": 11.104,
+        "end": 11.36
+      },
+      {
+        "w": "llegas",
+        "start": 11.392,
+        "end": 11.68
+      },
+      {
+        "w": "del",
+        "start": 11.72,
+        "end": 11.84
+      },
+      {
+        "w": "aeropuerto",
+        "start": 11.86,
+        "end": 12.32
+      },
+      {
+        "w": "al",
+        "start": 12.347,
+        "end": 12.4
+      },
+      {
+        "w": "hotel.",
+        "start": 12.467,
+        "end": 13.08
+      },
+      {
+        "w": "Guarda",
+        "start": 13.127,
+        "end": 13.44
+      },
+      {
+        "w": "esta",
+        "start": 13.472,
+        "end": 13.6
+      },
+      {
+        "w": "lista",
+        "start": 13.667,
+        "end": 14
+      },
+      {
+        "w": "para",
+        "start": 14.032,
+        "end": 14.16
+      },
+      {
+        "w": "tu",
+        "start": 14.213,
+        "end": 14.32
+      },
+      {
+        "w": "próximo",
+        "start": 14.37,
+        "end": 14.72
+      },
+      {
+        "w": "viaje.",
+        "start": 14.76,
+        "end": 15.36
+      }
+    ],
+    [
+      {
+        "w": "Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "si",
+        "start": 0.133,
+        "end": 0.24
+      },
+      {
+        "w": "prefieres",
+        "start": 0.272,
+        "end": 0.72
+      },
+      {
+        "w": "no",
+        "start": 0.747,
+        "end": 0.8
+      },
+      {
+        "w": "hacerlo",
+        "start": 0.853,
+        "end": 1.2
+      },
+      {
+        "w": "solo,",
+        "start": 1.264,
+        "end": 1.68
+      },
+      {
+        "w": "en",
+        "start": 1.733,
+        "end": 1.84
+      },
+      {
+        "w": "Zen Travel Medellín",
+        "start": 1.9,
+        "end": 3.04
+      },
+      {
+        "w": "una",
+        "start": 3.14,
+        "end": 3.44
+      },
+      {
+        "w": "persona",
+        "start": 3.49,
+        "end": 3.84
+      },
+      {
+        "w": "te",
+        "start": 3.867,
+        "end": 3.92
+      },
+      {
+        "w": "cotiza",
+        "start": 3.98,
+        "end": 4.4
+      },
+      {
+        "w": "todo",
+        "start": 4.464,
+        "end": 4.72
+      },
+      {
+        "w": "junto,",
+        "start": 4.8,
+        "end": 5.36
+      },
+      {
+        "w": "a",
+        "start": 5.4,
+        "end": 5.44
+      },
+      {
+        "w": "tu",
+        "start": 5.493,
+        "end": 5.6
+      },
+      {
+        "w": "comodidad",
+        "start": 5.64,
+        "end": 6.32
+      },
+      {
+        "w": "y",
+        "start": 6.36,
+        "end": 6.4
+      },
+      {
+        "w": "como",
+        "start": 6.464,
+        "end": 6.72
+      },
+      {
+        "w": "tú",
+        "start": 6.773,
+        "end": 6.88
+      },
+      {
+        "w": "lo",
+        "start": 6.933,
+        "end": 7.04
+      },
+      {
+        "w": "deseas.",
+        "start": 7.104,
+        "end": 7.76
+      }
+    ],
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "el",
+        "start": 0.213,
+        "end": 0.32
+      },
+      {
+        "w": "próximo",
+        "start": 0.37,
+        "end": 0.72
+      },
+      {
+        "w": "video:",
+        "start": 0.787,
+        "end": 1.2
+      },
+      {
+        "w": "qué",
+        "start": 1.3,
+        "end": 1.6
+      },
+      {
+        "w": "meter",
+        "start": 1.653,
+        "end": 1.92
+      },
+      {
+        "w": "en",
+        "start": 1.973,
+        "end": 2.08
+      },
+      {
+        "w": "tu",
+        "start": 2.107,
+        "end": 2.16
+      },
+      {
+        "w": "maleta",
+        "start": 2.187,
+        "end": 2.56
+      },
+      {
+        "w": "de",
+        "start": 2.587,
+        "end": 2.64
+      },
+      {
+        "w": "mano",
+        "start": 2.704,
+        "end": 2.96
+      },
+      {
+        "w": "para",
+        "start": 3.008,
+        "end": 3.2
+      },
+      {
+        "w": "que",
+        "start": 3.24,
+        "end": 3.36
+      },
+      {
+        "w": "te",
+        "start": 3.413,
+        "end": 3.52
+      },
+      {
+        "w": "quepa",
+        "start": 3.58,
+        "end": 3.84
+      },
+      {
+        "w": "todo.",
+        "start": 3.92,
+        "end": 4.48
+      }
+    ],
+    [
+      {
+        "w": "Zen Travel Medellín.",
+        "start": 0,
+        "end": 1.36
+      },
+      {
+        "w": "Viajes",
+        "start": 1.42,
+        "end": 1.84
+      },
+      {
+        "w": "hechos",
+        "start": 1.893,
+        "end": 2.16
+      },
+      {
+        "w": "por",
+        "start": 2.2,
+        "end": 2.32
+      },
+      {
+        "w": "personas.",
+        "start": 2.391,
+        "end": 3.12
+      }
+    ]
+  ],
+  "voiceId": "yfUfwZTRubVrsUZWqzwp"
+}

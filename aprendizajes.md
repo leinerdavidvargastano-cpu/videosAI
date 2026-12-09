@@ -272,3 +272,15 @@ Detalle de cada repo y su revisión en [recursos.md](recursos.md#3d-física-y-ef
 - **Skills con licencia no comercial (Lemo Opuscar) van en `~/.claude/skills/`**, no en `.claude/skills/` del repo, porque el repo es público y sus guías no se pueden repartir. Las películas que salgan sí son nuestras.
 - **Skills que se actualizan solas:** antes de instalar, leer el `setup.sh`. Lemo Opuscar hace `git reset --hard` a la última versión cada vez que se usa, salvo en una copia que no marcó él. Se clonó a mano para que quede fija.
 - **Repos traducidos:** si un repo dice ser traducción de otro (pixelfx-zh de patch-gg/pixelfx), comparar el código con `diff -rq`. Si es igual, instalar el original.
+
+## Planear un paseo por tu cuenta (Zen Travel, un efecto de cada repo, 2026-12-09)
+
+- **Entrada propia para no tocar `Root.tsx`** mientras otras sesiones lo editan: `src/RootPaseo.tsx` + `src/index-paseo.ts`. Se renderiza con `npx remotion render src/index-paseo.ts Zen-Paseo …`. `scripts/cuadros.mjs` acepta ahora `ENTRY=src/index-paseo.ts` y `GL=angle` (para 3D).
+- **Blender por código, sin abrir la ventana:** `blender.exe --background --python scripts/blender/aeropuerto.py -- <carpeta> 120 75` arma la escena (sala de espera, maleta, pantalla de salidas con CANCELADO que parpadea), guarda el `.blend` y renderiza con EEVEE. En la gráfica Intel del PC: unos 15 s por cuadro a 810×1440; 120 cuadros en ~30 min. Después `ffmpeg` lo pasa a MP4 escalado a 1080×1920.
+  - Las ventanas no pueden ser paneles que brillan: tapan las luces de afuera. Se dejan abiertas, con el cielo del «mundo» y luces pequeñas detrás.
+  - Con AgX, una emisión roja muy fuerte se ve rosada: el rojo va con fuerza baja (7).
+  - **Un video no se puede congelar** con `OffthreadVideo` (`startFrom`/`endAt` de un cuadro da negro después): para el cuadro quieto se usa el último PNG como imagen.
+- **Rapier:** la simulación se calcula una vez desde el cuadro 0 con paso de 1/30 s y se guarda la posición de cada cuerpo por cuadro (`src/marathon/paseo/fisica.tsx`). `RAPIER.init()` es asíncrono: se espera con `delayRender`. Así dos planos con cámaras distintas muestran la misma caída. **En vertical la mesa no cabe** con la cámara a 9 unidades: hizo falta alejarla a ~15.
+- **PixelFX:** `src/marathon/paseo/pixel.tsx` reproduce el efecto desde su cuadro 0 hasta el actual. La fuente de pixelfx no tiene «¡»: el «ZAS» va sin signos.
+- **Estilo de Lemo Opuscar sin su programa:** se leyó `styles/transit-map/STYLE.md` y se rehízo en SVG dentro de Remotion (papel con ruido, líneas a 0/45/90°, punta que dibuja con halo, cámara con `rotateX` en perspectiva, desenfoque arriba y abajo con `backdropFilter`). Los nombres de estación necesitan ~0,6 G para leerse en el celular.
+- **Duración:** 1.531 caracteres de voz (12 escenas) → **1:33** con el regalo quieto y el aire final.
