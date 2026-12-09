@@ -1,0 +1,49 @@
+{
+ "nota": "EdayCopy Digital · 5 malos hábitos que están dañando tu fotocopiadora + pregunta para comentar. Pedido del usuario (2026-12-09). Sin precios. Ejecuta: npm run voz -- --video eday-habitos",
+ "voz": "uCQe5kObQIjtylU0HL3m",
+ "voz_nombre": "Brian C. - Professional Latin Narrator",
+ "modelo": "eleven_v3",
+ "ajustes": {
+  "stability": 0.5
+ },
+ "timestamps": true,
+ "pantalla": {
+  "Edai": "EdayCopy",
+  "Copi": ""
+ },
+ "verificacion": "1) No poner vasos ni recipientes con líquido sobre la máquina: un derrame puede causar incendio o choque eléctrico (Ricoh MP 2001L, Canon). 2) Conectar directo al tomacorriente de pared; no extensiones ni multitomas con otros equipos (manuales Ricoh). 3) Limpiar el vidrio de exposición: la suciedad sale en las copias (manuales). 4) Volumen mensual recomendado vs ciclo de trabajo máximo: trabajar cerca del máximo desgasta más rápido (Lexmark, HP, Fujifilm). 5) Mantenimiento preventivo: recomendación general del cliente y de los fabricantes.",
+ "escenas": [
+  {
+   "pieza": "Gancho",
+   "texto": "Cinco malos hábitos que están dañando tu fotocopiadora poco a poco… y casi nadie se da cuenta."
+  },
+  {
+   "pieza": "1 Tinto",
+   "texto": "Uno: poner el tinto encima de la máquina. Si se riega por dentro, la puede dañar, o hasta causar un incendio."
+  },
+  {
+   "pieza": "2 Multitoma",
+   "texto": "Dos: conectarla a una multitoma con otros aparatos. Los fabricantes piden enchufarla directo a la pared."
+  },
+  {
+   "pieza": "3 Vidrio",
+   "texto": "Tres: nunca limpiar el vidrio. El polvo y las huellas salen como manchas en cada copia."
+  },
+  {
+   "pieza": "4 Volumen",
+   "texto": "Cuatro: ponerla a trabajar más de lo que aguanta. Cada modelo tiene un volumen de copias al mes recomendado. Si te pasas, se desgasta mucho más rápido."
+  },
+  {
+   "pieza": "5 Mantenimiento",
+   "texto": "Y cinco: esperar a que se dañe para hacerle mantenimiento. Una revisión a tiempo evita daños más grandes."
+  },
+  {
+   "pieza": "Pregunta",
+   "texto": "¿Cuál de estos hábitos hay en tu oficina? Te leemos en los comentarios."
+  },
+  {
+   "pieza": "Cierre",
+   "texto": "En Edai Copi Digital le hacemos mantenimiento a tu fotocopiadora. Escríbenos por WhatsApp."
+  }
+ ]
+}

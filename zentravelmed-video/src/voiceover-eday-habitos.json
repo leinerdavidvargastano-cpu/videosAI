@@ -1,0 +1,731 @@
+{
+  "seconds": [
+    6.43,
+    6.92,
+    7.47,
+    5.8,
+    10.27,
+    7.47,
+    4.75,
+    6.03
+  ],
+  "words": [
+    [
+      {
+        "w": "Cinco",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "w": "malos",
+        "start": 0.4,
+        "end": 0.72
+      },
+      {
+        "w": "hábitos",
+        "start": 0.773,
+        "end": 1.2
+      },
+      {
+        "w": "que",
+        "start": 1.24,
+        "end": 1.36
+      },
+      {
+        "w": "están",
+        "start": 1.413,
+        "end": 1.68
+      },
+      {
+        "w": "dañando",
+        "start": 1.733,
+        "end": 2.16
+      },
+      {
+        "w": "tu",
+        "start": 2.24,
+        "end": 2.4
+      },
+      {
+        "w": "fotocopiadora",
+        "start": 2.46,
+        "end": 3.36
+      },
+      {
+        "w": "poco",
+        "start": 3.424,
+        "end": 3.68
+      },
+      {
+        "w": "a",
+        "start": 3.72,
+        "end": 3.76
+      },
+      {
+        "w": "poco…",
+        "start": 3.84,
+        "end": 4.56
+      },
+      {
+        "w": "y",
+        "start": 4.64,
+        "end": 4.72
+      },
+      {
+        "w": "casi",
+        "start": 4.784,
+        "end": 5.04
+      },
+      {
+        "w": "nadie",
+        "start": 5.12,
+        "end": 5.52
+      },
+      {
+        "w": "se",
+        "start": 5.573,
+        "end": 5.68
+      },
+      {
+        "w": "da",
+        "start": 5.707,
+        "end": 5.76
+      },
+      {
+        "w": "cuenta.",
+        "start": 5.829,
+        "end": 6.4
+      }
+    ],
+    [
+      {
+        "w": "Uno:",
+        "start": 0,
+        "end": 0.72
+      },
+      {
+        "w": "poner",
+        "start": 0.76,
+        "end": 0.96
+      },
+      {
+        "w": "el",
+        "start": 1.013,
+        "end": 1.12
+      },
+      {
+        "w": "tinto",
+        "start": 1.16,
+        "end": 1.44
+      },
+      {
+        "w": "encima",
+        "start": 1.52,
+        "end": 1.92
+      },
+      {
+        "w": "de",
+        "start": 1.947,
+        "end": 2
+      },
+      {
+        "w": "la",
+        "start": 2.027,
+        "end": 2.08
+      },
+      {
+        "w": "máquina.",
+        "start": 2.16,
+        "end": 2.64
+      },
+      {
+        "w": "Si",
+        "start": 2.773,
+        "end": 3.04
+      },
+      {
+        "w": "se",
+        "start": 3.093,
+        "end": 3.2
+      },
+      {
+        "w": "riega",
+        "start": 3.24,
+        "end": 3.52
+      },
+      {
+        "w": "por",
+        "start": 3.56,
+        "end": 3.68
+      },
+      {
+        "w": "dentro,",
+        "start": 3.737,
+        "end": 4.24
+      },
+      {
+        "w": "la",
+        "start": 4.293,
+        "end": 4.4
+      },
+      {
+        "w": "puede",
+        "start": 4.453,
+        "end": 4.72
+      },
+      {
+        "w": "dañar,",
+        "start": 4.773,
+        "end": 5.36
+      },
+      {
+        "w": "o",
+        "start": 5.4,
+        "end": 5.44
+      },
+      {
+        "w": "hasta",
+        "start": 5.493,
+        "end": 5.76
+      },
+      {
+        "w": "causar",
+        "start": 5.808,
+        "end": 6.16
+      },
+      {
+        "w": "un",
+        "start": 6.187,
+        "end": 6.24
+      },
+      {
+        "w": "incendio.",
+        "start": 6.3,
+        "end": 6.88
+      }
+    ],
+    [
+      {
+        "w": "Dos:",
+        "start": 0,
+        "end": 0.8
+      },
+      {
+        "w": "conectarla",
+        "start": 0.862,
+        "end": 1.44
+      },
+      {
+        "w": "a",
+        "start": 1.56,
+        "end": 1.68
+      },
+      {
+        "w": "una",
+        "start": 1.74,
+        "end": 1.92
+      },
+      {
+        "w": "multitoma",
+        "start": 1.977,
+        "end": 2.56
+      },
+      {
+        "w": "con",
+        "start": 2.64,
+        "end": 2.88
+      },
+      {
+        "w": "otros",
+        "start": 2.933,
+        "end": 3.2
+      },
+      {
+        "w": "aparatos.",
+        "start": 3.248,
+        "end": 4
+      },
+      {
+        "w": "Los",
+        "start": 4.16,
+        "end": 4.64
+      },
+      {
+        "w": "fabricantes",
+        "start": 4.686,
+        "end": 5.28
+      },
+      {
+        "w": "piden",
+        "start": 5.32,
+        "end": 5.6
+      },
+      {
+        "w": "enchufarla",
+        "start": 5.632,
+        "end": 6.24
+      },
+      {
+        "w": "directo",
+        "start": 6.32,
+        "end": 6.84
+      },
+      {
+        "w": "a",
+        "start": 6.86,
+        "end": 6.88
+      },
+      {
+        "w": "la",
+        "start": 6.907,
+        "end": 6.96
+      },
+      {
+        "w": "pared.",
+        "start": 7.027,
+        "end": 7.44
+      }
+    ],
+    [
+      {
+        "w": "Tres:",
+        "start": 0,
+        "end": 0.64
+      },
+      {
+        "w": "nunca",
+        "start": 0.707,
+        "end": 1.04
+      },
+      {
+        "w": "limpiar",
+        "start": 1.1,
+        "end": 1.44
+      },
+      {
+        "w": "el",
+        "start": 1.467,
+        "end": 1.52
+      },
+      {
+        "w": "vidrio.",
+        "start": 1.6,
+        "end": 2.08
+      },
+      {
+        "w": "El",
+        "start": 2.213,
+        "end": 2.48
+      },
+      {
+        "w": "polvo",
+        "start": 2.56,
+        "end": 2.88
+      },
+      {
+        "w": "y",
+        "start": 2.92,
+        "end": 2.96
+      },
+      {
+        "w": "las",
+        "start": 3,
+        "end": 3.12
+      },
+      {
+        "w": "huellas",
+        "start": 3.173,
+        "end": 3.68
+      },
+      {
+        "w": "salen",
+        "start": 3.76,
+        "end": 4.08
+      },
+      {
+        "w": "como",
+        "start": 4.128,
+        "end": 4.32
+      },
+      {
+        "w": "manchas",
+        "start": 4.4,
+        "end": 4.8
+      },
+      {
+        "w": "en",
+        "start": 4.853,
+        "end": 4.96
+      },
+      {
+        "w": "cada",
+        "start": 5.024,
+        "end": 5.28
+      },
+      {
+        "w": "copia.",
+        "start": 5.34,
+        "end": 5.76
+      }
+    ],
+    [
+      {
+        "w": "Cuatro:",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "w": "ponerla",
+        "start": 0.507,
+        "end": 1.12
+      },
+      {
+        "w": "a",
+        "start": 1.16,
+        "end": 1.2
+      },
+      {
+        "w": "trabajar",
+        "start": 1.262,
+        "end": 1.76
+      },
+      {
+        "w": "más",
+        "start": 1.88,
+        "end": 2.24
+      },
+      {
+        "w": "de",
+        "start": 2.267,
+        "end": 2.32
+      },
+      {
+        "w": "lo",
+        "start": 2.373,
+        "end": 2.48
+      },
+      {
+        "w": "que",
+        "start": 2.5,
+        "end": 2.56
+      },
+      {
+        "w": "aguanta.",
+        "start": 2.613,
+        "end": 3.12
+      },
+      {
+        "w": "Cada",
+        "start": 3.4,
+        "end": 3.84
+      },
+      {
+        "w": "modelo",
+        "start": 3.897,
+        "end": 4.24
+      },
+      {
+        "w": "tiene",
+        "start": 4.28,
+        "end": 4.48
+      },
+      {
+        "w": "un",
+        "start": 4.507,
+        "end": 4.56
+      },
+      {
+        "w": "volumen",
+        "start": 4.613,
+        "end": 4.96
+      },
+      {
+        "w": "de",
+        "start": 5.013,
+        "end": 5.12
+      },
+      {
+        "w": "copias",
+        "start": 5.18,
+        "end": 5.52
+      },
+      {
+        "w": "al",
+        "start": 5.6,
+        "end": 5.76
+      },
+      {
+        "w": "mes",
+        "start": 5.84,
+        "end": 6.08
+      },
+      {
+        "w": "recomendado.",
+        "start": 6.151,
+        "end": 6.96
+      },
+      {
+        "w": "Si",
+        "start": 7.12,
+        "end": 7.44
+      },
+      {
+        "w": "te",
+        "start": 7.467,
+        "end": 7.52
+      },
+      {
+        "w": "pasas,",
+        "start": 7.6,
+        "end": 8.16
+      },
+      {
+        "w": "se",
+        "start": 8.187,
+        "end": 8.24
+      },
+      {
+        "w": "desgasta",
+        "start": 8.3,
+        "end": 8.88
+      },
+      {
+        "w": "mucho",
+        "start": 8.947,
+        "end": 9.28
+      },
+      {
+        "w": "más",
+        "start": 9.36,
+        "end": 9.6
+      },
+      {
+        "w": "rápido.",
+        "start": 9.669,
+        "end": 10.24
+      }
+    ],
+    [
+      {
+        "w": "Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "cinco:",
+        "start": 0.16,
+        "end": 0.96
+      },
+      {
+        "w": "esperar",
+        "start": 1.027,
+        "end": 1.44
+      },
+      {
+        "w": "a",
+        "start": 1.48,
+        "end": 1.52
+      },
+      {
+        "w": "que",
+        "start": 1.56,
+        "end": 1.68
+      },
+      {
+        "w": "se",
+        "start": 1.733,
+        "end": 1.84
+      },
+      {
+        "w": "dañe",
+        "start": 1.92,
+        "end": 2.16
+      },
+      {
+        "w": "para",
+        "start": 2.224,
+        "end": 2.48
+      },
+      {
+        "w": "hacerle",
+        "start": 2.533,
+        "end": 2.88
+      },
+      {
+        "w": "mantenimiento.",
+        "start": 2.926,
+        "end": 3.76
+      },
+      {
+        "w": "Una",
+        "start": 3.92,
+        "end": 4.4
+      },
+      {
+        "w": "revisión",
+        "start": 4.453,
+        "end": 4.88
+      },
+      {
+        "w": "a",
+        "start": 5.02,
+        "end": 5.16
+      },
+      {
+        "w": "tiempo",
+        "start": 5.2,
+        "end": 5.44
+      },
+      {
+        "w": "evita",
+        "start": 5.547,
+        "end": 6.08
+      },
+      {
+        "w": "daños",
+        "start": 6.16,
+        "end": 6.56
+      },
+      {
+        "w": "más",
+        "start": 6.6,
+        "end": 6.72
+      },
+      {
+        "w": "grandes.",
+        "start": 6.79,
+        "end": 7.44
+      }
+    ],
+    [
+      {
+        "w": "¿Cuál",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "w": "de",
+        "start": 0.267,
+        "end": 0.32
+      },
+      {
+        "w": "estos",
+        "start": 0.373,
+        "end": 0.64
+      },
+      {
+        "w": "hábitos",
+        "start": 0.693,
+        "end": 1.2
+      },
+      {
+        "w": "hay",
+        "start": 1.28,
+        "end": 1.52
+      },
+      {
+        "w": "en",
+        "start": 1.547,
+        "end": 1.6
+      },
+      {
+        "w": "tu",
+        "start": 1.653,
+        "end": 1.76
+      },
+      {
+        "w": "oficina?",
+        "start": 1.813,
+        "end": 2.6
+      },
+      {
+        "w": "Te",
+        "start": 2.667,
+        "end": 2.8
+      },
+      {
+        "w": "leemos",
+        "start": 2.853,
+        "end": 3.44
+      },
+      {
+        "w": "en",
+        "start": 3.493,
+        "end": 3.6
+      },
+      {
+        "w": "los",
+        "start": 3.64,
+        "end": 3.76
+      },
+      {
+        "w": "comentarios.",
+        "start": 3.833,
+        "end": 4.72
+      }
+    ],
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "EdayCopy",
+        "start": 0.213,
+        "end": 0.8
+      },
+      {
+        "w": "Digital",
+        "start": 0.87,
+        "end": 1.36
+      },
+      {
+        "w": "le",
+        "start": 1.493,
+        "end": 1.76
+      },
+      {
+        "w": "hacemos",
+        "start": 1.8,
+        "end": 2.16
+      },
+      {
+        "w": "mantenimiento",
+        "start": 2.206,
+        "end": 2.88
+      },
+      {
+        "w": "a",
+        "start": 2.96,
+        "end": 3.04
+      },
+      {
+        "w": "tu",
+        "start": 3.093,
+        "end": 3.2
+      },
+      {
+        "w": "fotocopiadora.",
+        "start": 3.26,
+        "end": 4.16
+      },
+      {
+        "w": "Escríbenos",
+        "start": 4.3,
+        "end": 5.12
+      },
+      {
+        "w": "por",
+        "start": 5.16,
+        "end": 5.28
+      },
+      {
+        "w": "WhatsApp.",
+        "start": 5.351,
+        "end": 6
+      }
+    ]
+  ],
+  "voiceId": "uCQe5kObQIjtylU0HL3m"
+}

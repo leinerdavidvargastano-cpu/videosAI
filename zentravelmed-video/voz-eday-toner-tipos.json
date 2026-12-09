@@ -1,0 +1,53 @@
+{
+ "nota": "EdayCopy Digital · ¿Qué tóner ponerle a tu fotocopiadora? Los 4 tipos + el código + el rendimiento + pregunta para comentar. Pedido del usuario (2026-12-09). Sin precios. Ejecuta: npm run voz -- --video eday-toner-tipos",
+ "voz": "uCQe5kObQIjtylU0HL3m",
+ "voz_nombre": "Brian C. - Professional Latin Narrator",
+ "modelo": "eleven_v3",
+ "ajustes": {
+  "stability": 0.5
+ },
+ "timestamps": true,
+ "pantalla": {
+  "Edai": "EdayCopy",
+  "Copi": ""
+ },
+ "verificacion": "Código exacto por modelo: cada máquina usa cartuchos con número de parte propio (manuales Ricoh; dato del cliente). Original/compatible/remanufacturado/recargado: definiciones generales del mercado de consumibles. Ricoh IM 430: cartucho 418126, rendimiento 17.400 páginas al 5 % de cobertura (ricoh-usa.com, ficha 'IM 430 Print Cartridge'); el cliente lo cita como ~17 mil copias. Rendimiento medido al ~5 % de cobertura y con ISO/IEC 19752; con más cobertura rinde menos (HP, ISO). Postura del cliente: cartucho con su chip, no recargas.",
+ "escenas": [
+  {
+   "pieza": "Gancho",
+   "texto": "¿Qué tóner le pongo a mi fotocopiadora? Hay cuatro tipos… y escoger mal te puede salir caro."
+  },
+  {
+   "pieza": "Código",
+   "texto": "Lo primero: el código. Cada máquina usa un tóner con un código exacto. Lo encuentras en el cartucho viejo o en el manual."
+  },
+  {
+   "pieza": "1 Original",
+   "texto": "Uno: el original. Lo fabrica la misma marca de tu máquina. Es el más seguro."
+  },
+  {
+   "pieza": "2 Compatible",
+   "texto": "Dos: el compatible. Es nuevo, pero lo hace otra empresa. Hay buenos y malos, así que cómpralo donde te den garantía."
+  },
+  {
+   "pieza": "3 Remanufacturado",
+   "texto": "Tres: el remanufacturado. Es un cartucho original usado: lo desarman, lo limpian, le cambian piezas y lo vuelven a llenar."
+  },
+  {
+   "pieza": "4 Recargado",
+   "texto": "Y cuatro: el recargado. Solo le echan polvo nuevo, y las piezas gastadas se quedan adentro. Por eso las copias pueden salir mal."
+  },
+  {
+   "pieza": "Rendimiento",
+   "texto": "Y fíjate en el rendimiento. El tóner original de una Ricoh IM cuatrocientos treinta da unas diecisiete mil copias… pero contadas con hojas de texto, con solo el cinco por ciento de la hoja impreso. Si sacas imágenes, rinde mucho menos."
+  },
+  {
+   "pieza": "Pregunta",
+   "texto": "¿Y tú cuál usas: original, compatible o recargado? Cuéntanos en los comentarios."
+  },
+  {
+   "pieza": "Cierre",
+   "texto": "En Edai Copi Digital te decimos cuál es el correcto para tu máquina. Escríbenos por WhatsApp."
+  }
+ ]
+}

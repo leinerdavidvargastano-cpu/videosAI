@@ -69,7 +69,10 @@ import { EdayProblemas, MiniEdayProblemas } from "./edaycopy/problemas";
 import { EdayTintaToner, MiniEdayTintaToner } from "./edaycopy/tintaToner";
 import { EdayRicohHp, MiniEdayRicohHp } from "./edaycopy/ricohHp";
 import { EdayRazones, MiniEdayRazones } from "./edaycopy/razones";
-import { EdayCuriosidades, MiniEdayCuriosidades } from "./edaycopy/curiosidades";
+import { CURIOSIDADES_CUES, EdayCuriosidades, MiniEdayCuriosidades } from "./edaycopy/curiosidades";
+import { EdayTonerTipos, MiniEdayTonerTipos, TONER_TIPOS_CUES } from "./edaycopy/tonerTipos";
+import { EdayErroresTodos, ERRORES_TODOS_CUES, MiniEdayErroresTodos } from "./edaycopy/erroresTodos";
+import { EdayHabitos, HABITOS_CUES, MiniEdayHabitos } from "./edaycopy/habitos";
 import { ZenOpiniones, MiniZenOpiniones } from "./marathon/opiniones";
 import { ZenCuriosidades1, MiniZenCuriosidades1 } from "./marathon/curiosidades1";
 import { ZenTop10, MiniZenTop10 } from "./marathon/top10";
@@ -212,7 +215,10 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="EdayCopy-Tinta-o-Toner" component={withCover(EdayTintaToner.Component, MiniEdayTintaToner)} width={1080} height={1920} fps={30} durationInFrames={EdayTintaToner.total} />
       <Composition id="EdayCopy-Ricoh-vs-HP" component={withCover(EdayRicohHp.Component, MiniEdayRicohHp)} width={1080} height={1920} fps={30} durationInFrames={EdayRicohHp.total} />
       <Composition id="EdayCopy-5-Razones" component={withCover(EdayRazones.Component, MiniEdayRazones)} width={1080} height={1920} fps={30} durationInFrames={EdayRazones.total} />
-      <Composition id="EdayCopy-Curiosidades" component={withCover(EdayCuriosidades.Component, MiniEdayCuriosidades)} width={1080} height={1920} fps={30} durationInFrames={EdayCuriosidades.total} />
+      <Composition id="EdayCopy-Curiosidades" component={withCover(EdayCuriosidades.Component, MiniEdayCuriosidades)} width={1080} height={1920} fps={30} durationInFrames={EdayCuriosidades.total} defaultProps={{ cues: CURIOSIDADES_CUES }} />
+      <Composition id="EdayCopy-Que-Toner" component={withCover(EdayTonerTipos.Component, MiniEdayTonerTipos)} width={1080} height={1920} fps={30} durationInFrames={EdayTonerTipos.total} defaultProps={{ cues: TONER_TIPOS_CUES }} />
+      <Composition id="EdayCopy-5-Errores-Todos" component={withCover(EdayErroresTodos.Component, MiniEdayErroresTodos)} width={1080} height={1920} fps={30} durationInFrames={EdayErroresTodos.total} defaultProps={{ cues: ERRORES_TODOS_CUES }} />
+      <Composition id="EdayCopy-5-Malos-Habitos" component={withCover(EdayHabitos.Component, MiniEdayHabitos)} width={1080} height={1920} fps={30} durationInFrames={EdayHabitos.total} defaultProps={{ cues: HABITOS_CUES }} />
       <Composition id="Zen-Opiniones-Google" component={withCover(ZenOpiniones.Component, MiniZenOpiniones)} width={1080} height={1920} fps={30} durationInFrames={ZenOpiniones.total} />
       <Composition id="Zen-Curiosidades-1" component={withCover(ZenCuriosidades1.Component, MiniZenCuriosidades1)} width={1080} height={1920} fps={30} durationInFrames={ZenCuriosidades1.total} />
       <Composition id="Zen-Top10" component={withCover(ZenTop10.Component, MiniZenTop10)} width={1080} height={1920} fps={30} durationInFrames={ZenTop10.total} />
@@ -245,6 +251,9 @@ export const RemotionRoot: React.FC = () => {
         <Still id="Miniatura-EdayRicohHP" component={MiniEdayRicohHp} width={1080} height={1920} />
         <Still id="Miniatura-EdayRazones" component={MiniEdayRazones} width={1080} height={1920} />
         <Still id="Miniatura-EdayCuriosidades" component={MiniEdayCuriosidades} width={1080} height={1920} />
+        <Still id="Miniatura-EdayQueToner" component={MiniEdayTonerTipos} width={1080} height={1920} />
+        <Still id="Miniatura-EdayErroresTodos" component={MiniEdayErroresTodos} width={1080} height={1920} />
+        <Still id="Miniatura-EdayHabitos" component={MiniEdayHabitos} width={1080} height={1920} />
         <Still id="Miniatura-ZenOpiniones" component={MiniZenOpiniones} width={1080} height={1920} />
         <Still id="Miniatura-ZenCuriosidades1" component={MiniZenCuriosidades1} width={1080} height={1920} />
         <Still id="Miniatura-ZenTop10" component={MiniZenTop10} width={1080} height={1920} />
