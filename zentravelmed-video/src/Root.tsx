@@ -77,6 +77,7 @@ import { EdayComparar2701, MiniEdayComparar2701 } from "./edaycopy/comparar2701"
 import { EdayComprarAlquilar, MiniEdayComprarAlquilar } from "./edaycopy/comprarAlquilar";
 import { ZenOpiniones, MiniZenOpiniones } from "./marathon/opiniones";
 import { ZenCuriosidades1, MiniZenCuriosidades1 } from "./marathon/curiosidades1";
+import { ZenColombia, MiniZenColombia } from "./marathon/colombia";
 import { MiniLogos, TanoLogos } from "./tanosoft/serie/logos";
 import { MiniAlgoritmo, MiniApis, MiniFrontBack, MiniGit, MiniHtml, MiniLed, MiniPrimer, MiniPyJs, MiniSql } from "./tanosoft/serie/miniaturas";
 import { withCover } from "./tanosoft/serie/Miniatura";
@@ -215,6 +216,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="EdayCopy-Comprar-o-Alquilar" component={withCover(EdayComprarAlquilar.Component, MiniEdayComprarAlquilar)} width={1080} height={1920} fps={30} durationInFrames={EdayComprarAlquilar.total} />
       <Composition id="Zen-Opiniones-Google" component={withCover(ZenOpiniones.Component, MiniZenOpiniones)} width={1080} height={1920} fps={30} durationInFrames={ZenOpiniones.total} />
       <Composition id="Zen-Curiosidades-1" component={withCover(ZenCuriosidades1.Component, MiniZenCuriosidades1)} width={1080} height={1920} fps={30} durationInFrames={ZenCuriosidades1.total} />
+      <Composition id="Zen-Colombia" component={withCover(ZenColombia.Component, MiniZenColombia)} width={1080} height={1920} fps={30} durationInFrames={ZenColombia.total} />
       <Composition id="TanoSoft-Logos" component={withCover(TanoLogos.Component, MiniLogos)} width={1080} height={1920} fps={30} durationInFrames={TanoLogos.total} />
       <Folder name="Miniaturas-TanoSoft">
         <Still id="Miniatura-GitGitHub" component={MiniGit} width={1080} height={1920} />
@@ -232,6 +234,7 @@ export const RemotionRoot: React.FC = () => {
         <Still id="Miniatura-EdayComprarAlquilar" component={MiniEdayComprarAlquilar} width={1080} height={1920} />
         <Still id="Miniatura-ZenOpiniones" component={MiniZenOpiniones} width={1080} height={1920} />
         <Still id="Miniatura-ZenCuriosidades1" component={MiniZenCuriosidades1} width={1080} height={1920} />
+        <Still id="Miniatura-Zen-Colombia" component={MiniZenColombia} width={1080} height={1920} />
         <Still id="Miniatura-LedAzul" component={MiniLed} width={1080} height={1920} />
         <Still id="Miniatura-FrontBack" component={MiniFrontBack} width={1080} height={1920} />
         <Still id="Miniatura-HtmlCssJs" component={MiniHtml} width={1080} height={1920} />

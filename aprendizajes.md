@@ -234,3 +234,26 @@ Lo que se ha aprendido haciendo cada video, para que el próximo salga mejor y m
 - **Código del regalo probado:** `function sumar(a,b){return a+b;}`, `sumar(10, 20)` → 30 y `sumar(5, 7)` → 12, corrido en Node antes de ponerlo en pantalla. Escrito en una sola línea, como en el prompt, cabe en la consola dibujada sin partirse.
 - **Cuota de ElevenLabs agotada:** cambiar la clave dentro de la misma cuenta no da más créditos; funcionó la clave de otra cuenta, puesta por el usuario en `.env`. Plan B gratis: VoiceStudio con CosyVoice (`npm run voz -- --local`), unos 2 min por escena en CPU.
 - **Duración:** 1.532 caracteres de voz → **1:37** con el regalo quieto (100 cuadros) y el aire final.
+
+## Colombia, un país que parece contener varios mundos (Zen Travel, estilo D, 2026-12-09)
+
+- **Mapa animado sin librerías nuevas:** `ColombiaMap` en `src/marathon/colombia.tsx` dibuja Colombia y sus vecinos con `world-atlas` (1:50m) y `d3-geo`, y mueve una cámara (`translate` + `scale` sobre un `div`) de una parada a la siguiente. A mitad del vuelo se aleja un poco (`sin(t·π)`), para que se vea hacia dónde va. San Andrés y Providencia no salen en el atlas a esa escala: se dibujan como dos círculos en sus coordenadas.
+- **Colombia como ventana:** con un `clipPath` hecho con la silueta del país (`geoPath`), las fotos se cambian por dentro del mapa. Sirve para «un mundo entero» y para el cierre.
+- **Letra elegante para las ciudades:** Cormorant Garamond itálica (`@remotion/google-fonts/CormorantGaramond`), con una raya lima debajo y la región en versalitas espaciadas. No es Instrument Serif, que está en la lista de señales de IA.
+- **Buscar en Commons con la API, no a ciegas:** `scripts` de la sesión (no en el repo) usan `generator=search` con `prop=imageinfo&iiprop=extmetadata` para traer licencia y autor. Se filtran solo JPG de más de 1.100 px con CC0, dominio público, CC BY o CC BY-SA. Con una pausa de 6 s entre búsquedas, igual sale el error 429: hay que reintentar con espera creciente (30 s, 60 s…). Después se baja cada foto por `Special:FilePath` con 8 s entre descargas. Los créditos quedan en `src/marathon/colombia-creditos.json` (sí va al repo) y salen en pantalla.
+- **`python -I` ignora `PYTHONIOENCODING`:** en Windows, imprimir nombres con letras raras (ł, ó) rompía el script. La solución es `sys.stdout.reconfigure(encoding="utf-8")` dentro del script.
+- **Revisar las fotos en una hoja de contactos** antes de armar el video: salieron siete malas, que se cambiaron:
+  - el lulo era la planta;
+  - el cóndor se veía diminuto;
+  - Monserrate estaba entre la neblina;
+  - el silletero estaba en blanco y negro;
+  - la foto del ganado no tenía vacas;
+  - Nuquí estaba muy oscuro;
+  - el rondón tenía un montón de tablas alrededor. Se recortó la olla con PIL: `objectPosition` no sirve cuando además hay `scale`.
+- **Fotos del usuario que parecen hechas con IA:** dos calles «de Cartagena» y un ajiaco demasiado perfecto. No se usaron. En su lugar se usaron fotos reales de Commons, siguiendo la regla de no deformar lugares reales.
+- **Datos:** la cifra de 83.725 especies es un anuncio del Ministerio de Ambiente (11-09-2026), no un informe con ese nombre. La voz dice «según cifras oficiales de 2026… especies registradas». Los platos de varias regiones (arepa de huevo, mote, tamal) no se le atribuyen a una sola ciudad.
+- **Revisión con cuadros sueltos sin abrir el Studio:** `node scripts/cuadros.mjs <composición> <carpeta> cada:100 0.3` empaqueta el proyecto una sola vez y saca un cuadro cada 100. Con PIL se unen en una hoja para verlas todas de una vez.
+- **Música y ambientes CC0 con la API de Openverse:**
+  - música: «Tropical beach – Cinematic» de szegvari (freesound 595776). Dura 72 s; se repitió tres veces con `acrossfade` de 3 s y se bajó 5,5 dB;
+  - ambientes: selva amazónica de felix.blume, olas, ciudad y ballenas. Van recortados en `public/sfx/colombia/` y entran con fundido por región.
+- **Duración:** 2.608 caracteres de voz (19 escenas) → **2:20** con el aire final.

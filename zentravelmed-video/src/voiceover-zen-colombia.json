@@ -1,0 +1,2084 @@
+{
+  "seconds": [
+    9.44,
+    7.68,
+    16.4,
+    14.16,
+    18.88,
+    4.8,
+    6.32,
+    5.28,
+    7.68,
+    6.56,
+    6,
+    6.24,
+    7.52,
+    6.56,
+    8.64,
+    10.24,
+    6.4,
+    7.2,
+    3.36
+  ],
+  "words": [
+    [
+      {
+        "w": "Hay",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "países",
+        "start": 0.149,
+        "end": 0.56
+      },
+      {
+        "w": "que",
+        "start": 0.6,
+        "end": 0.72
+      },
+      {
+        "w": "tienen",
+        "start": 0.754,
+        "end": 0.96
+      },
+      {
+        "w": "playas,",
+        "start": 1.024,
+        "end": 1.84
+      },
+      {
+        "w": "otros",
+        "start": 1.907,
+        "end": 2.24
+      },
+      {
+        "w": "tienen",
+        "start": 2.274,
+        "end": 2.48
+      },
+      {
+        "w": "montañas",
+        "start": 2.528,
+        "end": 3.28
+      },
+      {
+        "w": "y",
+        "start": 3.44,
+        "end": 3.6
+      },
+      {
+        "w": "otros",
+        "start": 3.653,
+        "end": 3.92
+      },
+      {
+        "w": "tienen",
+        "start": 3.954,
+        "end": 4.16
+      },
+      {
+        "w": "selvas…",
+        "start": 4.24,
+        "end": 5.28
+      },
+      {
+        "w": "¡pero",
+        "start": 5.3,
+        "end": 5.44
+      },
+      {
+        "w": "Colombia",
+        "start": 5.493,
+        "end": 5.92
+      },
+      {
+        "w": "tiene",
+        "start": 5.987,
+        "end": 6.32
+      },
+      {
+        "w": "prácticamente",
+        "start": 6.36,
+        "end": 7.12
+      },
+      {
+        "w": "un",
+        "start": 7.173,
+        "end": 7.28
+      },
+      {
+        "w": "mundo",
+        "start": 7.347,
+        "end": 7.68
+      },
+      {
+        "w": "entero",
+        "start": 7.74,
+        "end": 8.08
+      },
+      {
+        "w": "dentro",
+        "start": 8.126,
+        "end": 8.4
+      },
+      {
+        "w": "de",
+        "start": 8.427,
+        "end": 8.48
+      },
+      {
+        "w": "sus",
+        "start": 8.54,
+        "end": 8.72
+      },
+      {
+        "w": "fronteras!",
+        "start": 8.752,
+        "end": 9.44
+      }
+    ],
+    [
+      {
+        "w": "Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "lo",
+        "start": 0.16,
+        "end": 0.32
+      },
+      {
+        "w": "más",
+        "start": 0.38,
+        "end": 0.56
+      },
+      {
+        "w": "impresionante",
+        "start": 0.606,
+        "end": 1.36
+      },
+      {
+        "w": "es",
+        "start": 1.547,
+        "end": 1.92
+      },
+      {
+        "w": "que",
+        "start": 1.96,
+        "end": 2.08
+      },
+      {
+        "w": "muchas",
+        "start": 2.126,
+        "end": 2.4
+      },
+      {
+        "w": "de",
+        "start": 2.427,
+        "end": 2.48
+      },
+      {
+        "w": "las",
+        "start": 2.54,
+        "end": 2.72
+      },
+      {
+        "w": "cosas",
+        "start": 2.773,
+        "end": 3.04
+      },
+      {
+        "w": "que",
+        "start": 3.08,
+        "end": 3.2
+      },
+      {
+        "w": "tenemos",
+        "start": 3.25,
+        "end": 3.6
+      },
+      {
+        "w": "aquí",
+        "start": 3.664,
+        "end": 3.92
+      },
+      {
+        "w": "son",
+        "start": 4.08,
+        "end": 4.56
+      },
+      {
+        "w": "desconocidas",
+        "start": 4.606,
+        "end": 5.36
+      },
+      {
+        "w": "incluso",
+        "start": 5.43,
+        "end": 5.92
+      },
+      {
+        "w": "para",
+        "start": 5.968,
+        "end": 6.16
+      },
+      {
+        "w": "los",
+        "start": 6.22,
+        "end": 6.4
+      },
+      {
+        "w": "propios",
+        "start": 6.448,
+        "end": 6.8
+      },
+      {
+        "w": "colombianos.",
+        "start": 6.846,
+        "end": 7.68
+      }
+    ],
+    [
+      {
+        "w": "Colombia",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "w": "es",
+        "start": 0.427,
+        "end": 0.48
+      },
+      {
+        "w": "uno",
+        "start": 0.54,
+        "end": 0.72
+      },
+      {
+        "w": "de",
+        "start": 0.747,
+        "end": 0.8
+      },
+      {
+        "w": "los",
+        "start": 0.84,
+        "end": 0.96
+      },
+      {
+        "w": "países",
+        "start": 1.029,
+        "end": 1.44
+      },
+      {
+        "w": "más",
+        "start": 1.52,
+        "end": 1.76
+      },
+      {
+        "w": "biodiversos",
+        "start": 1.792,
+        "end": 2.4
+      },
+      {
+        "w": "del",
+        "start": 2.42,
+        "end": 2.48
+      },
+      {
+        "w": "planeta.",
+        "start": 2.528,
+        "end": 3.44
+      },
+      {
+        "w": "Según",
+        "start": 3.5,
+        "end": 3.76
+      },
+      {
+        "w": "cifras",
+        "start": 3.8,
+        "end": 4.08
+      },
+      {
+        "w": "oficiales",
+        "start": 4.133,
+        "end": 4.64
+      },
+      {
+        "w": "de",
+        "start": 4.667,
+        "end": 4.72
+      },
+      {
+        "w": "2026,",
+        "start": 4.76,
+        "end": 6.08
+      },
+      {
+        "w": "aquí",
+        "start": 6.128,
+        "end": 6.32
+      },
+      {
+        "w": "hay",
+        "start": 6.36,
+        "end": 6.48
+      },
+      {
+        "w": "más",
+        "start": 6.52,
+        "end": 6.64
+      },
+      {
+        "w": "de",
+        "start": 6.693,
+        "end": 6.8
+      },
+      {
+        "w": "83.700",
+        "start": 6.84,
+        "end": 8.4
+      },
+      {
+        "w": "especies",
+        "start": 8.453,
+        "end": 8.88
+      },
+      {
+        "w": "registradas.",
+        "start": 8.94,
+        "end": 9.84
+      },
+      {
+        "w": "Una",
+        "start": 9.96,
+        "end": 10.32
+      },
+      {
+        "w": "riqueza",
+        "start": 10.4,
+        "end": 10.8
+      },
+      {
+        "w": "natural",
+        "start": 10.85,
+        "end": 11.2
+      },
+      {
+        "w": "extraordinaria,",
+        "start": 11.258,
+        "end": 12.56
+      },
+      {
+        "w": "desde",
+        "start": 12.6,
+        "end": 12.8
+      },
+      {
+        "w": "las",
+        "start": 12.84,
+        "end": 12.96
+      },
+      {
+        "w": "profundidades",
+        "start": 13.01,
+        "end": 13.68
+      },
+      {
+        "w": "del",
+        "start": 13.72,
+        "end": 13.84
+      },
+      {
+        "w": "Amazonas",
+        "start": 13.909,
+        "end": 14.48
+      },
+      {
+        "w": "hasta",
+        "start": 14.547,
+        "end": 14.88
+      },
+      {
+        "w": "las",
+        "start": 14.92,
+        "end": 15.04
+      },
+      {
+        "w": "montañas",
+        "start": 15.088,
+        "end": 15.52
+      },
+      {
+        "w": "de",
+        "start": 15.547,
+        "end": 15.6
+      },
+      {
+        "w": "los",
+        "start": 15.64,
+        "end": 15.76
+      },
+      {
+        "w": "Andes.",
+        "start": 15.84,
+        "end": 16.4
+      }
+    ],
+    [
+      {
+        "w": "¿Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "qué",
+        "start": 0.12,
+        "end": 0.24
+      },
+      {
+        "w": "decir",
+        "start": 0.293,
+        "end": 0.56
+      },
+      {
+        "w": "de",
+        "start": 0.613,
+        "end": 0.72
+      },
+      {
+        "w": "nuestras",
+        "start": 0.764,
+        "end": 1.12
+      },
+      {
+        "w": "frutas?",
+        "start": 1.147,
+        "end": 2.04
+      },
+      {
+        "w": "Colombia",
+        "start": 2.089,
+        "end": 2.48
+      },
+      {
+        "w": "tiene",
+        "start": 2.52,
+        "end": 2.72
+      },
+      {
+        "w": "una",
+        "start": 2.78,
+        "end": 2.96
+      },
+      {
+        "w": "despensa",
+        "start": 3.024,
+        "end": 3.52
+      },
+      {
+        "w": "tropical",
+        "start": 3.573,
+        "end": 4
+      },
+      {
+        "w": "extraordinaria.",
+        "start": 4.051,
+        "end": 4.96
+      },
+      {
+        "w": "Algunas",
+        "start": 5.093,
+        "end": 5.6
+      },
+      {
+        "w": "frutas",
+        "start": 5.653,
+        "end": 6
+      },
+      {
+        "w": "que",
+        "start": 6.02,
+        "end": 6.08
+      },
+      {
+        "w": "encontramos",
+        "start": 6.12,
+        "end": 6.56
+      },
+      {
+        "w": "aquí",
+        "start": 6.624,
+        "end": 6.88
+      },
+      {
+        "w": "son",
+        "start": 6.94,
+        "end": 7.12
+      },
+      {
+        "w": "poco",
+        "start": 7.168,
+        "end": 7.36
+      },
+      {
+        "w": "conocidas",
+        "start": 7.413,
+        "end": 7.92
+      },
+      {
+        "w": "en",
+        "start": 7.973,
+        "end": 8.08
+      },
+      {
+        "w": "otras",
+        "start": 8.12,
+        "end": 8.32
+      },
+      {
+        "w": "partes",
+        "start": 8.377,
+        "end": 8.72
+      },
+      {
+        "w": "del",
+        "start": 8.74,
+        "end": 8.8
+      },
+      {
+        "w": "mundo.",
+        "start": 8.867,
+        "end": 9.28
+      },
+      {
+        "w": "¿Has",
+        "start": 9.52,
+        "end": 9.84
+      },
+      {
+        "w": "probado",
+        "start": 9.888,
+        "end": 10.24
+      },
+      {
+        "w": "alguna",
+        "start": 10.286,
+        "end": 10.56
+      },
+      {
+        "w": "vez",
+        "start": 10.62,
+        "end": 10.8
+      },
+      {
+        "w": "el",
+        "start": 10.853,
+        "end": 10.96
+      },
+      {
+        "w": "borojó,",
+        "start": 11,
+        "end": 11.92
+      },
+      {
+        "w": "la",
+        "start": 11.947,
+        "end": 12
+      },
+      {
+        "w": "gulupa…",
+        "start": 12.08,
+        "end": 13.2
+      },
+      {
+        "w": "o",
+        "start": 13.24,
+        "end": 13.28
+      },
+      {
+        "w": "el",
+        "start": 13.307,
+        "end": 13.36
+      },
+      {
+        "w": "chontaduro?",
+        "start": 13.413,
+        "end": 14.16
+      }
+    ],
+    [
+      {
+        "w": "Pero",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "nuestra",
+        "start": 0.21,
+        "end": 0.56
+      },
+      {
+        "w": "gastronomía",
+        "start": 0.6,
+        "end": 1.28
+      },
+      {
+        "w": "también",
+        "start": 1.33,
+        "end": 1.68
+      },
+      {
+        "w": "tiene",
+        "start": 1.707,
+        "end": 1.84
+      },
+      {
+        "w": "una",
+        "start": 1.88,
+        "end": 2
+      },
+      {
+        "w": "historia",
+        "start": 2.044,
+        "end": 2.4
+      },
+      {
+        "w": "fascinante.",
+        "start": 2.448,
+        "end": 3.12
+      },
+      {
+        "w": "No",
+        "start": 3.307,
+        "end": 3.68
+      },
+      {
+        "w": "nació",
+        "start": 3.72,
+        "end": 4
+      },
+      {
+        "w": "de",
+        "start": 4.027,
+        "end": 4.08
+      },
+      {
+        "w": "una",
+        "start": 4.12,
+        "end": 4.24
+      },
+      {
+        "w": "sola",
+        "start": 4.288,
+        "end": 4.48
+      },
+      {
+        "w": "cultura:",
+        "start": 4.55,
+        "end": 5.52
+      },
+      {
+        "w": "es",
+        "start": 5.573,
+        "end": 5.68
+      },
+      {
+        "w": "una",
+        "start": 5.72,
+        "end": 5.84
+      },
+      {
+        "w": "mezcla",
+        "start": 5.9,
+        "end": 6.32
+      },
+      {
+        "w": "de",
+        "start": 6.347,
+        "end": 6.4
+      },
+      {
+        "w": "raíces",
+        "start": 6.453,
+        "end": 6.8
+      },
+      {
+        "w": "indígenas,",
+        "start": 6.86,
+        "end": 7.76
+      },
+      {
+        "w": "influencias",
+        "start": 7.827,
+        "end": 8.4
+      },
+      {
+        "w": "españolas",
+        "start": 8.467,
+        "end": 9.12
+      },
+      {
+        "w": "y",
+        "start": 9.28,
+        "end": 9.44
+      },
+      {
+        "w": "aportes",
+        "start": 9.52,
+        "end": 9.92
+      },
+      {
+        "w": "africanos.",
+        "start": 9.98,
+        "end": 11
+      },
+      {
+        "w": "El",
+        "start": 11.12,
+        "end": 11.36
+      },
+      {
+        "w": "maíz",
+        "start": 11.413,
+        "end": 11.68
+      },
+      {
+        "w": "y",
+        "start": 11.72,
+        "end": 11.76
+      },
+      {
+        "w": "la",
+        "start": 11.813,
+        "end": 11.92
+      },
+      {
+        "w": "papa",
+        "start": 11.96,
+        "end": 12.24
+      },
+      {
+        "w": "tienen",
+        "start": 12.297,
+        "end": 12.64
+      },
+      {
+        "w": "profundas",
+        "start": 12.69,
+        "end": 13.12
+      },
+      {
+        "w": "raíces",
+        "start": 13.173,
+        "end": 13.52
+      },
+      {
+        "w": "americanas,",
+        "start": 13.582,
+        "end": 14.56
+      },
+      {
+        "w": "mientras",
+        "start": 14.613,
+        "end": 15.04
+      },
+      {
+        "w": "que",
+        "start": 15.06,
+        "end": 15.12
+      },
+      {
+        "w": "el",
+        "start": 15.147,
+        "end": 15.2
+      },
+      {
+        "w": "trigo,",
+        "start": 15.253,
+        "end": 15.76
+      },
+      {
+        "w": "el",
+        "start": 15.813,
+        "end": 15.92
+      },
+      {
+        "w": "ganado",
+        "start": 15.98,
+        "end": 16.32
+      },
+      {
+        "w": "y",
+        "start": 16.36,
+        "end": 16.4
+      },
+      {
+        "w": "el",
+        "start": 16.453,
+        "end": 16.56
+      },
+      {
+        "w": "cerdo",
+        "start": 16.62,
+        "end": 16.96
+      },
+      {
+        "w": "llegaron",
+        "start": 17.072,
+        "end": 17.68
+      },
+      {
+        "w": "con",
+        "start": 17.72,
+        "end": 17.84
+      },
+      {
+        "w": "los",
+        "start": 17.86,
+        "end": 17.92
+      },
+      {
+        "w": "españoles.",
+        "start": 17.987,
+        "end": 18.88
+      }
+    ],
+    [
+      {
+        "w": "Ahora,",
+        "start": 0,
+        "end": 0.64
+      },
+      {
+        "w": "viajemos",
+        "start": 0.68,
+        "end": 1.2
+      },
+      {
+        "w": "región",
+        "start": 1.26,
+        "end": 1.6
+      },
+      {
+        "w": "por",
+        "start": 1.66,
+        "end": 1.84
+      },
+      {
+        "w": "región…",
+        "start": 1.9,
+        "end": 2.4
+      },
+      {
+        "w": "y",
+        "start": 2.68,
+        "end": 2.96
+      },
+      {
+        "w": "fíjate",
+        "start": 3.04,
+        "end": 3.44
+      },
+      {
+        "w": "cuál",
+        "start": 3.52,
+        "end": 3.76
+      },
+      {
+        "w": "te",
+        "start": 3.813,
+        "end": 3.92
+      },
+      {
+        "w": "provoca",
+        "start": 3.968,
+        "end": 4.32
+      },
+      {
+        "w": "más.",
+        "start": 4.4,
+        "end": 4.8
+      }
+    ],
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "Medellín",
+        "start": 0.2,
+        "end": 0.64
+      },
+      {
+        "w": "tenemos",
+        "start": 0.69,
+        "end": 1.04
+      },
+      {
+        "w": "una",
+        "start": 1.08,
+        "end": 1.2
+      },
+      {
+        "w": "cocina",
+        "start": 1.257,
+        "end": 1.6
+      },
+      {
+        "w": "generosa,",
+        "start": 1.667,
+        "end": 2.64
+      },
+      {
+        "w": "donde",
+        "start": 2.68,
+        "end": 2.88
+      },
+      {
+        "w": "los",
+        "start": 2.92,
+        "end": 3.04
+      },
+      {
+        "w": "fríjoles,",
+        "start": 3.093,
+        "end": 3.68
+      },
+      {
+        "w": "el",
+        "start": 3.707,
+        "end": 3.76
+      },
+      {
+        "w": "chicharrón",
+        "start": 3.813,
+        "end": 4.32
+      },
+      {
+        "w": "y",
+        "start": 4.36,
+        "end": 4.4
+      },
+      {
+        "w": "las",
+        "start": 4.44,
+        "end": 4.56
+      },
+      {
+        "w": "arepas",
+        "start": 4.6,
+        "end": 4.96
+      },
+      {
+        "w": "son",
+        "start": 5.04,
+        "end": 5.28
+      },
+      {
+        "w": "protagonistas.",
+        "start": 5.333,
+        "end": 6.32
+      }
+    ],
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "Bogotá,",
+        "start": 0.22,
+        "end": 0.88
+      },
+      {
+        "w": "el",
+        "start": 0.933,
+        "end": 1.04
+      },
+      {
+        "w": "frío",
+        "start": 1.093,
+        "end": 1.36
+      },
+      {
+        "w": "de",
+        "start": 1.387,
+        "end": 1.44
+      },
+      {
+        "w": "la",
+        "start": 1.493,
+        "end": 1.6
+      },
+      {
+        "w": "capital",
+        "start": 1.66,
+        "end": 2.08
+      },
+      {
+        "w": "se",
+        "start": 2.107,
+        "end": 2.16
+      },
+      {
+        "w": "combate",
+        "start": 2.224,
+        "end": 2.64
+      },
+      {
+        "w": "con",
+        "start": 2.68,
+        "end": 2.8
+      },
+      {
+        "w": "un",
+        "start": 2.853,
+        "end": 2.96
+      },
+      {
+        "w": "buen",
+        "start": 3.008,
+        "end": 3.2
+      },
+      {
+        "w": "ajiaco",
+        "start": 3.24,
+        "end": 3.6
+      },
+      {
+        "w": "santafereño",
+        "start": 3.648,
+        "end": 4.32
+      },
+      {
+        "w": "y",
+        "start": 4.4,
+        "end": 4.48
+      },
+      {
+        "w": "una",
+        "start": 4.56,
+        "end": 4.8
+      },
+      {
+        "w": "changua.",
+        "start": 4.827,
+        "end": 5.28
+      }
+    ],
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "el",
+        "start": 0.187,
+        "end": 0.24
+      },
+      {
+        "w": "Eje",
+        "start": 0.32,
+        "end": 0.48
+      },
+      {
+        "w": "Cafetero,",
+        "start": 0.54,
+        "end": 1.28
+      },
+      {
+        "w": "el",
+        "start": 1.307,
+        "end": 1.36
+      },
+      {
+        "w": "aroma",
+        "start": 1.427,
+        "end": 1.76
+      },
+      {
+        "w": "del",
+        "start": 1.8,
+        "end": 1.92
+      },
+      {
+        "w": "café",
+        "start": 2,
+        "end": 2.32
+      },
+      {
+        "w": "acompaña",
+        "start": 2.373,
+        "end": 2.88
+      },
+      {
+        "w": "montañas,",
+        "start": 2.928,
+        "end": 3.68
+      },
+      {
+        "w": "pueblos",
+        "start": 3.72,
+        "end": 4
+      },
+      {
+        "w": "coloridos",
+        "start": 4.053,
+        "end": 4.64
+      },
+      {
+        "w": "y",
+        "start": 4.84,
+        "end": 5.04
+      },
+      {
+        "w": "una",
+        "start": 5.1,
+        "end": 5.28
+      },
+      {
+        "w": "tradición",
+        "start": 5.328,
+        "end": 5.84
+      },
+      {
+        "w": "que",
+        "start": 5.86,
+        "end": 5.92
+      },
+      {
+        "w": "hace",
+        "start": 5.968,
+        "end": 6.16
+      },
+      {
+        "w": "parte",
+        "start": 6.213,
+        "end": 6.48
+      },
+      {
+        "w": "de",
+        "start": 6.533,
+        "end": 6.64
+      },
+      {
+        "w": "nuestra",
+        "start": 6.68,
+        "end": 6.96
+      },
+      {
+        "w": "identidad.",
+        "start": 7,
+        "end": 7.68
+      }
+    ],
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "Cartagena,",
+        "start": 0.144,
+        "end": 1.04
+      },
+      {
+        "w": "el",
+        "start": 1.067,
+        "end": 1.12
+      },
+      {
+        "w": "Caribe",
+        "start": 1.18,
+        "end": 1.52
+      },
+      {
+        "w": "se",
+        "start": 1.573,
+        "end": 1.68
+      },
+      {
+        "w": "sirve",
+        "start": 1.74,
+        "end": 2
+      },
+      {
+        "w": "en",
+        "start": 2.027,
+        "end": 2.08
+      },
+      {
+        "w": "el",
+        "start": 2.107,
+        "end": 2.16
+      },
+      {
+        "w": "plato:",
+        "start": 2.213,
+        "end": 2.96
+      },
+      {
+        "w": "coco,",
+        "start": 3.024,
+        "end": 3.36
+      },
+      {
+        "w": "pescado,",
+        "start": 3.4,
+        "end": 4
+      },
+      {
+        "w": "frituras",
+        "start": 4.04,
+        "end": 4.64
+      },
+      {
+        "w": "y",
+        "start": 4.72,
+        "end": 4.8
+      },
+      {
+        "w": "sabores",
+        "start": 4.86,
+        "end": 5.28
+      },
+      {
+        "w": "que",
+        "start": 5.3,
+        "end": 5.36
+      },
+      {
+        "w": "cuentan",
+        "start": 5.413,
+        "end": 5.76
+      },
+      {
+        "w": "historias.",
+        "start": 5.817,
+        "end": 6.56
+      }
+    ],
+    [
+      {
+        "w": "Barranquilla",
+        "start": 0,
+        "end": 0.56
+      },
+      {
+        "w": "mezcla",
+        "start": 0.62,
+        "end": 0.96
+      },
+      {
+        "w": "gastronomía,",
+        "start": 1.013,
+        "end": 2
+      },
+      {
+        "w": "música",
+        "start": 2.057,
+        "end": 2.4
+      },
+      {
+        "w": "y",
+        "start": 2.44,
+        "end": 2.48
+      },
+      {
+        "w": "tradición",
+        "start": 2.528,
+        "end": 3.2
+      },
+      {
+        "w": "en",
+        "start": 3.307,
+        "end": 3.52
+      },
+      {
+        "w": "una",
+        "start": 3.56,
+        "end": 3.68
+      },
+      {
+        "w": "ciudad",
+        "start": 3.737,
+        "end": 4.08
+      },
+      {
+        "w": "que",
+        "start": 4.1,
+        "end": 4.16
+      },
+      {
+        "w": "celebra",
+        "start": 4.224,
+        "end": 4.64
+      },
+      {
+        "w": "su",
+        "start": 4.667,
+        "end": 4.72
+      },
+      {
+        "w": "identidad",
+        "start": 4.773,
+        "end": 5.28
+      },
+      {
+        "w": "caribeña.",
+        "start": 5.32,
+        "end": 6
+      }
+    ],
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "el",
+        "start": 0.133,
+        "end": 0.24
+      },
+      {
+        "w": "Amazonas,",
+        "start": 0.297,
+        "end": 1.04
+      },
+      {
+        "w": "la",
+        "start": 1.093,
+        "end": 1.2
+      },
+      {
+        "w": "cocina",
+        "start": 1.257,
+        "end": 1.6
+      },
+      {
+        "w": "se",
+        "start": 1.627,
+        "end": 1.68
+      },
+      {
+        "w": "conecta",
+        "start": 1.726,
+        "end": 2.08
+      },
+      {
+        "w": "directamente",
+        "start": 2.126,
+        "end": 2.72
+      },
+      {
+        "w": "con",
+        "start": 2.76,
+        "end": 2.88
+      },
+      {
+        "w": "la",
+        "start": 2.907,
+        "end": 2.96
+      },
+      {
+        "w": "selva",
+        "start": 3.02,
+        "end": 3.36
+      },
+      {
+        "w": "y",
+        "start": 3.48,
+        "end": 3.6
+      },
+      {
+        "w": "los",
+        "start": 3.64,
+        "end": 3.76
+      },
+      {
+        "w": "conocimientos",
+        "start": 3.8,
+        "end": 4.4
+      },
+      {
+        "w": "ancestrales",
+        "start": 4.448,
+        "end": 4.96
+      },
+      {
+        "w": "de",
+        "start": 5.013,
+        "end": 5.12
+      },
+      {
+        "w": "sus",
+        "start": 5.16,
+        "end": 5.28
+      },
+      {
+        "w": "comunidades.",
+        "start": 5.32,
+        "end": 6.24
+      }
+    ],
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "el",
+        "start": 0.107,
+        "end": 0.16
+      },
+      {
+        "w": "Pacífico",
+        "start": 0.22,
+        "end": 0.8
+      },
+      {
+        "w": "encontramos",
+        "start": 0.88,
+        "end": 1.68
+      },
+      {
+        "w": "una",
+        "start": 1.72,
+        "end": 1.84
+      },
+      {
+        "w": "cocina",
+        "start": 1.897,
+        "end": 2.24
+      },
+      {
+        "w": "llena",
+        "start": 2.28,
+        "end": 2.56
+      },
+      {
+        "w": "de",
+        "start": 2.587,
+        "end": 2.64
+      },
+      {
+        "w": "tradición",
+        "start": 2.688,
+        "end": 3.12
+      },
+      {
+        "w": "afrodescendiente,",
+        "start": 3.173,
+        "end": 4.32
+      },
+      {
+        "w": "sabores",
+        "start": 4.38,
+        "end": 4.72
+      },
+      {
+        "w": "marinos",
+        "start": 4.78,
+        "end": 5.28
+      },
+      {
+        "w": "y",
+        "start": 5.44,
+        "end": 5.6
+      },
+      {
+        "w": "una",
+        "start": 5.66,
+        "end": 5.84
+      },
+      {
+        "w": "naturaleza",
+        "start": 5.893,
+        "end": 6.48
+      },
+      {
+        "w": "impresionante.",
+        "start": 6.537,
+        "end": 7.52
+      }
+    ],
+    [
+      {
+        "w": "Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "en",
+        "start": 0.107,
+        "end": 0.16
+      },
+      {
+        "w": "nuestras",
+        "start": 0.204,
+        "end": 0.56
+      },
+      {
+        "w": "islas,",
+        "start": 0.64,
+        "end": 1.28
+      },
+      {
+        "w": "la",
+        "start": 1.307,
+        "end": 1.36
+      },
+      {
+        "w": "cultura",
+        "start": 1.41,
+        "end": 1.76
+      },
+      {
+        "w": "raizal",
+        "start": 1.813,
+        "end": 2.24
+      },
+      {
+        "w": "nos",
+        "start": 2.3,
+        "end": 2.48
+      },
+      {
+        "w": "regala",
+        "start": 2.52,
+        "end": 2.8
+      },
+      {
+        "w": "sabores",
+        "start": 2.86,
+        "end": 3.36
+      },
+      {
+        "w": "únicos",
+        "start": 3.4,
+        "end": 3.92
+      },
+      {
+        "w": "y",
+        "start": 4.08,
+        "end": 4.24
+      },
+      {
+        "w": "paisajes",
+        "start": 4.304,
+        "end": 4.8
+      },
+      {
+        "w": "que",
+        "start": 4.86,
+        "end": 5.04
+      },
+      {
+        "w": "parecen",
+        "start": 5.072,
+        "end": 5.44
+      },
+      {
+        "w": "de",
+        "start": 5.493,
+        "end": 5.6
+      },
+      {
+        "w": "otro",
+        "start": 5.648,
+        "end": 5.84
+      },
+      {
+        "w": "planeta.",
+        "start": 5.904,
+        "end": 6.56
+      }
+    ],
+    [
+      {
+        "w": "Colombia",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "w": "no",
+        "start": 0.533,
+        "end": 0.64
+      },
+      {
+        "w": "es",
+        "start": 0.667,
+        "end": 0.72
+      },
+      {
+        "w": "solamente",
+        "start": 0.76,
+        "end": 1.2
+      },
+      {
+        "w": "un",
+        "start": 1.227,
+        "end": 1.28
+      },
+      {
+        "w": "destino.",
+        "start": 1.34,
+        "end": 2.08
+      },
+      {
+        "w": "Es",
+        "start": 2.107,
+        "end": 2.16
+      },
+      {
+        "w": "una",
+        "start": 2.22,
+        "end": 2.4
+      },
+      {
+        "w": "mezcla",
+        "start": 2.46,
+        "end": 2.8
+      },
+      {
+        "w": "de",
+        "start": 2.827,
+        "end": 2.88
+      },
+      {
+        "w": "culturas,",
+        "start": 2.944,
+        "end": 3.68
+      },
+      {
+        "w": "sabores,",
+        "start": 3.74,
+        "end": 4.32
+      },
+      {
+        "w": "naturaleza",
+        "start": 4.373,
+        "end": 5.04
+      },
+      {
+        "w": "y",
+        "start": 5.2,
+        "end": 5.36
+      },
+      {
+        "w": "personas",
+        "start": 5.396,
+        "end": 5.68
+      },
+      {
+        "w": "que",
+        "start": 5.8,
+        "end": 6.16
+      },
+      {
+        "w": "hacen",
+        "start": 6.2,
+        "end": 6.4
+      },
+      {
+        "w": "de",
+        "start": 6.453,
+        "end": 6.56
+      },
+      {
+        "w": "cada",
+        "start": 6.608,
+        "end": 6.8
+      },
+      {
+        "w": "región",
+        "start": 6.86,
+        "end": 7.36
+      },
+      {
+        "w": "un",
+        "start": 7.44,
+        "end": 7.6
+      },
+      {
+        "w": "mundo",
+        "start": 7.64,
+        "end": 7.84
+      },
+      {
+        "w": "diferente.",
+        "start": 7.912,
+        "end": 8.64
+      }
+    ],
+    [
+      {
+        "w": "Ahora",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "w": "queremos",
+        "start": 0.352,
+        "end": 0.72
+      },
+      {
+        "w": "ponerte",
+        "start": 0.78,
+        "end": 1.12
+      },
+      {
+        "w": "un",
+        "start": 1.173,
+        "end": 1.28
+      },
+      {
+        "w": "reto:",
+        "start": 1.333,
+        "end": 2.08
+      },
+      {
+        "w": "si",
+        "start": 2.133,
+        "end": 2.24
+      },
+      {
+        "w": "tuvieras",
+        "start": 2.293,
+        "end": 2.64
+      },
+      {
+        "w": "que",
+        "start": 2.68,
+        "end": 2.8
+      },
+      {
+        "w": "recomendarle",
+        "start": 2.853,
+        "end": 3.44
+      },
+      {
+        "w": "a",
+        "start": 3.46,
+        "end": 3.48
+      },
+      {
+        "w": "un",
+        "start": 3.493,
+        "end": 3.52
+      },
+      {
+        "w": "extranjero",
+        "start": 3.584,
+        "end": 4.16
+      },
+      {
+        "w": "un",
+        "start": 4.267,
+        "end": 4.48
+      },
+      {
+        "w": "solo",
+        "start": 4.56,
+        "end": 4.88
+      },
+      {
+        "w": "plato",
+        "start": 4.933,
+        "end": 5.2
+      },
+      {
+        "w": "colombiano…",
+        "start": 5.246,
+        "end": 6.24
+      },
+      {
+        "w": "y",
+        "start": 6.28,
+        "end": 6.32
+      },
+      {
+        "w": "una",
+        "start": 6.38,
+        "end": 6.56
+      },
+      {
+        "w": "sola",
+        "start": 6.624,
+        "end": 6.88
+      },
+      {
+        "w": "ciudad",
+        "start": 6.949,
+        "end": 7.36
+      },
+      {
+        "w": "para",
+        "start": 7.408,
+        "end": 7.6
+      },
+      {
+        "w": "conocer",
+        "start": 7.65,
+        "end": 8
+      },
+      {
+        "w": "nuestro",
+        "start": 8.04,
+        "end": 8.32
+      },
+      {
+        "w": "país,",
+        "start": 8.4,
+        "end": 9.04
+      },
+      {
+        "w": "¿cuáles",
+        "start": 9.08,
+        "end": 9.36
+      },
+      {
+        "w": "elegirías?",
+        "start": 9.408,
+        "end": 10.24
+      }
+    ],
+    [
+      {
+        "w": "Déjanos",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "w": "tu",
+        "start": 0.373,
+        "end": 0.48
+      },
+      {
+        "w": "respuesta",
+        "start": 0.52,
+        "end": 0.88
+      },
+      {
+        "w": "en",
+        "start": 0.907,
+        "end": 0.96
+      },
+      {
+        "w": "los",
+        "start": 1,
+        "end": 1.12
+      },
+      {
+        "w": "comentarios.",
+        "start": 1.173,
+        "end": 1.84
+      },
+      {
+        "w": "Vamos",
+        "start": 2,
+        "end": 2.32
+      },
+      {
+        "w": "a",
+        "start": 2.36,
+        "end": 2.4
+      },
+      {
+        "w": "seleccionar",
+        "start": 2.448,
+        "end": 2.96
+      },
+      {
+        "w": "algunos",
+        "start": 3.01,
+        "end": 3.36
+      },
+      {
+        "w": "de",
+        "start": 3.387,
+        "end": 3.44
+      },
+      {
+        "w": "los",
+        "start": 3.48,
+        "end": 3.6
+      },
+      {
+        "w": "más",
+        "start": 3.66,
+        "end": 3.84
+      },
+      {
+        "w": "interesantes",
+        "start": 3.89,
+        "end": 4.56
+      },
+      {
+        "w": "para",
+        "start": 4.608,
+        "end": 4.8
+      },
+      {
+        "w": "nuestro",
+        "start": 4.85,
+        "end": 5.2
+      },
+      {
+        "w": "próximo",
+        "start": 5.26,
+        "end": 5.68
+      },
+      {
+        "w": "video.",
+        "start": 5.747,
+        "end": 6.4
+      }
+    ],
+    [
+      {
+        "w": "Si",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "te",
+        "start": 0.213,
+        "end": 0.32
+      },
+      {
+        "w": "sientes",
+        "start": 0.36,
+        "end": 0.8
+      },
+      {
+        "w": "orgulloso",
+        "start": 0.84,
+        "end": 1.28
+      },
+      {
+        "w": "de",
+        "start": 1.333,
+        "end": 1.44
+      },
+      {
+        "w": "Colombia,",
+        "start": 1.493,
+        "end": 2.08
+      },
+      {
+        "w": "regálanos",
+        "start": 2.12,
+        "end": 2.56
+      },
+      {
+        "w": "un",
+        "start": 2.613,
+        "end": 2.72
+      },
+      {
+        "w": "like",
+        "start": 2.784,
+        "end": 3.04
+      },
+      {
+        "w": "y",
+        "start": 3.16,
+        "end": 3.28
+      },
+      {
+        "w": "sigue",
+        "start": 3.333,
+        "end": 3.6
+      },
+      {
+        "w": "a",
+        "start": 3.68,
+        "end": 3.76
+      },
+      {
+        "w": "ZENTRAVELMED",
+        "start": 3.8,
+        "end": 4.56
+      },
+      {
+        "w": "para",
+        "start": 4.624,
+        "end": 4.88
+      },
+      {
+        "w": "descubrir",
+        "start": 4.928,
+        "end": 5.52
+      },
+      {
+        "w": "más",
+        "start": 5.56,
+        "end": 5.68
+      },
+      {
+        "w": "destinos",
+        "start": 5.728,
+        "end": 6.24
+      },
+      {
+        "w": "y",
+        "start": 6.34,
+        "end": 6.44
+      },
+      {
+        "w": "experiencias.",
+        "start": 6.469,
+        "end": 7.2
+      }
+    ],
+    [
+      {
+        "w": "ZENTRAVELMED.",
+        "start": 0,
+        "end": 1.32
+      },
+      {
+        "w": "Colombia",
+        "start": 1.351,
+        "end": 1.6
+      },
+      {
+        "w": "tiene",
+        "start": 1.653,
+        "end": 1.92
+      },
+      {
+        "w": "mucho",
+        "start": 1.987,
+        "end": 2.32
+      },
+      {
+        "w": "más",
+        "start": 2.36,
+        "end": 2.48
+      },
+      {
+        "w": "por",
+        "start": 2.54,
+        "end": 2.72
+      },
+      {
+        "w": "descubrir.",
+        "start": 2.768,
+        "end": 3.36
+      }
+    ]
+  ],
+  "voiceId": "yfUfwZTRubVrsUZWqzwp"
+}

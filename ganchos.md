@@ -90,3 +90,4 @@ Frases de venta ya usadas: Funciones → «Una función hace el trabajo una vez 
 | ¿Qué es mejor? Estas dos fotocopiadoras pequeñas imprimen igual de rápido… pero una cuesta más. | EdayCopy · M 2701 vs IM 2702 |
 | ¿Comprar una fotocopiadora es de verdad más barato que alquilarla? | EdayCopy · Comprar o alquilar |
 | ¿Primer crucero? Antes de empacar, mira esto: seis trucos, y el último te puede dejar en tierra. | Zen Travel · Primer crucero |
+| Hay países que tienen playas, otros tienen montañas y otros tienen selvas… ¡pero Colombia tiene prácticamente un mundo entero dentro de sus fronteras! (texto del usuario) | Zen Travel · Colombia, varios mundos |

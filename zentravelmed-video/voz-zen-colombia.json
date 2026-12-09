@@ -1,0 +1,94 @@
+{
+  "nota": "Zen Travel (ZENTRAVELMED) · «Colombia, un país que parece contener varios mundos»: biodiversidad, frutas, historia de la cocina, mapa por regiones (8) y reto en los comentarios. Fotos reales del usuario + Wikimedia Commons. Ejecuta: npm run voz -- --video zen-colombia",
+  "voz": "yfUfwZTRubVrsUZWqzwp",
+  "voz_nombre": "Lina - Colombian Warm & Confident (voz fija de Zen Travel Medellín)",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pantalla": {
+    "Sen Trável Med": "ZENTRAVELMED",
+    "dos mil veintiséis": "2026",
+    "ochenta y tres mil setecientas": "83.700"
+  },
+  "verificacion": "Comprobado el 2026-12-09. Especies: el Ministerio de Ambiente anunció el 11 de septiembre de 2026 que Colombia registra 83.725 especies, con más de 39,7 millones de observaciones (Radio Nacional, https://radionacional.co/actualidad/medio-ambiente/colombia-registra-83725-especies-segun-cifras-del-minambiente; Minambiente, https://www.minambiente.gov.co/colombia-acelera-acciones-para-conservar-su-biodiversidad-y-cumplir-las-metas-globales-al-2030/; kit de cifras del SiB Colombia con corte al 31-12-2025, https://cifras.biodiversidad.co/files/Kit_prensa-Cifras_Sobre_Biodiversidad_de_Colombia.pdf). Son especies REGISTRADAS, no el total que existe: la voz dice 'especies registradas'. Ballenas jorobadas en el Pacífico (Nuquí, Bahía Solano): temporada de julio a octubre, con el pico en agosto y septiembre (Parques Nacionales y Dimar 2026; Colombia Travel). Maíz y papa: domesticados en América; trigo, ganado vacuno y cerdo llegaron con los españoles en el siglo XVI (intercambio colombino). Platos: no se atribuyen a una sola ciudad los que son de varias regiones; en pantalla la arepa de huevo y el mote de queso van como 'Caribe', el tamal sin ciudad. Ajiaco santafereño y changua: Bogotá y el altiplano cundiboyacense. Chorizo santarrosano: Santa Rosa de Cabal (Risaralda). Arroz de lisa: Barranquilla. Butifarra soledeña: Soledad (área metropolitana de Barranquilla). Rondón: plato raizal de San Andrés y Providencia. Mar de siete colores: San Andrés. Silletas: silleteros de Santa Elena (Feria de las Flores, Medellín). Feijoa y mangostino no son nativos de Colombia, pero se cultivan aquí: la voz solo dice 'frutas que encontramos aquí'.",
+  "escenas": [
+    {
+      "pieza": "Gancho",
+      "texto": "Hay países que tienen playas, otros tienen montañas y otros tienen selvas… ¡pero Colombia tiene prácticamente un mundo entero dentro de sus fronteras!"
+    },
+    {
+      "pieza": "Desconocido",
+      "texto": "Y lo más impresionante es que muchas de las cosas que tenemos aquí son desconocidas incluso para los propios colombianos."
+    },
+    {
+      "pieza": "Biodiversidad",
+      "texto": "Colombia es uno de los países más biodiversos del planeta. Según cifras oficiales de dos mil veintiséis, aquí hay más de ochenta y tres mil setecientas especies registradas. Una riqueza natural extraordinaria, desde las profundidades del Amazonas hasta las montañas de los Andes."
+    },
+    {
+      "pieza": "Frutas",
+      "texto": "¿Y qué decir de nuestras frutas? Colombia tiene una despensa tropical extraordinaria. Algunas frutas que encontramos aquí son poco conocidas en otras partes del mundo. ¿Has probado alguna vez el borojó, la gulupa… o el chontaduro?"
+    },
+    {
+      "pieza": "Historia de la cocina",
+      "texto": "Pero nuestra gastronomía también tiene una historia fascinante. No nació de una sola cultura: es una mezcla de raíces indígenas, influencias españolas y aportes africanos. El maíz y la papa tienen profundas raíces americanas, mientras que el trigo, el ganado y el cerdo llegaron con los españoles."
+    },
+    {
+      "pieza": "Puente al mapa",
+      "texto": "Ahora, viajemos región por región… y fíjate cuál te provoca más."
+    },
+    {
+      "pieza": "Medellín",
+      "texto": "En Medellín tenemos una cocina generosa, donde los fríjoles, el chicharrón y las arepas son protagonistas."
+    },
+    {
+      "pieza": "Bogotá",
+      "texto": "En Bogotá, el frío de la capital se combate con un buen ajiaco santafereño y una changua."
+    },
+    {
+      "pieza": "Eje Cafetero",
+      "texto": "En el Eje Cafetero, el aroma del café acompaña montañas, pueblos coloridos y una tradición que hace parte de nuestra identidad."
+    },
+    {
+      "pieza": "Cartagena",
+      "texto": "En Cartagena, el Caribe se sirve en el plato: coco, pescado, frituras y sabores que cuentan historias."
+    },
+    {
+      "pieza": "Barranquilla",
+      "texto": "Barranquilla mezcla gastronomía, música y tradición en una ciudad que celebra su identidad caribeña."
+    },
+    {
+      "pieza": "Amazonas",
+      "texto": "En el Amazonas, la cocina se conecta directamente con la selva y los conocimientos ancestrales de sus comunidades."
+    },
+    {
+      "pieza": "Pacífico",
+      "texto": "En el Pacífico encontramos una cocina llena de tradición afrodescendiente, sabores marinos y una naturaleza impresionante."
+    },
+    {
+      "pieza": "Islas",
+      "texto": "Y en nuestras islas, la cultura raizal nos regala sabores únicos y paisajes que parecen de otro planeta."
+    },
+    {
+      "pieza": "Cierre",
+      "texto": "Colombia no es solamente un destino. Es una mezcla de culturas, sabores, naturaleza y personas que hacen de cada región un mundo diferente."
+    },
+    {
+      "pieza": "Reto",
+      "texto": "Ahora queremos ponerte un reto: si tuvieras que recomendarle a un extranjero un solo plato colombiano… y una sola ciudad para conocer nuestro país, ¿cuáles elegirías?"
+    },
+    {
+      "pieza": "Comentarios",
+      "texto": "Déjanos tu respuesta en los comentarios. Vamos a seleccionar algunos de los más interesantes para nuestro próximo video."
+    },
+    {
+      "pieza": "Like y seguir",
+      "texto": "Si te sientes orgulloso de Colombia, regálanos un like y sigue a Sen Trável Med para descubrir más destinos y experiencias."
+    },
+    {
+      "pieza": "Final",
+      "texto": "Sen Trável Med. Colombia tiene mucho más por descubrir."
+    }
+  ]
+}
