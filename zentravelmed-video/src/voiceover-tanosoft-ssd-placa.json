@@ -1,0 +1,1657 @@
+{
+  "seconds": [
+    10.8,
+    4.4,
+    22,
+    26.88,
+    5.04,
+    23.36,
+    19.12,
+    3.28,
+    6.64,
+    15.52
+  ],
+  "words": [
+    [
+      {
+        "w": "¡Ojo!",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "w": "Este",
+        "start": 0.528,
+        "end": 1.04
+      },
+      {
+        "w": "SSD",
+        "start": 1.14,
+        "end": 2.32
+      },
+      {
+        "w": "es",
+        "start": 2.427,
+        "end": 2.64
+      },
+      {
+        "w": "de",
+        "start": 2.667,
+        "end": 2.72
+      },
+      {
+        "w": "los",
+        "start": 2.78,
+        "end": 2.96
+      },
+      {
+        "w": "más",
+        "start": 3.04,
+        "end": 3.28
+      },
+      {
+        "w": "rápidos…",
+        "start": 3.387,
+        "end": 4.32
+      },
+      {
+        "w": "y",
+        "start": 4.36,
+        "end": 4.4
+      },
+      {
+        "w": "hay",
+        "start": 4.42,
+        "end": 4.48
+      },
+      {
+        "w": "placas",
+        "start": 4.544,
+        "end": 4.96
+      },
+      {
+        "w": "donde",
+        "start": 5.013,
+        "end": 5.28
+      },
+      {
+        "w": "ni",
+        "start": 5.333,
+        "end": 5.44
+      },
+      {
+        "w": "siquiera",
+        "start": 5.52,
+        "end": 5.92
+      },
+      {
+        "w": "lo",
+        "start": 5.973,
+        "end": 6.08
+      },
+      {
+        "w": "puedes",
+        "start": 6.126,
+        "end": 6.4
+      },
+      {
+        "w": "instalar.",
+        "start": 6.448,
+        "end": 7.04
+      },
+      {
+        "w": "No",
+        "start": 7.2,
+        "end": 7.52
+      },
+      {
+        "w": "todos",
+        "start": 7.587,
+        "end": 7.92
+      },
+      {
+        "w": "los",
+        "start": 7.98,
+        "end": 8.16
+      },
+      {
+        "w": "SSD",
+        "start": 8.26,
+        "end": 9.12
+      },
+      {
+        "w": "sirven",
+        "start": 9.22,
+        "end": 9.68
+      },
+      {
+        "w": "para",
+        "start": 9.712,
+        "end": 9.84
+      },
+      {
+        "w": "tu",
+        "start": 9.893,
+        "end": 10
+      },
+      {
+        "w": "computador.",
+        "start": 10.057,
+        "end": 10.8
+      }
+    ],
+    [
+      {
+        "w": "Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "hay",
+        "start": 0.12,
+        "end": 0.24
+      },
+      {
+        "w": "una",
+        "start": 0.28,
+        "end": 0.4
+      },
+      {
+        "w": "pista",
+        "start": 0.48,
+        "end": 0.8
+      },
+      {
+        "w": "que",
+        "start": 0.84,
+        "end": 0.96
+      },
+      {
+        "w": "se",
+        "start": 1.013,
+        "end": 1.12
+      },
+      {
+        "w": "ve",
+        "start": 1.147,
+        "end": 1.2
+      },
+      {
+        "w": "a",
+        "start": 1.28,
+        "end": 1.36
+      },
+      {
+        "w": "simple",
+        "start": 1.406,
+        "end": 1.68
+      },
+      {
+        "w": "vista,",
+        "start": 1.747,
+        "end": 2.32
+      },
+      {
+        "w": "sin",
+        "start": 2.38,
+        "end": 2.56
+      },
+      {
+        "w": "abrir",
+        "start": 2.613,
+        "end": 2.88
+      },
+      {
+        "w": "nada.",
+        "start": 2.96,
+        "end": 3.48
+      },
+      {
+        "w": "Ya",
+        "start": 3.547,
+        "end": 3.68
+      },
+      {
+        "w": "te",
+        "start": 3.707,
+        "end": 3.76
+      },
+      {
+        "w": "la",
+        "start": 3.813,
+        "end": 3.92
+      },
+      {
+        "w": "muestro.",
+        "start": 3.96,
+        "end": 4.4
+      }
+    ],
+    [
+      {
+        "w": "Hay",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "tres",
+        "start": 0.208,
+        "end": 0.4
+      },
+      {
+        "w": "tipos.",
+        "start": 0.48,
+        "end": 0.96
+      },
+      {
+        "w": "Uno:",
+        "start": 1.12,
+        "end": 2.08
+      },
+      {
+        "w": "el",
+        "start": 2.133,
+        "end": 2.24
+      },
+      {
+        "w": "SATA",
+        "start": 2.32,
+        "end": 2.64
+      },
+      {
+        "w": "de",
+        "start": 2.667,
+        "end": 2.72
+      },
+      {
+        "w": "2,5",
+        "start": 2.78,
+        "end": 3.6
+      },
+      {
+        "w": "pulgadas,",
+        "start": 3.66,
+        "end": 4.32
+      },
+      {
+        "w": "con",
+        "start": 4.42,
+        "end": 4.72
+      },
+      {
+        "w": "un",
+        "start": 4.747,
+        "end": 4.8
+      },
+      {
+        "w": "cable",
+        "start": 4.853,
+        "end": 5.12
+      },
+      {
+        "w": "de",
+        "start": 5.147,
+        "end": 5.2
+      },
+      {
+        "w": "datos",
+        "start": 5.28,
+        "end": 5.68
+      },
+      {
+        "w": "y",
+        "start": 5.8,
+        "end": 5.92
+      },
+      {
+        "w": "otro",
+        "start": 5.984,
+        "end": 6.24
+      },
+      {
+        "w": "de",
+        "start": 6.267,
+        "end": 6.32
+      },
+      {
+        "w": "energía.",
+        "start": 6.36,
+        "end": 6.96
+      },
+      {
+        "w": "Dos:",
+        "start": 7.12,
+        "end": 7.76
+      },
+      {
+        "w": "el",
+        "start": 7.893,
+        "end": 8.16
+      },
+      {
+        "w": "M.2",
+        "start": 8.32,
+        "end": 9.28
+      },
+      {
+        "w": "SATA.",
+        "start": 9.36,
+        "end": 10
+      },
+      {
+        "w": "Es",
+        "start": 10.08,
+        "end": 10.24
+      },
+      {
+        "w": "pequeño,",
+        "start": 10.293,
+        "end": 10.8
+      },
+      {
+        "w": "pero",
+        "start": 10.832,
+        "end": 10.96
+      },
+      {
+        "w": "por",
+        "start": 11,
+        "end": 11.12
+      },
+      {
+        "w": "dentro",
+        "start": 11.177,
+        "end": 11.52
+      },
+      {
+        "w": "sigue",
+        "start": 11.6,
+        "end": 12
+      },
+      {
+        "w": "siendo",
+        "start": 12.057,
+        "end": 12.4
+      },
+      {
+        "w": "SATA.",
+        "start": 12.44,
+        "end": 12.88
+      },
+      {
+        "w": "Tres:",
+        "start": 13.16,
+        "end": 13.76
+      },
+      {
+        "w": "el",
+        "start": 13.92,
+        "end": 14.24
+      },
+      {
+        "w": "M.2",
+        "start": 14.373,
+        "end": 15.28
+      },
+      {
+        "w": "NVMe,",
+        "start": 15.44,
+        "end": 17.32
+      },
+      {
+        "w": "que",
+        "start": 17.39,
+        "end": 17.6
+      },
+      {
+        "w": "va",
+        "start": 17.627,
+        "end": 17.68
+      },
+      {
+        "w": "por",
+        "start": 17.74,
+        "end": 17.92
+      },
+      {
+        "w": "PCIe",
+        "start": 18.027,
+        "end": 19.2
+      },
+      {
+        "w": "y",
+        "start": 19.4,
+        "end": 19.6
+      },
+      {
+        "w": "puede",
+        "start": 19.64,
+        "end": 19.84
+      },
+      {
+        "w": "ser",
+        "start": 19.9,
+        "end": 20.08
+      },
+      {
+        "w": "varias",
+        "start": 20.16,
+        "end": 20.64
+      },
+      {
+        "w": "veces",
+        "start": 20.707,
+        "end": 21.04
+      },
+      {
+        "w": "más",
+        "start": 21.12,
+        "end": 21.36
+      },
+      {
+        "w": "rápido.",
+        "start": 21.429,
+        "end": 22
+      }
+    ],
+    [
+      {
+        "w": "Aquí",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "w": "se",
+        "start": 0.293,
+        "end": 0.4
+      },
+      {
+        "w": "equivoca",
+        "start": 0.427,
+        "end": 0.8
+      },
+      {
+        "w": "mucha",
+        "start": 0.864,
+        "end": 1.2
+      },
+      {
+        "w": "gente.",
+        "start": 1.28,
+        "end": 1.96
+      },
+      {
+        "w": "M.2",
+        "start": 2.1,
+        "end": 2.88
+      },
+      {
+        "w": "es",
+        "start": 3.013,
+        "end": 3.28
+      },
+      {
+        "w": "la",
+        "start": 3.307,
+        "end": 3.36
+      },
+      {
+        "w": "forma,",
+        "start": 3.44,
+        "end": 4.08
+      },
+      {
+        "w": "no",
+        "start": 4.133,
+        "end": 4.24
+      },
+      {
+        "w": "la",
+        "start": 4.293,
+        "end": 4.4
+      },
+      {
+        "w": "tecnología.",
+        "start": 4.448,
+        "end": 5.56
+      },
+      {
+        "w": "Este",
+        "start": 5.648,
+        "end": 6
+      },
+      {
+        "w": "es",
+        "start": 6.053,
+        "end": 6.16
+      },
+      {
+        "w": "SATA,",
+        "start": 6.2,
+        "end": 6.8
+      },
+      {
+        "w": "este",
+        "start": 6.864,
+        "end": 7.12
+      },
+      {
+        "w": "es",
+        "start": 7.2,
+        "end": 7.36
+      },
+      {
+        "w": "NVMe,",
+        "start": 7.467,
+        "end": 8.96
+      },
+      {
+        "w": "y",
+        "start": 9.16,
+        "end": 9.36
+      },
+      {
+        "w": "casi",
+        "start": 9.44,
+        "end": 9.76
+      },
+      {
+        "w": "parecen",
+        "start": 9.808,
+        "end": 10.16
+      },
+      {
+        "w": "gemelos.",
+        "start": 10.22,
+        "end": 10.8
+      },
+      {
+        "w": "La",
+        "start": 11.013,
+        "end": 11.44
+      },
+      {
+        "w": "pista",
+        "start": 11.52,
+        "end": 11.84
+      },
+      {
+        "w": "está",
+        "start": 11.888,
+        "end": 12.08
+      },
+      {
+        "w": "en",
+        "start": 12.107,
+        "end": 12.16
+      },
+      {
+        "w": "el",
+        "start": 12.213,
+        "end": 12.32
+      },
+      {
+        "w": "conector:",
+        "start": 12.36,
+        "end": 13.28
+      },
+      {
+        "w": "la",
+        "start": 13.307,
+        "end": 13.36
+      },
+      {
+        "w": "mayoría",
+        "start": 13.42,
+        "end": 13.84
+      },
+      {
+        "w": "de",
+        "start": 13.867,
+        "end": 13.92
+      },
+      {
+        "w": "los",
+        "start": 13.96,
+        "end": 14.08
+      },
+      {
+        "w": "SATA",
+        "start": 14.12,
+        "end": 14.48
+      },
+      {
+        "w": "tienen",
+        "start": 14.526,
+        "end": 14.8
+      },
+      {
+        "w": "dos",
+        "start": 14.86,
+        "end": 15.04
+      },
+      {
+        "w": "muescas,",
+        "start": 15.08,
+        "end": 15.92
+      },
+      {
+        "w": "y",
+        "start": 15.96,
+        "end": 16
+      },
+      {
+        "w": "los",
+        "start": 16.08,
+        "end": 16.32
+      },
+      {
+        "w": "NVMe,",
+        "start": 16.4,
+        "end": 17.84
+      },
+      {
+        "w": "una.",
+        "start": 17.96,
+        "end": 18.4
+      },
+      {
+        "w": "Pero",
+        "start": 18.544,
+        "end": 19.12
+      },
+      {
+        "w": "hay",
+        "start": 19.14,
+        "end": 19.2
+      },
+      {
+        "w": "placas",
+        "start": 19.248,
+        "end": 19.6
+      },
+      {
+        "w": "que",
+        "start": 19.62,
+        "end": 19.68
+      },
+      {
+        "w": "aceptan",
+        "start": 19.733,
+        "end": 20.08
+      },
+      {
+        "w": "los",
+        "start": 20.12,
+        "end": 20.24
+      },
+      {
+        "w": "dos,",
+        "start": 20.32,
+        "end": 20.8
+      },
+      {
+        "w": "y",
+        "start": 20.84,
+        "end": 20.88
+      },
+      {
+        "w": "otras",
+        "start": 20.947,
+        "end": 21.28
+      },
+      {
+        "w": "solo",
+        "start": 21.36,
+        "end": 21.68
+      },
+      {
+        "w": "uno.",
+        "start": 21.78,
+        "end": 22.16
+      },
+      {
+        "w": "Y",
+        "start": 22.48,
+        "end": 22.8
+      },
+      {
+        "w": "ojo",
+        "start": 22.88,
+        "end": 23.04
+      },
+      {
+        "w": "con",
+        "start": 23.1,
+        "end": 23.28
+      },
+      {
+        "w": "el",
+        "start": 23.307,
+        "end": 23.36
+      },
+      {
+        "w": "largo:",
+        "start": 23.413,
+        "end": 24
+      },
+      {
+        "w": "2280,",
+        "start": 24.053,
+        "end": 25.36
+      },
+      {
+        "w": "2242…",
+        "start": 25.387,
+        "end": 26.88
+      }
+    ],
+    [
+      {
+        "w": "Si",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "ya",
+        "start": 0.16,
+        "end": 0.32
+      },
+      {
+        "w": "estás",
+        "start": 0.36,
+        "end": 0.64
+      },
+      {
+        "w": "pensando",
+        "start": 0.688,
+        "end": 1.12
+      },
+      {
+        "w": "en",
+        "start": 1.173,
+        "end": 1.28
+      },
+      {
+        "w": "cambiar",
+        "start": 1.32,
+        "end": 1.6
+      },
+      {
+        "w": "el",
+        "start": 1.627,
+        "end": 1.68
+      },
+      {
+        "w": "disco,",
+        "start": 1.76,
+        "end": 2.48
+      },
+      {
+        "w": "sigue",
+        "start": 2.533,
+        "end": 2.8
+      },
+      {
+        "w": "a",
+        "start": 2.84,
+        "end": 2.88
+      },
+      {
+        "w": "TanoSoft",
+        "start": 2.92,
+        "end": 3.6
+      },
+      {
+        "w": "antes",
+        "start": 3.68,
+        "end": 4.08
+      },
+      {
+        "w": "de",
+        "start": 4.107,
+        "end": 4.16
+      },
+      {
+        "w": "ir",
+        "start": 4.24,
+        "end": 4.4
+      },
+      {
+        "w": "a",
+        "start": 4.44,
+        "end": 4.48
+      },
+      {
+        "w": "la",
+        "start": 4.507,
+        "end": 4.56
+      },
+      {
+        "w": "tienda.",
+        "start": 4.613,
+        "end": 5.04
+      }
+    ],
+    [
+      {
+        "w": "No",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "tienes",
+        "start": 0.137,
+        "end": 0.48
+      },
+      {
+        "w": "que",
+        "start": 0.5,
+        "end": 0.56
+      },
+      {
+        "w": "adivinar.",
+        "start": 0.6,
+        "end": 1.2
+      },
+      {
+        "w": "Uno:",
+        "start": 1.36,
+        "end": 2.32
+      },
+      {
+        "w": "busca",
+        "start": 2.373,
+        "end": 2.64
+      },
+      {
+        "w": "el",
+        "start": 2.667,
+        "end": 2.72
+      },
+      {
+        "w": "modelo",
+        "start": 2.766,
+        "end": 3.04
+      },
+      {
+        "w": "de",
+        "start": 3.067,
+        "end": 3.12
+      },
+      {
+        "w": "tu",
+        "start": 3.173,
+        "end": 3.28
+      },
+      {
+        "w": "placa",
+        "start": 3.333,
+        "end": 3.68
+      },
+      {
+        "w": "en",
+        "start": 3.76,
+        "end": 3.92
+      },
+      {
+        "w": "Información",
+        "start": 3.977,
+        "end": 4.56
+      },
+      {
+        "w": "del",
+        "start": 4.6,
+        "end": 4.72
+      },
+      {
+        "w": "sistema",
+        "start": 4.79,
+        "end": 5.28
+      },
+      {
+        "w": "de",
+        "start": 5.307,
+        "end": 5.36
+      },
+      {
+        "w": "Windows.",
+        "start": 5.44,
+        "end": 6.08
+      },
+      {
+        "w": "Dos:",
+        "start": 6.26,
+        "end": 6.88
+      },
+      {
+        "w": "entra",
+        "start": 6.96,
+        "end": 7.36
+      },
+      {
+        "w": "a",
+        "start": 7.4,
+        "end": 7.44
+      },
+      {
+        "w": "la",
+        "start": 7.467,
+        "end": 7.52
+      },
+      {
+        "w": "página",
+        "start": 7.577,
+        "end": 7.92
+      },
+      {
+        "w": "oficial",
+        "start": 7.98,
+        "end": 8.4
+      },
+      {
+        "w": "del",
+        "start": 8.44,
+        "end": 8.56
+      },
+      {
+        "w": "fabricante.",
+        "start": 8.617,
+        "end": 9.36
+      },
+      {
+        "w": "Tres:",
+        "start": 9.56,
+        "end": 10.16
+      },
+      {
+        "w": "abre",
+        "start": 10.256,
+        "end": 10.64
+      },
+      {
+        "w": "especificaciones,",
+        "start": 10.696,
+        "end": 11.84
+      },
+      {
+        "w": "almacenamiento.",
+        "start": 11.91,
+        "end": 12.96
+      },
+      {
+        "w": "Cuatro:",
+        "start": 13.147,
+        "end": 14.16
+      },
+      {
+        "w": "mira",
+        "start": 14.2,
+        "end": 14.4
+      },
+      {
+        "w": "si",
+        "start": 14.427,
+        "end": 14.48
+      },
+      {
+        "w": "la",
+        "start": 14.507,
+        "end": 14.56
+      },
+      {
+        "w": "ranura",
+        "start": 14.62,
+        "end": 15.04
+      },
+      {
+        "w": "acepta",
+        "start": 15.12,
+        "end": 15.68
+      },
+      {
+        "w": "SATA,",
+        "start": 15.76,
+        "end": 16.36
+      },
+      {
+        "w": "NVMe",
+        "start": 16.427,
+        "end": 17.52
+      },
+      {
+        "w": "o",
+        "start": 17.64,
+        "end": 17.76
+      },
+      {
+        "w": "los",
+        "start": 17.82,
+        "end": 18
+      },
+      {
+        "w": "dos,",
+        "start": 18.08,
+        "end": 18.64
+      },
+      {
+        "w": "y",
+        "start": 18.68,
+        "end": 18.72
+      },
+      {
+        "w": "qué",
+        "start": 18.78,
+        "end": 18.96
+      },
+      {
+        "w": "PCIe",
+        "start": 19.013,
+        "end": 19.68
+      },
+      {
+        "w": "soporta.",
+        "start": 19.76,
+        "end": 20.72
+      },
+      {
+        "w": "Cinco:",
+        "start": 20.8,
+        "end": 21.28
+      },
+      {
+        "w": "revisa",
+        "start": 21.387,
+        "end": 22
+      },
+      {
+        "w": "los",
+        "start": 22.02,
+        "end": 22.08
+      },
+      {
+        "w": "tamaños",
+        "start": 22.16,
+        "end": 22.64
+      },
+      {
+        "w": "que",
+        "start": 22.68,
+        "end": 22.8
+      },
+      {
+        "w": "admite.",
+        "start": 22.84,
+        "end": 23.36
+      }
+    ],
+    [
+      {
+        "w": "Tres",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "detalles",
+        "start": 0.213,
+        "end": 0.64
+      },
+      {
+        "w": "más.",
+        "start": 0.74,
+        "end": 1.12
+      },
+      {
+        "w": "Un",
+        "start": 1.36,
+        "end": 1.84
+      },
+      {
+        "w": "PCIe",
+        "start": 1.893,
+        "end": 2.56
+      },
+      {
+        "w": "cuatro",
+        "start": 2.606,
+        "end": 2.88
+      },
+      {
+        "w": "en",
+        "start": 3.04,
+        "end": 3.36
+      },
+      {
+        "w": "una",
+        "start": 3.4,
+        "end": 3.52
+      },
+      {
+        "w": "ranura",
+        "start": 3.58,
+        "end": 3.92
+      },
+      {
+        "w": "PCIe",
+        "start": 3.973,
+        "end": 4.48
+      },
+      {
+        "w": "tres",
+        "start": 4.512,
+        "end": 4.64
+      },
+      {
+        "w": "funciona,",
+        "start": 4.72,
+        "end": 5.68
+      },
+      {
+        "w": "pero",
+        "start": 5.712,
+        "end": 5.84
+      },
+      {
+        "w": "a",
+        "start": 5.88,
+        "end": 5.92
+      },
+      {
+        "w": "la",
+        "start": 5.947,
+        "end": 6
+      },
+      {
+        "w": "velocidad",
+        "start": 6.072,
+        "end": 6.72
+      },
+      {
+        "w": "de",
+        "start": 6.773,
+        "end": 6.88
+      },
+      {
+        "w": "la",
+        "start": 6.933,
+        "end": 7.04
+      },
+      {
+        "w": "tres.",
+        "start": 7.136,
+        "end": 7.88
+      },
+      {
+        "w": "Algunos",
+        "start": 8,
+        "end": 8.4
+      },
+      {
+        "w": "NVMe",
+        "start": 8.453,
+        "end": 8.933
+      },
+      {
+        "w": "se",
+        "start": 8.942,
+        "end": 8.96
+      },
+      {
+        "w": "calientan,",
+        "start": 9.02,
+        "end": 9.68
+      },
+      {
+        "w": "y",
+        "start": 9.8,
+        "end": 9.92
+      },
+      {
+        "w": "un",
+        "start": 9.973,
+        "end": 10.08
+      },
+      {
+        "w": "disipador",
+        "start": 10.14,
+        "end": 10.8
+      },
+      {
+        "w": "les",
+        "start": 10.84,
+        "end": 10.96
+      },
+      {
+        "w": "ayuda.",
+        "start": 11.04,
+        "end": 11.52
+      },
+      {
+        "w": "Y",
+        "start": 11.8,
+        "end": 12.08
+      },
+      {
+        "w": "en",
+        "start": 12.133,
+        "end": 12.24
+      },
+      {
+        "w": "varias",
+        "start": 12.286,
+        "end": 12.56
+      },
+      {
+        "w": "placas,",
+        "start": 12.624,
+        "end": 13.12
+      },
+      {
+        "w": "usar",
+        "start": 13.2,
+        "end": 13.52
+      },
+      {
+        "w": "cierta",
+        "start": 13.547,
+        "end": 13.84
+      },
+      {
+        "w": "ranura",
+        "start": 13.9,
+        "end": 14.24
+      },
+      {
+        "w": "M.2",
+        "start": 14.373,
+        "end": 15.36
+      },
+      {
+        "w": "apaga",
+        "start": 15.573,
+        "end": 16.24
+      },
+      {
+        "w": "puertos",
+        "start": 16.32,
+        "end": 16.72
+      },
+      {
+        "w": "SATA.",
+        "start": 16.8,
+        "end": 17.2
+      },
+      {
+        "w": "Todo",
+        "start": 17.312,
+        "end": 17.76
+      },
+      {
+        "w": "eso",
+        "start": 17.82,
+        "end": 18
+      },
+      {
+        "w": "sale",
+        "start": 18.08,
+        "end": 18.4
+      },
+      {
+        "w": "en",
+        "start": 18.427,
+        "end": 18.48
+      },
+      {
+        "w": "el",
+        "start": 18.507,
+        "end": 18.56
+      },
+      {
+        "w": "manual.",
+        "start": 18.629,
+        "end": 19.12
+      }
+    ],
+    [
+      {
+        "w": "Antes",
+        "start": 0,
+        "end": 0.28
+      },
+      {
+        "w": "de",
+        "start": 0.293,
+        "end": 0.32
+      },
+      {
+        "w": "comprar,",
+        "start": 0.38,
+        "end": 1.04
+      },
+      {
+        "w": "tómale",
+        "start": 1.06,
+        "end": 1.36
+      },
+      {
+        "w": "pantallazo",
+        "start": 1.408,
+        "end": 2.08
+      },
+      {
+        "w": "a",
+        "start": 2.24,
+        "end": 2.4
+      },
+      {
+        "w": "esta",
+        "start": 2.464,
+        "end": 2.72
+      },
+      {
+        "w": "lista.",
+        "start": 2.787,
+        "end": 3.28
+      }
+    ],
+    [
+      {
+        "w": "Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "si",
+        "start": 0.133,
+        "end": 0.24
+      },
+      {
+        "w": "tu",
+        "start": 0.267,
+        "end": 0.32
+      },
+      {
+        "w": "negocio",
+        "start": 0.38,
+        "end": 0.8
+      },
+      {
+        "w": "necesita",
+        "start": 0.853,
+        "end": 1.28
+      },
+      {
+        "w": "un",
+        "start": 1.307,
+        "end": 1.36
+      },
+      {
+        "w": "programa",
+        "start": 1.404,
+        "end": 1.76
+      },
+      {
+        "w": "que",
+        "start": 1.8,
+        "end": 1.92
+      },
+      {
+        "w": "funcione",
+        "start": 1.984,
+        "end": 2.48
+      },
+      {
+        "w": "como",
+        "start": 2.56,
+        "end": 2.88
+      },
+      {
+        "w": "tú",
+        "start": 2.96,
+        "end": 3.12
+      },
+      {
+        "w": "trabajas,",
+        "start": 3.2,
+        "end": 4.16
+      },
+      {
+        "w": "en",
+        "start": 4.213,
+        "end": 4.32
+      },
+      {
+        "w": "TanoSoft",
+        "start": 4.4,
+        "end": 5.04
+      },
+      {
+        "w": "te",
+        "start": 5.12,
+        "end": 5.28
+      },
+      {
+        "w": "lo",
+        "start": 5.333,
+        "end": 5.44
+      },
+      {
+        "w": "hacemos",
+        "start": 5.48,
+        "end": 5.92
+      },
+      {
+        "w": "a",
+        "start": 5.96,
+        "end": 6
+      },
+      {
+        "w": "la",
+        "start": 6.027,
+        "end": 6.08
+      },
+      {
+        "w": "medida.",
+        "start": 6.149,
+        "end": 6.64
+      }
+    ],
+    [
+      {
+        "w": "El",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "SSD",
+        "start": 0.16,
+        "end": 0.72
+      },
+      {
+        "w": "correcto",
+        "start": 0.77,
+        "end": 1.28
+      },
+      {
+        "w": "no",
+        "start": 1.413,
+        "end": 1.68
+      },
+      {
+        "w": "es",
+        "start": 1.733,
+        "end": 1.84
+      },
+      {
+        "w": "el",
+        "start": 1.893,
+        "end": 2
+      },
+      {
+        "w": "más",
+        "start": 2.06,
+        "end": 2.24
+      },
+      {
+        "w": "rápido",
+        "start": 2.32,
+        "end": 2.8
+      },
+      {
+        "w": "de",
+        "start": 2.827,
+        "end": 2.88
+      },
+      {
+        "w": "la",
+        "start": 2.907,
+        "end": 2.96
+      },
+      {
+        "w": "vitrina:",
+        "start": 3.02,
+        "end": 4
+      },
+      {
+        "w": "es",
+        "start": 4.053,
+        "end": 4.16
+      },
+      {
+        "w": "el",
+        "start": 4.187,
+        "end": 4.24
+      },
+      {
+        "w": "que",
+        "start": 4.28,
+        "end": 4.4
+      },
+      {
+        "w": "tu",
+        "start": 4.48,
+        "end": 4.64
+      },
+      {
+        "w": "placa",
+        "start": 4.667,
+        "end": 4.96
+      },
+      {
+        "w": "entiende.",
+        "start": 5,
+        "end": 5.52
+      },
+      {
+        "w": "¿Qué",
+        "start": 5.76,
+        "end": 6.08
+      },
+      {
+        "w": "placa",
+        "start": 6.133,
+        "end": 6.4
+      },
+      {
+        "w": "tienes?",
+        "start": 6.469,
+        "end": 6.96
+      },
+      {
+        "w": "Escríbela",
+        "start": 7.12,
+        "end": 7.84
+      },
+      {
+        "w": "en",
+        "start": 7.867,
+        "end": 7.92
+      },
+      {
+        "w": "los",
+        "start": 7.96,
+        "end": 8.08
+      },
+      {
+        "w": "comentarios",
+        "start": 8.14,
+        "end": 8.8
+      },
+      {
+        "w": "y",
+        "start": 8.92,
+        "end": 9.04
+      },
+      {
+        "w": "te",
+        "start": 9.093,
+        "end": 9.2
+      },
+      {
+        "w": "digo",
+        "start": 9.28,
+        "end": 9.64
+      },
+      {
+        "w": "cuál",
+        "start": 9.68,
+        "end": 9.84
+      },
+      {
+        "w": "le",
+        "start": 9.893,
+        "end": 10
+      },
+      {
+        "w": "sirve.",
+        "start": 10.06,
+        "end": 10.48
+      },
+      {
+        "w": "¿Quieres",
+        "start": 10.8,
+        "end": 11.36
+      },
+      {
+        "w": "una",
+        "start": 11.4,
+        "end": 11.52
+      },
+      {
+        "w": "segunda",
+        "start": 11.57,
+        "end": 11.92
+      },
+      {
+        "w": "parte,",
+        "start": 12,
+        "end": 12.6
+      },
+      {
+        "w": "baratos",
+        "start": 12.65,
+        "end": 13.12
+      },
+      {
+        "w": "contra",
+        "start": 13.166,
+        "end": 13.44
+      },
+      {
+        "w": "rápidos?",
+        "start": 13.493,
+        "end": 14.32
+      },
+      {
+        "w": "Pídela",
+        "start": 14.44,
+        "end": 14.88
+      },
+      {
+        "w": "abajo.",
+        "start": 14.96,
+        "end": 15.52
+      }
+    ]
+  ],
+  "voiceId": "uCQe5kObQIjtylU0HL3m"
+}

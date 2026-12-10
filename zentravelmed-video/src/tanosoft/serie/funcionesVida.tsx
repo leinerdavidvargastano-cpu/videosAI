@@ -592,7 +592,7 @@ const Programas: React.FC = () => {
 };
 // Animated logo (the prompt asks for a professional logo animation): the mark spins in, the full logo
 // plate slides up, a light sweep crosses it.
-const LogoAnim: React.FC<{ tagline?: boolean }> = ({ tagline = true }) => {
+export const LogoAnim: React.FC<{ tagline?: boolean }> = ({ tagline = true }) => {
   const f = useCurrentFrame();
   const spin = interpolate(f, [0, 18], [-180, 0], { ...clamp, easing: Easing.out(Easing.back(1.4)) });
   const s = interpolate(f, [0, 18], [0.2, 1], { ...clamp, easing: Easing.out(Easing.back(1.4)) });

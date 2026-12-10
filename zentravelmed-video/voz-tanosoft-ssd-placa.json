@@ -1,0 +1,65 @@
+{
+  "nota": "TanoSoft · No todos los SSD son iguales: ¿cuál soporta tu placa madre? (prompt maestro del usuario, 2026-12-10). Fotos reales del usuario (KC3000, PNY en board MSI, MX500 M.2 SATA, WD Green 2,5) + tipografía + 3D. 3 tipos → la trampa del M.2 (sorpresa: las muescas) → 5 pasos → 3 detalles. Regalo: checklist antes de comprar. Cierre: pregunta de la placa + segunda parte. Ejecuta: npm run voz -- --video tanosoft-ssd-placa",
+  "voz": "uCQe5kObQIjtylU0HL3m",
+  "voz_nombre": "Brian C. - Professional Latin Narrator (voz fija de la serie TanoSoft)",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pantalla": {
+    "ese ese de": "SSD",
+    "eme punto dos": "M.2",
+    "ene ve eme e": "NVMe",
+    "pe ce i e": "PCIe",
+    "sata": "SATA",
+    "SATA": "SATA",
+    "veintidós ochenta": "2280",
+    "veintidós cuarenta y dos": "2242",
+    "veintidós treinta": "2230",
+    "dos punto cinco": "2,5"
+  },
+  "verificacion": "Comprobado el 2026-12-10. M.2 es solo el formato físico; puede ser SATA o PCIe/NVMe y el SATA va a velocidad SATA (Dell KB 000144170 https://www.dell.com/support/kbdoc/en-us/000144170 ; Sandisk https://www.sandisk.com/topics/ssd/types-of-ssds). M.2 SATA suele ser llave B+M (dos muescas) y NVMe x4 llave M (una muesca); no es absoluto, por eso 'la mayoría' (Dell KB; TechRadar/Kingston; confirmado en las fotos del usuario: MX500 M.2 SATA con 2 muescas, KC3000 NVMe con 1). 2280 = 22 mm x 80 mm; existen 2230/2242/2260/2280 (Dell, Sandisk). SATA 6 Gb/s ~560 MB/s, Samsung 870 EVO 560/530 MB/s 'límite de la interfaz SATA' (samsung.com). Kingston KC3000 PCIe 4.0 x4 NVMe M.2 2280, lectura hasta 7.000 MB/s (kingston.com) → 'varias veces más rápido'. PCIe es compatible hacia atrás: un SSD PCIe 4.0 en ranura 3.0 funciona a velocidad 3.0. Algunas placas desactivan puertos SATA al usar ciertas ranuras M.2 (manual ASUS ROG Strix B550-F, foros ROG/ASRock; depende del modelo → 'en varias placas'). Información del sistema de Windows muestra 'Fabricante de la placa base' y 'Producto placa base' (probado en el PC del usuario el 2026-12-10). Arrancar desde NVMe necesita BIOS UEFI (Supermicro FAQ 25061) → solo en la descripción.",
+  "escenas": [
+    {
+      "pieza": "Gancho",
+      "texto": "¡Ojo! Este ese ese de es de los más rápidos… y hay placas donde ni siquiera lo puedes instalar. No todos los ese ese de sirven para tu computador."
+    },
+    {
+      "pieza": "Curiosidad",
+      "texto": "Y hay una pista que se ve a simple vista, sin abrir nada. Ya te la muestro."
+    },
+    {
+      "pieza": "Los 3 tipos",
+      "texto": "Hay tres tipos. Uno: el sata de dos punto cinco pulgadas, con un cable de datos y otro de energía. Dos: el eme punto dos sata. Es pequeño, pero por dentro sigue siendo sata. Tres: el eme punto dos ene ve eme e, que va por pe ce i e y puede ser varias veces más rápido."
+    },
+    {
+      "pieza": "La trampa del M.2",
+      "texto": "Aquí se equivoca mucha gente. Eme punto dos es la forma, no la tecnología. Este es sata, este es ene ve eme e, y casi parecen gemelos. La pista está en el conector: la mayoría de los sata tienen dos muescas, y los ene ve eme e, una. Pero hay placas que aceptan los dos, y otras solo uno. Y ojo con el largo: veintidós ochenta, veintidós cuarenta y dos…"
+    },
+    {
+      "pieza": "Seguir",
+      "texto": "Si ya estás pensando en cambiar el disco, sigue a TanoSoft antes de ir a la tienda."
+    },
+    {
+      "pieza": "Cómo saber",
+      "texto": "No tienes que adivinar. Uno: busca el modelo de tu placa en Información del sistema de Windows. Dos: entra a la página oficial del fabricante. Tres: abre especificaciones, almacenamiento. Cuatro: mira si la ranura acepta sata, ene ve eme e o los dos, y qué pe ce i e soporta. Cinco: revisa los tamaños que admite."
+    },
+    {
+      "pieza": "Detalles",
+      "texto": "Tres detalles más. Un pe ce i e cuatro en una ranura pe ce i e tres funciona, pero a la velocidad de la tres. Algunos ene ve eme e se calientan, y un disipador les ayuda. Y en varias placas, usar cierta ranura eme punto dos apaga puertos sata. Todo eso sale en el manual."
+    },
+    {
+      "pieza": "Regalo",
+      "texto": "Antes de comprar, tómale pantallazo a esta lista."
+    },
+    {
+      "pieza": "Venta",
+      "texto": "Y si tu negocio necesita un programa que funcione como tú trabajas, en TanoSoft te lo hacemos a la medida."
+    },
+    {
+      "pieza": "Cierre",
+      "texto": "El ese ese de correcto no es el más rápido de la vitrina: es el que tu placa entiende. ¿Qué placa tienes? Escríbela en los comentarios y te digo cuál le sirve. ¿Quieres una segunda parte, baratos contra rápidos? Pídela abajo."
+    }
+  ]
+}

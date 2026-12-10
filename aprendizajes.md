@@ -284,3 +284,13 @@ Detalle de cada repo y su revisión en [recursos.md](recursos.md#3d-física-y-ef
 - **PixelFX:** `src/marathon/paseo/pixel.tsx` reproduce el efecto desde su cuadro 0 hasta el actual. La fuente de pixelfx no tiene «¡»: el «ZAS» va sin signos.
 - **Estilo de Lemo Opuscar sin su programa:** se leyó `styles/transit-map/STYLE.md` y se rehízo en SVG dentro de Remotion (papel con ruido, líneas a 0/45/90°, punta que dibuja con halo, cámara con `rotateX` en perspectiva, desenfoque arriba y abajo con `backdropFilter`). Los nombres de estación necesitan ~0,6 G para leerse en el celular.
 - **Duración:** 1.531 caracteres de voz (12 escenas) → **1:33** con el regalo quieto y el aire final.
+
+## No todos los SSD son iguales: ¿cuál soporta tu placa? (TanoSoft, prompt maestro, 2026-12-10)
+
+- **Las fotos del usuario cargan el video:** KC3000 (NVMe), MX500 (M.2 SATA), WD Green (SATA 2,5″) y un PNY en una board MSI. La de PNY traía la marca de agua de otra página abajo a la derecha: se recortó con PIL (`crop((0,0,1919,975))`) antes de usarla.
+- **Un color por tipo en todo el video** (SATA 2,5″ verde, M.2 SATA ámbar, NVMe cian): así la comparación se entiende sin leer.
+- **Zoom a un punto exacto de una foto:** `CropZoom` en `src/tanosoft/serie/ssdPlaca.tsx` agranda la foto y la mueve para que el punto (x %, y %) quede en el centro de la ventana. Escalar con `transform-origin` deja el punto pegado al borde. Las muescas se midieron con un recorte con cuadrícula (PIL) antes de poner los aros: MX500 en (65 %, 15 %) y (86 %, 37 %), KC3000 en (89 %, 37 %).
+- **Ficha técnica sin inventar datos:** se dibuja una ficha con el sello «EJEMPLO» y la voz dice «en varias placas» o «la mayoría». Lo que varía según el modelo nunca se presenta como regla.
+- **Información del sistema** (`msinfo32`) en español muestra «Fabricante de la placa base» y «Producto placa base». Se comprobó en el PC con `msinfo32 /report archivo.txt /categories +SystemSummary`. En portátiles puede salir un nombre interno (aquí `Godiva_RTU`).
+- **La voz de Brian es lenta para textos técnicos:** 2.146 caracteres daban 2:25. Se recortó a ~1.700 y se regeneraron solo esas escenas (`npm run voz -- --video tanosoft-ssd-placa 3 4 6 7 10`).
+- **Revisar con hojas de contacto:** `node scripts/cuadros.mjs … cada:45 0.3` y luego pegar 20 cuadros por hoja con PIL. Así salieron textos tapados por los subtítulos (todo lo importante va por encima de y ≈ 1450) y una regla que se salía de la pantalla.

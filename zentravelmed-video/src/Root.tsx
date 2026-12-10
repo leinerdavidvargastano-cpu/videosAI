@@ -63,6 +63,7 @@ import { MiniGitDos, TanoGitDos } from "./tanosoft/serie/git";
 import { MiniReact, TanoReact } from "./tanosoft/serie/react";
 import { MiniFunciones, TanoFunciones } from "./tanosoft/serie/funciones";
 import { MiniFuncionesVida, TanoFuncionesVida } from "./tanosoft/serie/funcionesVida";
+import { MiniSsdPlaca, TanoSsdPlaca } from "./tanosoft/serie/ssdPlaca";
 import { EdayInsumos, MiniEdayInsumos } from "./edaycopy/insumos";
 import { EdayErrores, MiniEdayErrores } from "./edaycopy/errores";
 import { EdayExtintor, MiniEdayExtintor } from "./edaycopy/extintor";
@@ -201,6 +202,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="TanoSoft-React" component={withCover(TanoReact.Component, MiniReact)} width={1080} height={1920} fps={30} durationInFrames={TanoReact.total} />
       <Composition id="TanoSoft-Funciones" component={withCover(TanoFunciones.Component, MiniFunciones)} width={1080} height={1920} fps={30} durationInFrames={TanoFunciones.total} />
       <Composition id="TanoSoft-FuncionesVida" component={withCover(TanoFuncionesVida.Component, MiniFuncionesVida)} width={1080} height={1920} fps={30} durationInFrames={TanoFuncionesVida.total} />
+      <Composition id="TanoSoft-SsdPlaca" component={withCover(TanoSsdPlaca.Component, MiniSsdPlaca)} width={1080} height={1920} fps={30} durationInFrames={TanoSsdPlaca.total} />
       <Composition id="TanoSoft-GTA6" component={withCover(TanoGta6.Component, MiniGta6)} width={1080} height={1920} fps={30} durationInFrames={TanoGta6.total} />
       <Composition id="EdayCopy-Insumos" component={withCover(EdayInsumos.Component, MiniEdayInsumos)} width={1080} height={1920} fps={30} durationInFrames={EdayInsumos.total} />
       <Composition id="EdayCopy-Errores" component={withCover(EdayErrores.Component, MiniEdayErrores)} width={1080} height={1920} fps={30} durationInFrames={EdayErrores.total} />
@@ -258,6 +260,7 @@ export const RemotionRoot: React.FC = () => {
         <Still id="Miniatura-React" component={MiniReact} width={1080} height={1920} />
         <Still id="Miniatura-Funciones" component={MiniFunciones} width={1080} height={1920} />
         <Still id="Miniatura-FuncionesVida" component={MiniFuncionesVida} width={1080} height={1920} />
+        <Still id="Miniatura-SsdPlaca" component={MiniSsdPlaca} width={1080} height={1920} />
         <Still id="Miniatura-GTA6" component={MiniGta6} width={1080} height={1920} />
         <Still id="Miniatura-Logos" component={MiniLogos} width={1080} height={1920} />
       </Folder>

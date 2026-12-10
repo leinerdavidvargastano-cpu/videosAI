@@ -84,3 +84,13 @@ Reglas: no prometer rendimiento en juegos ni en apps sin pruebas; no inventar pr
 **Dirección:** papel recortado y stop-motion, editor de código real, ejemplos funcionales, al menos 5 transiciones y ambientes distintos (escritorio, cafetería, oficina, estudio tecnológico).
 **Reglas:** React es una biblioteca de JavaScript (no un lenguaje), componentes reutilizables, distinguir bien Props y State, `useState` como ejemplo, código funcional y coherente con la animación, no inventar características.
 **Guion:** `zentravelmed-video/GUION-TANOSOFT-REACT.md`.
+
+## 2026-12-10 · TanoSoft · No todas las memorias SSD son iguales: ¿cuál soporta tu placa madre?
+
+**Formato:** TikTok, Reels y Facebook, 90–120 s. Educativo, tecnológico y dinámico.
+**Estilo:** fotos y videos reales de SSD, placas y componentes + animaciones 2D/3D de conectores y circuitos; acercamientos a puertos y ranuras; transiciones rápidas y zooms; gráficos animados para comparar; personajes 3D explicativos sin perder lo profesional; marca de agua TanoSoft todo el video; logo animado al final.
+**Escenas:** 1 gancho (0–8 s, SSD en la mesa, uno no encaja; «NO TODOS LOS SSD SON IGUALES») → 2 tipos (SATA 2,5″, M.2 SATA, M.2 NVMe; «SATA y NVMe no son lo mismo») → 3 el error común (M.2 es formato físico, no compatibilidad universal; tamaños 2230/2242/2260/2280) → 4 cómo saber qué soporta tu placa (7 pasos: modelo exacto, web oficial, especificaciones, ranuras M.2, SATA/NVMe/ambos, PCIe 3.0/4.0/5.0, tamaños y límites; ficha animada de ejemplo sin inventar una placa real) → 5 otros detalles (PCIe 4.0 en ranura 3.0 limitado, no comprar solo por MB/s, disipador, ranuras compartidas que apagan SATA, arranque BIOS/UEFI) → 6 cierre (SSD bien instalado, encendido rápido; pregunta «¿Sabes qué modelo de placa madre tienes?»; CTA guardar, like, seguir y pedir segunda parte de SSD económicos vs alto rendimiento).
+**Precisión obligatoria:** verificar con documentación oficial (ASUS, MSI, Gigabyte, ASRock, Samsung); no inventar velocidades ni compatibilidades; no decir que todo M.2 es NVMe ni que toda ranura M.2 acepta los dos; separar formato físico, interfaz, protocolo y generación PCIe.
+**Mensaje central:** no compres un SSD por su velocidad o apariencia; primero comprueba que sea compatible con tu placa.
+**Recursos del usuario:** `OneDrive\Desktop\videos\tanosoft\videos\ssd` (4 fotos: Kingston KC3000 NVMe, PNY NVMe instalado en board MSI con marca de agua Tech Critter, Crucial MX500 M.2 SATA, WD Green SATA 2,5″).
+Guion: `zentravelmed-video/GUION-TANOSOFT-SSD-PLACA.md`.
