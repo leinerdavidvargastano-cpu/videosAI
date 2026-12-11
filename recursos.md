@@ -192,3 +192,14 @@ Pedido por el usuario: revisar e instalar Blender MCP, three.js, React Three Rap
 - **Licencia:** MIT. La fuente Patch Pixel de la galería es de Patch y **no** se puede usar.
 - **Instalación:** no está en npm (el nombre `pixelfx` no existe allí), así que va desde GitHub fijada: `npm install github:patch-gg/pixelfx#5294518…`. La skill está en `~/.claude/skills/pixelfx` y la copia con herramientas en `C:\Users\eduar\pixelfx`. Prueba: `node tools/render.mjs fire/torch` hizo su hoja de contactos.
 - **Para qué sirve:** efectos de videojuego retro para los videos de programación de TanoSoft (una explosión cuando falla el código, monedas cuando se vende, rayos y golpes en los cortes) y para la serie de curiosidades sobre videojuegos. Con paleta propia se pinta con los colores de cada marca.
+
+## Open Generative AI (2026-12-10)
+- Repo: https://github.com/Anil-matcha/Open-Generative-AI (MIT), commit b00e826, versión 2.1.0. Instalado en `C:\Users\eduar\open-generative-ai` (fuera de este repo, con `npm run setup`).
+- Instalación (2026-12-10): terminó bien (1032 paquetes, 69 archivos compilados). npm avisa de 55 vulnerabilidades en dependencias (3 críticas): úsalo solo en tu PC, no lo publiques como servidor.
+- Qué es: un estudio de imagen, video, audio y lip sync con IA (app de escritorio Electron o web Next.js).
+- **Ojo, no es gratis para video:** los modelos en la nube (Kling, Veo, Seedance, Wan, lip sync…) se pagan con créditos de **MuAPI** y piden su clave (se guarda solo en el navegador). Lo «gratis» es el código y los modelos locales.
+- **Modelos locales:**
+  - Imágenes con sd.cpp (SD 1.5, SDXL, Z-Image; se descargan desde la app, 2–7 GB cada uno). En este PC corren en CPU (gráficos Intel, 16 GB de RAM): lentos pero funcionan. Z-Image necesita ~16 GB, mejor SD 1.5.
+  - Video local con Wan2GP: **no funciona en este PC**, necesita tarjeta NVIDIA (CUDA) de 8 GB o más.
+- Cómo abrirlo: `cd C:\Users\eduar\open-generative-ai` y luego `npm run electron:dev` (escritorio, recomendado para modelos locales) o `npm run dev` (web en http://localhost:3000).
+- Para TanoSoft: sirve como alternativa a Higgsfield si se compran créditos de MuAPI (comparar precios por segundo antes); para imágenes de fondo o pruebas, los modelos locales son gratis.
