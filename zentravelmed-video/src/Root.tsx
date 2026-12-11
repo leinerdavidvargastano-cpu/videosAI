@@ -66,7 +66,7 @@ import { MiniFuncionesVida, TanoFuncionesVida } from "./tanosoft/serie/funciones
 import { MiniSsdPlaca, TanoSsdPlaca } from "./tanosoft/serie/ssdPlaca";
 import { MiniIntel, TanoIntel } from "./tanosoft/serie/intel";
 import { MiniTanix, TanoTanix } from "./tanosoft/serie/tanix";
-import { MiniTanixHabla, TANIX_HABLA_TOTAL, TanixHabla } from "./tanosoft/serie/tanixHabla";
+import { MiniTanixHabla, TANIX_HABLA_TOTAL, TanixFondo, TanixHabla } from "./tanosoft/serie/tanixHabla";
 import { EdayInsumos, MiniEdayInsumos } from "./edaycopy/insumos";
 import { EdayErrores, MiniEdayErrores } from "./edaycopy/errores";
 import { EdayExtintor, MiniEdayExtintor } from "./edaycopy/extintor";
@@ -270,6 +270,7 @@ export const RemotionRoot: React.FC = () => {
         <Still id="Miniatura-Intel" component={MiniIntel} width={1080} height={1920} />
         <Still id="Miniatura-Tanix" component={MiniTanix} width={1080} height={1920} />
         <Still id="Miniatura-TanixHabla" component={MiniTanixHabla} width={1080} height={1920} />
+        <Still id="TanixFondo" component={TanixFondo} width={1080} height={1920} defaultProps={{ fondo: "calle" as const }} />
         <Still id="Miniatura-GTA6" component={MiniGta6} width={1080} height={1920} />
         <Still id="Miniatura-Logos" component={MiniLogos} width={1080} height={1920} />
       </Folder>

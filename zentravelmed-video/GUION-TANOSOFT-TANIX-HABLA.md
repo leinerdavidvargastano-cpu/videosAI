@@ -25,3 +25,9 @@ moviéndose), boca que habla, 30 s, corriendo y hablando. Animación elegida: ri
 ¿Cuál es el error más raro que te ha pasado con tu computador? Te leo en los comentarios 👇
 Software a la medida para tu negocio: tanosoft.onrender.com
 #TanoSoft #TANIX #programacion #curiosidades #bug #historiadelacomputacion #pixelart
+
+## Versión 2 (2026-12-11): con las poses nuevas
+El usuario vio el rig poco fluido. Higgsfield no fue posible (sin créditos) y la IA gratis de Hugging Face (Wan2.2-S2V) tardaba demasiado, así que pidió hacerlo con las imágenes.
+- TANIX usa las 22 poses de la hoja nueva («Hoja de stickers del personaje TanoSoft.png», fondo transparente) en `public/tanix/v2/`.
+- La pose cambia en palabras clave (lista `CUES` en tanixHabla.tsx): corre, celebra, piensa, se asusta, explica, guiña, se ríe, idea, letrero, señala, pulgar, y al final brazos arriba.
+- Cada cambio entra con un rebote (se aplasta y estira) y mientras habla se balancea con el volumen de la voz.

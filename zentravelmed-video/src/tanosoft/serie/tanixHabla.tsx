@@ -4,7 +4,7 @@
 import React from "react";
 import { Audio } from "@remotion/media";
 import { loadFont as loadPixel } from "@remotion/google-fonts/PixelifySans";
-import { AbsoluteFill, Easing, interpolate, Sequence, staticFile, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Easing, Img, interpolate, Sequence, staticFile, useCurrentFrame } from "remotion";
 import * as butterfly from "pixelfx/fx/critters/butterfly";
 import * as confetti from "pixelfx/fx/ui/confetti";
 import { CommentBubble } from "../../efectos/efectos";
@@ -12,7 +12,6 @@ import { sans } from "../../fonts";
 import { PixelFx } from "../../marathon/paseo/pixel";
 import boca from "../../boca-tanosoft-tanix-habla.json";
 import { clamp, TanoMark } from "../gitgithub";
-import { TanixRig } from "./tanixRig";
 
 const px = loadPixel("normal", { weights: ["700"], subsets: ["latin", "latin-ext"] }).fontFamily;
 const WINE = "#7B1E33";
@@ -25,6 +24,54 @@ const END_HOLD = 45;
 export const TANIX_HABLA_TOTAL = Math.ceil(boca.seconds * FPS) + END_HOLD;
 const openAt = (f: number) => boca.open[f] ?? 0;
 const HOY = Math.round((boca.words.find((w) => w.w.startsWith("Hoy"))?.start ?? 0) * FPS);
+
+// Poses of the user's new sheet (public/tanix/v2, transparent PNGs). The pose changes on cue words;
+// each change pops in with a little squash, and while he talks he bobs with the loudness of the voice.
+const CUES: [string, number][] = [
+  ["¡Espérenme", 19], ["Vengo", 19], ["esto", 15],
+  ["¿Sabías", 11], ["falló", 9], ["Estaba", 6],
+  ["Los", 6], ["así", 13], ["el", 7], ["Hoy", 12],
+  ["Soy", 17], ["¿Cuál", 2], ["Cuéntamelo", 4],
+];
+const POSE_AT: { from: number; pose: number }[] = (() => {
+  const out: { from: number; pose: number }[] = [];
+  let wi = 0;
+  for (const [cue, pose] of CUES) {
+    while (wi < boca.words.length && !boca.words[wi].w.startsWith(cue)) wi++;
+    if (wi >= boca.words.length) break;
+    out.push({ from: Math.max(0, Math.round(boca.words[wi].start * FPS) - 3), pose });
+    wi++;
+  }
+  out[0].from = 0;
+  return out;
+})();
+const END_POSE = 21;
+const poseFor = (f: number) => {
+  if (f >= TANIX_HABLA_TOTAL - END_HOLD) return { pose: END_POSE, since: TANIX_HABLA_TOTAL - END_HOLD };
+  let cur = POSE_AT[0];
+  for (const p of POSE_AT) if (f >= p.from) cur = p;
+  return { pose: cur.pose, since: cur.from };
+};
+
+const Pose: React.FC<{ f: number; x: number; y: number; s?: number; run?: boolean }> = ({ f, x, y, s = 3, run = false }) => {
+  const { pose, since } = poseFor(f);
+  const t = f - since;
+  const pop = Math.exp(-t / 5) * Math.cos(t * 0.8); // 1 → 0, wobbling
+  const sx = 1 - 0.1 * pop;
+  const sy = 1 + 0.1 * pop;
+  const o = openAt(f);
+  const bob = run ? -Math.abs(Math.sin(f / 3)) * 28 : -o * 16 + Math.sin(f / 14) * 3;
+  const tilt = run ? Math.sin(f / 3) * 3 : Math.sin(f / 11) * 1.5 + o * 1.5;
+  return (
+    <div style={{ position: "absolute", left: x, top: y, width: 0, height: 0 }}>
+      <div style={{ position: "absolute", left: -55 * s, top: -8 * s, width: 110 * s, height: 14 * s, borderRadius: "50%", background: "rgba(0,0,0,0.35)", scale: String(1 + bob / 200) }} />
+      <Img
+        src={staticFile(`tanix/v2/pose-${String(pose).padStart(2, "0")}.png`)}
+        style={{ position: "absolute", bottom: -bob, left: 0, translate: "-50% 0", scale: `${s * sx} ${s * sy}`, transformOrigin: "50% 100%", rotate: `${tilt}deg`, imageRendering: "pixelated" }}
+      />
+    </div>
+  );
+};
 
 // Pixel road running towards the camera: stripes come down and grow, buildings slide outwards.
 const Camino: React.FC<{ f: number; speed?: number }> = ({ f, speed = 1 }) => {
@@ -125,7 +172,6 @@ const Whoosh: React.FC<{ at: number }> = ({ at }) => (
 
 export const TanixHabla: React.FC = () => {
   const f = useCurrentFrame();
-  const open = openAt(f);
   const scene = S.filter((s) => f >= s - 6).length - 1; // switch a little before each scene
   const local = f - (S[Math.max(0, scene)] - 6);
   // Scene 0: runs towards the camera, growing. Scene 1: stops in 1947. Scene 2: the log book.
@@ -135,24 +181,24 @@ export const TanixHabla: React.FC = () => {
       {scene <= 0 ? (
         <>
           <Camino f={f} speed={1.4} />
-          <TanixRig frame={f} mode="run" open={open} x={540} y={1500} s={3} speed={1.2} />
+          <Pose f={f} x={interpolate(f, [0, 40], [1250, 540], { ...clamp, easing: Easing.out(Easing.cubic) })} y={1500} run={f < 40 || poseFor(f).pose === 19} />
           <div style={{ position: "absolute", left: 0, right: 0, top: 230, textAlign: "center", fontFamily: px, fontWeight: 700, fontSize: 110, color: "#FFFFFF", textShadow: `8px 8px 0 ${INK}`, rotate: `${Math.sin(f / 3) * 3}deg` }}>¡ESPÉRENME!</div>
         </>
       ) : scene === 1 ? (
         <>
           <Sala1947 f={f} />
           <PixelFx fx={butterfly} x={760} y={600} scale={5} at={S[1] - 40} opts={{ palette: ["#140e08", "#2a1e12", "#4a3622", "#6e5434", "#93774e", "#bfa478", "#e8d8b4"], spots: ["#1a1208", "#3a2a18", "#5a4428", "#8a7048"], seed: 2 }} />
-          <TanixRig frame={f} mode="idle" open={open} x={300} y={1500} s={3} />
+          <Pose f={f} x={320} y={1500} />
         </>
       ) : scene === 2 ? (
         <>
           <Cuaderno f={local} museo={f >= HOY} />
-          <TanixRig frame={f} mode="idle" open={open} x={890} y={1520} s={2} />
+          <Pose f={f} x={890} y={1520} s={2} />
         </>
       ) : (
         <>
           <Camino f={f} speed={1} />
-          <TanixRig frame={f} mode={f > S[3] + 90 ? "idle" : "run"} open={open} x={540} y={1500} s={3} />
+          <Pose f={f} x={540} y={1500} />
           <div style={{ position: "absolute", left: 0, right: 0, top: 170, display: "flex", justifyContent: "center", alignItems: "center", gap: 20 }}>
             <div style={{ background: "#FFFFFF", padding: 12, border: `8px solid ${INK}` }}>
               <TanoMark size={110} />
@@ -180,7 +226,7 @@ export const TanixHabla: React.FC = () => {
 export const MiniTanixHabla: React.FC = () => (
   <AbsoluteFill style={{ background: INK }}>
     <Sala1947 f={0} />
-    <TanixRig frame={0} mode="idle" open={0.8} x={540} y={1760} s={3} />
+    <Img src={staticFile("tanix/v2/pose-09.png")} style={{ position: "absolute", left: 540, bottom: 160, translate: "-50% 0", scale: "3.4", transformOrigin: "50% 100%", imageRendering: "pixelated" }} />
     <div style={{ position: "absolute", left: 0, right: 0, top: 380, textAlign: "center", fontFamily: px, fontWeight: 700, lineHeight: 1.0, textShadow: `8px 8px 0 ${INK}` }}>
       <div style={{ fontSize: 96, color: "#FFFFFF" }}>¿EL PRIMER BUG</div>
       <div style={{ fontSize: 120, color: YEL }}>FUE UN BICHO?</div>
@@ -190,3 +236,7 @@ export const MiniTanixHabla: React.FC = () => (
     </div>
   </AbsoluteFill>
 );
+
+// Backgrounds only, for the first frames sent to the video model.
+export const TanixFondo: React.FC<{ fondo: "calle" | "sala" | "cierre" }> = ({ fondo }) =>
+  fondo === "sala" ? <Sala1947 f={0} /> : <Camino f={fondo === "calle" ? 20 : 50} />;
