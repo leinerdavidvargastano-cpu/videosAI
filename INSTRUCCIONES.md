@@ -69,6 +69,21 @@ La meta es **audiencia**: que la gente vea lo que sea, pero que **se quede viend
 
 **No repetir las mismas palabras de un video a otro** (2026-11-29): la estructura es la misma, pero el gancho, la promesa del regalo, el llamado a seguir, la frase de venta, el anuncio del próximo video y el cierre se dicen cada vez de otra forma. Antes de grabar, comparar el guion con los de los videos anteriores (`voz-*.json`) y cambiar cualquier frase repetida.
 
+## Pilar obligatorio: aprendizaje progresivo, explicado con plastilina (2026-12-11)
+
+Todo video **educativo** de TanoSoft (serie de programación) explica el tema subiendo la dificultad poco a poco, como si se le enseñara a un niño que nunca ha oído de programación. Va dentro del punto 3 (Contenido) de la estructura de arriba; el gancho, la curiosidad, la venta y el cierre se mantienen.
+
+1. **Plastilina:** la idea con plastilina, bloques, juguetes, carritos, cajas u objetos de la casa, sin palabras técnicas. Ejemplo para clases y objetos: «Imagina un molde de plastilina con forma de carro. Con ese mismo molde haces muchos carros de colores distintos. El molde es la clase y cada carrito es un objeto.» En pantalla, TANIX jugando con plastilina en 3D.
+2. **Vida real:** el mismo concepto en una situación cotidiana (una fábrica de carros, una tienda con productos, un restaurante que recibe pedidos, un supermercado que calcula precios).
+3. **Técnico:** el nombre correcto y su definición clara, con diagramas y estructuras.
+4. **Código real:** código que funciona, cada instrucción explicada, marcar qué parte es el concepto, ejecutarlo y mostrar el resultado.
+5. **Más difícil:** TANIX resuelve una situación más compleja con lo aprendido, dentro de un proyecto real.
+6. **Reto para el espectador:** un ejercicio del tema para responder en comentarios; las mejores respuestas pueden salir en el próximo video.
+
+**Reglas:** nunca empezar por lo técnico difícil; no suponer conocimientos previos; una animación para cada explicación; sin infantilizar a TANIX ni el diseño del video; precisión técnica en todos los niveles; no saltarse el código cuando el tema lo permita.
+**Filosofía del usuario:** «Si no puedes explicar un concepto utilizando plastilina, todavía necesitas encontrar una manera más sencilla de enseñarlo.»
+**Duración:** con seis niveles estos videos quedan más largos (~1:30–2:00); cada nivel en pocos planos rápidos, para mantener un corte cada ~2 s.
+
 ## Variedad entre videos (2026-11-29)
 
 Los videos se estaban viendo iguales. Desde ahora:
