@@ -66,6 +66,7 @@ import { MiniFuncionesVida, TanoFuncionesVida } from "./tanosoft/serie/funciones
 import { MiniSsdPlaca, TanoSsdPlaca } from "./tanosoft/serie/ssdPlaca";
 import { MiniIntel, TanoIntel } from "./tanosoft/serie/intel";
 import { MiniTanix, TanoTanix } from "./tanosoft/serie/tanix";
+import { MiniTanixHabla, TANIX_HABLA_TOTAL, TanixHabla } from "./tanosoft/serie/tanixHabla";
 import { EdayInsumos, MiniEdayInsumos } from "./edaycopy/insumos";
 import { EdayErrores, MiniEdayErrores } from "./edaycopy/errores";
 import { EdayExtintor, MiniEdayExtintor } from "./edaycopy/extintor";
@@ -207,6 +208,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="TanoSoft-SsdPlaca" component={withCover(TanoSsdPlaca.Component, MiniSsdPlaca)} width={1080} height={1920} fps={30} durationInFrames={TanoSsdPlaca.total} />
       <Composition id="TanoSoft-Intel" component={withCover(TanoIntel.Component, MiniIntel)} width={1080} height={1920} fps={30} durationInFrames={TanoIntel.total} />
       <Composition id="TanoSoft-Tanix" component={withCover(TanoTanix.Component, MiniTanix)} width={1080} height={1920} fps={30} durationInFrames={TanoTanix.total} />
+      <Composition id="TanoSoft-TanixHabla" component={withCover(TanixHabla, MiniTanixHabla)} width={1080} height={1920} fps={30} durationInFrames={TANIX_HABLA_TOTAL} />
       <Composition id="TanoSoft-GTA6" component={withCover(TanoGta6.Component, MiniGta6)} width={1080} height={1920} fps={30} durationInFrames={TanoGta6.total} />
       <Composition id="EdayCopy-Insumos" component={withCover(EdayInsumos.Component, MiniEdayInsumos)} width={1080} height={1920} fps={30} durationInFrames={EdayInsumos.total} />
       <Composition id="EdayCopy-Errores" component={withCover(EdayErrores.Component, MiniEdayErrores)} width={1080} height={1920} fps={30} durationInFrames={EdayErrores.total} />
@@ -267,6 +269,7 @@ export const RemotionRoot: React.FC = () => {
         <Still id="Miniatura-SsdPlaca" component={MiniSsdPlaca} width={1080} height={1920} />
         <Still id="Miniatura-Intel" component={MiniIntel} width={1080} height={1920} />
         <Still id="Miniatura-Tanix" component={MiniTanix} width={1080} height={1920} />
+        <Still id="Miniatura-TanixHabla" component={MiniTanixHabla} width={1080} height={1920} />
         <Still id="Miniatura-GTA6" component={MiniGta6} width={1080} height={1920} />
         <Still id="Miniatura-Logos" component={MiniLogos} width={1080} height={1920} />
       </Folder>

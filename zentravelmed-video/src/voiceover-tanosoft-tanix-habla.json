@@ -1,0 +1,434 @@
+{
+  "seconds": [
+    4.32,
+    10.48,
+    12,
+    7.84
+  ],
+  "words": [
+    [
+      {
+        "w": "¡Espérenme,",
+        "start": 0,
+        "end": 0.64
+      },
+      {
+        "w": "espérenme!",
+        "start": 0.7,
+        "end": 1.44
+      },
+      {
+        "w": "Vengo",
+        "start": 1.52,
+        "end": 1.76
+      },
+      {
+        "w": "corriendo",
+        "start": 1.82,
+        "end": 2.48
+      },
+      {
+        "w": "porque",
+        "start": 2.514,
+        "end": 2.72
+      },
+      {
+        "w": "esto",
+        "start": 2.8,
+        "end": 3.12
+      },
+      {
+        "w": "te",
+        "start": 3.2,
+        "end": 3.36
+      },
+      {
+        "w": "va",
+        "start": 3.44,
+        "end": 3.6
+      },
+      {
+        "w": "a",
+        "start": 3.64,
+        "end": 3.68
+      },
+      {
+        "w": "encantar.",
+        "start": 3.7,
+        "end": 4.32
+      }
+    ],
+    [
+      {
+        "w": "¿Sabías",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "w": "que",
+        "start": 0.52,
+        "end": 0.64
+      },
+      {
+        "w": "en",
+        "start": 0.693,
+        "end": 0.8
+      },
+      {
+        "w": "1947,",
+        "start": 0.84,
+        "end": 2.72
+      },
+      {
+        "w": "una",
+        "start": 2.76,
+        "end": 2.88
+      },
+      {
+        "w": "computadora",
+        "start": 2.937,
+        "end": 3.52
+      },
+      {
+        "w": "de",
+        "start": 3.573,
+        "end": 3.68
+      },
+      {
+        "w": "Harvard",
+        "start": 3.77,
+        "end": 4.4
+      },
+      {
+        "w": "falló…",
+        "start": 4.464,
+        "end": 5.12
+      },
+      {
+        "w": "por",
+        "start": 5.18,
+        "end": 5.36
+      },
+      {
+        "w": "culpa",
+        "start": 5.44,
+        "end": 5.84
+      },
+      {
+        "w": "de",
+        "start": 5.893,
+        "end": 6
+      },
+      {
+        "w": "una",
+        "start": 6.06,
+        "end": 6.24
+      },
+      {
+        "w": "polilla",
+        "start": 6.32,
+        "end": 6.88
+      },
+      {
+        "w": "de",
+        "start": 6.907,
+        "end": 6.96
+      },
+      {
+        "w": "verdad?",
+        "start": 7.04,
+        "end": 7.68
+      },
+      {
+        "w": "Estaba",
+        "start": 7.82,
+        "end": 8.4
+      },
+      {
+        "w": "atrapada",
+        "start": 8.46,
+        "end": 9.12
+      },
+      {
+        "w": "entre",
+        "start": 9.187,
+        "end": 9.52
+      },
+      {
+        "w": "sus",
+        "start": 9.58,
+        "end": 9.76
+      },
+      {
+        "w": "piezas.",
+        "start": 9.8,
+        "end": 10.48
+      }
+    ],
+    [
+      {
+        "w": "Los",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "ingenieros",
+        "start": 0.213,
+        "end": 0.72
+      },
+      {
+        "w": "ya",
+        "start": 0.747,
+        "end": 0.8
+      },
+      {
+        "w": "les",
+        "start": 0.86,
+        "end": 1.04
+      },
+      {
+        "w": "decían",
+        "start": 1.08,
+        "end": 1.44
+      },
+      {
+        "w": "bug",
+        "start": 1.56,
+        "end": 1.92
+      },
+      {
+        "w": "a",
+        "start": 2.04,
+        "end": 2.16
+      },
+      {
+        "w": "los",
+        "start": 2.22,
+        "end": 2.4
+      },
+      {
+        "w": "fallos,",
+        "start": 2.46,
+        "end": 3.2
+      },
+      {
+        "w": "así",
+        "start": 3.26,
+        "end": 3.44
+      },
+      {
+        "w": "que",
+        "start": 3.48,
+        "end": 3.6
+      },
+      {
+        "w": "la",
+        "start": 3.627,
+        "end": 3.68
+      },
+      {
+        "w": "pegaron",
+        "start": 3.72,
+        "end": 4.08
+      },
+      {
+        "w": "en",
+        "start": 4.133,
+        "end": 4.24
+      },
+      {
+        "w": "su",
+        "start": 4.267,
+        "end": 4.32
+      },
+      {
+        "w": "cuaderno",
+        "start": 4.373,
+        "end": 4.88
+      },
+      {
+        "w": "con",
+        "start": 4.92,
+        "end": 5.04
+      },
+      {
+        "w": "una",
+        "start": 5.1,
+        "end": 5.28
+      },
+      {
+        "w": "nota:",
+        "start": 5.36,
+        "end": 6.16
+      },
+      {
+        "w": "el",
+        "start": 6.24,
+        "end": 6.4
+      },
+      {
+        "w": "primer",
+        "start": 6.457,
+        "end": 6.8
+      },
+      {
+        "w": "bug",
+        "start": 6.9,
+        "end": 7.2
+      },
+      {
+        "w": "real",
+        "start": 7.296,
+        "end": 7.68
+      },
+      {
+        "w": "encontrado.",
+        "start": 7.767,
+        "end": 8.72
+      },
+      {
+        "w": "Hoy",
+        "start": 8.92,
+        "end": 9.52
+      },
+      {
+        "w": "ese",
+        "start": 9.64,
+        "end": 10
+      },
+      {
+        "w": "cuaderno",
+        "start": 10.053,
+        "end": 10.64
+      },
+      {
+        "w": "está",
+        "start": 10.752,
+        "end": 11.2
+      },
+      {
+        "w": "en",
+        "start": 11.253,
+        "end": 11.36
+      },
+      {
+        "w": "un",
+        "start": 11.387,
+        "end": 11.44
+      },
+      {
+        "w": "museo.",
+        "start": 11.52,
+        "end": 12
+      }
+    ],
+    [
+      {
+        "w": "Soy",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "TANIX,",
+        "start": 0.24,
+        "end": 0.96
+      },
+      {
+        "w": "de",
+        "start": 0.987,
+        "end": 1.04
+      },
+      {
+        "w": "TanoSoft.",
+        "start": 1.08,
+        "end": 1.76
+      },
+      {
+        "w": "¿Cuál",
+        "start": 2,
+        "end": 2.4
+      },
+      {
+        "w": "es",
+        "start": 2.453,
+        "end": 2.56
+      },
+      {
+        "w": "el",
+        "start": 2.587,
+        "end": 2.64
+      },
+      {
+        "w": "error",
+        "start": 2.707,
+        "end": 3.04
+      },
+      {
+        "w": "más",
+        "start": 3.12,
+        "end": 3.36
+      },
+      {
+        "w": "raro",
+        "start": 3.44,
+        "end": 3.76
+      },
+      {
+        "w": "que",
+        "start": 3.78,
+        "end": 3.84
+      },
+      {
+        "w": "te",
+        "start": 3.893,
+        "end": 4
+      },
+      {
+        "w": "ha",
+        "start": 4.08,
+        "end": 4.24
+      },
+      {
+        "w": "pasado",
+        "start": 4.274,
+        "end": 4.48
+      },
+      {
+        "w": "con",
+        "start": 4.52,
+        "end": 4.64
+      },
+      {
+        "w": "tu",
+        "start": 4.667,
+        "end": 4.72
+      },
+      {
+        "w": "computador?",
+        "start": 4.789,
+        "end": 5.92
+      },
+      {
+        "w": "Cuéntamelo",
+        "start": 5.947,
+        "end": 6.48
+      },
+      {
+        "w": "en",
+        "start": 6.56,
+        "end": 6.72
+      },
+      {
+        "w": "los",
+        "start": 6.76,
+        "end": 6.88
+      },
+      {
+        "w": "comentarios.",
+        "start": 6.947,
+        "end": 7.84
+      }
+    ]
+  ],
+  "voiceId": "uCQe5kObQIjtylU0HL3m"
+}

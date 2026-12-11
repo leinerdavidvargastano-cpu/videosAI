@@ -312,3 +312,10 @@ Detalle de cada repo y su revisión en [recursos.md](recursos.md#3d-física-y-ef
 - **PixelFX con texto en inglés:** `ui/level-up` («LEVEL UP!») y `ui/achievement` («ACHIEVEMENT UNLOCKED») escriben en inglés: no se usan. Sirvieron `scifi/warp-in` (con paleta vinotinto), `ui/confetti`, `ui/coin-collect`, `pickups/chest-open`, `pickups/power-star`, `status/confused` y `ui/exclamation`.
 - **Foto que se vuelve píxeles:** un `<canvas>` del tamaño de la celda (de 600 a 28) dibuja la foto con `drawImage` y se agranda con `pixelated`; la imagen se carga con `delayRender`.
 - **Marcas ajenas:** solo sus colores en dos bloques y el nombre escrito, sin logos (decisión del usuario).
+
+## TANIX corriendo y hablando: rig cuadro por cuadro y boca sincronizada (TanoSoft, 2026-12-10)
+- **Borde blanco del recorte:** la hoja trae un contorno gris claro por fuera de la línea negra. Se quita pelando hasta 4 veces los píxeles claros y poco saturados (mín. canal > 100, diferencia < 40) que tocan lo transparente. Los originales quedan en `public/tanix/orig/`.
+- **Rig en código, no imágenes que se mueven:** la pose de pie se corta en cabeza, torso, brazos y piernas sobre el mismo lienzo (`public/tanix/rig/`) y cada cuadro se dibuja de nuevo en un canvas al tamaño del sprite con `imageSmoothingEnabled = false`, luego se amplía con `image-rendering: pixelated`. Así TANIX no cambia y el movimiento sale fluido a 30 cuadros.
+- **Carrera de frente:** zancada de 16 cuadros; la pierna que sube se acorta (escala vertical), el cuerpo rebota dos veces por zancada, la cabeza va un poco atrasada, y el brazo que va adelante se acorta (escorzo). Rotar los brazos mucho de frente se ve raro: mejor poco giro + escorzo.
+- **Boca:** se borra la sonrisa con la piel de la barbilla (`head-nomouth.png`) y se dibuja una elipse píxel a píxel con dientes y lengua. La apertura sale del volumen de la voz en cada cuadro (`scripts/boca.py`), no de un seno: así abre y cierra con las sílabas.
+- **Ojo con repetir temas:** ya había un video de «¿Por qué le decimos bug?». Antes de escribir un texto, buscar el tema en `estilos.md`.

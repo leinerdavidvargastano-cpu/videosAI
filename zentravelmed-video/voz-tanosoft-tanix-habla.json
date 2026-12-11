@@ -1,0 +1,20 @@
+{
+  "nota": "TanoSoft · TANIX corriendo y hablando (30 s, rig cuadro por cuadro con boca sincronizada). Curiosidad: la polilla de 1947 en la Harvard Mark II. Texto escrito por Claude a pedido del usuario. Ejecuta: npm run voz -- --video tanosoft-tanix-habla",
+  "voz": "uCQe5kObQIjtylU0HL3m",
+  "voz_nombre": "Brian C. - Professional Latin Narrator (voz de TANIX)",
+  "modelo": "eleven_v3",
+  "ajustes": { "stability": 0.5 },
+  "timestamps": true,
+  "pantalla": {
+    "Tánix": "TANIX",
+    "bag": "bug",
+    "mil novecientos cuarenta y siete": "1947"
+  },
+  "verificacion": "9 de septiembre de 1947: el equipo de la Harvard Mark II encontró una polilla atrapada en el relé 70 del panel F, la pegó en el cuaderno de registro con la nota 'First actual case of bug being found'. El cuaderno con la polilla está en el Museo Nacional de Historia Estadounidense (Smithsonian, objeto NMAH 334663). La palabra 'bug' para fallos ya se usaba antes (por eso la nota es una broma); no se afirma quién la encontró. Fuentes: si.edu/object/log-book-computer-bug:nmah_334663; computerhistory.org/tdih/September/9; daily.jstor.org/the-bug-in-the-computer-bug-story.",
+  "escenas": [
+    { "pieza": "Llegada", "texto": "¡Espérenme, espérenme! Vengo corriendo porque esto te va a encantar." },
+    { "pieza": "Dato", "texto": "¿Sabías que en mil novecientos cuarenta y siete, una computadora de Harvard falló… por culpa de una polilla de verdad? Estaba atrapada entre sus piezas." },
+    { "pieza": "Remate", "texto": "Los ingenieros ya les decían bag a los fallos, así que la pegaron en su cuaderno con una nota: el primer bag real encontrado. Hoy ese cuaderno está en un museo." },
+    { "pieza": "Cierre", "texto": "Soy Tánix, de TanoSoft. ¿Cuál es el error más raro que te ha pasado con tu computador? Cuéntamelo en los comentarios." }
+  ]
+}
