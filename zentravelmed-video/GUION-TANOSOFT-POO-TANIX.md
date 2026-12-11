@@ -1,10 +1,11 @@
-# TanoSoft · TANIX y el problema del código desordenado: ¿por qué nació la POO? — HECHO (1:49, 2026-12-11)
+# TanoSoft · TANIX y el problema del código desordenado: ¿por qué nació la POO? — HECHO (1:50, 2026-12-11, con gancho)
 
 Prompt maestro del usuario (2026-12-11), guardado en `prompts/README.md`. Reemplaza el guion anterior de POO (GUION-TANOSOFT-POO.md), pero conserva el «molde de galletas» que se prometió en el video de funciones.
 Voz: Brian (TANIX dice todo, también la narración). Duración estimada: ~1:45 (≈1.560 caracteres de voz).
 
 | # | Escena | Voz de TANIX | En pantalla |
 |---|---|---|---|
+| 0 | Gancho (0–4 s, agregado después a pedido del usuario) | «¿Tu código ya parece un plato de espaguetis? A mí me pasó… y así descubrí por qué nació la POO.» | código desordenado subiendo, líneas de colores que se enredan como espaguetis en «plato», título «¿POR QUÉ NACIÓ LA POO?» y TANIX asustado |
 | 1 | El encargo (0–10 s) | «¡Fácil! Voy a crear un programa para administrar todo esto.» | TANIX en su escritorio con el portátil; notificación holográfica con sonido: «¡TANIX, necesitamos un sistema para administrar nuestra tienda de tecnología!»; fotos reales de una tienda de computadores (vendedor, clientes, productos, caja) en cortes rápidos |
 | 2 | Comienzan los problemas (10–25 s) | «¡Un momento! ¿Dónde estaba el código de los clientes? ¿Y ahora qué pasó con los productos? ¡Esto se está volviendo un desastre!» | llegan las tareas una por una (agregar clientes, registrar productos, vendedores, ventas, inventarios) y cada una llena la pantalla de código repetido y enredado; TANIX pensando → sorprendido → enojado |
 | 3 | El descubrimiento (25–45 s) | «Y aquí está el problema que muchos programadores han tenido al desarrollar proyectos grandes: ¿cómo organizar toda esa información y los comportamientos sin convertir el código en un caos? En los años sesenta, en Noruega, ese problema hizo nacer Simula, el lenguaje que trajo las clases y los objetos. Así nació una de las soluciones más importantes: la Programación Orientada a Objetos, o POO.» | bombillo digital; mapa de Noruega y «Simula 67» en una ficha de época; el código desordenado vuela y se ordena en bloques |

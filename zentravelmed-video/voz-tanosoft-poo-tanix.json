@@ -3,18 +3,52 @@
   "voz": "uCQe5kObQIjtylU0HL3m",
   "voz_nombre": "Brian C. - Professional Latin Narrator (voz de TANIX)",
   "modelo": "eleven_v3",
-  "ajustes": { "stability": 0.5 },
+  "ajustes": {
+    "stability": 0.5
+  },
   "timestamps": true,
-  "pantalla": { "Tánix": "TANIX", "pe o o": "POO", "Simula sesenta y siete": "Simula 67" },
+  "pantalla": {
+    "Tánix": "TANIX",
+    "pe o o": "POO",
+    "Simula sesenta y siete": "Simula 67"
+  },
   "verificacion": "Simula I y Simula 67: Centro Noruego de Computación (Oslo), años sesenta, Ole-Johan Dahl y Kristen Nygaard; Simula 67 introdujo clases, subclases y herencia; Premio Turing 2001. Fuentes: en.wikipedia.org/wiki/Simula; britannica.com/biography/Ole-Johan-Dahl; mn.uio.no (The birth of Simula). No se afirma 'primer lenguaje orientado a objetos'.",
   "escenas": [
-    { "pieza": "El encargo", "texto": "¡Fácil! Voy a crear un programa para administrar todo esto." },
-    { "pieza": "Los problemas", "texto": "¡Un momento! ¿Dónde estaba el código de los clientes? ¿Y ahora qué pasó con los productos? ¡Esto se está volviendo un desastre!" },
-    { "pieza": "El descubrimiento", "texto": "Y aquí está el problema que muchos programadores han tenido al desarrollar proyectos grandes: ¿cómo organizar toda esa información y los comportamientos sin convertir el código en un caos? En los años sesenta, en Noruega, ese problema hizo nacer Simula, el lenguaje que trajo las clases y los objetos. Así nació una de las soluciones más importantes: la Programación Orientada a Objetos, o POO." },
-    { "pieza": "El ejemplo", "texto": "¡Ahora sí! En lugar de manejar todo por separado, puedo crear clases y objetos. Una clase es como un molde de galletas. La clase Producto tiene nombre, precio, marca y referencia, y sabe mostrar su información, actualizar su precio y consultarse. ¡Mira! Puedo crear muchos productos utilizando una misma plantilla, pero cada uno tendrá sus propios datos." },
-    { "pieza": "Los cuatro pilares", "texto": "La POO tiene cuatro pilares. Encapsulamiento: como un cajero, usas los botones sin tocar el dinero por dentro. Herencia: un portátil hereda todo de un computador y le suma su batería. Polimorfismo: pagar funciona distinto con efectivo o con tarjeta. Abstracción: manejas un carro sin ver el motor." },
-    { "pieza": "Venta", "texto": "Así organizamos en TanoSoft los sistemas a la medida que creamos para negocios como esta tienda." },
-    { "pieza": "Reto", "texto": "¡Problema resuelto! Pero ahora necesito tu ayuda con algo. Si tuvieras que crear una clase llamada Bicicleta, ¿qué atributos y métodos le pondrías?" },
-    { "pieza": "Cierre", "texto": "Déjalo en los comentarios: las mejores respuestas pueden aparecer en nuestro próximo episodio. Dale like y sigue a TanoSoft para seguir resolviendo desafíos de programación conmigo." }
+    {
+      "pieza": "Gancho",
+      "texto": "¿Tu código ya parece un plato de espaguetis? A mí me pasó… y así descubrí por qué nació la POO."
+    },
+    {
+      "pieza": "El encargo",
+      "texto": "¡Fácil! Voy a crear un programa para administrar todo esto."
+    },
+    {
+      "pieza": "Los problemas",
+      "texto": "¡Un momento! ¿Dónde estaba el código de los clientes? ¿Y ahora qué pasó con los productos? ¡Esto se está volviendo un desastre!"
+    },
+    {
+      "pieza": "El descubrimiento",
+      "texto": "Y aquí está el problema que muchos programadores han tenido al desarrollar proyectos grandes: ¿cómo organizar toda esa información y los comportamientos sin convertir el código en un caos? En los años sesenta, en Noruega, ese problema hizo nacer Simula, el lenguaje que trajo las clases y los objetos. Así nació una de las soluciones más importantes: la Programación Orientada a Objetos, o POO."
+    },
+    {
+      "pieza": "El ejemplo",
+      "texto": "¡Ahora sí! En lugar de manejar todo por separado, puedo crear clases y objetos. Una clase es como un molde de galletas. La clase Producto tiene nombre, precio, marca y referencia, y sabe mostrar su información, actualizar su precio y consultarse. ¡Mira! Puedo crear muchos productos utilizando una misma plantilla, pero cada uno tendrá sus propios datos."
+    },
+    {
+      "pieza": "Los cuatro pilares",
+      "texto": "La POO tiene cuatro pilares. Encapsulamiento: como un cajero, usas los botones sin tocar el dinero por dentro. Herencia: un portátil hereda todo de un computador y le suma su batería. Polimorfismo: pagar funciona distinto con efectivo o con tarjeta. Abstracción: manejas un carro sin ver el motor."
+    },
+    {
+      "pieza": "Venta",
+      "texto": "Así organizamos en TanoSoft los sistemas a la medida que creamos para negocios como esta tienda."
+    },
+    {
+      "pieza": "Reto",
+      "texto": "¡Problema resuelto! Pero ahora necesito tu ayuda con algo. Si tuvieras que crear una clase llamada Bicicleta, ¿qué atributos y métodos le pondrías?"
+    },
+    {
+      "pieza": "Cierre",
+      "texto": "Déjalo en los comentarios: las mejores respuestas pueden aparecer en nuestro próximo episodio. Dale like y sigue a TanoSoft para seguir resolviendo desafíos de programación conmigo."
+    }
   ]
 }

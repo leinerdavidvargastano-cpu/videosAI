@@ -42,6 +42,8 @@ const cue = (() => {
 
 // ---- timeline (all cue words in the order they are spoken) ----
 const T = {
+  plato: cue("plato"),
+  asi: cue("así"),
   facil: cue("¡Fácil"),
   momento: cue("¡Un"),
   donde: cue("¿Dónde"),
@@ -78,7 +80,7 @@ const T = {
 };
 
 const POSES: [number, number][] = [
-  [0, 5], [T.facil, 4], [T.momento, 9], [T.donde, 11], [T.yahora, 8], [T.esto, 10],
+  [0, 9], [T.asi - 6, 5], [T.facil, 4], [T.momento, 9], [T.donde, 11], [T.yahora, 8], [T.esto, 10],
   [T.aqui, 12], [T.como, 11], [T.sesenta, 6], [T.simula, 13], [T.poo, 15],
   [T.ahora, 4], [T.galletas, 7], [T.producto, 6], [T.mira, 2],
   [T.pilares, 6], [T.encap, 3], [T.herencia, 8], [T.poli, 13], [T.abstra, 11],
@@ -219,21 +221,51 @@ const Bike: React.FC<{ f: number; color?: string }> = ({ f, color = CYAN }) => (
 
 // ---- the shots ----
 type Shot = { from: number; draw: (f: number) => React.ReactNode };
+const N0 = T.asi - 6; // the job notification lands on "y así descubrí…"
+const SPAGHETTI = Array.from({ length: 9 }, (_, i) => {
+  const pts = Array.from({ length: 7 }, (_, k) => `${(k * 190 + i * 37) % 1180 - 50},${180 + ((i * 211 + k * 397) % 1150)}`);
+  return { d: `M ${pts[0]} C ${pts.slice(1, 4).join(" ")} S ${pts.slice(4, 6).join(" ")}`, c: [YEL, PINK, CYAN, "#F3C07A"][i % 4] };
+});
 const SHOTS: Shot[] = [
   {
-    from: 0, // the job arrives at his desk
+    from: 0, // hook: spaghetti code, he is shocked, the question of the episode
+    draw: (f) => {
+      const shake = Math.sin(f * 2.1) * (f < 12 ? 10 : 3);
+      return (
+        <>
+          <AbsoluteFill style={{ background: "#0D1117" }} />
+          <div style={{ position: "absolute", left: 30, top: 150 - ((f * 6) % 400), right: 30, opacity: 0.5, translate: `${shake}px 0` }}>
+            <Code lines={[...MESSY, ...MESSY, ...MESSY]} size={30} highlight={(l) => (l.includes("venta") ? PINK : l.includes("cliente") ? YEL : undefined)} />
+          </div>
+          <svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
+            {SPAGHETTI.map((sp, i) => {
+              const k = interpolate(f, [T.plato - 8 + i * 2, T.plato + 14 + i * 2], [0, 1], clamp);
+              return <path key={i} d={sp.d} pathLength={1} strokeDasharray="1 1" strokeDashoffset={1 - k} fill="none" stroke={sp.c} strokeWidth={14} strokeLinecap="round" opacity={0.85} />;
+            })}
+          </svg>
+          <div style={{ position: "absolute", left: 0, right: 0, top: 170, textAlign: "center", fontFamily: px, fontWeight: 700, lineHeight: 1.0, textShadow: `8px 8px 0 ${INK}` }}>
+            <div style={{ fontSize: 96, color: "#FFFFFF" }}>¿POR QUÉ NACIÓ</div>
+            <div style={{ fontSize: 190, color: YEL, scale: String(1 + 0.06 * Math.exp(-Math.max(0, f - T.plato) / 6)) }}>LA POO?</div>
+          </div>
+          <Tanix f={f} x={540} y={1560} s={3} />
+        </>
+      );
+    },
+  },
+  {
+    from: N0, // the job arrives at his desk
     draw: (f) => (
       <>
-        <Foto src="escritorio.jpg" f={f} at={0} dark={0.55} blur={3} />
-        <Panel f={f} at={18} x={70} y={230} w={940} h={330} color={PINK}>
+        <Foto src="escritorio.jpg" f={f} at={N0} dark={0.55} blur={3} />
+        <Panel f={f} at={N0 + 4} x={70} y={230} w={940} h={330} color={PINK}>
           <div style={{ padding: "26px 34px", fontFamily: px, fontWeight: 700, color: "#FFFFFF" }}>
             <div style={{ fontSize: 34, color: PINK }}>NUEVO MENSAJE DE LA TIENDA</div>
             <div style={{ fontSize: 54, lineHeight: 1.12, marginTop: 14 }}>¡TANIX, necesitamos un sistema para administrar nuestra tienda de tecnología!</div>
           </div>
         </Panel>
-        {f >= 70 ? (
-          <div style={{ position: "absolute", left: 90, top: 620, width: 520, height: 360, border: `8px solid #FFFFFF`, boxShadow: `12px 12px 0 ${INK}`, rotate: "-4deg", overflow: "hidden", scale: String(pop(f, 70)) }}>
-            <Img src={staticFile(f < 110 ? "poo/tienda1.jpg" : "poo/tienda3.jpg")} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+        {f >= N0 + 40 ? (
+          <div style={{ position: "absolute", left: 90, top: 620, width: 520, height: 360, border: `8px solid #FFFFFF`, boxShadow: `12px 12px 0 ${INK}`, rotate: "-4deg", overflow: "hidden", scale: String(pop(f, N0 + 40)) }}>
+            <Img src={staticFile(f < N0 + 75 ? "poo/tienda1.jpg" : "poo/tienda3.jpg")} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
           </div>
         ) : null}
         <Tanix f={f} x={760} y={1520} s={2.75} />
@@ -669,7 +701,8 @@ export const TanixPoo: React.FC = () => {
       </div>
       <Audio src={staticFile("voiceover/tanosoft-poo-tanix/voz.wav")} />
       <Audio src={staticFile("music/funky.mp3")} volume={(fr) => interpolate(fr, [0, 20, TANIX_POO_TOTAL - 50, TANIX_POO_TOTAL], [0, 0.11, 0.11, 0], clamp)} />
-      <Sfx at={16} src="notify_1.wav" volume={0.45} />
+      <Sfx at={N0 + 2} src="notify_1.wav" volume={0.45} />
+      <Sfx at={T.plato} src="glitch_1.wav" volume={0.3} />
       {CUTS.map((c) => <Sfx key={c} at={c - 2} src="whoosh_1.wav" volume={0.18} />)}
       <Sfx at={T.esto} src="glitch_1.wav" volume={0.4} />
       <Sfx at={T.aqui} src="pop_1.wav" volume={0.35} />

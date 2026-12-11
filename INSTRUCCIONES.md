@@ -54,7 +54,7 @@ La meta es **audiencia**: que la gente vea lo que sea, pero que **se quede viend
 
 ## Estructura de cada video (misma sintaxis, palabras distintas)
 
-1. **Gancho** (2–3 s) del banco `ganchos.md`: lista con número («las 5 cosas… la cuarta te va a volar la cabeza»), «¿cuál es la diferencia…?», «si vas a hacer X, mira este video», etc.
+1. **Gancho** (2–3 s, con voz desde el primer segundo: nunca silencio ni una escena muda al inicio, aunque el prompt maestro empiece así; 2026-12-11) del banco `ganchos.md`: lista con número («las 5 cosas… la cuarta te va a volar la cabeza»), «¿cuál es la diferencia…?», «si vas a hacer X, mira este video», etc.
 2. **Curiosidad que se resuelve al final** en los primeros ~8 s (2026-12-06; reemplaza a «quédate hasta el final, te tengo un regalo», que suena raro). Nunca pedir que se queden ni anunciar «un regalo»: se deja una pregunta abierta, y el regalo llega al final como sorpresa. Ejemplos (cambiar las palabras en cada video):
    - «Y lo más raro de esta historia no es eso… ya vas a ver.»
    - «Hay un truco que casi nadie usa, y te lo muestro antes de terminar.»

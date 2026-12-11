@@ -84,6 +84,7 @@ Frases de venta ya usadas: Funciones → «Una función hace el trabajo una vez 
 | En 1977, un radiotelescopio captó una señal procedente del espacio… Fue tan extraña que alguien escribió una sola palabra junto a ella: ¡Wow! (texto del usuario) | TanoSoft · La señal Wow! |
 | Imagina que estás programando y, después de horas de trabajo, haces un cambio que daña absolutamente todo. ¿Y si pudieras regresar a una versión anterior? (texto del usuario) | TanoSoft · Git y GitHub, los dos aliados |
 | ¿Cómo logra una página web cambiar de contenido, actualizar un contador y responder a tus clics sin recargar toda la página? (texto del usuario) | TanoSoft · React |
+| ¿Tu código ya parece un plato de espaguetis? A mí me pasó… y así descubrí por qué nació la POO. | TanoSoft · ¿Por qué nació la POO? (TANIX) |
 | ¿Copias y pegas el mismo código una y otra vez? Hay una forma de escribirlo una vez y usarlo siempre: las funciones. | TanoSoft · Las funciones |
 | ¿Sabías que preparar un café, usar un ascensor y pagar en el supermercado tienen algo en común con la programación? | TanoSoft · Las funciones en la vida cotidiana |
 | ¿Impresora o fotocopiadora? Si elegís mal, terminás pagando de más en cada hoja. | EdayCopy · Impresora |
