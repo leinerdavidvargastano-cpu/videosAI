@@ -1,0 +1,1904 @@
+{
+  "seconds": [
+    11.04,
+    29.92,
+    3.12,
+    24.96,
+    30.24,
+    24.72,
+    21.28,
+    12.32,
+    10.48
+  ],
+  "words": [
+    [
+      {
+        "w": "Si",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "HTML",
+        "start": 0.32,
+        "end": 0.96
+      },
+      {
+        "w": "y",
+        "start": 1.04,
+        "end": 1.12
+      },
+      {
+        "w": "CSS",
+        "start": 1.3,
+        "end": 1.84
+      },
+      {
+        "w": "sirven",
+        "start": 1.92,
+        "end": 2.32
+      },
+      {
+        "w": "para",
+        "start": 2.352,
+        "end": 2.48
+      },
+      {
+        "w": "crear",
+        "start": 2.547,
+        "end": 2.88
+      },
+      {
+        "w": "páginas",
+        "start": 2.96,
+        "end": 3.44
+      },
+      {
+        "w": "web,",
+        "start": 3.52,
+        "end": 4.16
+      },
+      {
+        "w": "¿por",
+        "start": 4.2,
+        "end": 4.32
+      },
+      {
+        "w": "qué",
+        "start": 4.36,
+        "end": 4.48
+      },
+      {
+        "w": "los",
+        "start": 4.52,
+        "end": 4.64
+      },
+      {
+        "w": "programadores",
+        "start": 4.68,
+        "end": 5.36
+      },
+      {
+        "w": "usan",
+        "start": 5.413,
+        "end": 5.68
+      },
+      {
+        "w": "React",
+        "start": 5.787,
+        "end": 6.24
+      },
+      {
+        "w": "y",
+        "start": 6.32,
+        "end": 6.4
+      },
+      {
+        "w": "Next.js?",
+        "start": 6.48,
+        "end": 7.64
+      },
+      {
+        "w": "¿Acaso",
+        "start": 7.78,
+        "end": 8.32
+      },
+      {
+        "w": "HTML",
+        "start": 8.496,
+        "end": 9.2
+      },
+      {
+        "w": "y",
+        "start": 9.24,
+        "end": 9.28
+      },
+      {
+        "w": "CSS",
+        "start": 9.48,
+        "end": 10.08
+      },
+      {
+        "w": "ya",
+        "start": 10.16,
+        "end": 10.32
+      },
+      {
+        "w": "no",
+        "start": 10.347,
+        "end": 10.4
+      },
+      {
+        "w": "sirven?",
+        "start": 10.46,
+        "end": 11.04
+      }
+    ],
+    [
+      {
+        "w": "Me",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "llegó",
+        "start": 0.128,
+        "end": 0.4
+      },
+      {
+        "w": "un",
+        "start": 0.427,
+        "end": 0.48
+      },
+      {
+        "w": "encargo:",
+        "start": 0.52,
+        "end": 1.36
+      },
+      {
+        "w": "una",
+        "start": 1.4,
+        "end": 1.52
+      },
+      {
+        "w": "tienda",
+        "start": 1.6,
+        "end": 1.92
+      },
+      {
+        "w": "virtual",
+        "start": 1.97,
+        "end": 2.32
+      },
+      {
+        "w": "con",
+        "start": 2.38,
+        "end": 2.56
+      },
+      {
+        "w": "cientos",
+        "start": 2.6,
+        "end": 2.96
+      },
+      {
+        "w": "de",
+        "start": 2.987,
+        "end": 3.04
+      },
+      {
+        "w": "productos,",
+        "start": 3.104,
+        "end": 3.92
+      },
+      {
+        "w": "usuarios,",
+        "start": 3.982,
+        "end": 4.64
+      },
+      {
+        "w": "carrito",
+        "start": 4.68,
+        "end": 5.2
+      },
+      {
+        "w": "y",
+        "start": 5.36,
+        "end": 5.52
+      },
+      {
+        "w": "muchas",
+        "start": 5.6,
+        "end": 6.08
+      },
+      {
+        "w": "páginas.",
+        "start": 6.133,
+        "end": 7
+      },
+      {
+        "w": "La",
+        "start": 7.093,
+        "end": 7.28
+      },
+      {
+        "w": "hice",
+        "start": 7.32,
+        "end": 7.52
+      },
+      {
+        "w": "con",
+        "start": 7.56,
+        "end": 7.68
+      },
+      {
+        "w": "HTML,",
+        "start": 7.84,
+        "end": 8.72
+      },
+      {
+        "w": "CSS",
+        "start": 8.9,
+        "end": 9.44
+      },
+      {
+        "w": "y",
+        "start": 9.56,
+        "end": 9.68
+      },
+      {
+        "w": "JavaScript,",
+        "start": 9.76,
+        "end": 10.971
+      },
+      {
+        "w": "página",
+        "start": 11.029,
+        "end": 11.32
+      },
+      {
+        "w": "por",
+        "start": 11.36,
+        "end": 11.566
+      },
+      {
+        "w": "página,",
+        "start": 11.634,
+        "end": 12.28
+      },
+      {
+        "w": "copiando",
+        "start": 12.4,
+        "end": 12.64
+      },
+      {
+        "w": "el",
+        "start": 12.667,
+        "end": 12.72
+      },
+      {
+        "w": "menú",
+        "start": 12.76,
+        "end": 13.2
+      },
+      {
+        "w": "en",
+        "start": 13.28,
+        "end": 13.44
+      },
+      {
+        "w": "cada",
+        "start": 13.504,
+        "end": 13.76
+      },
+      {
+        "w": "una.",
+        "start": 13.84,
+        "end": 14.16
+      },
+      {
+        "w": "Un",
+        "start": 14.4,
+        "end": 14.88
+      },
+      {
+        "w": "día",
+        "start": 14.96,
+        "end": 15.2
+      },
+      {
+        "w": "cambié",
+        "start": 15.28,
+        "end": 15.68
+      },
+      {
+        "w": "el",
+        "start": 15.707,
+        "end": 15.76
+      },
+      {
+        "w": "menú…",
+        "start": 15.82,
+        "end": 16.56
+      },
+      {
+        "w": "en",
+        "start": 16.64,
+        "end": 16.8
+      },
+      {
+        "w": "una",
+        "start": 16.86,
+        "end": 17.04
+      },
+      {
+        "w": "sola",
+        "start": 17.104,
+        "end": 17.36
+      },
+      {
+        "w": "página.",
+        "start": 17.429,
+        "end": 17.92
+      },
+      {
+        "w": "¡Espera!",
+        "start": 18.08,
+        "end": 18.8
+      },
+      {
+        "w": "Si",
+        "start": 18.907,
+        "end": 19.12
+      },
+      {
+        "w": "está",
+        "start": 19.168,
+        "end": 19.36
+      },
+      {
+        "w": "en",
+        "start": 19.413,
+        "end": 19.52
+      },
+      {
+        "w": "veinte",
+        "start": 19.547,
+        "end": 19.76
+      },
+      {
+        "w": "páginas,",
+        "start": 19.84,
+        "end": 20.401
+      },
+      {
+        "w": "¿lo",
+        "start": 20.52,
+        "end": 20.72
+      },
+      {
+        "w": "corrijo",
+        "start": 20.78,
+        "end": 21.36
+      },
+      {
+        "w": "veinte",
+        "start": 21.44,
+        "end": 21.84
+      },
+      {
+        "w": "veces?",
+        "start": 21.92,
+        "end": 22.4
+      },
+      {
+        "w": "Ojo:",
+        "start": 22.72,
+        "end": 23.36
+      },
+      {
+        "w": "el",
+        "start": 23.467,
+        "end": 23.68
+      },
+      {
+        "w": "problema",
+        "start": 23.742,
+        "end": 24.24
+      },
+      {
+        "w": "no",
+        "start": 24.293,
+        "end": 24.4
+      },
+      {
+        "w": "era",
+        "start": 24.46,
+        "end": 24.64
+      },
+      {
+        "w": "HTML",
+        "start": 24.816,
+        "end": 25.52
+      },
+      {
+        "w": "ni",
+        "start": 25.627,
+        "end": 25.84
+      },
+      {
+        "w": "CSS,",
+        "start": 26.02,
+        "end": 26.96
+      },
+      {
+        "w": "sino",
+        "start": 27.024,
+        "end": 27.28
+      },
+      {
+        "w": "cómo",
+        "start": 27.344,
+        "end": 27.6
+      },
+      {
+        "w": "organizaba",
+        "start": 27.65,
+        "end": 28.32
+      },
+      {
+        "w": "un",
+        "start": 28.427,
+        "end": 28.64
+      },
+      {
+        "w": "proyecto",
+        "start": 28.711,
+        "end": 29.28
+      },
+      {
+        "w": "tan",
+        "start": 29.32,
+        "end": 29.44
+      },
+      {
+        "w": "grande.",
+        "start": 29.497,
+        "end": 29.92
+      }
+    ],
+    [
+      {
+        "w": "La",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "respuesta",
+        "start": 0.136,
+        "end": 0.64
+      },
+      {
+        "w": "empieza",
+        "start": 0.7,
+        "end": 1.2
+      },
+      {
+        "w": "con",
+        "start": 1.28,
+        "end": 1.52
+      },
+      {
+        "w": "una",
+        "start": 1.58,
+        "end": 1.76
+      },
+      {
+        "w": "casa",
+        "start": 1.84,
+        "end": 2.16
+      },
+      {
+        "w": "de",
+        "start": 2.213,
+        "end": 2.32
+      },
+      {
+        "w": "plastilina.",
+        "start": 2.36,
+        "end": 3.12
+      }
+    ],
+    [
+      {
+        "w": "Imagina",
+        "start": 0,
+        "end": 0.56
+      },
+      {
+        "w": "que",
+        "start": 0.6,
+        "end": 0.72
+      },
+      {
+        "w": "construyes",
+        "start": 0.777,
+        "end": 1.52
+      },
+      {
+        "w": "una",
+        "start": 1.6,
+        "end": 1.84
+      },
+      {
+        "w": "casa",
+        "start": 1.904,
+        "end": 2.16
+      },
+      {
+        "w": "con",
+        "start": 2.2,
+        "end": 2.32
+      },
+      {
+        "w": "plastilina.",
+        "start": 2.373,
+        "end": 3.04
+      },
+      {
+        "w": "HTML",
+        "start": 3.328,
+        "end": 4.48
+      },
+      {
+        "w": "es",
+        "start": 4.587,
+        "end": 4.8
+      },
+      {
+        "w": "la",
+        "start": 4.853,
+        "end": 4.96
+      },
+      {
+        "w": "estructura:",
+        "start": 5.01,
+        "end": 5.92
+      },
+      {
+        "w": "las",
+        "start": 5.96,
+        "end": 6.08
+      },
+      {
+        "w": "paredes,",
+        "start": 6.147,
+        "end": 6.88
+      },
+      {
+        "w": "la",
+        "start": 6.933,
+        "end": 7.04
+      },
+      {
+        "w": "puerta,",
+        "start": 7.093,
+        "end": 7.76
+      },
+      {
+        "w": "las",
+        "start": 7.82,
+        "end": 8
+      },
+      {
+        "w": "ventanas.",
+        "start": 8.048,
+        "end": 9.4
+      },
+      {
+        "w": "CSS",
+        "start": 9.57,
+        "end": 10.08
+      },
+      {
+        "w": "es",
+        "start": 10.187,
+        "end": 10.4
+      },
+      {
+        "w": "la",
+        "start": 10.427,
+        "end": 10.48
+      },
+      {
+        "w": "decoración:",
+        "start": 10.533,
+        "end": 11.68
+      },
+      {
+        "w": "los",
+        "start": 11.72,
+        "end": 11.84
+      },
+      {
+        "w": "colores,",
+        "start": 11.9,
+        "end": 12.64
+      },
+      {
+        "w": "los",
+        "start": 12.68,
+        "end": 12.8
+      },
+      {
+        "w": "tamaños",
+        "start": 12.84,
+        "end": 13.52
+      },
+      {
+        "w": "y",
+        "start": 13.64,
+        "end": 13.76
+      },
+      {
+        "w": "dónde",
+        "start": 13.813,
+        "end": 14.08
+      },
+      {
+        "w": "va",
+        "start": 14.133,
+        "end": 14.24
+      },
+      {
+        "w": "cada",
+        "start": 14.336,
+        "end": 14.72
+      },
+      {
+        "w": "cosa.",
+        "start": 14.8,
+        "end": 15.28
+      },
+      {
+        "w": "Y",
+        "start": 15.52,
+        "end": 15.76
+      },
+      {
+        "w": "JavaScript",
+        "start": 15.84,
+        "end": 16.56
+      },
+      {
+        "w": "hace",
+        "start": 16.64,
+        "end": 16.96
+      },
+      {
+        "w": "que",
+        "start": 16.98,
+        "end": 17.04
+      },
+      {
+        "w": "las",
+        "start": 17.08,
+        "end": 17.2
+      },
+      {
+        "w": "cosas",
+        "start": 17.28,
+        "end": 17.68
+      },
+      {
+        "w": "pasen:",
+        "start": 17.74,
+        "end": 18.64
+      },
+      {
+        "w": "abrir",
+        "start": 18.693,
+        "end": 18.96
+      },
+      {
+        "w": "la",
+        "start": 19.013,
+        "end": 19.12
+      },
+      {
+        "w": "puerta,",
+        "start": 19.173,
+        "end": 19.76
+      },
+      {
+        "w": "prender",
+        "start": 19.8,
+        "end": 20.16
+      },
+      {
+        "w": "la",
+        "start": 20.187,
+        "end": 20.24
+      },
+      {
+        "w": "luz,",
+        "start": 20.36,
+        "end": 20.88
+      },
+      {
+        "w": "que",
+        "start": 20.92,
+        "end": 21.04
+      },
+      {
+        "w": "un",
+        "start": 21.093,
+        "end": 21.2
+      },
+      {
+        "w": "botón",
+        "start": 21.26,
+        "end": 21.6
+      },
+      {
+        "w": "responda.",
+        "start": 21.66,
+        "end": 22.24
+      },
+      {
+        "w": "¡Así",
+        "start": 22.44,
+        "end": 22.96
+      },
+      {
+        "w": "funciona",
+        "start": 23.022,
+        "end": 23.52
+      },
+      {
+        "w": "una",
+        "start": 23.62,
+        "end": 23.92
+      },
+      {
+        "w": "página",
+        "start": 24,
+        "end": 24.48
+      },
+      {
+        "w": "web!",
+        "start": 24.58,
+        "end": 24.96
+      }
+    ],
+    [
+      {
+        "w": "Pero",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "mi",
+        "start": 0.213,
+        "end": 0.32
+      },
+      {
+        "w": "tienda",
+        "start": 0.373,
+        "end": 0.72
+      },
+      {
+        "w": "tiene",
+        "start": 0.76,
+        "end": 0.96
+      },
+      {
+        "w": "cientos",
+        "start": 1.08,
+        "end": 1.52
+      },
+      {
+        "w": "de",
+        "start": 1.547,
+        "end": 1.6
+      },
+      {
+        "w": "botones,",
+        "start": 1.66,
+        "end": 2.4
+      },
+      {
+        "w": "tarjetas",
+        "start": 2.44,
+        "end": 3.04
+      },
+      {
+        "w": "y",
+        "start": 3.12,
+        "end": 3.2
+      },
+      {
+        "w": "menús.",
+        "start": 3.26,
+        "end": 3.84
+      },
+      {
+        "w": "Piensa",
+        "start": 4.053,
+        "end": 4.72
+      },
+      {
+        "w": "en",
+        "start": 4.747,
+        "end": 4.8
+      },
+      {
+        "w": "una",
+        "start": 4.84,
+        "end": 4.96
+      },
+      {
+        "w": "ficha",
+        "start": 5.024,
+        "end": 5.36
+      },
+      {
+        "w": "de",
+        "start": 5.387,
+        "end": 5.44
+      },
+      {
+        "w": "LEGO:",
+        "start": 5.52,
+        "end": 6.16
+      },
+      {
+        "w": "la",
+        "start": 6.213,
+        "end": 6.32
+      },
+      {
+        "w": "haces",
+        "start": 6.36,
+        "end": 6.64
+      },
+      {
+        "w": "una",
+        "start": 6.68,
+        "end": 6.8
+      },
+      {
+        "w": "vez",
+        "start": 6.9,
+        "end": 7.2
+      },
+      {
+        "w": "y",
+        "start": 7.32,
+        "end": 7.44
+      },
+      {
+        "w": "la",
+        "start": 7.493,
+        "end": 7.6
+      },
+      {
+        "w": "usas",
+        "start": 7.68,
+        "end": 7.92
+      },
+      {
+        "w": "siempre.",
+        "start": 7.98,
+        "end": 8.48
+      },
+      {
+        "w": "React",
+        "start": 8.72,
+        "end": 9.52
+      },
+      {
+        "w": "es",
+        "start": 9.627,
+        "end": 9.84
+      },
+      {
+        "w": "una",
+        "start": 9.88,
+        "end": 10
+      },
+      {
+        "w": "biblioteca",
+        "start": 10.053,
+        "end": 10.72
+      },
+      {
+        "w": "de",
+        "start": 10.747,
+        "end": 10.8
+      },
+      {
+        "w": "JavaScript",
+        "start": 10.88,
+        "end": 11.52
+      },
+      {
+        "w": "para",
+        "start": 11.568,
+        "end": 11.76
+      },
+      {
+        "w": "construir",
+        "start": 11.817,
+        "end": 12.24
+      },
+      {
+        "w": "interfaces",
+        "start": 12.298,
+        "end": 12.88
+      },
+      {
+        "w": "con",
+        "start": 12.92,
+        "end": 13.04
+      },
+      {
+        "w": "componentes",
+        "start": 13.104,
+        "end": 13.84
+      },
+      {
+        "w": "reutilizables,",
+        "start": 13.947,
+        "end": 15.28
+      },
+      {
+        "w": "como",
+        "start": 15.312,
+        "end": 15.44
+      },
+      {
+        "w": "un",
+        "start": 15.493,
+        "end": 15.6
+      },
+      {
+        "w": "botón,",
+        "start": 15.66,
+        "end": 16.32
+      },
+      {
+        "w": "un",
+        "start": 16.347,
+        "end": 16.4
+      },
+      {
+        "w": "menú",
+        "start": 16.46,
+        "end": 16.8
+      },
+      {
+        "w": "o",
+        "start": 17,
+        "end": 17.2
+      },
+      {
+        "w": "la",
+        "start": 17.253,
+        "end": 17.36
+      },
+      {
+        "w": "tarjeta",
+        "start": 17.42,
+        "end": 17.84
+      },
+      {
+        "w": "de",
+        "start": 17.893,
+        "end": 18
+      },
+      {
+        "w": "un",
+        "start": 18.027,
+        "end": 18.08
+      },
+      {
+        "w": "producto.",
+        "start": 18.151,
+        "end": 18.8
+      },
+      {
+        "w": "La",
+        "start": 19.013,
+        "end": 19.44
+      },
+      {
+        "w": "función",
+        "start": 19.5,
+        "end": 19.92
+      },
+      {
+        "w": "Saludo",
+        "start": 20,
+        "end": 20.56
+      },
+      {
+        "w": "devuelve",
+        "start": 20.631,
+        "end": 21.2
+      },
+      {
+        "w": "un",
+        "start": 21.227,
+        "end": 21.28
+      },
+      {
+        "w": "título;",
+        "start": 21.349,
+        "end": 22.16
+      },
+      {
+        "w": "la",
+        "start": 22.187,
+        "end": 22.24
+      },
+      {
+        "w": "uso",
+        "start": 22.3,
+        "end": 22.48
+      },
+      {
+        "w": "como",
+        "start": 22.528,
+        "end": 22.72
+      },
+      {
+        "w": "etiqueta",
+        "start": 22.773,
+        "end": 23.28
+      },
+      {
+        "w": "tres",
+        "start": 23.344,
+        "end": 23.6
+      },
+      {
+        "w": "veces,",
+        "start": 23.68,
+        "end": 24.2
+      },
+      {
+        "w": "y",
+        "start": 24.26,
+        "end": 24.32
+      },
+      {
+        "w": "sale",
+        "start": 24.384,
+        "end": 24.64
+      },
+      {
+        "w": "tres",
+        "start": 24.72,
+        "end": 25.04
+      },
+      {
+        "w": "veces.",
+        "start": 25.12,
+        "end": 25.6
+      },
+      {
+        "w": "Y",
+        "start": 25.84,
+        "end": 26.08
+      },
+      {
+        "w": "si",
+        "start": 26.133,
+        "end": 26.24
+      },
+      {
+        "w": "arreglo",
+        "start": 26.28,
+        "end": 26.56
+      },
+      {
+        "w": "el",
+        "start": 26.587,
+        "end": 26.64
+      },
+      {
+        "w": "menú",
+        "start": 26.7,
+        "end": 26.96
+      },
+      {
+        "w": "en",
+        "start": 27.04,
+        "end": 27.2
+      },
+      {
+        "w": "su",
+        "start": 27.253,
+        "end": 27.36
+      },
+      {
+        "w": "componente,",
+        "start": 27.418,
+        "end": 28.32
+      },
+      {
+        "w": "se",
+        "start": 28.373,
+        "end": 28.48
+      },
+      {
+        "w": "arregla",
+        "start": 28.507,
+        "end": 28.8
+      },
+      {
+        "w": "en",
+        "start": 28.827,
+        "end": 28.88
+      },
+      {
+        "w": "todas",
+        "start": 28.96,
+        "end": 29.36
+      },
+      {
+        "w": "las",
+        "start": 29.4,
+        "end": 29.52
+      },
+      {
+        "w": "páginas.",
+        "start": 29.573,
+        "end": 30.24
+      }
+    ],
+    [
+      {
+        "w": "Pero",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "w": "una",
+        "start": 0.3,
+        "end": 0.48
+      },
+      {
+        "w": "tienda",
+        "start": 0.533,
+        "end": 0.8
+      },
+      {
+        "w": "completa",
+        "start": 0.862,
+        "end": 1.36
+      },
+      {
+        "w": "necesita",
+        "start": 1.422,
+        "end": 1.92
+      },
+      {
+        "w": "páginas,",
+        "start": 2.027,
+        "end": 2.8
+      },
+      {
+        "w": "navegación,",
+        "start": 2.853,
+        "end": 3.6
+      },
+      {
+        "w": "datos",
+        "start": 3.747,
+        "end": 4.48
+      },
+      {
+        "w": "y",
+        "start": 4.6,
+        "end": 4.72
+      },
+      {
+        "w": "contenido",
+        "start": 4.776,
+        "end": 5.28
+      },
+      {
+        "w": "preparado",
+        "start": 5.349,
+        "end": 5.92
+      },
+      {
+        "w": "en",
+        "start": 5.947,
+        "end": 6
+      },
+      {
+        "w": "el",
+        "start": 6.027,
+        "end": 6.08
+      },
+      {
+        "w": "servidor.",
+        "start": 6.151,
+        "end": 6.8
+      },
+      {
+        "w": "Ahí",
+        "start": 7.04,
+        "end": 7.6
+      },
+      {
+        "w": "entra",
+        "start": 7.68,
+        "end": 8.08
+      },
+      {
+        "w": "Next.js,",
+        "start": 8.24,
+        "end": 9.76
+      },
+      {
+        "w": "un",
+        "start": 9.84,
+        "end": 10
+      },
+      {
+        "w": "framework",
+        "start": 10.072,
+        "end": 10.72
+      },
+      {
+        "w": "construido",
+        "start": 10.777,
+        "end": 11.44
+      },
+      {
+        "w": "sobre",
+        "start": 11.493,
+        "end": 11.76
+      },
+      {
+        "w": "React.",
+        "start": 11.84,
+        "end": 12.4
+      },
+      {
+        "w": "Con",
+        "start": 12.54,
+        "end": 12.96
+      },
+      {
+        "w": "una",
+        "start": 13,
+        "end": 13.12
+      },
+      {
+        "w": "biblioteca,",
+        "start": 13.173,
+        "end": 14.08
+      },
+      {
+        "w": "tú",
+        "start": 14.107,
+        "end": 14.16
+      },
+      {
+        "w": "decides",
+        "start": 14.23,
+        "end": 14.72
+      },
+      {
+        "w": "cómo",
+        "start": 14.784,
+        "end": 15.04
+      },
+      {
+        "w": "organizar",
+        "start": 15.093,
+        "end": 15.6
+      },
+      {
+        "w": "todo;",
+        "start": 15.664,
+        "end": 16.32
+      },
+      {
+        "w": "un",
+        "start": 16.373,
+        "end": 16.48
+      },
+      {
+        "w": "framework",
+        "start": 16.536,
+        "end": 17.04
+      },
+      {
+        "w": "te",
+        "start": 17.173,
+        "end": 17.44
+      },
+      {
+        "w": "da",
+        "start": 17.493,
+        "end": 17.6
+      },
+      {
+        "w": "la",
+        "start": 17.653,
+        "end": 17.76
+      },
+      {
+        "w": "estructura.",
+        "start": 17.8,
+        "end": 18.48
+      },
+      {
+        "w": "Creo",
+        "start": 18.66,
+        "end": 19.28
+      },
+      {
+        "w": "la",
+        "start": 19.307,
+        "end": 19.36
+      },
+      {
+        "w": "carpeta",
+        "start": 19.408,
+        "end": 19.84
+      },
+      {
+        "w": "productos",
+        "start": 19.912,
+        "end": 20.56
+      },
+      {
+        "w": "con",
+        "start": 20.6,
+        "end": 20.72
+      },
+      {
+        "w": "un",
+        "start": 20.747,
+        "end": 20.8
+      },
+      {
+        "w": "archivo",
+        "start": 20.86,
+        "end": 21.28
+      },
+      {
+        "w": "page,",
+        "start": 21.392,
+        "end": 22.24
+      },
+      {
+        "w": "y",
+        "start": 22.28,
+        "end": 22.32
+      },
+      {
+        "w": "ya",
+        "start": 22.373,
+        "end": 22.48
+      },
+      {
+        "w": "tengo",
+        "start": 22.52,
+        "end": 22.72
+      },
+      {
+        "w": "la",
+        "start": 22.773,
+        "end": 22.88
+      },
+      {
+        "w": "página",
+        "start": 22.96,
+        "end": 23.44
+      },
+      {
+        "w": "barra",
+        "start": 23.54,
+        "end": 23.92
+      },
+      {
+        "w": "productos.",
+        "start": 23.992,
+        "end": 24.72
+      }
+    ],
+    [
+      {
+        "w": "Entonces,",
+        "start": 0,
+        "end": 0.64
+      },
+      {
+        "w": "¿dejamos",
+        "start": 0.72,
+        "end": 1.2
+      },
+      {
+        "w": "de",
+        "start": 1.227,
+        "end": 1.28
+      },
+      {
+        "w": "usar",
+        "start": 1.328,
+        "end": 1.52
+      },
+      {
+        "w": "HTML",
+        "start": 1.712,
+        "end": 2.48
+      },
+      {
+        "w": "y",
+        "start": 2.6,
+        "end": 2.72
+      },
+      {
+        "w": "CSS?",
+        "start": 2.9,
+        "end": 3.6
+      },
+      {
+        "w": "¡Para",
+        "start": 3.8,
+        "end": 4.24
+      },
+      {
+        "w": "nada!",
+        "start": 4.304,
+        "end": 4.64
+      },
+      {
+        "w": "En",
+        "start": 4.827,
+        "end": 5.2
+      },
+      {
+        "w": "React",
+        "start": 5.253,
+        "end": 5.6
+      },
+      {
+        "w": "se",
+        "start": 5.68,
+        "end": 5.84
+      },
+      {
+        "w": "escribe",
+        "start": 5.893,
+        "end": 6.32
+      },
+      {
+        "w": "JSX,",
+        "start": 6.48,
+        "end": 7.68
+      },
+      {
+        "w": "que",
+        "start": 7.76,
+        "end": 8
+      },
+      {
+        "w": "se",
+        "start": 8.027,
+        "end": 8.08
+      },
+      {
+        "w": "parece",
+        "start": 8.137,
+        "end": 8.48
+      },
+      {
+        "w": "mucho",
+        "start": 8.547,
+        "end": 8.88
+      },
+      {
+        "w": "a",
+        "start": 9,
+        "end": 9.12
+      },
+      {
+        "w": "HTML,",
+        "start": 9.344,
+        "end": 10.32
+      },
+      {
+        "w": "y",
+        "start": 10.48,
+        "end": 10.64
+      },
+      {
+        "w": "CSS",
+        "start": 10.8,
+        "end": 11.28
+      },
+      {
+        "w": "sigue",
+        "start": 11.347,
+        "end": 11.68
+      },
+      {
+        "w": "dando",
+        "start": 11.747,
+        "end": 12.08
+      },
+      {
+        "w": "todo",
+        "start": 12.16,
+        "end": 12.48
+      },
+      {
+        "w": "el",
+        "start": 12.507,
+        "end": 12.56
+      },
+      {
+        "w": "diseño.",
+        "start": 12.64,
+        "end": 13.4
+      },
+      {
+        "w": "No",
+        "start": 13.493,
+        "end": 13.68
+      },
+      {
+        "w": "se",
+        "start": 13.733,
+        "end": 13.84
+      },
+      {
+        "w": "reemplazan:",
+        "start": 13.867,
+        "end": 14.72
+      },
+      {
+        "w": "trabajan",
+        "start": 14.789,
+        "end": 15.28
+      },
+      {
+        "w": "juntas.",
+        "start": 15.32,
+        "end": 15.841
+      },
+      {
+        "w": "Así",
+        "start": 16,
+        "end": 16.4
+      },
+      {
+        "w": "construimos",
+        "start": 16.446,
+        "end": 16.96
+      },
+      {
+        "w": "en",
+        "start": 17.013,
+        "end": 17.12
+      },
+      {
+        "w": "TanoSoft",
+        "start": 17.16,
+        "end": 17.68
+      },
+      {
+        "w": "tiendas",
+        "start": 17.813,
+        "end": 18.32
+      },
+      {
+        "w": "y",
+        "start": 18.36,
+        "end": 18.4
+      },
+      {
+        "w": "sistemas",
+        "start": 18.462,
+        "end": 18.96
+      },
+      {
+        "w": "web",
+        "start": 19.02,
+        "end": 19.2
+      },
+      {
+        "w": "a",
+        "start": 19.32,
+        "end": 19.44
+      },
+      {
+        "w": "la",
+        "start": 19.493,
+        "end": 19.6
+      },
+      {
+        "w": "medida",
+        "start": 19.669,
+        "end": 20.08
+      },
+      {
+        "w": "de",
+        "start": 20.133,
+        "end": 20.24
+      },
+      {
+        "w": "cada",
+        "start": 20.32,
+        "end": 20.64
+      },
+      {
+        "w": "negocio.",
+        "start": 20.7,
+        "end": 21.28
+      }
+    ],
+    [
+      {
+        "w": "Ahora",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "w": "te",
+        "start": 0.373,
+        "end": 0.48
+      },
+      {
+        "w": "pongo",
+        "start": 0.52,
+        "end": 0.8
+      },
+      {
+        "w": "a",
+        "start": 0.84,
+        "end": 0.88
+      },
+      {
+        "w": "prueba:",
+        "start": 0.937,
+        "end": 1.68
+      },
+      {
+        "w": "si",
+        "start": 1.707,
+        "end": 1.76
+      },
+      {
+        "w": "tuvieras",
+        "start": 1.84,
+        "end": 2.24
+      },
+      {
+        "w": "que",
+        "start": 2.26,
+        "end": 2.32
+      },
+      {
+        "w": "construir",
+        "start": 2.366,
+        "end": 2.88
+      },
+      {
+        "w": "una",
+        "start": 2.96,
+        "end": 3.2
+      },
+      {
+        "w": "tienda",
+        "start": 3.28,
+        "end": 3.6
+      },
+      {
+        "w": "virtual,",
+        "start": 3.67,
+        "end": 4.4
+      },
+      {
+        "w": "¿con",
+        "start": 4.44,
+        "end": 4.56
+      },
+      {
+        "w": "qué",
+        "start": 4.62,
+        "end": 4.8
+      },
+      {
+        "w": "empezarías",
+        "start": 4.853,
+        "end": 5.6
+      },
+      {
+        "w": "y",
+        "start": 5.72,
+        "end": 5.84
+      },
+      {
+        "w": "por",
+        "start": 5.92,
+        "end": 6.16
+      },
+      {
+        "w": "qué?",
+        "start": 6.22,
+        "end": 6.48
+      },
+      {
+        "w": "¿HTML,",
+        "start": 6.76,
+        "end": 8.4
+      },
+      {
+        "w": "CSS",
+        "start": 8.52,
+        "end": 8.88
+      },
+      {
+        "w": "y",
+        "start": 9,
+        "end": 9.12
+      },
+      {
+        "w": "JavaScript,",
+        "start": 9.2,
+        "end": 10.32
+      },
+      {
+        "w": "React",
+        "start": 10.4,
+        "end": 10.8
+      },
+      {
+        "w": "o",
+        "start": 10.96,
+        "end": 11.12
+      },
+      {
+        "w": "Next.js?",
+        "start": 11.24,
+        "end": 12.32
+      }
+    ],
+    [
+      {
+        "w": "Déjame",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "w": "tu",
+        "start": 0.347,
+        "end": 0.4
+      },
+      {
+        "w": "respuesta",
+        "start": 0.464,
+        "end": 1.04
+      },
+      {
+        "w": "en",
+        "start": 1.173,
+        "end": 1.44
+      },
+      {
+        "w": "los",
+        "start": 1.48,
+        "end": 1.6
+      },
+      {
+        "w": "comentarios:",
+        "start": 1.673,
+        "end": 2.481
+      },
+      {
+        "w": "las",
+        "start": 2.58,
+        "end": 2.88
+      },
+      {
+        "w": "más",
+        "start": 2.92,
+        "end": 3.04
+      },
+      {
+        "w": "interesantes",
+        "start": 3.09,
+        "end": 3.84
+      },
+      {
+        "w": "pueden",
+        "start": 3.909,
+        "end": 4.32
+      },
+      {
+        "w": "salir",
+        "start": 4.387,
+        "end": 4.72
+      },
+      {
+        "w": "en",
+        "start": 4.827,
+        "end": 5.04
+      },
+      {
+        "w": "el",
+        "start": 5.067,
+        "end": 5.12
+      },
+      {
+        "w": "próximo",
+        "start": 5.2,
+        "end": 5.76
+      },
+      {
+        "w": "video.",
+        "start": 5.84,
+        "end": 6.6
+      },
+      {
+        "w": "Dale",
+        "start": 6.672,
+        "end": 6.96
+      },
+      {
+        "w": "like",
+        "start": 7.024,
+        "end": 7.28
+      },
+      {
+        "w": "y",
+        "start": 7.4,
+        "end": 7.52
+      },
+      {
+        "w": "sigue",
+        "start": 7.56,
+        "end": 7.76
+      },
+      {
+        "w": "a",
+        "start": 7.8,
+        "end": 7.84
+      },
+      {
+        "w": "TanoSoft",
+        "start": 7.88,
+        "end": 8.4
+      },
+      {
+        "w": "para",
+        "start": 8.448,
+        "end": 8.64
+      },
+      {
+        "w": "aprender",
+        "start": 8.684,
+        "end": 9.04
+      },
+      {
+        "w": "programación",
+        "start": 9.08,
+        "end": 9.68
+      },
+      {
+        "w": "conmigo.",
+        "start": 9.74,
+        "end": 10.48
+      }
+    ]
+  ],
+  "voiceId": "uCQe5kObQIjtylU0HL3m"
+}

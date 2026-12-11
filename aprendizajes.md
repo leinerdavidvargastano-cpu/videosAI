@@ -353,3 +353,10 @@ Detalle de cada repo y su revisión en [recursos.md](recursos.md#3d-física-y-ef
 - **Títulos con el personaje a la derecha:** alinearlos a la izquierda (`align="left"`) y mover a TANIX a x ≈ 880, o la cabeza tapa el texto.
 - **Fuente de código:** `src/fonts` no exporta `mono`; cargar `@remotion/google-fonts/JetBrainsMono` en el archivo.
 - **Gancho agregado después (pedido del usuario):** la primera versión abría con 5 s de notificación sin voz y la gente se iba. Para meter una escena de voz al inicio sin regenerar las demás: renombrar `escena-N.mp3` a `escena-(N+1).mp3` de la última a la primera, insertar la escena en `voz-*.json` y un `null`/`[]` al inicio de `seconds`/`words` del manifiesto, y correr `npm run voz -- --video NOMBRE 1` (solo cobra esa escena). Luego `boca.py` con inicio 0.2 s.
+
+## React.js, Next.js y la evolución del desarrollo web (TanoSoft, prompt maestro, 2026-12-11)
+- **Primer episodio con el método de enseñanza + plastilina:** la historia (el menú copiado en 20 páginas) es el hilo. El mismo componente `Pages` sale tres veces: copiado, el error (1 de 20 corregida y las otras en rojo) y la solución (`<Menu />` las pone verdes una tras otra). Así el problema y la solución se ven iguales y se entiende sin palabras.
+- **Plastilina sin 3D:** bloques con `radial-gradient` de brillo + `box-shadow` interior oscuro abajo y claro arriba + sombra dura. La casa se arma por estados ligados a palabras (`paredes`, `puerta`, `colores`, `abrir`, `luz`) y se parte en 4 planos con TANIX a izquierda o derecha, para que siga habiendo cortes.
+- **La voz se pasó de largo:** 2.539 caracteres dieron 2:43 a 1,2. Se reescribieron solo las 3 escenas más largas (`npm run voz -- --video NOMBRE 2 5 6`) y se subió a 1,25 → 2:17 de voz. Para 110–130 s, apuntar a ~1.900 caracteres desde el guion.
+- **StockSnap rechaza el `curl` sin agente:** con `-A "Mozilla/5.0 (...)"` descarga bien. Revisar siempre con `file` o PIL que sea imagen.
+- **Marcas ajenas:** HTML, CSS, JavaScript, React y Next.js salen como palabra en su color, sin logos.

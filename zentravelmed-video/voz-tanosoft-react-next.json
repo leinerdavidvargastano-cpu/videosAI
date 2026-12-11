@@ -1,0 +1,54 @@
+{
+  "nota": "TanoSoft · React.js, Next.js y la evolución del desarrollo web (prompt maestro 2026-12-11, aprobado con «Sí, hazlo»). Primer episodio con el método de enseñanza + plastilina. Ejecuta: npm run voz -- --video tanosoft-react-next",
+  "voz": "uCQe5kObQIjtylU0HL3m",
+  "voz_nombre": "Brian C. - Professional Latin Narrator (voz de TANIX)",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pantalla": {
+    "Riáct": "React",
+    "Yavascript": "JavaScript",
+    "Nekst yei es": "Next.js",
+    "yei es equis": "JSX"
+  },
+  "escenas": [
+    {
+      "pieza": "Gancho",
+      "texto": "Si HTML y CSS sirven para crear páginas web, ¿por qué los programadores usan Riáct y Nekst yei es? ¿Acaso HTML y CSS ya no sirven?"
+    },
+    {
+      "pieza": "El problema",
+      "texto": "Me llegó un encargo: una tienda virtual con cientos de productos, usuarios, carrito y muchas páginas. La hice con HTML, CSS y Yavascript, página por página, copiando el menú en cada una. Un día cambié el menú… en una sola página. ¡Espera! Si está en veinte páginas, ¿lo corrijo veinte veces? Ojo: el problema no era HTML ni CSS, sino cómo organizaba un proyecto tan grande."
+    },
+    {
+      "pieza": "Curiosidad",
+      "texto": "La respuesta empieza con una casa de plastilina."
+    },
+    {
+      "pieza": "Plastilina",
+      "texto": "Imagina que construyes una casa con plastilina. HTML es la estructura: las paredes, la puerta, las ventanas. CSS es la decoración: los colores, los tamaños y dónde va cada cosa. Y Yavascript hace que las cosas pasen: abrir la puerta, prender la luz, que un botón responda. ¡Así funciona una página web!"
+    },
+    {
+      "pieza": "React",
+      "texto": "Pero mi tienda tiene cientos de botones, tarjetas y menús. Piensa en una ficha de LEGO: la haces una vez y la usas siempre. Riáct es una biblioteca de Yavascript para construir interfaces con componentes reutilizables, como un botón, un menú o la tarjeta de un producto. La función Saludo devuelve un título; la uso como etiqueta tres veces, y sale tres veces. Y si arreglo el menú en su componente, se arregla en todas las páginas."
+    },
+    {
+      "pieza": "Next.js",
+      "texto": "Pero una tienda completa necesita páginas, navegación, datos y contenido preparado en el servidor. Ahí entra Nekst yei es, un framework construido sobre Riáct. Con una biblioteca, tú decides cómo organizar todo; un framework te da la estructura. Creo la carpeta productos con un archivo page, y ya tengo la página barra productos."
+    },
+    {
+      "pieza": "Solución y venta",
+      "texto": "Entonces, ¿dejamos de usar HTML y CSS? ¡Para nada! En Riáct se escribe yei es equis, que se parece mucho a HTML, y CSS sigue dando todo el diseño. No se reemplazan: trabajan juntas. Así construimos en TanoSoft tiendas y sistemas web a la medida de cada negocio."
+    },
+    {
+      "pieza": "Reto",
+      "texto": "Ahora te pongo a prueba: si tuvieras que construir una tienda virtual, ¿con qué empezarías y por qué? ¿HTML, CSS y Yavascript, Riáct o Nekst yei es?"
+    },
+    {
+      "pieza": "Cierre",
+      "texto": "Déjame tu respuesta en los comentarios: las más interesantes pueden salir en el próximo video. Dale like y sigue a TanoSoft para aprender programación conmigo."
+    }
+  ]
+}
