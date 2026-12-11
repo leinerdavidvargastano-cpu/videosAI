@@ -344,3 +344,11 @@ Detalle de cada repo y su revisión en [recursos.md](recursos.md#3d-física-y-ef
 - **Fotos anchas en vertical (`Ancha`):** la misma foto, desenfocada y oscura, de fondo, y la foto nítida en una franja de 760 px. Las fichas de archivo (NARA, foto con dedicatoria) se recortan con PIL a la foto.
 - **Curiosidad que se cierra sola:** el atentado de Sarajevo y el Tratado de Versalles caen el mismo 28 de junio, con 5 años de diferencia. Se siembra en el gancho («fíjate en una fecha») y se paga con dos hojas de calendario.
 - **Look de documental sin señales de IA:** grano con `feTurbulence` (semilla que cambia cada cuadro), rayas de película cada ~1,5 s, barras negras, sepia y letreros de máquina de escribir; nada de « · » en los títulos.
+
+## TANIX y el código desordenado: ¿por qué nació la POO? (TanoSoft, prompt maestro, 2026-12-11)
+- **Planos atados a palabras:** un objeto `T` con `cue("palabra")` que busca en orden en `boca-*.json` da el cuadro de cada corte; la lista `SHOTS` ({from, draw}) arma ~22 planos y las poses van en otra lista con los mismos tiempos. Cambiar la voz solo exige volver a correr `boca.py`.
+- **Notificación al inicio:** se arrancó la voz en 5 s (`boca.py NOMBRE 1.2 5.0 0.4`) para que el mensaje holográfico de la tienda se lea antes de que TANIX hable.
+- **Ficha que se llena con la voz:** cada atributo/método de «CLASE: PRODUCTO» pasa de 15 % a 100 % de opacidad cuando la voz lo dice; se entiende mejor que mostrarlo todo de una.
+- **Wikimedia limita descargas:** tras unas pocas seguidas devuelve una página de error (HTML, no imagen) incluso en `/thumb/`. Revisar con `file` que sea imagen; StockSnap (CC0) descarga sin límite y sirve para productos y escritorios.
+- **Títulos con el personaje a la derecha:** alinearlos a la izquierda (`align="left"`) y mover a TANIX a x ≈ 880, o la cabeza tapa el texto.
+- **Fuente de código:** `src/fonts` no exporta `mono`; cargar `@remotion/google-fonts/JetBrainsMono` en el archivo.

@@ -68,6 +68,7 @@ import { MiniIntel, TanoIntel } from "./tanosoft/serie/intel";
 import { MiniTanix, TanoTanix } from "./tanosoft/serie/tanix";
 import { MiniTanixHabla, TANIX_HABLA_TOTAL, TanixFondo, TanixHabla } from "./tanosoft/serie/tanixHabla";
 import { MiniTanixPresentacion, TANIX_PRES_TOTAL, TanixPresentacion } from "./tanosoft/serie/tanixPresentacion";
+import { MiniTanixPoo, TANIX_POO_TOTAL, TanixPoo } from "./tanosoft/serie/tanixPoo";
 import { EdayInsumos, MiniEdayInsumos } from "./edaycopy/insumos";
 import { EdayErrores, MiniEdayErrores } from "./edaycopy/errores";
 import { EdayExtintor, MiniEdayExtintor } from "./edaycopy/extintor";
@@ -213,6 +214,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="TanoSoft-Tanix" component={withCover(TanoTanix.Component, MiniTanix)} width={1080} height={1920} fps={30} durationInFrames={TanoTanix.total} />
       <Composition id="TanoSoft-TanixHabla" component={withCover(TanixHabla, MiniTanixHabla)} width={1080} height={1920} fps={30} durationInFrames={TANIX_HABLA_TOTAL} />
       <Composition id="TanoSoft-TanixPresentacion" component={withCover(TanixPresentacion, MiniTanixPresentacion)} width={1080} height={1920} fps={30} durationInFrames={TANIX_PRES_TOTAL} />
+      <Composition id="TanoSoft-TanixPoo" component={withCover(TanixPoo, MiniTanixPoo)} width={1080} height={1920} fps={30} durationInFrames={TANIX_POO_TOTAL} />
       <Composition id="TanoSoft-GTA6" component={withCover(TanoGta6.Component, MiniGta6)} width={1080} height={1920} fps={30} durationInFrames={TanoGta6.total} />
       <Composition id="EdayCopy-Insumos" component={withCover(EdayInsumos.Component, MiniEdayInsumos)} width={1080} height={1920} fps={30} durationInFrames={EdayInsumos.total} />
       <Composition id="EdayCopy-Errores" component={withCover(EdayErrores.Component, MiniEdayErrores)} width={1080} height={1920} fps={30} durationInFrames={EdayErrores.total} />
