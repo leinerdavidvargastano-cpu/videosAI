@@ -1,0 +1,48 @@
+{
+  "nota": "EdayCopy Digital · Publicidad Ricoh C125 MF (2026-12-11), desde el prompt del usuario. Sin mascota (el usuario la quitó: no hay créditos de Higgsfield). Fotos oficiales de Ricoh en public/maquinas/c125, fuera del repo. Ejecuta: npm run voz -- --video eday-c125",
+  "voz": "uCQe5kObQIjtylU0HL3m",
+  "voz_nombre": "Brian C. - Professional Latin Narrator",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pantalla": {
+    "Edai": "EdayCopy",
+    "Copi": "",
+    "ce ciento veinticinco eme efe": "C125 MF",
+    "u ese be": "USB",
+    "wifi": "Wi-Fi"
+  },
+  "verificacion": "Página oficial RICOH C125 MF (pfu-us.ricoh.com/printers/color-laser-multifunction-printer-c125-mf), consultada el 2026-12-11: '4-in-1 multifunction printer includes scan, fax, copy and print'; 'Up to 26 ppm (letter)'; 'can print on both sides of the paper' / Duplex; 'USB, Wi-Fi and Ethernet connectivity'; '4.3” color touchscreen panel'; '250-sheet capacity paper tray and single-sheet multi-purpose tray'; '35-sheet capacity automatic reversing document feeder for duplex copying and scanning'; color laser. Toner C, M, Y y K. El afiche del cliente dice 25 ppm en A4 (también correcto según las fichas de tiendas). 'Diseño compacto' viene del prompt del cliente (Ricoh: 'small office'). OJO: la página web dice 'alimentador de 35 hojas que voltea el original', pero la ficha técnica más nueva (V1_C125MF_20260414) dice 'Scanner capacity (SPDF): 50 sheets (single pass duplex)' y la imagen oficial pt02 dice '50 sheet scanner tray'. Por eso la voz no da número ni dice que voltea: solo que copia y escanea las dos caras sola (cierto en ambas fuentes). Bandeja: '251 sheets (standard + bypass tray)' = 250 + 1.",
+  "escenas": [
+    {
+      "pieza": "Gancho",
+      "texto": "¿Buscas una impresora que haga mucho más que imprimir? ¡Entonces tienes que conocer esta! Y hay algo que hace solita, sin que la toques… ya vas a ver qué es."
+    },
+    {
+      "pieza": "Presentación",
+      "texto": "Es la Ricoh ce ciento veinticinco eme efe: una multifuncional láser a color, hecha para el trabajo diario de tu oficina o tu negocio."
+    },
+    {
+      "pieza": "Cuatro funciones",
+      "texto": "Y lo mejor: son cuatro funciones en un solo equipo. Imprime, copia, escanea y envía fax."
+    },
+    {
+      "pieza": "Seguir",
+      "texto": "Sigue a Edai Copi Digital y conoce cada máquina antes de escogerla."
+    },
+    {
+      "pieza": "Características",
+      "texto": "Imprime hasta veintiséis páginas por minuto, y por las dos caras sin que voltees la hoja. Se conecta por wifi, por cable de red o por u ese be, y tiene una pantalla táctil a color de cuatro punto tres pulgadas."
+    },
+    {
+      "pieza": "Lo que hace solita",
+      "texto": "¿Y lo que hace solita? Le pones un montón de hojas impresas por las dos caras en el alimentador de arriba, y ella sola las copia o las escanea completas, por ambos lados. Además, le caben doscientas cincuenta hojas en la bandeja… todo en un diseño compacto."
+    },
+    {
+      "pieza": "Cierre",
+      "texto": "Si buscas una multifuncional para tu oficina o tu negocio, esta puede ser una excelente opción. En Edai Copi Digital te ayudamos a encontrar el equipo que necesitas. ¿Y tú, para qué la usarías? Cuéntanos en los comentarios."
+    }
+  ]
+}

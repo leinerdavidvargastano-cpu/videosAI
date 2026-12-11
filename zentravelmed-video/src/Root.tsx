@@ -78,6 +78,7 @@ import { EdayToner, MiniEdayToner } from "./edaycopy/toner";
 import { EdayBogota, MiniEdayBogota } from "./edaycopy/bogota";
 import { EdayMP3055, MiniEdayMP3055 } from "./edaycopy/mp3055";
 import { EdayMPC3004, MiniEdayMPC3004 } from "./edaycopy/mpc3004";
+import { EdayC125 } from "./edaycopy/c125";
 import { EdayComparar2701, MiniEdayComparar2701 } from "./edaycopy/comparar2701";
 import { EdayComprarAlquilar, MiniEdayComprarAlquilar } from "./edaycopy/comprarAlquilar";
 import { ZenOpiniones, MiniZenOpiniones } from "./marathon/opiniones";
@@ -222,6 +223,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="EdayCopy-Bogota" component={withCover(EdayBogota.Component, MiniEdayBogota)} width={1080} height={1920} fps={30} durationInFrames={EdayBogota.total} />
       <Composition id="EdayCopy-MP3055" component={withCover(EdayMP3055.Component, MiniEdayMP3055)} width={1080} height={1920} fps={30} durationInFrames={EdayMP3055.total} />
       <Composition id="EdayCopy-MPC3004" component={withCover(EdayMPC3004.Component, MiniEdayMPC3004)} width={1080} height={1920} fps={30} durationInFrames={EdayMPC3004.total} />
+      <Composition id="EdayCopy-C125" component={EdayC125.Component} width={1080} height={1920} fps={30} durationInFrames={EdayC125.total} />
       <Composition id="EdayCopy-M2701-vs-IM2702" component={withCover(EdayComparar2701.Component, MiniEdayComparar2701)} width={1080} height={1920} fps={30} durationInFrames={EdayComparar2701.total} />
       <Composition id="EdayCopy-Comprar-o-Alquilar" component={withCover(EdayComprarAlquilar.Component, MiniEdayComprarAlquilar)} width={1080} height={1920} fps={30} durationInFrames={EdayComprarAlquilar.total} />
       <Composition id="Zen-Opiniones-Google" component={withCover(ZenOpiniones.Component, MiniZenOpiniones)} width={1080} height={1920} fps={30} durationInFrames={ZenOpiniones.total} />

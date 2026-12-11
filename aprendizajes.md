@@ -327,3 +327,11 @@ Detalle de cada repo y su revisión en [recursos.md](recursos.md#3d-física-y-ef
 - **Poses con la voz:** la lista `CUES` (palabra → pose) se busca en orden en `boca-*.json`, así la misma palabra repetida («¡Soy», «Y») cae en el lugar correcto.
 - **Un mundo por idea:** cuando la voz enumera (curiosidades, computadores, programación, tecnología), un corte por palabra con su color, título e ícono de píxeles queda más dinámico que un solo fondo.
 - **Burbujas de comentarios:** con el personaje grande, ponerlas a los lados (`x` 300 y 790, ancho ~480) y debajo del título, o se montan.
+
+## Publicidad Ricoh C125 MF (EdayCopy, prompt del usuario, 2026-12-11)
+- **Sin mascota:** el prompt pedía al colibrí animado con lip sync; sin créditos de Higgsfield el usuario prefirió quitarlo. El video se sostiene con fotos oficiales + animación encima.
+- **Fotos oficiales de Ricoh (pfu-us.ricoh.com):** el sitio responde 403 a `curl`. Se bajaron desde el navegador integrado con `fetch` en la misma página, empaquetadas en un `.tar` armado en JavaScript (una sola descarga que el usuario guarda) y luego `tar -xf` en `public/maquinas/c125/` (fuera de git).
+- **Fotos de estudio con fondo gris (#F2F2F2):** `mix-blend-mode: multiply` + `brightness(1.07) contrast(1.06)` + una máscara radial (`WebkitMaskImage`) para que no se vea el rectángulo gris sobre los degradados. Son 4:3: la caja del componente `Product` es `w × 0,75w`.
+- **Datos que no cuadran entre fuentes:** la página web dice «alimentador de 35 hojas que voltea el original», la ficha técnica más nueva (V1, 2026-04-14) dice «SPDF de 50 hojas, una pasada». Cuando dos fuentes oficiales chocan, la voz no da número y dice solo lo que ambas confirman (copia y escanea las dos caras sola).
+- **Tarjeta de contacto al final:** dentro del último plano de `makeSerieVideo` el tiempo se estira con `END_HOLD`, así que calcularla desde las palabras la dejaba fuera. Va mejor como `<Sequence from={total - 100}>` encima de todo.
+- **Marca de agua:** logo a 100 px arriba a la derecha (top 40) para que no choque con los títulos 3D que empiezan en y ≈ 200.

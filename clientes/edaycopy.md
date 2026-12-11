@@ -6,10 +6,14 @@ Información que da el cliente con sus propias palabras. Se guarda tal cual, con
 
 - Alquilan, venden y hacen mantenimiento y reparación de fotocopiadoras en Medellín.
 - Más de 6 años prestando servicio. Distribuidores de Ricoh, HP, Epson, Toshiba y más.
-- WhatsApp 315 541 8973 y 301 552 6062 · www.edaycopydigital.com.co · «Líderes en reparación y servicio técnico en Medellín».
+- WhatsApp 315 541 8973 y 301 552 6062 · Instagram **@edaycopy** (afiche, 2026-12-11) · www.edaycopydigital.com.co · «Líderes en reparación y servicio técnico en Medellín».
 - Hacen servicio técnico en Medellín, Bogotá, Cali, Barranquilla, Cartagena y Montería (2026-12-01).
 - Técnico: **Eduardo Vargas** (se puede nombrar en los videos, 2026-12-01).
 - Política: venden cartucho (con su chip) y casi no venden polvo de recarga; le enseñan al cliente a no recargar. «Entre menos me llame el cliente, mejor: quiere decir que su máquina funciona.» No venden «cualquier cosa barata»: prefieren que la máquina dure (2026-12-01).
+
+## Mascota: el colibrí (2026-12-11)
+
+El colibrí del logo ahora es el **presentador fijo de todos los videos de EdayCopy**: plumaje multicolor (azul, turquesa, verde, amarillo, naranja, morado), cabeza turquesa, ojos grandes, pico largo y delgado, camiseta blanca con «EDAYCOPY DIGITAL» y tenis azules. Es el asesor de la marca. No se cambia su apariencia ni se crea otro personaje. Hoja de poses (frente, lado, espalda, 3/4): `zentravelmed-video/public/edaycopy-colibri/colibri-hoja-poses.jpg`.
 
 ## Explicación del cliente: tipos de máquina (2026-12-01)
 
