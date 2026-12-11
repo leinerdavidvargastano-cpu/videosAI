@@ -114,3 +114,13 @@ Guion: `zentravelmed-video/GUION-TANOSOFT-INTEL.md`.
 **Cierre:** TANIX junto al logo, textos «TANIX — ¡El nuevo compañero de tus descubrimientos tecnológicos!» y «TANOSOFT — Tecnología, programación e innovación». Debe sentirse como el lanzamiento de un personaje, no una presentación corporativa.
 **Recursos del usuario:** `OneDrive\Desktop\videos\tanosoft\tanix personaje bosetos.png` (hoja de 24 poses), `Mascota pixel TANIX con laptop.png`, `tanix.webp` (foto de una persona con la camisa de TanoSoft), `imagenes/personaje.jpg`.
 Guion: `zentravelmed-video/GUION-TANOSOFT-TANIX.md`.
+
+## 2026-12-11 · TanoSoft · Presentación oficial de TANIX: ¡tenemos un nuevo integrante en el equipo!
+
+**Formato:** 9:16, 1080×1920, 50–60 s. Voz juvenil, amigable, energética y natural; música electrónica moderna y alegre; subtítulos dinámicos; edición rápida.
+**Personaje:** usar la imagen de TANIX como referencia obligatoria: cabello negro corto y despeinado, gafas azules reflectantes, camisa vinotinto con el logo TS, pantalón negro, pixel art moderno. **No rediseñarlo.**
+**Escenas:** 1 algo nuevo está por llegar (pantalla oscura, píxeles vinotinto que forman circuitos, sonido de inicio, texto «EN TANOSOFT TENEMOS ALGO NUEVO PARA TI…», interferencias que revelan una silueta) → 2 la aparición (silueta, luego gafas, luego camisa; entra caminando, sonríe y saluda: «¡Eyyy! ¿Qué tal? Creo que todavía no nos conocemos…», señala su camisa: «¡Soy TANIX! Y desde hoy seré el encargado de acompañarlos en esta aventura tecnológica») → 3 su personalidad (poses: riéndose, explicando, portátil, sorprendido, pensando, señalando: «Vamos a descubrir curiosidades que probablemente no conocías, aprender sobre computadores, explorar el mundo de la programación y descubrir cosas increíbles sobre la tecnología») → 4 conexión (se acerca y señala: «Pero esto no se trata solamente de mí. ¡Quiero que ustedes también sean parte de esta aventura!» «Así que cuéntenme en los comentarios qué quieren aprender, porque aquí siempre tendremos algo nuevo por descubrir») → 5 cierre épico (pulgar arriba, píxeles luminosos, logo TanoSoft detrás: «¡Soy TANIX, su nuevo compañero tecnológico! Y esto apenas comienza»; texto «TANIX + TANOSOFT» y «TECNOLOGÍA, PROGRAMACIÓN E INNOVACIÓN»).
+**Animación:** poses de la hoja de referencia, manos y brazos naturales, labios sincronizados, expresiones según la frase, transiciones con partículas pixeladas, efectos retro + tecnológicos.
+**Marca:** vinotinto, blanco, negro, detalles rosados y azules; logo TS como marca de agua discreta.
+**Resultado:** que se sienta el nacimiento de un personaje que acompañará a la comunidad, no una simple presentación.
+Guion: `zentravelmed-video/GUION-TANOSOFT-TANIX-PRESENTACION.md`.

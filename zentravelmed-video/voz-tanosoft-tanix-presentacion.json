@@ -1,0 +1,18 @@
+{
+  "nota": "TanoSoft · Presentación oficial de TANIX (prompt maestro 2026-12-11). Diálogos del usuario tal cual + seguir/venta. Ejecuta: npm run voz -- --video tanosoft-tanix-presentacion",
+  "voz": "uCQe5kObQIjtylU0HL3m",
+  "voz_nombre": "Brian C. - Professional Latin Narrator (voz de TANIX)",
+  "modelo": "eleven_v3",
+  "ajustes": { "stability": 0.5 },
+  "timestamps": true,
+  "pantalla": { "Tánix": "TANIX" },
+  "verificacion": "Sin datos que verificar: es la presentación del personaje.",
+  "escenas": [
+    { "pieza": "Aparición: saludo", "texto": "¡Eyyy! ¿Qué tal? Creo que todavía no nos conocemos…" },
+    { "pieza": "Aparición: nombre", "texto": "¡Soy Tánix! Y desde hoy seré el encargado de acompañarlos en esta aventura tecnológica." },
+    { "pieza": "Personalidad", "texto": "Vamos a descubrir curiosidades que probablemente no conocías, aprender sobre computadores, explorar el mundo de la programación y descubrir cosas increíbles sobre la tecnología." },
+    { "pieza": "Conexión", "texto": "Pero esto no se trata solamente de mí. ¡Quiero que ustedes también sean parte de esta aventura! Así que cuéntenme en los comentarios qué quieren aprender, porque aquí siempre tendremos algo nuevo por descubrir." },
+    { "pieza": "Seguir y venta", "texto": "Síganme para que no se pierdan ningún descubrimiento. Y si tu negocio necesita un programa hecho a su medida, en TanoSoft lo creamos para ti." },
+    { "pieza": "Cierre", "texto": "¡Soy Tánix, su nuevo compañero tecnológico! Y esto apenas comienza." }
+  ]
+}

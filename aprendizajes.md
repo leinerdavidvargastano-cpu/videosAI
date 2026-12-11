@@ -321,3 +321,9 @@ Detalle de cada repo y su revisión en [recursos.md](recursos.md#3d-física-y-ef
 - **Ojo con repetir temas:** ya había un video de «¿Por qué le decimos bug?». Antes de escribir un texto, buscar el tema en `estilos.md`.
 
 - **Versión 2 con poses (2026-12-11):** el rig de partes se vio poco fluido para el usuario. Funciona mejor cambiar de pose completa en palabras clave de la voz (tiempos de `boca-*.json`) con un rebote al entrar y un balanceo según el volumen. Para movimiento real (manos, boca) hace falta IA de video: Higgsfield Wan 2.7 (1,5 créditos/s) o Wan2.2-S2V gratis en Hugging Face (fila larga; en este PC sin NVIDIA no corre local).
+
+## Presentación oficial de TANIX (TanoSoft, prompt maestro, 2026-12-11)
+- **Silueta que se llena por partes:** la misma pose tres veces encima: negra (`filter: brightness(0)`), luego la de color recortada con `clip-path: inset(21% 0 70% 0)` para que solo brillen las gafas, luego `inset(0 0 25% 0)` para la camisa, y al final completa. El rayo de PixelFX va detrás de TANIX y más pequeño, o tapa la revelación.
+- **Poses con la voz:** la lista `CUES` (palabra → pose) se busca en orden en `boca-*.json`, así la misma palabra repetida («¡Soy», «Y») cae en el lugar correcto.
+- **Un mundo por idea:** cuando la voz enumera (curiosidades, computadores, programación, tecnología), un corte por palabra con su color, título e ícono de píxeles queda más dinámico que un solo fondo.
+- **Burbujas de comentarios:** con el personaje grande, ponerlas a los lados (`x` 300 y 790, ancho ~480) y debajo del título, o se montan.

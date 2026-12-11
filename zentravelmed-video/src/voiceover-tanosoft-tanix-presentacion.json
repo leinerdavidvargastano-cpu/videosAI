@@ -1,0 +1,605 @@
+{
+  "seconds": [
+    4,
+    5.36,
+    11.36,
+    13.68,
+    9.36,
+    5.2
+  ],
+  "words": [
+    [
+      {
+        "w": "¡Eyyy!",
+        "start": 0,
+        "end": 0.64
+      },
+      {
+        "w": "¿Qué",
+        "start": 0.72,
+        "end": 0.88
+      },
+      {
+        "w": "tal?",
+        "start": 0.96,
+        "end": 1.28
+      },
+      {
+        "w": "Creo",
+        "start": 1.44,
+        "end": 2
+      },
+      {
+        "w": "que",
+        "start": 2.02,
+        "end": 2.08
+      },
+      {
+        "w": "todavía",
+        "start": 2.12,
+        "end": 2.8
+      },
+      {
+        "w": "no",
+        "start": 2.853,
+        "end": 2.96
+      },
+      {
+        "w": "nos",
+        "start": 3,
+        "end": 3.12
+      },
+      {
+        "w": "conocemos…",
+        "start": 3.173,
+        "end": 4
+      }
+    ],
+    [
+      {
+        "w": "¡Soy",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "TANIX!",
+        "start": 0.24,
+        "end": 0.96
+      },
+      {
+        "w": "Y",
+        "start": 1.04,
+        "end": 1.12
+      },
+      {
+        "w": "desde",
+        "start": 1.147,
+        "end": 1.28
+      },
+      {
+        "w": "hoy",
+        "start": 1.34,
+        "end": 1.52
+      },
+      {
+        "w": "seré",
+        "start": 1.6,
+        "end": 1.92
+      },
+      {
+        "w": "el",
+        "start": 1.947,
+        "end": 2
+      },
+      {
+        "w": "encargado",
+        "start": 2.04,
+        "end": 2.48
+      },
+      {
+        "w": "de",
+        "start": 2.507,
+        "end": 2.56
+      },
+      {
+        "w": "acompañarlos",
+        "start": 2.61,
+        "end": 3.44
+      },
+      {
+        "w": "en",
+        "start": 3.52,
+        "end": 3.68
+      },
+      {
+        "w": "esta",
+        "start": 3.728,
+        "end": 3.92
+      },
+      {
+        "w": "aventura",
+        "start": 3.987,
+        "end": 4.48
+      },
+      {
+        "w": "tecnológica.",
+        "start": 4.528,
+        "end": 5.36
+      }
+    ],
+    [
+      {
+        "w": "Vamos",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "w": "a",
+        "start": 0.36,
+        "end": 0.4
+      },
+      {
+        "w": "descubrir",
+        "start": 0.448,
+        "end": 0.96
+      },
+      {
+        "w": "curiosidades",
+        "start": 1.02,
+        "end": 1.68
+      },
+      {
+        "w": "que",
+        "start": 1.72,
+        "end": 1.84
+      },
+      {
+        "w": "probablemente",
+        "start": 1.884,
+        "end": 2.8
+      },
+      {
+        "w": "no",
+        "start": 2.88,
+        "end": 3.04
+      },
+      {
+        "w": "conocías,",
+        "start": 3.107,
+        "end": 4.08
+      },
+      {
+        "w": "aprender",
+        "start": 4.133,
+        "end": 4.56
+      },
+      {
+        "w": "sobre",
+        "start": 4.6,
+        "end": 4.8
+      },
+      {
+        "w": "computadores,",
+        "start": 4.857,
+        "end": 5.96
+      },
+      {
+        "w": "explorar",
+        "start": 6,
+        "end": 6.4
+      },
+      {
+        "w": "el",
+        "start": 6.427,
+        "end": 6.48
+      },
+      {
+        "w": "mundo",
+        "start": 6.547,
+        "end": 6.88
+      },
+      {
+        "w": "de",
+        "start": 6.907,
+        "end": 6.96
+      },
+      {
+        "w": "la",
+        "start": 6.987,
+        "end": 7.04
+      },
+      {
+        "w": "programación",
+        "start": 7.09,
+        "end": 7.84
+      },
+      {
+        "w": "y",
+        "start": 8.04,
+        "end": 8.24
+      },
+      {
+        "w": "descubrir",
+        "start": 8.288,
+        "end": 8.88
+      },
+      {
+        "w": "cosas",
+        "start": 8.933,
+        "end": 9.2
+      },
+      {
+        "w": "increíbles",
+        "start": 9.267,
+        "end": 10.08
+      },
+      {
+        "w": "sobre",
+        "start": 10.133,
+        "end": 10.4
+      },
+      {
+        "w": "la",
+        "start": 10.427,
+        "end": 10.48
+      },
+      {
+        "w": "tecnología.",
+        "start": 10.528,
+        "end": 11.36
+      }
+    ],
+    [
+      {
+        "w": "Pero",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "esto",
+        "start": 0.224,
+        "end": 0.48
+      },
+      {
+        "w": "no",
+        "start": 0.56,
+        "end": 0.72
+      },
+      {
+        "w": "se",
+        "start": 0.773,
+        "end": 0.88
+      },
+      {
+        "w": "trata",
+        "start": 0.947,
+        "end": 1.28
+      },
+      {
+        "w": "solamente",
+        "start": 1.32,
+        "end": 1.76
+      },
+      {
+        "w": "de",
+        "start": 1.787,
+        "end": 1.84
+      },
+      {
+        "w": "mí.",
+        "start": 1.92,
+        "end": 2.16
+      },
+      {
+        "w": "¡Quiero",
+        "start": 2.36,
+        "end": 2.8
+      },
+      {
+        "w": "que",
+        "start": 2.82,
+        "end": 2.88
+      },
+      {
+        "w": "ustedes",
+        "start": 2.947,
+        "end": 3.36
+      },
+      {
+        "w": "también",
+        "start": 3.41,
+        "end": 3.76
+      },
+      {
+        "w": "sean",
+        "start": 3.808,
+        "end": 4
+      },
+      {
+        "w": "parte",
+        "start": 4.08,
+        "end": 4.48
+      },
+      {
+        "w": "de",
+        "start": 4.56,
+        "end": 4.72
+      },
+      {
+        "w": "esta",
+        "start": 4.8,
+        "end": 5.12
+      },
+      {
+        "w": "aventura!",
+        "start": 5.173,
+        "end": 5.76
+      },
+      {
+        "w": "Así",
+        "start": 6,
+        "end": 6.56
+      },
+      {
+        "w": "que",
+        "start": 6.58,
+        "end": 6.64
+      },
+      {
+        "w": "cuéntenme",
+        "start": 6.72,
+        "end": 7.2
+      },
+      {
+        "w": "en",
+        "start": 7.227,
+        "end": 7.28
+      },
+      {
+        "w": "los",
+        "start": 7.32,
+        "end": 7.44
+      },
+      {
+        "w": "comentarios",
+        "start": 7.5,
+        "end": 8.16
+      },
+      {
+        "w": "qué",
+        "start": 8.26,
+        "end": 8.56
+      },
+      {
+        "w": "quieren",
+        "start": 8.613,
+        "end": 8.96
+      },
+      {
+        "w": "aprender,",
+        "start": 9.022,
+        "end": 10
+      },
+      {
+        "w": "porque",
+        "start": 10.034,
+        "end": 10.24
+      },
+      {
+        "w": "aquí",
+        "start": 10.32,
+        "end": 10.64
+      },
+      {
+        "w": "siempre",
+        "start": 10.71,
+        "end": 11.2
+      },
+      {
+        "w": "tendremos",
+        "start": 11.248,
+        "end": 11.92
+      },
+      {
+        "w": "algo",
+        "start": 12.016,
+        "end": 12.4
+      },
+      {
+        "w": "nuevo",
+        "start": 12.467,
+        "end": 12.8
+      },
+      {
+        "w": "por",
+        "start": 12.84,
+        "end": 12.96
+      },
+      {
+        "w": "descubrir.",
+        "start": 13.024,
+        "end": 13.68
+      }
+    ],
+    [
+      {
+        "w": "Síganme",
+        "start": 0,
+        "end": 0.56
+      },
+      {
+        "w": "para",
+        "start": 0.608,
+        "end": 0.8
+      },
+      {
+        "w": "que",
+        "start": 0.84,
+        "end": 0.96
+      },
+      {
+        "w": "no",
+        "start": 0.987,
+        "end": 1.04
+      },
+      {
+        "w": "se",
+        "start": 1.093,
+        "end": 1.2
+      },
+      {
+        "w": "pierdan",
+        "start": 1.264,
+        "end": 1.68
+      },
+      {
+        "w": "ningún",
+        "start": 1.737,
+        "end": 2.08
+      },
+      {
+        "w": "descubrimiento.",
+        "start": 2.128,
+        "end": 3.12
+      },
+      {
+        "w": "Y",
+        "start": 3.32,
+        "end": 3.52
+      },
+      {
+        "w": "si",
+        "start": 3.573,
+        "end": 3.68
+      },
+      {
+        "w": "tu",
+        "start": 3.707,
+        "end": 3.76
+      },
+      {
+        "w": "negocio",
+        "start": 3.83,
+        "end": 4.32
+      },
+      {
+        "w": "necesita",
+        "start": 4.382,
+        "end": 4.88
+      },
+      {
+        "w": "un",
+        "start": 4.933,
+        "end": 5.04
+      },
+      {
+        "w": "programa",
+        "start": 5.093,
+        "end": 5.52
+      },
+      {
+        "w": "hecho",
+        "start": 5.587,
+        "end": 5.92
+      },
+      {
+        "w": "a",
+        "start": 5.96,
+        "end": 6
+      },
+      {
+        "w": "su",
+        "start": 6.027,
+        "end": 6.08
+      },
+      {
+        "w": "medida,",
+        "start": 6.149,
+        "end": 6.64
+      },
+      {
+        "w": "en",
+        "start": 6.827,
+        "end": 7.2
+      },
+      {
+        "w": "TanoSoft",
+        "start": 7.24,
+        "end": 7.84
+      },
+      {
+        "w": "lo",
+        "start": 7.947,
+        "end": 8.16
+      },
+      {
+        "w": "creamos",
+        "start": 8.24,
+        "end": 8.72
+      },
+      {
+        "w": "para",
+        "start": 8.752,
+        "end": 8.88
+      },
+      {
+        "w": "ti.",
+        "start": 9.013,
+        "end": 9.36
+      }
+    ],
+    [
+      {
+        "w": "¡Soy",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "w": "TANIX,",
+        "start": 0.32,
+        "end": 0.96
+      },
+      {
+        "w": "su",
+        "start": 1.013,
+        "end": 1.12
+      },
+      {
+        "w": "nuevo",
+        "start": 1.16,
+        "end": 1.36
+      },
+      {
+        "w": "compañero",
+        "start": 1.429,
+        "end": 2
+      },
+      {
+        "w": "tecnológico!",
+        "start": 2.048,
+        "end": 3.04
+      },
+      {
+        "w": "Y",
+        "start": 3.16,
+        "end": 3.28
+      },
+      {
+        "w": "esto",
+        "start": 3.344,
+        "end": 3.6
+      },
+      {
+        "w": "apenas",
+        "start": 3.714,
+        "end": 4.4
+      },
+      {
+        "w": "comienza.",
+        "start": 4.44,
+        "end": 5.2
+      }
+    ]
+  ],
+  "voiceId": "uCQe5kObQIjtylU0HL3m"
+}
