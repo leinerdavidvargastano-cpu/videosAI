@@ -294,3 +294,12 @@ Detalle de cada repo y su revisión en [recursos.md](recursos.md#3d-física-y-ef
 - **Información del sistema** (`msinfo32`) en español muestra «Fabricante de la placa base» y «Producto placa base». Se comprobó en el PC con `msinfo32 /report archivo.txt /categories +SystemSummary`. En portátiles puede salir un nombre interno (aquí `Godiva_RTU`).
 - **La voz de Brian es lenta para textos técnicos:** 2.146 caracteres daban 2:25. Se recortó a ~1.700 y se regeneraron solo esas escenas (`npm run voz -- --video tanosoft-ssd-placa 3 4 6 7 10`).
 - **Revisar con hojas de contacto:** `node scripts/cuadros.mjs … cada:45 0.3` y luego pegar 20 cuadros por hoja con PIL. Así salieron textos tapados por los subtítulos (todo lo importante va por encima de y ≈ 1450) y una regla que se salía de la pantalla.
+
+## Intel explicado: números y letras de sus procesadores (TanoSoft, prompt maestro, 2026-12-10)
+
+- **Fotos del modelo exacto:** en Wikimedia casi no hay fotos libres de los Intel recientes. Se usaron las que sí son del modelo que se nombra (i7-12700K de Eric Gaba, socket LGA1700, chip abierto del i9-13900K en CC0) y **los demás modelos se dibujan como chips 3D con su nombre exacto** (`Chip` en `src/tanosoft/serie/intel.tsx`, CSS 3D: placa verde con grosor y tapa plateada). Nunca la foto de otro modelo con el nombre cambiado.
+- **Bajar de Wikimedia:** `Special:FilePath` a veces devuelve una página de error; funcionó la URL directa `upload.wikimedia.org/wikipedia/commons/x/xy/Archivo` y luego reducir con PIL (las originales eran de 15.000 px). El autor y la licencia salen de la API de Openverse (`creator`, `license`).
+- **Siglas en la voz:** la voz lee «ka», «efe», «hache equis», «jáiper tréding»; el mapa `pantalla` las cambia en los subtítulos («catorce seiscientos ka» → 14600K). Las frases largas van antes que las letras sueltas en el mapa.
+- **Duración:** 2.907 caracteres daban 3:01 a 1,2×. Se recortaron 4 escenas y se regeneraron solo esas → ~2:49 de voz, ~2:58 con regalo y aire.
+- **Muñecos en fila en vertical:** con 4 muñecos la cámara a 7,6 los corta; a 10,5 con `x` ±1,65 y escala 0,72 caben. Las etiquetas de 4 columnas chocan con el ícono del regalo arriba a la derecha: mejor una cuadrícula 2×2 desde y ≈ 500.
+- **Votación de ejemplo:** los conteos animados llevan el aviso «ejemplo · los votos reales van en los comentarios» para no inventar datos.

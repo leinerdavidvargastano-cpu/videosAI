@@ -1,0 +1,97 @@
+{
+  "nota": "TanoSoft · Intel explicado: números y letras de sus procesadores (prompt maestro del usuario, 2026-12-10). Estilo A (3D) + fotos reales (i7-12700K, LGA1700, foto del chip i9-13900K, Core Ultra 7 258V). Sorpresa: Core Ultra 5 245K con 14 núcleos y 14 hilos. Regalo: truco de la BIOS (13.ª/14.ª). Cierre: el público elige el próximo tema. Ejecuta: npm run voz -- --video tanosoft-intel",
+  "voz": "uCQe5kObQIjtylU0HL3m",
+  "voz_nombre": "Brian C. - Professional Latin Narrator (voz fija de la serie TanoSoft)",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pantalla": {
+    "ultra cinco": "Ultra 5",
+    "ultra siete": "Ultra 7",
+    "i tres": "i3",
+    "i cinco": "i5",
+    "i siete": "i7",
+    "i nueve": "i9",
+    "catorce seiscientos ka": "14600K",
+    "doce cuatrocientos efe": "12400F",
+    "doscientos sesenta y cinco ka": "265K",
+    "doscientos cuarenta y cinco ka": "245K",
+    "doce cien": "12100",
+    "catorce cuatrocientos efe": "14400F",
+    "catorce setecientos ka": "14700K",
+    "catorce novecientos ka": "14900K",
+    "ka efe": "KF",
+    "hache equis": "HX",
+    "i griega": "Y",
+    "ge siete": "G7",
+    "letra te": "letra T",
+    "jáiper tréding": "Hyper-Threading",
+    "pe ce": "PC",
+    "ka": "K",
+    "efe": "F",
+    "Efe": "F",
+    "u": "U",
+    "pe": "P",
+    "hache": "H",
+    "bíos": "BIOS",
+    "Ráizen": "Ryzen",
+    "ram": "RAM"
+  },
+  "verificacion": "Comprobado el 2026-12-10. Letras: K desbloqueado; F requiere gráfica dedicada; KF ambas; T 'power-optimized lifestyle'; U eficiente en portátil; P rendimiento para portátiles delgados; H alto rendimiento; HX/HK lo más alto desbloqueado; Y muy bajo consumo; G1-G7 nivel de gráficos (intel.com/processor-numbers; Intel soporte 000058567). Core Ultra: el primer dígito es la serie (Intel soporte 000097596; Kingston). Serie 3 (Panther Lake) desde enero de 2026 (Micro Center CES 2026; PCWorld). Core Ultra 5 245K 14 núcleos/14 hilos, 265K 20/20; la serie 200S no tiene Hyper-Threading; LGA1851 solo para Core Ultra serie 2 (Intel soporte 000099656; TechPowerUp). 12.ª-14.ª en LGA1700. 13.ª/14.ª de escritorio: inestabilidad Vmin Shift; microcódigo 0x12B y luego 0x12F por actualización de BIOS; garantía extendida 2 años (Intel community blog; PC Gamer). Modelos con núcleos/hilos verificados: 14900K 8+16/32, 14700K 8+12/28, 14600K 6+8/20, 14400F 6+4/16 (Intel 14th gen quick reference), Ultra 7 155H 16/22, 265H 16/16, 14900HX 24/32 (Intel ARK / CES 2024). En pantalla solo se ponen núcleos e hilos del 245K.",
+  "escenas": [
+    {
+      "pieza": "Gancho",
+      "texto": "¿Qué significa la efe de un Intel? ¿Y la ka, la u o la hache equis? Esas letras cambian el computador que te llevas."
+    },
+    {
+      "pieza": "Curiosidad",
+      "texto": "Y hay un Intel nuevo con catorce núcleos… y solo catorce hilos. Guarda esa."
+    },
+    {
+      "pieza": "Gamas",
+      "texto": "Primero, la gama: i tres, de entrada; i cinco, gama media; i siete, gama alta; e i nueve, la más potente. Los nuevos se llaman Core o Core Ultra cinco, siete y nueve. Ojo: un i siete viejo no siempre le gana a un i cinco nuevo."
+    },
+    {
+      "pieza": "Los números",
+      "texto": "Léelo como una dirección. Core i cinco, catorce seiscientos ka: i cinco es la gama, catorce la generación, seiscientos el modelo, y la ka, la letra. Otro: el doce cuatrocientos efe, generación doce. Pero en los Core Ultra cambia: en el doscientos sesenta y cinco ka, el dos es la serie. Y ya va por la serie tres."
+    },
+    {
+      "pieza": "Letras de escritorio",
+      "texto": "En escritorio: ka, se puede acelerar con una placa compatible. Efe, no trae gráficos: sin tarjeta de video, no hay imagen. Ka efe, las dos cosas. La letra te, gasta menos energía. Y sin letra, el modelo normal."
+    },
+    {
+      "pieza": "Seguir",
+      "texto": "Si ya entiendes más que el vendedor, sigue a TanoSoft. Faltan los portátiles."
+    },
+    {
+      "pieza": "Letras de portátil",
+      "texto": "En portátiles, las letras cambian. La u gasta poco y cuida la batería. La pe, un punto medio, en algunas generaciones. La hache, más potencia. Y la hache equis, para portátiles muy potentes. En modelos viejos verás la i griega, de consumo muy bajo, o ge siete, que habla de los gráficos."
+    },
+    {
+      "pieza": "Qué más mirar",
+      "texto": "El nombre no lo dice todo. Los núcleos trabajan y los hilos reparten las tareas. ¿El de catorce y catorce? Es el Core Ultra cinco doscientos cuarenta y cinco ka: Intel le quitó el jáiper tréding a esa serie. Así que no compares un solo número: mira también los gigahercios, la caché, los gráficos y el socket. Un Core de generación catorce no entra en la placa de un Core Ultra doscientos."
+    },
+    {
+      "pieza": "Candidatos",
+      "texto": "Para comparar: económicos, i tres doce cien o i cinco doce cuatrocientos efe. Gama media: catorce cuatrocientos efe, catorce seiscientos ka o Ultra cinco doscientos cuarenta y cinco ka. Gama alta: catorce setecientos ka, Ultra siete doscientos sesenta y cinco ka o catorce novecientos ka. Son candidatos, no un ranking: revisa precio y pruebas al comprar."
+    },
+    {
+      "pieza": "Perfiles",
+      "texto": "Para estudiar, un i tres o un i cinco basta. Para jugar barato, un i cinco con buena tarjeta gráfica. Para jugar y hacer de todo, i cinco o i siete. Y para editar, i siete, i nueve, o un Ultra, según el programa."
+    },
+    {
+      "pieza": "Regalo",
+      "texto": "Un truco que pocos saben: si tu Intel de escritorio es de generación trece o catorce, actualiza la bíos. Intel sacó parches para un problema de inestabilidad."
+    },
+    {
+      "pieza": "Venta",
+      "texto": "Así como eliges el procesador según lo que haces, en TanoSoft hacemos el programa según cómo trabaja tu negocio."
+    },
+    {
+      "pieza": "Cierre",
+      "texto": "Ahora eliges tú el próximo tema: ¿Ráizen, tarjetas gráficas, ram, placas madre, o armar un pe ce desde cero? Escríbelo en los comentarios y lo leemos para decidir. Guarda esta guía y síguenos."
+    }
+  ]
+}

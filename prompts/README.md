@@ -94,3 +94,12 @@ Reglas: no prometer rendimiento en juegos ni en apps sin pruebas; no inventar pr
 **Mensaje central:** no compres un SSD por su velocidad o apariencia; primero comprueba que sea compatible con tu placa.
 **Recursos del usuario:** `OneDrive\Desktop\videos\tanosoft\videos\ssd` (4 fotos: Kingston KC3000 NVMe, PNY NVMe instalado en board MSI con marca de agua Tech Critter, Crucial MX500 M.2 SATA, WD Green SATA 2,5″).
 Guion: `zentravelmed-video/GUION-TANOSOFT-SSD-PLACA.md`.
+
+## 2026-12-10 · TanoSoft · Intel explicado: ¿qué significan los números y las letras de sus procesadores?
+
+**Formato:** 9:16 para Reels, TikTok y Facebook, 2:30–3:00. Educativo, dinámico y profesional.
+**Estilo:** fotos y videos reales de procesadores Intel; 3D de procesadores, placas y computadores; acercamientos a los nombres; números y letras que se separan; comparaciones de gamas; escenas rápidas; gráficos sencillos; personajes 3D; música tecnológica; subtítulos; marca de agua TanoSoft todo el video; logo animado al final. Sin saturar de texto.
+**Escenas:** 1 gancho («¿Sabes qué significa la F de un Intel?…», texto «INTEL EXPLICADO: APRENDE A LEER SUS PROCESADORES») → 2 i3/i5/i7/i9 y la nomenclatura nueva Core 5/7/9 y Core Ultra 5/7/9 → 3 cómo leer los números (i5-14600K e i5-12400F; Core Ultra usa otro sistema) → 4 letras de escritorio (K, F, KF, T, sin letra) → 5 letras de portátil (U, P, H, HX, HK, Y, G1–G7; ejemplos i5-1235U, i7-13620H, i9-14900HX, Ultra 7 155H y 265H) → 6 qué más mirar (núcleos, hilos, GHz, caché, TDP, gráficos, generación, socket) → 7 qué comprar según presupuesto (económicos i3-12100, i5-12400F; media i5-14400F, i5-14600K, Ultra 5 245K; alta i7-14700K, Ultra 7 265K, i9-14900K; candidatos, no ranking) → 8 perfiles (oficina, gaming económico, gaming y multitarea, edición) → 9 cierre: el público elige el próximo tema (Ryzen, gráficas, RAM, placas, armar un PC) en comentarios; «guarda, comparte y síguenos»; texto «¿QUÉ QUIERES APRENDER EN EL PRÓXIMO VIDEO?».
+**Precisión:** Intel ARK y documentación oficial; diferenciar Core y Core Ultra; no confundir generación con serie; U/P/H/HX según familias; verificar gráficos integrados, socket y BIOS; no comparar solo por GHz o núcleos; precios colombianos verificados antes de dar cifras; imágenes del modelo real.
+**Mensaje central:** «Aprende a elegir tu procesador antes de gastar tu dinero».
+Guion: `zentravelmed-video/GUION-TANOSOFT-INTEL.md`.
