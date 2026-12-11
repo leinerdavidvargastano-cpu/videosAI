@@ -103,3 +103,14 @@ Guion: `zentravelmed-video/GUION-TANOSOFT-SSD-PLACA.md`.
 **Precisión:** Intel ARK y documentación oficial; diferenciar Core y Core Ultra; no confundir generación con serie; U/P/H/HX según familias; verificar gráficos integrados, socket y BIOS; no comparar solo por GHz o núcleos; precios colombianos verificados antes de dar cifras; imágenes del modelo real.
 **Mensaje central:** «Aprende a elegir tu procesador antes de gastar tu dinero».
 Guion: `zentravelmed-video/GUION-TANOSOFT-INTEL.md`.
+
+## 2026-12-10 · TanoSoft · ¡TANIX ha llegado a TanoSoft! (lanzamiento de la mascota)
+
+**Formato:** 9:16 para Reels y TikTok, 60–75 s. Narración en español latino, voz juvenil, natural y con energía.
+**Personaje:** TANIX, pixel art de 16 bits: joven de cabello negro corto y despeinado, gafas de sol azules reflectantes, camisa vinotinto con el logo TS, pantalón negro y cinturón. **No cambiar nunca su cara, gafas, ropa, colores, proporciones ni estilo**; todas las poses deben ser el mismo TANIX. Sin versión 3D realista.
+**Escenas:** 1 gancho (pantalla oscura, símbolos de marcas conocidas, TANIX entra señalando: «¿Alguna vez te has preguntado por qué reconoces algunas marcas con solo ver un símbolo…?») → 2 el secreto de las grandes marcas (identidad visual consistente; el cerebro reconoce patrones) → 3 la historia de TanoSoft (logo TS con circuitos y píxeles vinotinto; «¿por qué nuestros videos no podían tener un personaje…?») → 4 presentación oficial con 7 poses (saluda, ríe, señala, explica, piensa confundido, celebra, trabaja con el portátil): «¡Y así nació TANIX!» → 5 despedida: «acostúmbrense a verme por aquí», pregunta del próximo tema, «¡Soy TANIX y nos vemos en el próximo descubrimiento!».
+**Animación:** todas las poses de la hoja de referencia; brazos, cabeza y boca sincronizada con la voz; transiciones entre poses sin deformarlo. **PixelFX** (ya instalado: `patch-gg/pixelfx`) para entradas, salidas, apariciones con partículas, sorpresa, alegría, confusión, celebración y transiciones retro; debe complementar, no cambiar el diseño.
+**Edición:** paleta vinotinto, blanco, negro y acentos rosados; fondos con circuitos y píxeles; música electrónica alegre; efectos de sonido suaves; subtítulos que resaltan palabras; cortes ágiles; logo TS como marca de agua todo el video.
+**Cierre:** TANIX junto al logo, textos «TANIX — ¡El nuevo compañero de tus descubrimientos tecnológicos!» y «TANOSOFT — Tecnología, programación e innovación». Debe sentirse como el lanzamiento de un personaje, no una presentación corporativa.
+**Recursos del usuario:** `OneDrive\Desktop\videos\tanosoft\tanix personaje bosetos.png` (hoja de 24 poses), `Mascota pixel TANIX con laptop.png`, `tanix.webp` (foto de una persona con la camisa de TanoSoft), `imagenes/personaje.jpg`.
+Guion: `zentravelmed-video/GUION-TANOSOFT-TANIX.md`.

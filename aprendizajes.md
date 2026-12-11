@@ -303,3 +303,12 @@ Detalle de cada repo y su revisión en [recursos.md](recursos.md#3d-física-y-ef
 - **Duración:** 2.907 caracteres daban 3:01 a 1,2×. Se recortaron 4 escenas y se regeneraron solo esas → ~2:49 de voz, ~2:58 con regalo y aire.
 - **Muñecos en fila en vertical:** con 4 muñecos la cámara a 7,6 los corta; a 10,5 con `x` ±1,65 y escala 0,72 caben. Las etiquetas de 4 columnas chocan con el ícono del regalo arriba a la derecha: mejor una cuadrícula 2×2 desde y ≈ 500.
 - **Votación de ejemplo:** los conteos animados llevan el aviso «ejemplo · los votos reales van en los comentarios» para no inventar datos.
+
+## ¡TANIX ha llegado! Lanzamiento de la mascota (TanoSoft, prompt maestro, 2026-12-10)
+
+- **Recortar poses de una hoja sin redibujar:** el fondo blanco se quita con relleno desde los bordes (`scipy.ndimage.label` sobre los píxeles casi blancos que tocan el borde), así el blanco de dentro (ojos, cartel, taza) se queda. Cada figura grande es una pose; los adornos sueltos («?», bombillo, chispas) se asignan a la pose más cercana. Salen 23 PNG en `public/tanix/` (fuera de git).
+- **Escala entera y `image-rendering: pixelated`:** TANIX se muestra a ×2 o ×3 de su tamaño en la hoja, nunca a tamaños intermedios, para que los píxeles sigan cuadrados. A ×4 tapaba los títulos.
+- **Animar sin deformar:** respiración y rebote al hablar moviendo la pose entera por múltiplos de su píxel; los cambios de pose se tapan con la nube `spawn/poof` de PixelFX (a `speed` 3 para que no le cubra la cara).
+- **PixelFX con texto en inglés:** `ui/level-up` («LEVEL UP!») y `ui/achievement` («ACHIEVEMENT UNLOCKED») escriben en inglés: no se usan. Sirvieron `scifi/warp-in` (con paleta vinotinto), `ui/confetti`, `ui/coin-collect`, `pickups/chest-open`, `pickups/power-star`, `status/confused` y `ui/exclamation`.
+- **Foto que se vuelve píxeles:** un `<canvas>` del tamaño de la celda (de 600 a 28) dibuja la foto con `drawImage` y se agranda con `pixelated`; la imagen se carga con `delayRender`.
+- **Marcas ajenas:** solo sus colores en dos bloques y el nombre escrito, sin logos (decisión del usuario).
