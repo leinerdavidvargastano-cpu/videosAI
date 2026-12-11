@@ -1,0 +1,64 @@
+{
+  "nota": "Zen Travel Medellín · La guerra que cambió el mundo para siempre (Primera Guerra Mundial). Prompt maestro del usuario del 2026-12-11, guion aprobado («Hazlo así»). Estilo D (fotos de archivo reales + mapas animados), look de documental. Ejecuta: npm run voz -- --video zen-primera-guerra",
+  "voz": "yfUfwZTRubVrsUZWqzwp",
+  "voz_nombre": "Lina - Colombian Warm & Confident (voz fija de Zen Travel Medellín)",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pantalla": {
+    "Sen": "Zen",
+    "Trável": "Travel",
+    "siglo veinte": "siglo XX",
+    "veintiocho": "28",
+    "once": "11",
+    "mil novecientos catorce": "1914",
+    "mil novecientos diecisiete": "1917",
+    "mil novecientos dieciocho": "1918",
+    "mil novecientos diecinueve": "1919"
+  },
+  "verificacion": "Comprobado el 2026-12-11 (links en GUION-ZEN-PRIMERA-GUERRA.md). Atentado de Sarajevo el 28-06-1914 contra el archiduque Francisco Fernando, heredero de Austria-Hungría (Museo Nacional de la Marina de EE. UU.; National WWI Museum). Austria-Hungría declara la guerra a Serbia el 28-07-1914 (National WWI Museum). Aliados: Francia, Reino Unido y Rusia, entre otros; Potencias Centrales: Alemania y Austria-Hungría, con el Imperio otomano (octubre de 1914) y Bulgaria (octubre de 1915) (Britannica). Estados Unidos declara la guerra el 6-04-1917; Rusia, tras la revolución de 1917, sale con Brest-Litovsk el 3-03-1918 (Britannica; USHMM). Armisticio firmado en la madrugada del 11-11-1918 en un vagón en Compiègne, vigente a las 11:00 (The National Archives; History.com). Tratado de Versalles: 28-06-1919, cinco años exactos después de Sarajevo (US Navy Museum; Australian War Memorial; National Constitution Center). Imperios: ruso cae en 1917, alemán en noviembre de 1918, Austria-Hungría se disuelve en 1918, sultanato otomano abolido el 1-11-1922 (Wikipedia).",
+  "escenas": [
+    {
+      "pieza": "Gancho",
+      "texto": "¿Cómo un conflicto en una sola región terminó arrastrando a países de varios continentes? Esta es la historia de la Primera Guerra Mundial… y fíjate en una fecha, porque se va a repetir."
+    },
+    {
+      "pieza": "Tensiones",
+      "texto": "A comienzos del siglo veinte, las potencias de Europa competían por territorios, poder e influencia, y estaban unidas por alianzas que podían arrastrarlas a una misma guerra."
+    },
+    {
+      "pieza": "La chispa",
+      "texto": "Hasta que el veintiocho de junio de mil novecientos catorce, en Sarajevo, asesinaron al heredero del Imperio austrohúngaro, el archiduque Francisco Fernando."
+    },
+    {
+      "pieza": "Los bloques",
+      "texto": "Austria-Hungría le declaró la guerra a Serbia y, por las alianzas, entraron las demás. De un lado, los Aliados: Francia, Reino Unido y Rusia, entre otros. Del otro, las Potencias Centrales: Alemania y Austria-Hungría, con el Imperio otomano y Bulgaria. Lo que parecía un conflicto regional se volvió una guerra internacional."
+    },
+    {
+      "pieza": "Trincheras",
+      "texto": "Duró cuatro años. En el oeste de Europa, los ejércitos quedaron atrapados en trincheras, donde avanzar era casi imposible."
+    },
+    {
+      "pieza": "1917",
+      "texto": "En mil novecientos diecisiete entró Estados Unidos, del lado de los Aliados, y Rusia, en plena revolución, terminó saliéndose."
+    },
+    {
+      "pieza": "Armisticio",
+      "texto": "El once de noviembre de mil novecientos dieciocho, el armisticio detuvo los combates."
+    },
+    {
+      "pieza": "Versalles",
+      "texto": "Pero la paz se negoció después. El Tratado de Versalles, con duras condiciones para Alemania, se firmó el veintiocho de junio de mil novecientos diecinueve… cinco años exactos después de Sarajevo."
+    },
+    {
+      "pieza": "El nuevo mapa",
+      "texto": "La guerra cambió el mapa: cayeron los imperios alemán, austrohúngaro y ruso, y años después el otomano. Y las tensiones de esa paz ayudaron a preparar nuevos conflictos."
+    },
+    {
+      "pieza": "Cierre",
+      "texto": "Porque viajar también es conocer la historia de los lugares que visitas. ¿Qué hecho histórico quieres ver en el próximo video? Te leemos en los comentarios."
+    }
+  ]
+}

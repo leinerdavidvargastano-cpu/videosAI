@@ -73,6 +73,7 @@ import { EdayErrores, MiniEdayErrores } from "./edaycopy/errores";
 import { EdayExtintor, MiniEdayExtintor } from "./edaycopy/extintor";
 import { MiniZenHiroshima, ZenHiroshima } from "./marathon/hiroshima";
 import { MiniZenGaleon, ZenGaleon } from "./marathon/galeon";
+import { MiniZenPrimeraGuerra, ZenPrimeraGuerra } from "./marathon/primeraGuerra";
 import { EdayAnuncio, MiniEdayAnuncio } from "./edaycopy/anuncio";
 import { EdayToner, MiniEdayToner } from "./edaycopy/toner";
 import { EdayBogota, MiniEdayBogota } from "./edaycopy/bogota";
@@ -218,6 +219,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="EdayCopy-Extintor" component={withCover(EdayExtintor.Component, MiniEdayExtintor)} width={1080} height={1920} fps={30} durationInFrames={EdayExtintor.total} />
       <Composition id="Zen-Hiroshima" component={withCover(ZenHiroshima.Component, MiniZenHiroshima)} width={1080} height={1920} fps={30} durationInFrames={ZenHiroshima.total} />
       <Composition id="Zen-Galeon" component={withCover(ZenGaleon.Component, MiniZenGaleon)} width={1080} height={1920} fps={30} durationInFrames={ZenGaleon.total} />
+      <Composition id="Zen-PrimeraGuerra" component={withCover(ZenPrimeraGuerra.Component, MiniZenPrimeraGuerra)} width={1080} height={1920} fps={30} durationInFrames={ZenPrimeraGuerra.total} />
       <Composition id="EdayCopy-Anuncio" component={withCover(EdayAnuncio.Component, MiniEdayAnuncio)} width={1080} height={1920} fps={30} durationInFrames={EdayAnuncio.total} />
       <Composition id="EdayCopy-Toner" component={withCover(EdayToner.Component, MiniEdayToner)} width={1080} height={1920} fps={30} durationInFrames={EdayToner.total} />
       <Composition id="EdayCopy-Bogota" component={withCover(EdayBogota.Component, MiniEdayBogota)} width={1080} height={1920} fps={30} durationInFrames={EdayBogota.total} />

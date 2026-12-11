@@ -1,0 +1,1337 @@
+{
+  "seconds": [
+    11.6,
+    9.52,
+    9.44,
+    20.4,
+    8.56,
+    8.24,
+    4.88,
+    12.8,
+    11.28,
+    8.8
+  ],
+  "words": [
+    [
+      {
+        "w": "¿Cómo",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "w": "un",
+        "start": 0.293,
+        "end": 0.4
+      },
+      {
+        "w": "conflicto",
+        "start": 0.46,
+        "end": 0.96
+      },
+      {
+        "w": "en",
+        "start": 0.987,
+        "end": 1.04
+      },
+      {
+        "w": "una",
+        "start": 1.1,
+        "end": 1.28
+      },
+      {
+        "w": "sola",
+        "start": 1.344,
+        "end": 1.6
+      },
+      {
+        "w": "región",
+        "start": 1.66,
+        "end": 2.08
+      },
+      {
+        "w": "terminó",
+        "start": 2.137,
+        "end": 2.56
+      },
+      {
+        "w": "arrastrando",
+        "start": 2.6,
+        "end": 3.12
+      },
+      {
+        "w": "a",
+        "start": 3.24,
+        "end": 3.36
+      },
+      {
+        "w": "países",
+        "start": 3.394,
+        "end": 3.6
+      },
+      {
+        "w": "de",
+        "start": 3.653,
+        "end": 3.76
+      },
+      {
+        "w": "varios",
+        "start": 3.806,
+        "end": 4.08
+      },
+      {
+        "w": "continentes?",
+        "start": 4.137,
+        "end": 5.04
+      },
+      {
+        "w": "Esta",
+        "start": 5.232,
+        "end": 6
+      },
+      {
+        "w": "es",
+        "start": 6.053,
+        "end": 6.16
+      },
+      {
+        "w": "la",
+        "start": 6.187,
+        "end": 6.24
+      },
+      {
+        "w": "historia",
+        "start": 6.284,
+        "end": 6.64
+      },
+      {
+        "w": "de",
+        "start": 6.667,
+        "end": 6.72
+      },
+      {
+        "w": "la",
+        "start": 6.773,
+        "end": 6.88
+      },
+      {
+        "w": "Primera",
+        "start": 6.944,
+        "end": 7.36
+      },
+      {
+        "w": "Guerra",
+        "start": 7.413,
+        "end": 7.6
+      },
+      {
+        "w": "Mundial…",
+        "start": 7.648,
+        "end": 8.8
+      },
+      {
+        "w": "y",
+        "start": 8.84,
+        "end": 8.88
+      },
+      {
+        "w": "fíjate",
+        "start": 8.92,
+        "end": 9.28
+      },
+      {
+        "w": "en",
+        "start": 9.307,
+        "end": 9.36
+      },
+      {
+        "w": "una",
+        "start": 9.4,
+        "end": 9.52
+      },
+      {
+        "w": "fecha,",
+        "start": 9.587,
+        "end": 10.32
+      },
+      {
+        "w": "porque",
+        "start": 10.366,
+        "end": 10.64
+      },
+      {
+        "w": "se",
+        "start": 10.693,
+        "end": 10.8
+      },
+      {
+        "w": "va",
+        "start": 10.827,
+        "end": 10.88
+      },
+      {
+        "w": "a",
+        "start": 10.92,
+        "end": 10.96
+      },
+      {
+        "w": "repetir.",
+        "start": 11.013,
+        "end": 11.6
+      }
+    ],
+    [
+      {
+        "w": "A",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "comienzos",
+        "start": 0.12,
+        "end": 0.56
+      },
+      {
+        "w": "del",
+        "start": 0.6,
+        "end": 0.72
+      },
+      {
+        "w": "siglo XX,",
+        "start": 0.76,
+        "end": 1.6
+      },
+      {
+        "w": "las",
+        "start": 1.64,
+        "end": 1.76
+      },
+      {
+        "w": "potencias",
+        "start": 1.82,
+        "end": 2.32
+      },
+      {
+        "w": "de",
+        "start": 2.387,
+        "end": 2.52
+      },
+      {
+        "w": "Europa",
+        "start": 2.549,
+        "end": 2.72
+      },
+      {
+        "w": "competían",
+        "start": 2.777,
+        "end": 3.28
+      },
+      {
+        "w": "por",
+        "start": 3.32,
+        "end": 3.44
+      },
+      {
+        "w": "territorios,",
+        "start": 3.493,
+        "end": 4.24
+      },
+      {
+        "w": "poder",
+        "start": 4.307,
+        "end": 4.64
+      },
+      {
+        "w": "e",
+        "start": 4.72,
+        "end": 4.8
+      },
+      {
+        "w": "influencia,",
+        "start": 4.84,
+        "end": 5.68
+      },
+      {
+        "w": "y",
+        "start": 5.72,
+        "end": 5.76
+      },
+      {
+        "w": "estaban",
+        "start": 5.8,
+        "end": 6.16
+      },
+      {
+        "w": "unidas",
+        "start": 6.187,
+        "end": 6.56
+      },
+      {
+        "w": "por",
+        "start": 6.6,
+        "end": 6.72
+      },
+      {
+        "w": "alianzas",
+        "start": 6.747,
+        "end": 7.2
+      },
+      {
+        "w": "que",
+        "start": 7.22,
+        "end": 7.28
+      },
+      {
+        "w": "podían",
+        "start": 7.34,
+        "end": 7.76
+      },
+      {
+        "w": "arrastrarlas",
+        "start": 7.8,
+        "end": 8.4
+      },
+      {
+        "w": "a",
+        "start": 8.44,
+        "end": 8.48
+      },
+      {
+        "w": "una",
+        "start": 8.52,
+        "end": 8.64
+      },
+      {
+        "w": "misma",
+        "start": 8.707,
+        "end": 9.04
+      },
+      {
+        "w": "guerra.",
+        "start": 9.097,
+        "end": 9.52
+      }
+    ],
+    [
+      {
+        "w": "Hasta",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "w": "que",
+        "start": 0.28,
+        "end": 0.4
+      },
+      {
+        "w": "el",
+        "start": 0.427,
+        "end": 0.48
+      },
+      {
+        "w": "28",
+        "start": 0.507,
+        "end": 1.04
+      },
+      {
+        "w": "de",
+        "start": 1.067,
+        "end": 1.12
+      },
+      {
+        "w": "junio",
+        "start": 1.2,
+        "end": 1.52
+      },
+      {
+        "w": "de",
+        "start": 1.547,
+        "end": 1.6
+      },
+      {
+        "w": "1914,",
+        "start": 1.66,
+        "end": 3.2
+      },
+      {
+        "w": "en",
+        "start": 3.253,
+        "end": 3.36
+      },
+      {
+        "w": "Sarajevo,",
+        "start": 3.4,
+        "end": 4.4
+      },
+      {
+        "w": "asesinaron",
+        "start": 4.48,
+        "end": 5.12
+      },
+      {
+        "w": "al",
+        "start": 5.173,
+        "end": 5.28
+      },
+      {
+        "w": "heredero",
+        "start": 5.3,
+        "end": 5.68
+      },
+      {
+        "w": "del",
+        "start": 5.72,
+        "end": 5.84
+      },
+      {
+        "w": "Imperio",
+        "start": 5.893,
+        "end": 6.24
+      },
+      {
+        "w": "austrohúngaro,",
+        "start": 6.288,
+        "end": 7.36
+      },
+      {
+        "w": "el",
+        "start": 7.413,
+        "end": 7.52
+      },
+      {
+        "w": "archiduque",
+        "start": 7.568,
+        "end": 8.08
+      },
+      {
+        "w": "Francisco",
+        "start": 8.144,
+        "end": 8.72
+      },
+      {
+        "w": "Fernando.",
+        "start": 8.782,
+        "end": 9.44
+      }
+    ],
+    [
+      {
+        "w": "Austria-Hungría",
+        "start": 0,
+        "end": 0.72
+      },
+      {
+        "w": "le",
+        "start": 0.8,
+        "end": 0.96
+      },
+      {
+        "w": "declaró",
+        "start": 1.017,
+        "end": 1.44
+      },
+      {
+        "w": "la",
+        "start": 1.467,
+        "end": 1.52
+      },
+      {
+        "w": "guerra",
+        "start": 1.554,
+        "end": 1.76
+      },
+      {
+        "w": "a",
+        "start": 1.8,
+        "end": 1.84
+      },
+      {
+        "w": "Serbia",
+        "start": 1.909,
+        "end": 2.32
+      },
+      {
+        "w": "y,",
+        "start": 2.48,
+        "end": 2.72
+      },
+      {
+        "w": "por",
+        "start": 2.74,
+        "end": 2.8
+      },
+      {
+        "w": "las",
+        "start": 2.84,
+        "end": 2.96
+      },
+      {
+        "w": "alianzas,",
+        "start": 3.013,
+        "end": 3.68
+      },
+      {
+        "w": "entraron",
+        "start": 3.728,
+        "end": 4.08
+      },
+      {
+        "w": "las",
+        "start": 4.12,
+        "end": 4.24
+      },
+      {
+        "w": "demás.",
+        "start": 4.28,
+        "end": 4.72
+      },
+      {
+        "w": "De",
+        "start": 4.96,
+        "end": 5.44
+      },
+      {
+        "w": "un",
+        "start": 5.467,
+        "end": 5.52
+      },
+      {
+        "w": "lado,",
+        "start": 5.584,
+        "end": 5.92
+      },
+      {
+        "w": "los",
+        "start": 5.96,
+        "end": 6.08
+      },
+      {
+        "w": "Aliados:",
+        "start": 6.12,
+        "end": 6.64
+      },
+      {
+        "w": "Francia,",
+        "start": 6.76,
+        "end": 7.52
+      },
+      {
+        "w": "Reino",
+        "start": 7.573,
+        "end": 7.76
+      },
+      {
+        "w": "Unido",
+        "start": 7.84,
+        "end": 8.16
+      },
+      {
+        "w": "y",
+        "start": 8.2,
+        "end": 8.24
+      },
+      {
+        "w": "Rusia,",
+        "start": 8.3,
+        "end": 8.72
+      },
+      {
+        "w": "entre",
+        "start": 8.76,
+        "end": 8.96
+      },
+      {
+        "w": "otros.",
+        "start": 9.027,
+        "end": 9.52
+      },
+      {
+        "w": "Del",
+        "start": 9.68,
+        "end": 10.16
+      },
+      {
+        "w": "otro,",
+        "start": 10.224,
+        "end": 10.64
+      },
+      {
+        "w": "las",
+        "start": 10.7,
+        "end": 10.88
+      },
+      {
+        "w": "Potencias",
+        "start": 10.94,
+        "end": 11.36
+      },
+      {
+        "w": "Centrales:",
+        "start": 11.408,
+        "end": 12.08
+      },
+      {
+        "w": "Alemania",
+        "start": 12.2,
+        "end": 12.96
+      },
+      {
+        "w": "y",
+        "start": 13.04,
+        "end": 13.12
+      },
+      {
+        "w": "Austria-Hungría,",
+        "start": 13.17,
+        "end": 14.16
+      },
+      {
+        "w": "con",
+        "start": 14.18,
+        "end": 14.24
+      },
+      {
+        "w": "el",
+        "start": 14.293,
+        "end": 14.4
+      },
+      {
+        "w": "Imperio",
+        "start": 14.453,
+        "end": 14.88
+      },
+      {
+        "w": "otomano",
+        "start": 14.912,
+        "end": 15.28
+      },
+      {
+        "w": "y",
+        "start": 15.42,
+        "end": 15.56
+      },
+      {
+        "w": "Bulgaria.",
+        "start": 15.591,
+        "end": 15.92
+      },
+      {
+        "w": "Lo",
+        "start": 16.187,
+        "end": 16.72
+      },
+      {
+        "w": "que",
+        "start": 16.76,
+        "end": 16.88
+      },
+      {
+        "w": "parecía",
+        "start": 16.928,
+        "end": 17.28
+      },
+      {
+        "w": "un",
+        "start": 17.307,
+        "end": 17.36
+      },
+      {
+        "w": "conflicto",
+        "start": 17.4,
+        "end": 17.84
+      },
+      {
+        "w": "regional",
+        "start": 17.902,
+        "end": 18.4
+      },
+      {
+        "w": "se",
+        "start": 18.453,
+        "end": 18.56
+      },
+      {
+        "w": "volvió",
+        "start": 18.6,
+        "end": 18.88
+      },
+      {
+        "w": "una",
+        "start": 18.94,
+        "end": 19.12
+      },
+      {
+        "w": "guerra",
+        "start": 19.177,
+        "end": 19.52
+      },
+      {
+        "w": "internacional.",
+        "start": 19.571,
+        "end": 20.4
+      }
+    ],
+    [
+      {
+        "w": "Duró",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "w": "cuatro",
+        "start": 0.286,
+        "end": 0.56
+      },
+      {
+        "w": "años.",
+        "start": 0.64,
+        "end": 1.52
+      },
+      {
+        "w": "En",
+        "start": 1.707,
+        "end": 2.08
+      },
+      {
+        "w": "el",
+        "start": 2.133,
+        "end": 2.24
+      },
+      {
+        "w": "oeste",
+        "start": 2.28,
+        "end": 2.56
+      },
+      {
+        "w": "de",
+        "start": 2.587,
+        "end": 2.64
+      },
+      {
+        "w": "Europa,",
+        "start": 2.709,
+        "end": 3.44
+      },
+      {
+        "w": "los",
+        "start": 3.48,
+        "end": 3.6
+      },
+      {
+        "w": "ejércitos",
+        "start": 3.653,
+        "end": 4.24
+      },
+      {
+        "w": "quedaron",
+        "start": 4.256,
+        "end": 4.56
+      },
+      {
+        "w": "atrapados",
+        "start": 4.6,
+        "end": 5.12
+      },
+      {
+        "w": "en",
+        "start": 5.173,
+        "end": 5.28
+      },
+      {
+        "w": "trincheras,",
+        "start": 5.307,
+        "end": 6.08
+      },
+      {
+        "w": "donde",
+        "start": 6.12,
+        "end": 6.32
+      },
+      {
+        "w": "avanzar",
+        "start": 6.373,
+        "end": 6.72
+      },
+      {
+        "w": "era",
+        "start": 6.8,
+        "end": 7.04
+      },
+      {
+        "w": "casi",
+        "start": 7.088,
+        "end": 7.28
+      },
+      {
+        "w": "imposible.",
+        "start": 7.333,
+        "end": 8.56
+      }
+    ],
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "1917",
+        "start": 0.18,
+        "end": 1.44
+      },
+      {
+        "w": "entró",
+        "start": 1.568,
+        "end": 2.16
+      },
+      {
+        "w": "Estados",
+        "start": 2.21,
+        "end": 2.56
+      },
+      {
+        "w": "Unidos,",
+        "start": 2.629,
+        "end": 3.2
+      },
+      {
+        "w": "del",
+        "start": 3.28,
+        "end": 3.52
+      },
+      {
+        "w": "lado",
+        "start": 3.568,
+        "end": 3.76
+      },
+      {
+        "w": "de",
+        "start": 3.787,
+        "end": 3.84
+      },
+      {
+        "w": "los",
+        "start": 3.88,
+        "end": 4
+      },
+      {
+        "w": "Aliados,",
+        "start": 4.06,
+        "end": 4.96
+      },
+      {
+        "w": "y",
+        "start": 5,
+        "end": 5.04
+      },
+      {
+        "w": "Rusia,",
+        "start": 5.12,
+        "end": 5.68
+      },
+      {
+        "w": "en",
+        "start": 5.733,
+        "end": 5.84
+      },
+      {
+        "w": "plena",
+        "start": 5.867,
+        "end": 6.16
+      },
+      {
+        "w": "revolución,",
+        "start": 6.2,
+        "end": 7.04
+      },
+      {
+        "w": "terminó",
+        "start": 7.097,
+        "end": 7.52
+      },
+      {
+        "w": "saliéndose.",
+        "start": 7.56,
+        "end": 8.24
+      }
+    ],
+    [
+      {
+        "w": "El",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "11",
+        "start": 0.208,
+        "end": 0.4
+      },
+      {
+        "w": "de",
+        "start": 0.453,
+        "end": 0.56
+      },
+      {
+        "w": "noviembre",
+        "start": 0.62,
+        "end": 1.04
+      },
+      {
+        "w": "de",
+        "start": 1.093,
+        "end": 1.2
+      },
+      {
+        "w": "1918,",
+        "start": 1.24,
+        "end": 2.72
+      },
+      {
+        "w": "el",
+        "start": 2.773,
+        "end": 2.88
+      },
+      {
+        "w": "armisticio",
+        "start": 2.94,
+        "end": 3.52
+      },
+      {
+        "w": "detuvo",
+        "start": 3.58,
+        "end": 3.92
+      },
+      {
+        "w": "los",
+        "start": 3.98,
+        "end": 4.16
+      },
+      {
+        "w": "combates.",
+        "start": 4.192,
+        "end": 4.88
+      }
+    ],
+    [
+      {
+        "w": "Pero",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "w": "la",
+        "start": 0.293,
+        "end": 0.4
+      },
+      {
+        "w": "paz",
+        "start": 0.44,
+        "end": 0.56
+      },
+      {
+        "w": "se",
+        "start": 0.613,
+        "end": 0.72
+      },
+      {
+        "w": "negoció",
+        "start": 0.766,
+        "end": 1.12
+      },
+      {
+        "w": "después.",
+        "start": 1.18,
+        "end": 1.68
+      },
+      {
+        "w": "El",
+        "start": 1.893,
+        "end": 2.32
+      },
+      {
+        "w": "Tratado",
+        "start": 2.373,
+        "end": 2.8
+      },
+      {
+        "w": "de",
+        "start": 2.827,
+        "end": 2.88
+      },
+      {
+        "w": "Versalles,",
+        "start": 2.944,
+        "end": 3.84
+      },
+      {
+        "w": "con",
+        "start": 3.88,
+        "end": 4
+      },
+      {
+        "w": "duras",
+        "start": 4.06,
+        "end": 4.32
+      },
+      {
+        "w": "condiciones",
+        "start": 4.373,
+        "end": 4.96
+      },
+      {
+        "w": "para",
+        "start": 4.992,
+        "end": 5.12
+      },
+      {
+        "w": "Alemania,",
+        "start": 5.18,
+        "end": 6
+      },
+      {
+        "w": "se",
+        "start": 6.053,
+        "end": 6.16
+      },
+      {
+        "w": "firmó",
+        "start": 6.208,
+        "end": 6.48
+      },
+      {
+        "w": "el",
+        "start": 6.533,
+        "end": 6.64
+      },
+      {
+        "w": "28",
+        "start": 6.667,
+        "end": 7.12
+      },
+      {
+        "w": "de",
+        "start": 7.173,
+        "end": 7.28
+      },
+      {
+        "w": "junio",
+        "start": 7.34,
+        "end": 7.6
+      },
+      {
+        "w": "de",
+        "start": 7.653,
+        "end": 7.76
+      },
+      {
+        "w": "1919…",
+        "start": 7.82,
+        "end": 10.08
+      },
+      {
+        "w": "cinco",
+        "start": 10.133,
+        "end": 10.4
+      },
+      {
+        "w": "años",
+        "start": 10.496,
+        "end": 10.88
+      },
+      {
+        "w": "exactos",
+        "start": 10.96,
+        "end": 11.52
+      },
+      {
+        "w": "después",
+        "start": 11.59,
+        "end": 12.08
+      },
+      {
+        "w": "de",
+        "start": 12.107,
+        "end": 12.16
+      },
+      {
+        "w": "Sarajevo.",
+        "start": 12.2,
+        "end": 12.8
+      }
+    ],
+    [
+      {
+        "w": "La",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "guerra",
+        "start": 0.206,
+        "end": 0.48
+      },
+      {
+        "w": "cambió",
+        "start": 0.528,
+        "end": 0.8
+      },
+      {
+        "w": "el",
+        "start": 0.853,
+        "end": 0.96
+      },
+      {
+        "w": "mapa:",
+        "start": 1.024,
+        "end": 1.76
+      },
+      {
+        "w": "cayeron",
+        "start": 1.8,
+        "end": 2.16
+      },
+      {
+        "w": "los",
+        "start": 2.2,
+        "end": 2.32
+      },
+      {
+        "w": "imperios",
+        "start": 2.36,
+        "end": 2.72
+      },
+      {
+        "w": "alemán,",
+        "start": 2.76,
+        "end": 3.36
+      },
+      {
+        "w": "austrohúngaro",
+        "start": 3.408,
+        "end": 4.16
+      },
+      {
+        "w": "y",
+        "start": 4.2,
+        "end": 4.24
+      },
+      {
+        "w": "ruso,",
+        "start": 4.32,
+        "end": 5.04
+      },
+      {
+        "w": "y",
+        "start": 5.08,
+        "end": 5.12
+      },
+      {
+        "w": "años",
+        "start": 5.184,
+        "end": 5.44
+      },
+      {
+        "w": "después",
+        "start": 5.49,
+        "end": 5.84
+      },
+      {
+        "w": "el",
+        "start": 5.893,
+        "end": 6
+      },
+      {
+        "w": "otomano.",
+        "start": 6.048,
+        "end": 6.64
+      },
+      {
+        "w": "Y",
+        "start": 6.96,
+        "end": 7.28
+      },
+      {
+        "w": "las",
+        "start": 7.32,
+        "end": 7.44
+      },
+      {
+        "w": "tensiones",
+        "start": 7.5,
+        "end": 8
+      },
+      {
+        "w": "de",
+        "start": 8.053,
+        "end": 8.16
+      },
+      {
+        "w": "esa",
+        "start": 8.22,
+        "end": 8.4
+      },
+      {
+        "w": "paz",
+        "start": 8.48,
+        "end": 8.72
+      },
+      {
+        "w": "ayudaron",
+        "start": 8.832,
+        "end": 9.52
+      },
+      {
+        "w": "a",
+        "start": 9.56,
+        "end": 9.6
+      },
+      {
+        "w": "preparar",
+        "start": 9.646,
+        "end": 10.08
+      },
+      {
+        "w": "nuevos",
+        "start": 10.137,
+        "end": 10.48
+      },
+      {
+        "w": "conflictos.",
+        "start": 10.533,
+        "end": 11.28
+      }
+    ],
+    [
+      {
+        "w": "Porque",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "w": "viajar",
+        "start": 0.28,
+        "end": 0.64
+      },
+      {
+        "w": "también",
+        "start": 0.7,
+        "end": 1.12
+      },
+      {
+        "w": "es",
+        "start": 1.173,
+        "end": 1.28
+      },
+      {
+        "w": "conocer",
+        "start": 1.35,
+        "end": 1.84
+      },
+      {
+        "w": "la",
+        "start": 2.027,
+        "end": 2.4
+      },
+      {
+        "w": "historia",
+        "start": 2.444,
+        "end": 2.8
+      },
+      {
+        "w": "de",
+        "start": 2.827,
+        "end": 2.88
+      },
+      {
+        "w": "los",
+        "start": 2.92,
+        "end": 3.04
+      },
+      {
+        "w": "lugares",
+        "start": 3.09,
+        "end": 3.44
+      },
+      {
+        "w": "que",
+        "start": 3.46,
+        "end": 3.52
+      },
+      {
+        "w": "visitas.",
+        "start": 3.587,
+        "end": 4.28
+      },
+      {
+        "w": "¿Qué",
+        "start": 4.34,
+        "end": 4.56
+      },
+      {
+        "w": "hecho",
+        "start": 4.6,
+        "end": 4.8
+      },
+      {
+        "w": "histórico",
+        "start": 4.84,
+        "end": 5.28
+      },
+      {
+        "w": "quieres",
+        "start": 5.32,
+        "end": 5.6
+      },
+      {
+        "w": "ver",
+        "start": 5.64,
+        "end": 5.76
+      },
+      {
+        "w": "en",
+        "start": 5.787,
+        "end": 5.84
+      },
+      {
+        "w": "el",
+        "start": 5.893,
+        "end": 6
+      },
+      {
+        "w": "próximo",
+        "start": 6.05,
+        "end": 6.4
+      },
+      {
+        "w": "video?",
+        "start": 6.467,
+        "end": 7.2
+      },
+      {
+        "w": "Te",
+        "start": 7.227,
+        "end": 7.28
+      },
+      {
+        "w": "leemos",
+        "start": 7.333,
+        "end": 7.76
+      },
+      {
+        "w": "en",
+        "start": 7.787,
+        "end": 7.84
+      },
+      {
+        "w": "los",
+        "start": 7.86,
+        "end": 7.92
+      },
+      {
+        "w": "comentarios.",
+        "start": 7.98,
+        "end": 8.8
+      }
+    ]
+  ],
+  "voiceId": "yfUfwZTRubVrsUZWqzwp"
+}
