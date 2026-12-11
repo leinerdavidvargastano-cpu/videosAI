@@ -84,6 +84,38 @@ Todo video **educativo** de TanoSoft (serie de programación) explica el tema su
 **Filosofía del usuario:** «Si no puedes explicar un concepto utilizando plastilina, todavía necesitas encontrar una manera más sencilla de enseñarlo.»
 **Duración:** con seis niveles estos videos quedan más largos (~1:30–2:00); cada nivel en pocos planos rápidos, para mantener un corte cada ~2 s.
 
+## Método de enseñanza TanoSoft (2026-12-11, todos los videos educativos con TANIX)
+
+**Filosofía:** «No enseñamos programación para memorizar código. Enseñamos a pensar, comprender y resolver problemas utilizando la tecnología.» El video debe lograr tres cosas: que entretenga siguiendo la historia de TANIX, que se aprenda algo real y que den ganas de hacer el reto.
+
+**Estructura narrativa obligatoria.** Une este método con el pilar de plastilina de arriba y con la estructura general (gancho, venta, cierre):
+
+| # | Parte | Qué lleva |
+|---|---|---|
+| 1 | Gancho | situación sorprendente o problema interesante, con voz desde el primer segundo |
+| 2 | Historia | TANIX se enfrenta a una dificultad realista del tema; el problema es el hilo de todo el episodio y la solución no se dice todavía |
+| 3 | Curiosidad | por qué necesita resolverlo (qué se rompe o qué pierde si no); aquí va la pregunta que se resuelve al final |
+| 4 | Analogía | nivel plastilina (juguetes, sin palabras técnicas) y luego vida real (carros, restaurante, supermercado, videojuegos, celulares, tienda, electrodomésticos) |
+| 5 | Enseñanza | nombre y definición técnica correcta, con diagramas; la analogía ayuda, pero nunca reemplaza la definición |
+| 6 | Práctica | código real y funcional en el lenguaje adecuado (JavaScript, Python, HTML/CSS, React, SQL…), cada parte explicada, ejecutado y con su resultado en pantalla |
+| 7 | Solución | TANIX resuelve el problema del inicio (y, si cabe, un caso más difícil dentro de un proyecto real); aquí entra la frase de venta de software a la medida |
+| 8 | Reto | pregunta que obliga a pensar (no obvia), en pantalla quieta unos segundos para razonar |
+| 9 | Cierre | comentar, like y seguir a TanoSoft; las mejores respuestas pueden salir en el próximo episodio |
+
+**Aprender de los errores:** en algunos episodios TANIX se equivoca: escribe código con un error, prueba soluciones, encuentra qué hizo mal, lo corrige y dice qué aprendió. No siempre lo sabe todo.
+
+**TANIX:** tiene personalidad y diálogos propios. Muestra sorpresa, curiosidad, frustración y satisfacción, y aprende con la audiencia. Interactúa con escenarios y objetos reales y aparece durante toda la historia, no solo al inicio y al final. Su diseño no se cambia.
+
+**Producción:** fotos y videos realistas, animación 2D y 3D, TANIX dentro de escenarios reales, ejemplos visuales cotidianos, código legible en pantalla, transiciones dinámicas, efectos tecnológicos, subtítulos sincronizados y marca de agua de TanoSoft todo el tiempo. Nada que parezca una presentación de diapositivas.
+
+**Calidad:**
+- información real y verificada;
+- no presentar ejemplos inventados como hechos reales;
+- nada de relleno;
+- nada de explicaciones enredadas;
+- nunca sacrificar la precisión por una analogía graciosa;
+- primero lo sencillo y luego lo complejo.
+
 ## Variedad entre videos (2026-11-29)
 
 Los videos se estaban viendo iguales. Desde ahora:
