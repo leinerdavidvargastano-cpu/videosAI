@@ -1,0 +1,34 @@
+{
+  "nota": "Zen Travel Medellín · La historia de Kola Román (prompt maestro del 2026-12-11, con las fechas corregidas por rigor histórico; ver GUION-ZEN-KOLA-ROMAN.md). Estilo D (fotos reales animadas) con look documental. Ejecuta: npm run voz -- --video zen-kola-roman",
+  "voz": "yfUfwZTRubVrsUZWqzwp",
+  "voz_nombre": "Lina - Colombian Warm & Confident (voz fija de Zen Travel Medellín)",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pantalla": {
+    "Sen": "Zen",
+    "Trável": "Travel",
+    "veintiún": "21",
+    "mil ochocientos sesenta y cinco": "1865",
+    "mil novecientos veintisiete": "1927",
+    "mil novecientos ochenta y dos": "1982"
+  },
+  "verificacion": "Comprobado el 2026-12-11. 1865 en Cartagena, en una casa del centro histórico, 21 años antes que la Coca-Cola (1886): Wikipedia EN/ES 'Kola Román' y Los Informantes, Noticias Caracol 2026 (https://www.noticiascaracol.com/los-informantes/capitulos/kola-roman-la-gaseosa-que-se-creo-antes-que-coca-cola-y-tras-161-anos-sigue-siendo-simbolo-nacional-pr30). Manuel Román y Picón, farmacéutico/químico español, Botica Román en Cartagena (Wikipedia EN/ES, Caracol); el naufragio y 1834 solo están en Las2orillas, no se usan. Sus hijos importaron de Inglaterra una de las primeras máquinas de gasificación de Colombia; Carlos Román Polanco se quedó con el negocio (Wikipedia ES/EN). Competencia de Kola Walter en los años 20; Henrique Pío Román del Castillo y el técnico Luis Carrillo, unos tres años de pruebas; sabor dulce a vainilla y color rojo en 1936 según Wikipedia, 1934 según Saveur: la voz dice 'los años treinta'. Coca-Cola embotellada en Colombia desde 1927 (Ciafone, 'Coca-Cola Bottling in Colombia, 1927-1944'). Licencia de 1982 con la red de embotelladoras de Coca-Cola (Wikipedia EN/ES); hoy Coca-Cola FEMSA (La República 2013); la familia conserva la marca según Los Informantes. Usos: raspados, bolis y plátano en tentación (plátano maduro con la gaseosa, mantequilla y canela) en Wikipedia EN; posta cartagenera en Los Informantes. Soledad Román Polanco se casó con Rafael Núñez (Wikipedia ES, Caracol), autor de la letra del himno nacional de Colombia.",
+  "escenas": [
+    { "pieza": "Gancho", "texto": "¿Sabías que en Cartagena hay una gaseosa veintiún años más vieja que la Coca-Cola? Se llama Kola Román, y su historia empieza en mil ochocientos sesenta y cinco." },
+    { "pieza": "Curiosidad", "texto": "Y en esta historia hay un apellido que terminó ligado al himno nacional… ya vas a ver." },
+    { "pieza": "Orígenes", "texto": "Todo empieza con Manuel Román y Picón, un farmacéutico español que se quedó a vivir en Cartagena. Allí abrió la Botica Román, entre frascos de vidrio, balanzas y jarabes." },
+    { "pieza": "La máquina", "texto": "Sus hijos fueron más lejos: trajeron de Inglaterra una de las primeras máquinas para hacer gaseosa en Colombia. Así nació la Kola Román, en una casa del centro histórico. Después, Carlos Román Polanco quedó al frente del negocio." },
+    { "pieza": "Seguir", "texto": "Si te gustan estas historias de Colombia, sigue a Sen Trável Medellín: aquí te las contamos." },
+    { "pieza": "El sabor", "texto": "Pero ojo: el sabor que hoy conoces no es el de mil ochocientos sesenta y cinco. En los años veinte llegó la competencia, y la familia puso a trabajar a Henrique Pío Román y a Luis Carrillo." },
+    { "pieza": "Vainilla", "texto": "Después de unos tres años de pruebas, en los años treinta nació el sabor dulce, a vainilla, y ese rojo intenso." },
+    { "pieza": "Sobrevivió", "texto": "Mientras tanto, la Coca-Cola ya se embotellaba en Colombia desde mil novecientos veintisiete. En vez de desaparecer, la Kola Román se unió: desde mil novecientos ochenta y dos la produce la red de Coca-Cola con una licencia, y según la familia, la marca sigue siendo de los Román." },
+    { "pieza": "Cocina", "texto": "Y en Cartagena no solo se toma: se cocina. Con ella se hacen raspados, bolis y el plátano en tentación, y hay quienes la usan en la posta cartagenera." },
+    { "pieza": "Regalo", "texto": "Para que lo pruebes en casa: plátano maduro, Kola Román, mantequilla y canela, a fuego bajo hasta que espese." },
+    { "pieza": "El apellido", "texto": "¿Y el apellido del himno? Soledad Román, de esta misma familia, se casó con Rafael Núñez: el presidente que escribió la letra del himno nacional." },
+    { "pieza": "Cierre", "texto": "Así que cuando vayas a Cartagena, no solo recorras sus murallas: prueba sus sabores y sus historias. ¿Ya conocías esta? ¿Qué otra historia de Colombia quieres que te contemos?" },
+    { "pieza": "Final", "texto": "Descubre Colombia con Sen Trável Medellín: te cotiza una persona, a tu comodidad y como tú lo deseas. Tu próxima aventura empieza aquí." }
+  ]
+}

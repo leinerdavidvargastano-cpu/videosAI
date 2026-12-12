@@ -1,0 +1,1771 @@
+{
+  "seconds": [
+    9.28,
+    4.88,
+    10.56,
+    15.6,
+    5.52,
+    11.52,
+    7.36,
+    16.8,
+    8.8,
+    7.28,
+    9.36,
+    10.48,
+    8
+  ],
+  "words": [
+    [
+      {
+        "w": "¿Sabías",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "w": "que",
+        "start": 0.42,
+        "end": 0.48
+      },
+      {
+        "w": "en",
+        "start": 0.507,
+        "end": 0.56
+      },
+      {
+        "w": "Cartagena",
+        "start": 0.608,
+        "end": 1.2
+      },
+      {
+        "w": "hay",
+        "start": 1.22,
+        "end": 1.28
+      },
+      {
+        "w": "una",
+        "start": 1.32,
+        "end": 1.44
+      },
+      {
+        "w": "gaseosa",
+        "start": 1.48,
+        "end": 1.92
+      },
+      {
+        "w": "21",
+        "start": 1.973,
+        "end": 2.4
+      },
+      {
+        "w": "años",
+        "start": 2.48,
+        "end": 2.8
+      },
+      {
+        "w": "más",
+        "start": 2.86,
+        "end": 3.04
+      },
+      {
+        "w": "vieja",
+        "start": 3.08,
+        "end": 3.36
+      },
+      {
+        "w": "que",
+        "start": 3.4,
+        "end": 3.52
+      },
+      {
+        "w": "la",
+        "start": 3.547,
+        "end": 3.6
+      },
+      {
+        "w": "Coca-Cola?",
+        "start": 3.648,
+        "end": 4.64
+      },
+      {
+        "w": "Se",
+        "start": 4.667,
+        "end": 4.72
+      },
+      {
+        "w": "llama",
+        "start": 4.773,
+        "end": 5.04
+      },
+      {
+        "w": "Kola",
+        "start": 5.12,
+        "end": 5.36
+      },
+      {
+        "w": "Román,",
+        "start": 5.44,
+        "end": 6.32
+      },
+      {
+        "w": "y",
+        "start": 6.36,
+        "end": 6.4
+      },
+      {
+        "w": "su",
+        "start": 6.453,
+        "end": 6.56
+      },
+      {
+        "w": "historia",
+        "start": 6.613,
+        "end": 7.04
+      },
+      {
+        "w": "empieza",
+        "start": 7.1,
+        "end": 7.52
+      },
+      {
+        "w": "en",
+        "start": 7.547,
+        "end": 7.6
+      },
+      {
+        "w": "1865.",
+        "start": 7.66,
+        "end": 9.28
+      }
+    ],
+    [
+      {
+        "w": "Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "en",
+        "start": 0.133,
+        "end": 0.24
+      },
+      {
+        "w": "esta",
+        "start": 0.288,
+        "end": 0.48
+      },
+      {
+        "w": "historia",
+        "start": 0.533,
+        "end": 0.96
+      },
+      {
+        "w": "hay",
+        "start": 1.04,
+        "end": 1.28
+      },
+      {
+        "w": "un",
+        "start": 1.307,
+        "end": 1.36
+      },
+      {
+        "w": "apellido",
+        "start": 1.413,
+        "end": 1.84
+      },
+      {
+        "w": "que",
+        "start": 1.88,
+        "end": 2
+      },
+      {
+        "w": "terminó",
+        "start": 2.046,
+        "end": 2.4
+      },
+      {
+        "w": "ligado",
+        "start": 2.46,
+        "end": 2.8
+      },
+      {
+        "w": "al",
+        "start": 2.853,
+        "end": 2.96
+      },
+      {
+        "w": "himno",
+        "start": 3,
+        "end": 3.2
+      },
+      {
+        "w": "nacional…",
+        "start": 3.262,
+        "end": 4.16
+      },
+      {
+        "w": "ya",
+        "start": 4.213,
+        "end": 4.32
+      },
+      {
+        "w": "vas",
+        "start": 4.38,
+        "end": 4.56
+      },
+      {
+        "w": "a",
+        "start": 4.6,
+        "end": 4.64
+      },
+      {
+        "w": "ver.",
+        "start": 4.68,
+        "end": 4.88
+      }
+    ],
+    [
+      {
+        "w": "Todo",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "empieza",
+        "start": 0.2,
+        "end": 0.56
+      },
+      {
+        "w": "con",
+        "start": 0.6,
+        "end": 0.72
+      },
+      {
+        "w": "Manuel",
+        "start": 0.777,
+        "end": 1.12
+      },
+      {
+        "w": "Román",
+        "start": 1.18,
+        "end": 1.44
+      },
+      {
+        "w": "y",
+        "start": 1.52,
+        "end": 1.6
+      },
+      {
+        "w": "Picón,",
+        "start": 1.64,
+        "end": 2.4
+      },
+      {
+        "w": "un",
+        "start": 2.427,
+        "end": 2.48
+      },
+      {
+        "w": "farmacéutico",
+        "start": 2.528,
+        "end": 3.2
+      },
+      {
+        "w": "español",
+        "start": 3.25,
+        "end": 3.6
+      },
+      {
+        "w": "que",
+        "start": 3.64,
+        "end": 3.76
+      },
+      {
+        "w": "se",
+        "start": 3.813,
+        "end": 3.92
+      },
+      {
+        "w": "quedó",
+        "start": 3.952,
+        "end": 4.16
+      },
+      {
+        "w": "a",
+        "start": 4.2,
+        "end": 4.24
+      },
+      {
+        "w": "vivir",
+        "start": 4.26,
+        "end": 4.48
+      },
+      {
+        "w": "en",
+        "start": 4.507,
+        "end": 4.56
+      },
+      {
+        "w": "Cartagena.",
+        "start": 4.608,
+        "end": 5.84
+      },
+      {
+        "w": "Allí",
+        "start": 5.88,
+        "end": 6.08
+      },
+      {
+        "w": "abrió",
+        "start": 6.133,
+        "end": 6.48
+      },
+      {
+        "w": "la",
+        "start": 6.507,
+        "end": 6.56
+      },
+      {
+        "w": "Botica",
+        "start": 6.62,
+        "end": 7.04
+      },
+      {
+        "w": "Román,",
+        "start": 7.1,
+        "end": 7.84
+      },
+      {
+        "w": "entre",
+        "start": 7.893,
+        "end": 8.16
+      },
+      {
+        "w": "frascos",
+        "start": 8.213,
+        "end": 8.56
+      },
+      {
+        "w": "de",
+        "start": 8.587,
+        "end": 8.64
+      },
+      {
+        "w": "vidrio,",
+        "start": 8.72,
+        "end": 9.2
+      },
+      {
+        "w": "balanzas",
+        "start": 9.26,
+        "end": 9.84
+      },
+      {
+        "w": "y",
+        "start": 9.88,
+        "end": 9.92
+      },
+      {
+        "w": "jarabes.",
+        "start": 9.96,
+        "end": 10.56
+      }
+    ],
+    [
+      {
+        "w": "Sus",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "w": "hijos",
+        "start": 0.293,
+        "end": 0.56
+      },
+      {
+        "w": "fueron",
+        "start": 0.606,
+        "end": 0.88
+      },
+      {
+        "w": "más",
+        "start": 0.92,
+        "end": 1.04
+      },
+      {
+        "w": "lejos:",
+        "start": 1.093,
+        "end": 1.92
+      },
+      {
+        "w": "trajeron",
+        "start": 1.968,
+        "end": 2.4
+      },
+      {
+        "w": "de",
+        "start": 2.427,
+        "end": 2.48
+      },
+      {
+        "w": "Inglaterra",
+        "start": 2.52,
+        "end": 3.12
+      },
+      {
+        "w": "una",
+        "start": 3.16,
+        "end": 3.28
+      },
+      {
+        "w": "de",
+        "start": 3.307,
+        "end": 3.36
+      },
+      {
+        "w": "las",
+        "start": 3.42,
+        "end": 3.6
+      },
+      {
+        "w": "primeras",
+        "start": 3.657,
+        "end": 4.08
+      },
+      {
+        "w": "máquinas",
+        "start": 4.16,
+        "end": 4.64
+      },
+      {
+        "w": "para",
+        "start": 4.672,
+        "end": 4.8
+      },
+      {
+        "w": "hacer",
+        "start": 4.853,
+        "end": 5.12
+      },
+      {
+        "w": "gaseosa",
+        "start": 5.16,
+        "end": 5.6
+      },
+      {
+        "w": "en",
+        "start": 5.627,
+        "end": 5.68
+      },
+      {
+        "w": "Colombia.",
+        "start": 5.733,
+        "end": 6.8
+      },
+      {
+        "w": "Así",
+        "start": 6.88,
+        "end": 7.12
+      },
+      {
+        "w": "nació",
+        "start": 7.16,
+        "end": 7.52
+      },
+      {
+        "w": "la",
+        "start": 7.68,
+        "end": 8
+      },
+      {
+        "w": "Kola",
+        "start": 8.04,
+        "end": 8.24
+      },
+      {
+        "w": "Román,",
+        "start": 8.3,
+        "end": 9.2
+      },
+      {
+        "w": "en",
+        "start": 9.227,
+        "end": 9.28
+      },
+      {
+        "w": "una",
+        "start": 9.34,
+        "end": 9.52
+      },
+      {
+        "w": "casa",
+        "start": 9.584,
+        "end": 9.84
+      },
+      {
+        "w": "del",
+        "start": 9.88,
+        "end": 10
+      },
+      {
+        "w": "centro",
+        "start": 10.034,
+        "end": 10.24
+      },
+      {
+        "w": "histórico.",
+        "start": 10.293,
+        "end": 10.96
+      },
+      {
+        "w": "Después,",
+        "start": 11.18,
+        "end": 12.56
+      },
+      {
+        "w": "Carlos",
+        "start": 12.606,
+        "end": 12.88
+      },
+      {
+        "w": "Román",
+        "start": 12.94,
+        "end": 13.2
+      },
+      {
+        "w": "Polanco",
+        "start": 13.26,
+        "end": 13.76
+      },
+      {
+        "w": "quedó",
+        "start": 13.872,
+        "end": 14.4
+      },
+      {
+        "w": "al",
+        "start": 14.427,
+        "end": 14.48
+      },
+      {
+        "w": "frente",
+        "start": 14.526,
+        "end": 14.8
+      },
+      {
+        "w": "del",
+        "start": 14.84,
+        "end": 14.96
+      },
+      {
+        "w": "negocio.",
+        "start": 15.02,
+        "end": 15.6
+      }
+    ],
+    [
+      {
+        "w": "Si",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "te",
+        "start": 0.107,
+        "end": 0.16
+      },
+      {
+        "w": "gustan",
+        "start": 0.208,
+        "end": 0.56
+      },
+      {
+        "w": "estas",
+        "start": 0.613,
+        "end": 0.88
+      },
+      {
+        "w": "historias",
+        "start": 0.926,
+        "end": 1.36
+      },
+      {
+        "w": "de",
+        "start": 1.387,
+        "end": 1.44
+      },
+      {
+        "w": "Colombia,",
+        "start": 1.493,
+        "end": 2.24
+      },
+      {
+        "w": "sigue",
+        "start": 2.293,
+        "end": 2.56
+      },
+      {
+        "w": "a",
+        "start": 2.64,
+        "end": 2.72
+      },
+      {
+        "w": "Zen",
+        "start": 2.8,
+        "end": 3.04
+      },
+      {
+        "w": "Travel",
+        "start": 3.093,
+        "end": 3.44
+      },
+      {
+        "w": "Medellín:",
+        "start": 3.48,
+        "end": 4.08
+      },
+      {
+        "w": "aquí",
+        "start": 4.16,
+        "end": 4.48
+      },
+      {
+        "w": "te",
+        "start": 4.533,
+        "end": 4.64
+      },
+      {
+        "w": "las",
+        "start": 4.68,
+        "end": 4.8
+      },
+      {
+        "w": "contamos.",
+        "start": 4.848,
+        "end": 5.52
+      }
+    ],
+    [
+      {
+        "w": "Pero",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "ojo:",
+        "start": 0.24,
+        "end": 0.56
+      },
+      {
+        "w": "el",
+        "start": 0.747,
+        "end": 1.12
+      },
+      {
+        "w": "sabor",
+        "start": 1.16,
+        "end": 1.44
+      },
+      {
+        "w": "que",
+        "start": 1.48,
+        "end": 1.6
+      },
+      {
+        "w": "hoy",
+        "start": 1.64,
+        "end": 1.76
+      },
+      {
+        "w": "conoces",
+        "start": 1.813,
+        "end": 2.32
+      },
+      {
+        "w": "no",
+        "start": 2.4,
+        "end": 2.56
+      },
+      {
+        "w": "es",
+        "start": 2.64,
+        "end": 2.8
+      },
+      {
+        "w": "el",
+        "start": 2.827,
+        "end": 2.88
+      },
+      {
+        "w": "de",
+        "start": 2.933,
+        "end": 3.04
+      },
+      {
+        "w": "1865.",
+        "start": 3.08,
+        "end": 5.2
+      },
+      {
+        "w": "En",
+        "start": 5.253,
+        "end": 5.36
+      },
+      {
+        "w": "los",
+        "start": 5.4,
+        "end": 5.52
+      },
+      {
+        "w": "años",
+        "start": 5.568,
+        "end": 5.76
+      },
+      {
+        "w": "veinte",
+        "start": 5.813,
+        "end": 6.08
+      },
+      {
+        "w": "llegó",
+        "start": 6.144,
+        "end": 6.48
+      },
+      {
+        "w": "la",
+        "start": 6.507,
+        "end": 6.56
+      },
+      {
+        "w": "competencia,",
+        "start": 6.617,
+        "end": 7.68
+      },
+      {
+        "w": "y",
+        "start": 7.72,
+        "end": 7.76
+      },
+      {
+        "w": "la",
+        "start": 7.787,
+        "end": 7.84
+      },
+      {
+        "w": "familia",
+        "start": 7.89,
+        "end": 8.24
+      },
+      {
+        "w": "puso",
+        "start": 8.32,
+        "end": 8.56
+      },
+      {
+        "w": "a",
+        "start": 8.68,
+        "end": 8.8
+      },
+      {
+        "w": "trabajar",
+        "start": 8.827,
+        "end": 9.04
+      },
+      {
+        "w": "a",
+        "start": 9.08,
+        "end": 9.12
+      },
+      {
+        "w": "Henrique",
+        "start": 9.18,
+        "end": 9.6
+      },
+      {
+        "w": "Pío",
+        "start": 9.68,
+        "end": 9.92
+      },
+      {
+        "w": "Román",
+        "start": 9.98,
+        "end": 10.32
+      },
+      {
+        "w": "y",
+        "start": 10.4,
+        "end": 10.48
+      },
+      {
+        "w": "a",
+        "start": 10.56,
+        "end": 10.64
+      },
+      {
+        "w": "Luis",
+        "start": 10.688,
+        "end": 10.88
+      },
+      {
+        "w": "Carrillo.",
+        "start": 10.928,
+        "end": 11.52
+      }
+    ],
+    [
+      {
+        "w": "Después",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "w": "de",
+        "start": 0.373,
+        "end": 0.48
+      },
+      {
+        "w": "unos",
+        "start": 0.528,
+        "end": 0.72
+      },
+      {
+        "w": "tres",
+        "start": 0.768,
+        "end": 0.96
+      },
+      {
+        "w": "años",
+        "start": 1.024,
+        "end": 1.28
+      },
+      {
+        "w": "de",
+        "start": 1.307,
+        "end": 1.36
+      },
+      {
+        "w": "pruebas,",
+        "start": 1.413,
+        "end": 2.16
+      },
+      {
+        "w": "en",
+        "start": 2.187,
+        "end": 2.24
+      },
+      {
+        "w": "los",
+        "start": 2.28,
+        "end": 2.4
+      },
+      {
+        "w": "años",
+        "start": 2.448,
+        "end": 2.64
+      },
+      {
+        "w": "treinta",
+        "start": 2.7,
+        "end": 3.12
+      },
+      {
+        "w": "nació",
+        "start": 3.16,
+        "end": 3.44
+      },
+      {
+        "w": "el",
+        "start": 3.467,
+        "end": 3.52
+      },
+      {
+        "w": "sabor",
+        "start": 3.56,
+        "end": 3.76
+      },
+      {
+        "w": "dulce,",
+        "start": 3.84,
+        "end": 4.48
+      },
+      {
+        "w": "a",
+        "start": 4.52,
+        "end": 4.56
+      },
+      {
+        "w": "vainilla,",
+        "start": 4.608,
+        "end": 5.12
+      },
+      {
+        "w": "y",
+        "start": 5.32,
+        "end": 5.52
+      },
+      {
+        "w": "ese",
+        "start": 5.6,
+        "end": 5.84
+      },
+      {
+        "w": "rojo",
+        "start": 5.947,
+        "end": 6.24
+      },
+      {
+        "w": "intenso.",
+        "start": 6.3,
+        "end": 6.96
+      }
+    ],
+    [
+      {
+        "w": "Mientras",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "w": "tanto,",
+        "start": 0.467,
+        "end": 1.12
+      },
+      {
+        "w": "la",
+        "start": 1.173,
+        "end": 1.28
+      },
+      {
+        "w": "Coca-Cola",
+        "start": 1.344,
+        "end": 1.92
+      },
+      {
+        "w": "ya",
+        "start": 1.973,
+        "end": 2.08
+      },
+      {
+        "w": "se",
+        "start": 2.107,
+        "end": 2.16
+      },
+      {
+        "w": "embotellaba",
+        "start": 2.213,
+        "end": 2.72
+      },
+      {
+        "w": "en",
+        "start": 2.747,
+        "end": 2.8
+      },
+      {
+        "w": "Colombia",
+        "start": 2.844,
+        "end": 3.2
+      },
+      {
+        "w": "desde",
+        "start": 3.253,
+        "end": 3.52
+      },
+      {
+        "w": "1927.",
+        "start": 3.58,
+        "end": 5.2
+      },
+      {
+        "w": "En",
+        "start": 5.387,
+        "end": 5.76
+      },
+      {
+        "w": "vez",
+        "start": 5.8,
+        "end": 5.92
+      },
+      {
+        "w": "de",
+        "start": 5.973,
+        "end": 6.08
+      },
+      {
+        "w": "desaparecer,",
+        "start": 6.12,
+        "end": 7.12
+      },
+      {
+        "w": "la",
+        "start": 7.173,
+        "end": 7.28
+      },
+      {
+        "w": "Kola",
+        "start": 7.32,
+        "end": 7.6
+      },
+      {
+        "w": "Román",
+        "start": 7.66,
+        "end": 7.92
+      },
+      {
+        "w": "se",
+        "start": 7.973,
+        "end": 8.08
+      },
+      {
+        "w": "unió:",
+        "start": 8.133,
+        "end": 8.8
+      },
+      {
+        "w": "desde",
+        "start": 8.84,
+        "end": 9.04
+      },
+      {
+        "w": "1982",
+        "start": 9.08,
+        "end": 10.4
+      },
+      {
+        "w": "la",
+        "start": 10.48,
+        "end": 10.64
+      },
+      {
+        "w": "produce",
+        "start": 10.7,
+        "end": 11.12
+      },
+      {
+        "w": "la",
+        "start": 11.147,
+        "end": 11.2
+      },
+      {
+        "w": "red",
+        "start": 11.26,
+        "end": 11.44
+      },
+      {
+        "w": "de",
+        "start": 11.467,
+        "end": 11.52
+      },
+      {
+        "w": "Coca-Cola",
+        "start": 11.584,
+        "end": 12.16
+      },
+      {
+        "w": "con",
+        "start": 12.2,
+        "end": 12.32
+      },
+      {
+        "w": "una",
+        "start": 12.36,
+        "end": 12.48
+      },
+      {
+        "w": "licencia,",
+        "start": 12.52,
+        "end": 13.44
+      },
+      {
+        "w": "y",
+        "start": 13.52,
+        "end": 13.6
+      },
+      {
+        "w": "según",
+        "start": 13.653,
+        "end": 13.92
+      },
+      {
+        "w": "la",
+        "start": 13.947,
+        "end": 14
+      },
+      {
+        "w": "familia,",
+        "start": 14.06,
+        "end": 14.8
+      },
+      {
+        "w": "la",
+        "start": 14.827,
+        "end": 14.88
+      },
+      {
+        "w": "marca",
+        "start": 14.947,
+        "end": 15.28
+      },
+      {
+        "w": "sigue",
+        "start": 15.333,
+        "end": 15.6
+      },
+      {
+        "w": "siendo",
+        "start": 15.646,
+        "end": 15.92
+      },
+      {
+        "w": "de",
+        "start": 15.947,
+        "end": 16
+      },
+      {
+        "w": "los",
+        "start": 16.06,
+        "end": 16.24
+      },
+      {
+        "w": "Román.",
+        "start": 16.28,
+        "end": 16.8
+      }
+    ],
+    [
+      {
+        "w": "Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "en",
+        "start": 0.107,
+        "end": 0.16
+      },
+      {
+        "w": "Cartagena",
+        "start": 0.208,
+        "end": 0.8
+      },
+      {
+        "w": "no",
+        "start": 0.827,
+        "end": 0.88
+      },
+      {
+        "w": "solo",
+        "start": 0.928,
+        "end": 1.12
+      },
+      {
+        "w": "se",
+        "start": 1.173,
+        "end": 1.28
+      },
+      {
+        "w": "toma:",
+        "start": 1.36,
+        "end": 1.84
+      },
+      {
+        "w": "se",
+        "start": 1.867,
+        "end": 1.92
+      },
+      {
+        "w": "cocina.",
+        "start": 2,
+        "end": 2.56
+      },
+      {
+        "w": "Con",
+        "start": 2.64,
+        "end": 2.88
+      },
+      {
+        "w": "ella",
+        "start": 2.928,
+        "end": 3.12
+      },
+      {
+        "w": "se",
+        "start": 3.147,
+        "end": 3.2
+      },
+      {
+        "w": "hacen",
+        "start": 3.24,
+        "end": 3.44
+      },
+      {
+        "w": "raspados,",
+        "start": 3.504,
+        "end": 4.24
+      },
+      {
+        "w": "bolis",
+        "start": 4.3,
+        "end": 4.72
+      },
+      {
+        "w": "y",
+        "start": 4.8,
+        "end": 4.88
+      },
+      {
+        "w": "el",
+        "start": 4.907,
+        "end": 4.96
+      },
+      {
+        "w": "plátano",
+        "start": 5.04,
+        "end": 5.52
+      },
+      {
+        "w": "en",
+        "start": 5.547,
+        "end": 5.6
+      },
+      {
+        "w": "tentación,",
+        "start": 5.648,
+        "end": 6.4
+      },
+      {
+        "w": "y",
+        "start": 6.44,
+        "end": 6.48
+      },
+      {
+        "w": "hay",
+        "start": 6.52,
+        "end": 6.64
+      },
+      {
+        "w": "quienes",
+        "start": 6.68,
+        "end": 6.96
+      },
+      {
+        "w": "la",
+        "start": 7.013,
+        "end": 7.12
+      },
+      {
+        "w": "usan",
+        "start": 7.173,
+        "end": 7.36
+      },
+      {
+        "w": "en",
+        "start": 7.387,
+        "end": 7.44
+      },
+      {
+        "w": "la",
+        "start": 7.52,
+        "end": 7.68
+      },
+      {
+        "w": "posta",
+        "start": 7.712,
+        "end": 7.92
+      },
+      {
+        "w": "cartagenera.",
+        "start": 7.968,
+        "end": 8.8
+      }
+    ],
+    [
+      {
+        "w": "Para",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "que",
+        "start": 0.2,
+        "end": 0.32
+      },
+      {
+        "w": "lo",
+        "start": 0.347,
+        "end": 0.4
+      },
+      {
+        "w": "pruebes",
+        "start": 0.453,
+        "end": 0.8
+      },
+      {
+        "w": "en",
+        "start": 0.827,
+        "end": 0.88
+      },
+      {
+        "w": "casa:",
+        "start": 0.96,
+        "end": 1.48
+      },
+      {
+        "w": "plátano",
+        "start": 1.547,
+        "end": 2
+      },
+      {
+        "w": "maduro,",
+        "start": 2.06,
+        "end": 2.8
+      },
+      {
+        "w": "Kola",
+        "start": 2.84,
+        "end": 3.04
+      },
+      {
+        "w": "Román,",
+        "start": 3.1,
+        "end": 3.6
+      },
+      {
+        "w": "mantequilla",
+        "start": 3.72,
+        "end": 4.4
+      },
+      {
+        "w": "y",
+        "start": 4.44,
+        "end": 4.48
+      },
+      {
+        "w": "canela,",
+        "start": 4.54,
+        "end": 5.04
+      },
+      {
+        "w": "a",
+        "start": 5.24,
+        "end": 5.44
+      },
+      {
+        "w": "fuego",
+        "start": 5.5,
+        "end": 5.76
+      },
+      {
+        "w": "bajo",
+        "start": 5.84,
+        "end": 6.16
+      },
+      {
+        "w": "hasta",
+        "start": 6.213,
+        "end": 6.48
+      },
+      {
+        "w": "que",
+        "start": 6.52,
+        "end": 6.64
+      },
+      {
+        "w": "espese.",
+        "start": 6.7,
+        "end": 7.28
+      }
+    ],
+    [
+      {
+        "w": "¿Y",
+        "start": 0,
+        "end": 0.107
+      },
+      {
+        "w": "el",
+        "start": 0.124,
+        "end": 0.16
+      },
+      {
+        "w": "apellido",
+        "start": 0.213,
+        "end": 0.64
+      },
+      {
+        "w": "del",
+        "start": 0.68,
+        "end": 0.8
+      },
+      {
+        "w": "himno?",
+        "start": 0.84,
+        "end": 1.2
+      },
+      {
+        "w": "Soledad",
+        "start": 1.44,
+        "end": 2.24
+      },
+      {
+        "w": "Román,",
+        "start": 2.3,
+        "end": 2.8
+      },
+      {
+        "w": "de",
+        "start": 2.853,
+        "end": 2.96
+      },
+      {
+        "w": "esta",
+        "start": 3.008,
+        "end": 3.2
+      },
+      {
+        "w": "misma",
+        "start": 3.253,
+        "end": 3.52
+      },
+      {
+        "w": "familia,",
+        "start": 3.58,
+        "end": 4.24
+      },
+      {
+        "w": "se",
+        "start": 4.293,
+        "end": 4.4
+      },
+      {
+        "w": "casó",
+        "start": 4.44,
+        "end": 4.64
+      },
+      {
+        "w": "con",
+        "start": 4.68,
+        "end": 4.8
+      },
+      {
+        "w": "Rafael",
+        "start": 4.869,
+        "end": 5.28
+      },
+      {
+        "w": "Núñez:",
+        "start": 5.36,
+        "end": 6.24
+      },
+      {
+        "w": "el",
+        "start": 6.267,
+        "end": 6.32
+      },
+      {
+        "w": "presidente",
+        "start": 6.378,
+        "end": 6.96
+      },
+      {
+        "w": "que",
+        "start": 7,
+        "end": 7.12
+      },
+      {
+        "w": "escribió",
+        "start": 7.173,
+        "end": 7.68
+      },
+      {
+        "w": "la",
+        "start": 7.733,
+        "end": 7.84
+      },
+      {
+        "w": "letra",
+        "start": 7.907,
+        "end": 8.24
+      },
+      {
+        "w": "del",
+        "start": 8.28,
+        "end": 8.4
+      },
+      {
+        "w": "himno",
+        "start": 8.44,
+        "end": 8.64
+      },
+      {
+        "w": "nacional.",
+        "start": 8.702,
+        "end": 9.36
+      }
+    ],
+    [
+      {
+        "w": "Así",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "w": "que",
+        "start": 0.28,
+        "end": 0.4
+      },
+      {
+        "w": "cuando",
+        "start": 0.446,
+        "end": 0.72
+      },
+      {
+        "w": "vayas",
+        "start": 0.8,
+        "end": 1.04
+      },
+      {
+        "w": "a",
+        "start": 1.1,
+        "end": 1.16
+      },
+      {
+        "w": "Cartagena,",
+        "start": 1.184,
+        "end": 2.08
+      },
+      {
+        "w": "no",
+        "start": 2.107,
+        "end": 2.16
+      },
+      {
+        "w": "solo",
+        "start": 2.224,
+        "end": 2.48
+      },
+      {
+        "w": "recorras",
+        "start": 2.54,
+        "end": 2.88
+      },
+      {
+        "w": "sus",
+        "start": 2.92,
+        "end": 3.04
+      },
+      {
+        "w": "murallas:",
+        "start": 3.1,
+        "end": 4.08
+      },
+      {
+        "w": "prueba",
+        "start": 4.126,
+        "end": 4.4
+      },
+      {
+        "w": "sus",
+        "start": 4.44,
+        "end": 4.56
+      },
+      {
+        "w": "sabores",
+        "start": 4.6,
+        "end": 5.12
+      },
+      {
+        "w": "y",
+        "start": 5.16,
+        "end": 5.2
+      },
+      {
+        "w": "sus",
+        "start": 5.24,
+        "end": 5.36
+      },
+      {
+        "w": "historias.",
+        "start": 5.417,
+        "end": 6.08
+      },
+      {
+        "w": "¿Ya",
+        "start": 6.2,
+        "end": 6.4
+      },
+      {
+        "w": "conocías",
+        "start": 6.467,
+        "end": 6.96
+      },
+      {
+        "w": "esta?",
+        "start": 7.024,
+        "end": 7.36
+      },
+      {
+        "w": "¿Qué",
+        "start": 7.6,
+        "end": 7.92
+      },
+      {
+        "w": "otra",
+        "start": 7.968,
+        "end": 8.16
+      },
+      {
+        "w": "historia",
+        "start": 8.196,
+        "end": 8.48
+      },
+      {
+        "w": "de",
+        "start": 8.533,
+        "end": 8.64
+      },
+      {
+        "w": "Colombia",
+        "start": 8.693,
+        "end": 9.12
+      },
+      {
+        "w": "quieres",
+        "start": 9.16,
+        "end": 9.44
+      },
+      {
+        "w": "que",
+        "start": 9.46,
+        "end": 9.52
+      },
+      {
+        "w": "te",
+        "start": 9.573,
+        "end": 9.68
+      },
+      {
+        "w": "contemos?",
+        "start": 9.728,
+        "end": 10.48
+      }
+    ],
+    [
+      {
+        "w": "Descubre",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "w": "Colombia",
+        "start": 0.453,
+        "end": 0.88
+      },
+      {
+        "w": "con",
+        "start": 0.92,
+        "end": 1.04
+      },
+      {
+        "w": "Zen",
+        "start": 1.12,
+        "end": 1.36
+      },
+      {
+        "w": "Travel",
+        "start": 1.387,
+        "end": 1.68
+      },
+      {
+        "w": "Medellín:",
+        "start": 1.72,
+        "end": 2.32
+      },
+      {
+        "w": "te",
+        "start": 2.373,
+        "end": 2.48
+      },
+      {
+        "w": "cotiza",
+        "start": 2.54,
+        "end": 2.88
+      },
+      {
+        "w": "una",
+        "start": 2.94,
+        "end": 3.12
+      },
+      {
+        "w": "persona,",
+        "start": 3.18,
+        "end": 3.68
+      },
+      {
+        "w": "a",
+        "start": 3.72,
+        "end": 3.76
+      },
+      {
+        "w": "tu",
+        "start": 3.813,
+        "end": 3.92
+      },
+      {
+        "w": "comodidad",
+        "start": 3.96,
+        "end": 4.64
+      },
+      {
+        "w": "y",
+        "start": 4.68,
+        "end": 4.72
+      },
+      {
+        "w": "como",
+        "start": 4.768,
+        "end": 4.96
+      },
+      {
+        "w": "tú",
+        "start": 5.013,
+        "end": 5.12
+      },
+      {
+        "w": "lo",
+        "start": 5.173,
+        "end": 5.28
+      },
+      {
+        "w": "deseas.",
+        "start": 5.344,
+        "end": 5.92
+      },
+      {
+        "w": "Tu",
+        "start": 5.947,
+        "end": 6
+      },
+      {
+        "w": "próxima",
+        "start": 6.06,
+        "end": 6.48
+      },
+      {
+        "w": "aventura",
+        "start": 6.52,
+        "end": 6.96
+      },
+      {
+        "w": "empieza",
+        "start": 7.06,
+        "end": 7.52
+      },
+      {
+        "w": "aquí.",
+        "start": 7.584,
+        "end": 8
+      }
+    ]
+  ],
+  "voiceId": "yfUfwZTRubVrsUZWqzwp"
+}

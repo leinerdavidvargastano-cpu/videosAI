@@ -151,3 +151,12 @@ Guion: `zentravelmed-video/GUION-TANOSOFT-POO-TANIX.md`.
 **Metodología:** problema → plastilina → vida cotidiana → definición → código real → más difícil → reto.
 **Reglas:** no decir que HTML y CSS están obsoletos; React no reemplaza HTML, CSS ni JS; diferenciar biblioteca y framework; Next.js está construido sobre React; no confundir frameworks de CSS y de JS; nada inventado ni exagerado; no parecer diapositivas.
 Guion: `zentravelmed-video/GUION-TANOSOFT-REACT-NEXT.md`.
+
+## 2026-12-11 · Zen Travel · La historia de Kola Román
+
+**Formato:** 9:16, 100–120 s, documental cinematográfico histórico, cultural y turístico (TikTok, Reels). Que no parezca un comercial de gaseosas: curiosidad, nostalgia y orgullo por Cartagena.
+**Escenas del usuario:** 1 gancho («¿Sabías que en Cartagena nació una gaseosa cuya historia se remonta a 1865?», botella en primerísimo plano, sonido de destape, «Una historia con más de 150 años») → 2 Manuel Román y Picón, farmacéutico español (llegada en 1834 tras un naufragio, Farmacia Román en 1835) → 3 nacimiento de la gaseosa (1865; Carlos Román y la fábrica en 1882) → 4 el sabor (1934, Henrique Pío Román y el químico empírico Luis Carlos Carrillo Cuadro) → 5 sobrevivió (Coca-Cola en 1940, FEMSA compra la Embotelladora Román en 1967) → 6 cocina (bolis con leche, plátano en tentación, posta cartagenera) → 7 cierre turístico al atardecer + logo.
+**CTA:** «Descubre Colombia, sus destinos y sus historias con Zentravelmedellín. ¡Tu próxima aventura comienza aquí!» + preguntas «¿Ya conocías la historia de Kola Román?» y «¿Qué otra historia de Colombia te gustaría conocer?».
+**Dirección visual:** fotos y videos de Cartagena + recreaciones del siglo XIX marcadas como ilustración, primeros planos de objetos, subtítulos grandes, música instrumental caribeña, marca de agua todo el video y logo al final.
+**Rigor:** no inventar personajes, diálogos, fechas ni anécdotas; no decir que la fórmula actual es de 1865 ni que fue la primera gaseosa del mundo; separar el origen de la bebida del sabor actual; contrastar todo dato.
+**Verificación (2026-12-11):** varias fechas del prompt no aparecen en las fuentes o las contradicen; ver `zentravelmed-video/GUION-ZEN-KOLA-ROMAN.md`.

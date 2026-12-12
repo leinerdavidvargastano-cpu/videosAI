@@ -88,6 +88,7 @@ import { EdayComprarAlquilar, MiniEdayComprarAlquilar } from "./edaycopy/comprar
 import { ZenOpiniones, MiniZenOpiniones } from "./marathon/opiniones";
 import { ZenCuriosidades1, MiniZenCuriosidades1 } from "./marathon/curiosidades1";
 import { ZenColombia, MiniZenColombia } from "./marathon/colombia";
+import { ZenKolaRoman, MiniZenKolaRoman } from "./marathon/kolaRoman";
 import { MiniLogos, TanoLogos } from "./tanosoft/serie/logos";
 import { MiniAlgoritmo, MiniApis, MiniFrontBack, MiniGit, MiniHtml, MiniLed, MiniPrimer, MiniPyJs, MiniSql } from "./tanosoft/serie/miniaturas";
 import { withCover } from "./tanosoft/serie/Miniatura";
@@ -237,6 +238,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="Zen-Opiniones-Google" component={withCover(ZenOpiniones.Component, MiniZenOpiniones)} width={1080} height={1920} fps={30} durationInFrames={ZenOpiniones.total} />
       <Composition id="Zen-Curiosidades-1" component={withCover(ZenCuriosidades1.Component, MiniZenCuriosidades1)} width={1080} height={1920} fps={30} durationInFrames={ZenCuriosidades1.total} />
       <Composition id="Zen-Colombia" component={withCover(ZenColombia.Component, MiniZenColombia)} width={1080} height={1920} fps={30} durationInFrames={ZenColombia.total} />
+      <Composition id="Zen-KolaRoman" component={withCover(ZenKolaRoman.Component, MiniZenKolaRoman)} width={1080} height={1920} fps={30} durationInFrames={ZenKolaRoman.total} />
       <Composition id="TanoSoft-Logos" component={withCover(TanoLogos.Component, MiniLogos)} width={1080} height={1920} fps={30} durationInFrames={TanoLogos.total} />
       <Folder name="Miniaturas-TanoSoft">
         <Still id="Miniatura-GitGitHub" component={MiniGit} width={1080} height={1920} />
