@@ -1,0 +1,44 @@
+{
+  "nota": "TanoSoft · Video de bienvenida para la página web tanosoft.onrender.com (pedido del usuario 2026-12-11), 16:9, TANIX presenta qué hace TanoSoft. Datos de servicios, proceso y proyectos tomados de la web el 2026-12-11; sin precios. Ejecuta: npm run voz -- --video tanosoft-bienvenida",
+  "voz": "uCQe5kObQIjtylU0HL3m",
+  "voz_nombre": "Brian C. - Professional Latin Narrator (voz de TANIX)",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pantalla": {
+    "Tánix": "TANIX",
+    "ene ocho ene": "n8n"
+  },
+  "escenas": [
+    {
+      "pieza": "Bienvenida",
+      "texto": "¡Hola! Soy TANIX, y te doy la bienvenida a TanoSoft. ¿Tu negocio todavía no está en internet, o tienes una idea que nadie ha sabido construir?"
+    },
+    {
+      "pieza": "Qué hacemos",
+      "texto": "Aquí la hacemos realidad. Creamos páginas web modernas, rápidas y que se ven bien en cualquier pantalla, del celular al computador."
+    },
+    {
+      "pieza": "Servicios",
+      "texto": "Hacemos páginas para empresas y emprendedores, tiendas en línea para vender por internet, el frente que ven tus clientes y el motor que trabaja por detrás, bases de datos para organizar tu información, automatizaciones con ene ocho ene para que las tareas repetitivas se hagan solas, y mantenimiento para que tu sitio siga funcionando."
+    },
+    {
+      "pieza": "Cómo trabajamos",
+      "texto": "¿Cómo trabajamos? Primero escuchamos tu idea. Después definimos juntos el alcance, diseñamos, programamos y te entregamos tu proyecto funcionando. Y tienes tres planes para empezar, según lo que tu negocio necesita hoy."
+    },
+    {
+      "pieza": "Proyectos",
+      "texto": "Y no es solo teoría: ya construimos la página de una empresa de fotocopiadoras, la de una agencia de viajes y hasta un sistema de asistencia con estadísticas y mapa. Cada proyecto resolvió una necesidad real."
+    },
+    {
+      "pieza": "A la medida",
+      "texto": "Porque en TanoSoft no hacemos plantillas: hacemos software a la medida de tu negocio. Desarrollamos soluciones, construimos futuro."
+    },
+    {
+      "pieza": "Contacto",
+      "texto": "¿Listo para empezar? Escríbenos desde el formulario de esta página y cuéntanos tu idea. ¡Te espero!"
+    }
+  ]
+}

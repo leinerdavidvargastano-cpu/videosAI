@@ -360,3 +360,8 @@ Detalle de cada repo y su revisión en [recursos.md](recursos.md#3d-física-y-ef
 - **La voz se pasó de largo:** 2.539 caracteres dieron 2:43 a 1,2. Se reescribieron solo las 3 escenas más largas (`npm run voz -- --video NOMBRE 2 5 6`) y se subió a 1,25 → 2:17 de voz. Para 110–130 s, apuntar a ~1.900 caracteres desde el guion.
 - **StockSnap rechaza el `curl` sin agente:** con `-A "Mozilla/5.0 (...)"` descarga bien. Revisar siempre con `file` o PIL que sea imagen.
 - **Marcas ajenas:** HTML, CSS, JavaScript, React y Next.js salen como palabra en su color, sin logos.
+
+## Video de bienvenida para la web (TanoSoft, horizontal, 2026-12-11)
+- **16:9 con el mismo kit de TANIX:** la composición es 1920×1080. TANIX va fijo a la izquierda (x 420, pies en y 1000, escala 2,4) y el contenido empieza en x 760. Los subtítulos bajan a top 965, letra 50, con margen de 300 px. Cuando TANIX levanta los brazos (pose 15) tapa el texto en x 760: correr ese título 90 px.
+- **Datos de la web, no de memoria:** antes de escribir se leyó tanosoft.onrender.com (servicios, flujo n8n Inicio → Filtro → Datos → Enviar, planes y proyectos). Los precios se dejaron fuera porque cambian y el video vive en la misma página.
+- **Para una web, el llamado es local:** «escríbenos desde el formulario de esta página», con una flecha, en lugar de «síguenos».

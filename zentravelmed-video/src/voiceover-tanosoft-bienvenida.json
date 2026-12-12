@@ -1,0 +1,1033 @@
+{
+  "seconds": [
+    9.68,
+    8.4,
+    21.12,
+    15.92,
+    13.6,
+    8.8,
+    6.56
+  ],
+  "words": [
+    [
+      {
+        "w": "¡Hola!",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "w": "Soy",
+        "start": 0.42,
+        "end": 0.72
+      },
+      {
+        "w": "TANIX,",
+        "start": 0.76,
+        "end": 1.36
+      },
+      {
+        "w": "y",
+        "start": 1.4,
+        "end": 1.44
+      },
+      {
+        "w": "te",
+        "start": 1.467,
+        "end": 1.52
+      },
+      {
+        "w": "doy",
+        "start": 1.573,
+        "end": 1.76
+      },
+      {
+        "w": "la",
+        "start": 1.787,
+        "end": 1.84
+      },
+      {
+        "w": "bienvenida",
+        "start": 1.888,
+        "end": 2.48
+      },
+      {
+        "w": "a",
+        "start": 2.64,
+        "end": 2.8
+      },
+      {
+        "w": "TanoSoft.",
+        "start": 2.88,
+        "end": 3.6
+      },
+      {
+        "w": "¿Tu",
+        "start": 3.96,
+        "end": 4.4
+      },
+      {
+        "w": "negocio",
+        "start": 4.46,
+        "end": 4.88
+      },
+      {
+        "w": "todavía",
+        "start": 4.92,
+        "end": 5.36
+      },
+      {
+        "w": "no",
+        "start": 5.44,
+        "end": 5.6
+      },
+      {
+        "w": "está",
+        "start": 5.664,
+        "end": 5.92
+      },
+      {
+        "w": "en",
+        "start": 5.947,
+        "end": 6
+      },
+      {
+        "w": "internet,",
+        "start": 6.062,
+        "end": 6.88
+      },
+      {
+        "w": "o",
+        "start": 6.92,
+        "end": 6.96
+      },
+      {
+        "w": "tienes",
+        "start": 7.017,
+        "end": 7.36
+      },
+      {
+        "w": "una",
+        "start": 7.38,
+        "end": 7.44
+      },
+      {
+        "w": "idea",
+        "start": 7.52,
+        "end": 7.84
+      },
+      {
+        "w": "que",
+        "start": 7.9,
+        "end": 8.08
+      },
+      {
+        "w": "nadie",
+        "start": 8.16,
+        "end": 8.48
+      },
+      {
+        "w": "ha",
+        "start": 8.533,
+        "end": 8.64
+      },
+      {
+        "w": "sabido",
+        "start": 8.68,
+        "end": 8.88
+      },
+      {
+        "w": "construir?",
+        "start": 8.937,
+        "end": 9.68
+      }
+    ],
+    [
+      {
+        "w": "Aquí",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "w": "la",
+        "start": 0.347,
+        "end": 0.4
+      },
+      {
+        "w": "hacemos",
+        "start": 0.44,
+        "end": 0.88
+      },
+      {
+        "w": "realidad.",
+        "start": 0.96,
+        "end": 1.68
+      },
+      {
+        "w": "Creamos",
+        "start": 1.8,
+        "end": 2.48
+      },
+      {
+        "w": "páginas",
+        "start": 2.533,
+        "end": 2.88
+      },
+      {
+        "w": "web",
+        "start": 2.94,
+        "end": 3.12
+      },
+      {
+        "w": "modernas,",
+        "start": 3.189,
+        "end": 4
+      },
+      {
+        "w": "rápidas",
+        "start": 4.08,
+        "end": 4.56
+      },
+      {
+        "w": "y",
+        "start": 4.64,
+        "end": 4.72
+      },
+      {
+        "w": "que",
+        "start": 4.76,
+        "end": 4.88
+      },
+      {
+        "w": "se",
+        "start": 4.907,
+        "end": 4.96
+      },
+      {
+        "w": "ven",
+        "start": 5.02,
+        "end": 5.2
+      },
+      {
+        "w": "bien",
+        "start": 5.248,
+        "end": 5.44
+      },
+      {
+        "w": "en",
+        "start": 5.467,
+        "end": 5.52
+      },
+      {
+        "w": "cualquier",
+        "start": 5.56,
+        "end": 5.92
+      },
+      {
+        "w": "pantalla,",
+        "start": 5.973,
+        "end": 6.64
+      },
+      {
+        "w": "del",
+        "start": 6.68,
+        "end": 6.8
+      },
+      {
+        "w": "celular",
+        "start": 6.87,
+        "end": 7.36
+      },
+      {
+        "w": "al",
+        "start": 7.44,
+        "end": 7.6
+      },
+      {
+        "w": "computador.",
+        "start": 7.657,
+        "end": 8.4
+      }
+    ],
+    [
+      {
+        "w": "Hacemos",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "w": "páginas",
+        "start": 0.453,
+        "end": 0.8
+      },
+      {
+        "w": "para",
+        "start": 0.832,
+        "end": 0.96
+      },
+      {
+        "w": "empresas",
+        "start": 1.022,
+        "end": 1.52
+      },
+      {
+        "w": "y",
+        "start": 1.56,
+        "end": 1.6
+      },
+      {
+        "w": "emprendedores,",
+        "start": 1.653,
+        "end": 2.88
+      },
+      {
+        "w": "tiendas",
+        "start": 2.907,
+        "end": 3.28
+      },
+      {
+        "w": "en",
+        "start": 3.333,
+        "end": 3.44
+      },
+      {
+        "w": "línea",
+        "start": 3.493,
+        "end": 3.76
+      },
+      {
+        "w": "para",
+        "start": 3.808,
+        "end": 4
+      },
+      {
+        "w": "vender",
+        "start": 4.04,
+        "end": 4.48
+      },
+      {
+        "w": "por",
+        "start": 4.5,
+        "end": 4.56
+      },
+      {
+        "w": "internet,",
+        "start": 4.631,
+        "end": 5.6
+      },
+      {
+        "w": "el",
+        "start": 5.627,
+        "end": 5.68
+      },
+      {
+        "w": "frente",
+        "start": 5.737,
+        "end": 6.08
+      },
+      {
+        "w": "que",
+        "start": 6.12,
+        "end": 6.24
+      },
+      {
+        "w": "ven",
+        "start": 6.28,
+        "end": 6.4
+      },
+      {
+        "w": "tus",
+        "start": 6.44,
+        "end": 6.56
+      },
+      {
+        "w": "clientes",
+        "start": 6.622,
+        "end": 7.12
+      },
+      {
+        "w": "y",
+        "start": 7.24,
+        "end": 7.36
+      },
+      {
+        "w": "el",
+        "start": 7.387,
+        "end": 7.44
+      },
+      {
+        "w": "motor",
+        "start": 7.507,
+        "end": 7.84
+      },
+      {
+        "w": "que",
+        "start": 7.88,
+        "end": 8
+      },
+      {
+        "w": "trabaja",
+        "start": 8.048,
+        "end": 8.56
+      },
+      {
+        "w": "por",
+        "start": 8.58,
+        "end": 8.64
+      },
+      {
+        "w": "detrás,",
+        "start": 8.72,
+        "end": 9.28
+      },
+      {
+        "w": "bases",
+        "start": 9.413,
+        "end": 10.08
+      },
+      {
+        "w": "de",
+        "start": 10.107,
+        "end": 10.16
+      },
+      {
+        "w": "datos",
+        "start": 10.227,
+        "end": 10.56
+      },
+      {
+        "w": "para",
+        "start": 10.608,
+        "end": 10.8
+      },
+      {
+        "w": "organizar",
+        "start": 10.84,
+        "end": 11.28
+      },
+      {
+        "w": "tu",
+        "start": 11.333,
+        "end": 11.44
+      },
+      {
+        "w": "información,",
+        "start": 11.493,
+        "end": 12.48
+      },
+      {
+        "w": "automatizaciones",
+        "start": 12.55,
+        "end": 13.6
+      },
+      {
+        "w": "con",
+        "start": 13.66,
+        "end": 13.84
+      },
+      {
+        "w": "n8n",
+        "start": 13.92,
+        "end": 14.88
+      },
+      {
+        "w": "para",
+        "start": 14.928,
+        "end": 15.12
+      },
+      {
+        "w": "que",
+        "start": 15.16,
+        "end": 15.28
+      },
+      {
+        "w": "las",
+        "start": 15.32,
+        "end": 15.44
+      },
+      {
+        "w": "tareas",
+        "start": 15.52,
+        "end": 15.76
+      },
+      {
+        "w": "repetitivas",
+        "start": 15.827,
+        "end": 16.64
+      },
+      {
+        "w": "se",
+        "start": 16.747,
+        "end": 16.96
+      },
+      {
+        "w": "hagan",
+        "start": 17,
+        "end": 17.2
+      },
+      {
+        "w": "solas,",
+        "start": 17.28,
+        "end": 18.16
+      },
+      {
+        "w": "y",
+        "start": 18.2,
+        "end": 18.24
+      },
+      {
+        "w": "mantenimiento",
+        "start": 18.286,
+        "end": 18.88
+      },
+      {
+        "w": "para",
+        "start": 18.928,
+        "end": 19.12
+      },
+      {
+        "w": "que",
+        "start": 19.16,
+        "end": 19.28
+      },
+      {
+        "w": "tu",
+        "start": 19.333,
+        "end": 19.44
+      },
+      {
+        "w": "sitio",
+        "start": 19.52,
+        "end": 19.92
+      },
+      {
+        "w": "siga",
+        "start": 20,
+        "end": 20.32
+      },
+      {
+        "w": "funcionando.",
+        "start": 20.37,
+        "end": 21.12
+      }
+    ],
+    [
+      {
+        "w": "¿Cómo",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "trabajamos?",
+        "start": 0.217,
+        "end": 1.4
+      },
+      {
+        "w": "Primero",
+        "start": 1.456,
+        "end": 1.92
+      },
+      {
+        "w": "escuchamos",
+        "start": 2,
+        "end": 2.72
+      },
+      {
+        "w": "tu",
+        "start": 2.747,
+        "end": 2.8
+      },
+      {
+        "w": "idea.",
+        "start": 2.88,
+        "end": 3.52
+      },
+      {
+        "w": "Después",
+        "start": 3.6,
+        "end": 4.16
+      },
+      {
+        "w": "definimos",
+        "start": 4.253,
+        "end": 4.96
+      },
+      {
+        "w": "juntos",
+        "start": 5.04,
+        "end": 5.44
+      },
+      {
+        "w": "el",
+        "start": 5.467,
+        "end": 5.52
+      },
+      {
+        "w": "alcance,",
+        "start": 5.58,
+        "end": 6.4
+      },
+      {
+        "w": "diseñamos,",
+        "start": 6.467,
+        "end": 7.28
+      },
+      {
+        "w": "programamos",
+        "start": 7.33,
+        "end": 8
+      },
+      {
+        "w": "y",
+        "start": 8.2,
+        "end": 8.4
+      },
+      {
+        "w": "te",
+        "start": 8.453,
+        "end": 8.56
+      },
+      {
+        "w": "entregamos",
+        "start": 8.606,
+        "end": 9.2
+      },
+      {
+        "w": "tu",
+        "start": 9.253,
+        "end": 9.36
+      },
+      {
+        "w": "proyecto",
+        "start": 9.422,
+        "end": 9.92
+      },
+      {
+        "w": "funcionando.",
+        "start": 9.97,
+        "end": 11.2
+      },
+      {
+        "w": "Y",
+        "start": 11.24,
+        "end": 11.28
+      },
+      {
+        "w": "tienes",
+        "start": 11.349,
+        "end": 11.76
+      },
+      {
+        "w": "tres",
+        "start": 11.824,
+        "end": 12.08
+      },
+      {
+        "w": "planes",
+        "start": 12.137,
+        "end": 12.48
+      },
+      {
+        "w": "para",
+        "start": 12.512,
+        "end": 12.64
+      },
+      {
+        "w": "empezar,",
+        "start": 12.707,
+        "end": 13.44
+      },
+      {
+        "w": "según",
+        "start": 13.493,
+        "end": 13.76
+      },
+      {
+        "w": "lo",
+        "start": 13.787,
+        "end": 13.84
+      },
+      {
+        "w": "que",
+        "start": 13.88,
+        "end": 14
+      },
+      {
+        "w": "tu",
+        "start": 14.053,
+        "end": 14.16
+      },
+      {
+        "w": "negocio",
+        "start": 14.23,
+        "end": 14.72
+      },
+      {
+        "w": "necesita",
+        "start": 14.8,
+        "end": 15.44
+      },
+      {
+        "w": "hoy.",
+        "start": 15.52,
+        "end": 15.92
+      }
+    ],
+    [
+      {
+        "w": "Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "no",
+        "start": 0.133,
+        "end": 0.24
+      },
+      {
+        "w": "es",
+        "start": 0.267,
+        "end": 0.32
+      },
+      {
+        "w": "solo",
+        "start": 0.384,
+        "end": 0.64
+      },
+      {
+        "w": "teoría:",
+        "start": 0.688,
+        "end": 1.52
+      },
+      {
+        "w": "ya",
+        "start": 1.573,
+        "end": 1.68
+      },
+      {
+        "w": "construimos",
+        "start": 1.714,
+        "end": 2.32
+      },
+      {
+        "w": "la",
+        "start": 2.4,
+        "end": 2.56
+      },
+      {
+        "w": "página",
+        "start": 2.629,
+        "end": 3.04
+      },
+      {
+        "w": "de",
+        "start": 3.067,
+        "end": 3.12
+      },
+      {
+        "w": "una",
+        "start": 3.16,
+        "end": 3.28
+      },
+      {
+        "w": "empresa",
+        "start": 3.33,
+        "end": 3.68
+      },
+      {
+        "w": "de",
+        "start": 3.707,
+        "end": 3.76
+      },
+      {
+        "w": "fotocopiadoras,",
+        "start": 3.82,
+        "end": 5.2
+      },
+      {
+        "w": "la",
+        "start": 5.227,
+        "end": 5.28
+      },
+      {
+        "w": "de",
+        "start": 5.333,
+        "end": 5.44
+      },
+      {
+        "w": "una",
+        "start": 5.48,
+        "end": 5.6
+      },
+      {
+        "w": "agencia",
+        "start": 5.653,
+        "end": 6
+      },
+      {
+        "w": "de",
+        "start": 6.027,
+        "end": 6.08
+      },
+      {
+        "w": "viajes",
+        "start": 6.16,
+        "end": 6.64
+      },
+      {
+        "w": "y",
+        "start": 6.8,
+        "end": 6.96
+      },
+      {
+        "w": "hasta",
+        "start": 7,
+        "end": 7.2
+      },
+      {
+        "w": "un",
+        "start": 7.253,
+        "end": 7.36
+      },
+      {
+        "w": "sistema",
+        "start": 7.42,
+        "end": 7.84
+      },
+      {
+        "w": "de",
+        "start": 7.867,
+        "end": 7.92
+      },
+      {
+        "w": "asistencia",
+        "start": 7.973,
+        "end": 8.56
+      },
+      {
+        "w": "con",
+        "start": 8.6,
+        "end": 8.72
+      },
+      {
+        "w": "estadísticas",
+        "start": 8.773,
+        "end": 9.6
+      },
+      {
+        "w": "y",
+        "start": 9.72,
+        "end": 9.84
+      },
+      {
+        "w": "mapa.",
+        "start": 9.92,
+        "end": 10.32
+      },
+      {
+        "w": "Cada",
+        "start": 10.44,
+        "end": 10.72
+      },
+      {
+        "w": "proyecto",
+        "start": 10.782,
+        "end": 11.28
+      },
+      {
+        "w": "resolvió",
+        "start": 11.32,
+        "end": 11.84
+      },
+      {
+        "w": "una",
+        "start": 11.94,
+        "end": 12.24
+      },
+      {
+        "w": "necesidad",
+        "start": 12.32,
+        "end": 13.04
+      },
+      {
+        "w": "real.",
+        "start": 13.12,
+        "end": 13.6
+      }
+    ],
+    [
+      {
+        "w": "Porque",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "w": "en",
+        "start": 0.267,
+        "end": 0.32
+      },
+      {
+        "w": "TanoSoft",
+        "start": 0.36,
+        "end": 1.04
+      },
+      {
+        "w": "no",
+        "start": 1.12,
+        "end": 1.28
+      },
+      {
+        "w": "hacemos",
+        "start": 1.34,
+        "end": 1.76
+      },
+      {
+        "w": "plantillas:",
+        "start": 1.8,
+        "end": 2.72
+      },
+      {
+        "w": "hacemos",
+        "start": 2.76,
+        "end": 3.2
+      },
+      {
+        "w": "software",
+        "start": 3.262,
+        "end": 3.76
+      },
+      {
+        "w": "a",
+        "start": 3.8,
+        "end": 3.84
+      },
+      {
+        "w": "la",
+        "start": 3.92,
+        "end": 4.08
+      },
+      {
+        "w": "medida",
+        "start": 4.137,
+        "end": 4.48
+      },
+      {
+        "w": "de",
+        "start": 4.507,
+        "end": 4.56
+      },
+      {
+        "w": "tu",
+        "start": 4.613,
+        "end": 4.72
+      },
+      {
+        "w": "negocio.",
+        "start": 4.79,
+        "end": 5.64
+      },
+      {
+        "w": "Desarrollamos",
+        "start": 5.73,
+        "end": 6.48
+      },
+      {
+        "w": "soluciones,",
+        "start": 6.52,
+        "end": 7.44
+      },
+      {
+        "w": "construimos",
+        "start": 7.497,
+        "end": 8.24
+      },
+      {
+        "w": "futuro.",
+        "start": 8.309,
+        "end": 8.8
+      }
+    ],
+    [
+      {
+        "w": "¿Listo",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "w": "para",
+        "start": 0.416,
+        "end": 0.48
+      },
+      {
+        "w": "empezar?",
+        "start": 0.547,
+        "end": 1.04
+      },
+      {
+        "w": "Escríbenos",
+        "start": 1.2,
+        "end": 2.08
+      },
+      {
+        "w": "desde",
+        "start": 2.12,
+        "end": 2.32
+      },
+      {
+        "w": "el",
+        "start": 2.347,
+        "end": 2.4
+      },
+      {
+        "w": "formulario",
+        "start": 2.458,
+        "end": 3.04
+      },
+      {
+        "w": "de",
+        "start": 3.093,
+        "end": 3.2
+      },
+      {
+        "w": "esta",
+        "start": 3.248,
+        "end": 3.44
+      },
+      {
+        "w": "página",
+        "start": 3.509,
+        "end": 3.92
+      },
+      {
+        "w": "y",
+        "start": 4.08,
+        "end": 4.24
+      },
+      {
+        "w": "cuéntanos",
+        "start": 4.32,
+        "end": 4.96
+      },
+      {
+        "w": "tu",
+        "start": 4.987,
+        "end": 5.04
+      },
+      {
+        "w": "idea.",
+        "start": 5.12,
+        "end": 5.52
+      },
+      {
+        "w": "¡Te",
+        "start": 5.68,
+        "end": 5.92
+      },
+      {
+        "w": "espero!",
+        "start": 5.987,
+        "end": 6.56
+      }
+    ]
+  ],
+  "voiceId": "uCQe5kObQIjtylU0HL3m"
+}
