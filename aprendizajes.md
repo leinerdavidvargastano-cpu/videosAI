@@ -373,3 +373,12 @@ Detalle de cada repo y su revisión en [recursos.md](recursos.md#3d-física-y-ef
 - **Dato que solo dice una fuente:** «la marca sigue siendo de la familia» sale con asterisco en pantalla: «* según la familia Román (Los Informantes, Caracol)».
 - **Descargas de Commons sin 429:** `Special:FilePath/NOMBRE?width=1600` con 8 s entre fotos y reintento a los 15 s; las de Flickr se bajan directo. Openverse (`license_type=commercial,modification`) sirve para buscar sin tocar la API de Wikimedia.
 - **Duración:** 2.032 caracteres a velocidad 1,2 dieron 1:45 de voz (~1:52 con el aire), dentro de los 100–120 s del prompt.
+
+## El color que hace dar clic: primario, secundario y acento (TanoSoft, pedido del usuario, 2026-12-13)
+- **Regla nueva: muy explicativo visualmente.** Cada frase tiene algo que la demuestra: un solo componente `Page` (la página de la panadería) recibe los colores por props y sale en 8 planos: todo vinotinto, armándose, con el recorrido del ojo, con cada zona 60/30/10 marcada, cambiando de color cuando cambia el CSS, con el botón sobre beige y sobre vinotinto. Ver la misma página cambiar enseña más que mostrar páginas distintas.
+- **Recorrido del ojo (`Gaze`):** un punto que se mueve con easing entre puntos y deja manchas tipo mapa de calor; sirve para «entraba, miraba y se iba» y para que el ojo salte a la bolita dorada.
+- **Error de TANIX con un número comprobable:** el contraste se calculó con la fórmula de WCAG (luminancia relativa): dorado #F2B705 sobre beige = 1,34 : 1, sobre vinotinto = 5,96 : 1; mínimo para componentes 3 : 1 (WCAG 2.1, 1.4.11). El medidor anima el número y marca el mínimo.
+- **Transición propia del tema:** en lugar del glitch, un barrido de tres franjas con los colores de la paleta en proporción 60/30/10 (`Wipe`).
+- **Mini páginas como los reels del usuario:** fichas de color con nombre y HEX al lado de una página pequeña que usa esa paleta; las paletas salen de las referencias que mandó.
+- **Acercamiento a un elemento de un componente escalado:** con `transformOrigin: 0 0`, para centrar el punto (px, py) del componente en (cx, cy) de la pantalla: `x = cx − px·s`, `y = cy − py·s`. El primer intento apuntó a los panes en vez del botón.
+- **Duración:** 2.396 caracteres a 1,25 dieron 2:25 de voz (2:29 con el aire).

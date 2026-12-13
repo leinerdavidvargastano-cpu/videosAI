@@ -1,0 +1,84 @@
+{
+  "nota": "TanoSoft · Teoría del color para páginas web: primario, secundario y el acento que nadie espera (UX y UI). Pedido del usuario 2026-12-13 con 6 referencias de reels de paletas. Método de enseñanza con TANIX: la panadería sin pedidos → plastilina (6-3-1 bolitas) → vida real (taxi, chaleco) → regla 60-30-10, UI vs UX, efecto Von Restorff, círculo cromático → CSS con variables → TANIX se equivoca (dorado sobre beige, 1,34:1) y corrige (sobre vinotinto, 5,96:1) → regalo 3 paletas → reto. Ejecuta: npm run voz -- --video tanosoft-color",
+  "voz": "uCQe5kObQIjtylU0HL3m",
+  "voz_nombre": "Brian C. - Professional Latin Narrator (voz de TANIX)",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pantalla": {
+    "u i": "UI",
+    "u equis": "UX",
+    "Tanosóft": "TanoSoft",
+    "Fon Réstorf": "Von Restorff",
+    "ese ese": "CSS"
+  },
+  "verificacion": "Regla 60-30-10: pauta de diseño (nació en decoración de interiores), no una ley científica; el video la llama «regla de diseño». Efecto Von Restorff (efecto de aislamiento, Hedwig von Restorff, 1933): el elemento distinto de un grupo se recuerda más (Laws of UX, lawsofux.com/von-restorff-effect). Contraste calculado con la fórmula de WCAG 2.x: dorado #F2B705 sobre beige #E8DCC8 = 1,34:1; sobre vinotinto #701F36 = 5,96:1. WCAG 2.1 criterio 1.4.11 (contraste de componentes de interfaz) pide mínimo 3:1. Pares del círculo cromático: azul marino (~215°) frente a amarillo (~45°), verde botella (~150°) frente a fucsia (~330°), chocolate (~20°) frente a cobalto (~225°): casi opuestos. Paletas tomadas de las referencias que mandó el usuario (sus códigos HEX). La panadería y los pedidos son una historia de ejemplo de TANIX, no un cliente.",
+  "escenas": [
+    {
+      "pieza": "Gancho",
+      "texto": "Mi página tenía visitas todos los días… y nadie tocaba el botón de pedir. ¿Sabes qué le faltaba? Un color que nadie se espera."
+    },
+    {
+      "pieza": "Historia",
+      "texto": "Una panadería me pidió su página. La hice vinotinto y beige, elegante. Y el botón de pedir… también vinotinto. Pasó una semana: cero pedidos. La gente entraba, miraba y se iba."
+    },
+    {
+      "pieza": "Curiosidad",
+      "texto": "Lo curioso es que, cuando encontré el color correcto, casi lo vuelvo a arruinar. Ya vas a ver por qué."
+    },
+    {
+      "pieza": "Plastilina",
+      "texto": "Mira: diez bolitas de plastilina. Seis vinotinto, tres beige… y una dorada. ¿Cuál miraste primero? La dorada. Tu ojo siempre busca lo que es distinto."
+    },
+    {
+      "pieza": "Vida real",
+      "texto": "En la calle pasa igual: entre carros grises, un taxi amarillo se ve de una. Por eso los chalecos de los trabajadores son naranja fosforescente."
+    },
+    {
+      "pieza": "Enseñanza",
+      "texto": "En diseño esto se llama la regla sesenta, treinta, diez. Sesenta por ciento es el color primario, el de tu marca, en los fondos grandes. Treinta, el secundario, que lo acompaña. Y diez, el color de acento: solo donde quieres que la persona haga clic."
+    },
+    {
+      "pieza": "UI y UX",
+      "texto": "Los colores y los botones son la u i: cómo se ve. Que el usuario encuentre ese botón sin pensar es la u equis: cómo se siente usarla. Y tiene nombre: efecto Fon Réstorf. Lo que se sale del grupo, se nota y se recuerda más."
+    },
+    {
+      "pieza": "Círculo",
+      "texto": "Un truco: muchas veces el acento está al frente en el círculo de colores. Azul marino con amarillo. Verde botella con fucsia. Chocolate con azul cobalto."
+    },
+    {
+      "pieza": "Seguir",
+      "texto": "Si esto te está aclarando todo, sigue a Tanosóft: así de sencillo te explico cada tema."
+    },
+    {
+      "pieza": "Código",
+      "texto": "En código es facilito. En ese ese guardo los tres colores en variables: primario, secundario y acento. Al botón le pongo el acento. Cambio una sola línea… y mira."
+    },
+    {
+      "pieza": "El error",
+      "texto": "Pero ojo, aquí me equivoqué: dejé el botón dorado sobre el fondo beige… ¡y casi desaparece! Uno coma tres a uno de contraste. Para un botón se recomienda mínimo tres a uno."
+    },
+    {
+      "pieza": "La solución",
+      "texto": "Lo pasé sobre el vinotinto: casi seis a uno. Ahí sí brilla. Aprendí que el acento no basta: tiene que contrastar con lo que tiene detrás. Y empezaron a llegar los pedidos."
+    },
+    {
+      "pieza": "Venta",
+      "texto": "En Tanosóft cuidamos hasta el color de un botón: hacemos tu página o tu programa a la medida, pensado para que tus clientes den clic."
+    },
+    {
+      "pieza": "Regalo",
+      "texto": "Te dejo tres paletas con sus códigos, listas para copiar. Guárdalas con un pantallazo."
+    },
+    {
+      "pieza": "Reto",
+      "texto": "Ahora tú: si tu marca es verde bosque y blanco, ¿de qué color pondrías el botón de comprar, y por qué?"
+    },
+    {
+      "pieza": "Cierre",
+      "texto": "Respóndeme en los comentarios; las mejores respuestas salen en el próximo episodio, donde te cuento por qué la letra también vende. Dale like y sigue a Tanosóft."
+    }
+  ]
+}

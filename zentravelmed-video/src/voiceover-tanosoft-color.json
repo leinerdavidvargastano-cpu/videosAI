@@ -1,0 +1,2225 @@
+{
+  "seconds": [
+    10.24,
+    13.36,
+    6.32,
+    11.76,
+    9.12,
+    17.36,
+    17.28,
+    11.52,
+    5.84,
+    12.96,
+    12.72,
+    12.4,
+    9.52,
+    5.76,
+    6.48,
+    12
+  ],
+  "words": [
+    [
+      {
+        "w": "Mi",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "página",
+        "start": 0.137,
+        "end": 0.48
+      },
+      {
+        "w": "tenía",
+        "start": 0.547,
+        "end": 0.88
+      },
+      {
+        "w": "visitas",
+        "start": 0.947,
+        "end": 1.52
+      },
+      {
+        "w": "todos",
+        "start": 1.653,
+        "end": 2.32
+      },
+      {
+        "w": "los",
+        "start": 2.36,
+        "end": 2.48
+      },
+      {
+        "w": "días…",
+        "start": 2.608,
+        "end": 3.2
+      },
+      {
+        "w": "y",
+        "start": 3.48,
+        "end": 3.76
+      },
+      {
+        "w": "nadie",
+        "start": 3.84,
+        "end": 4.16
+      },
+      {
+        "w": "tocaba",
+        "start": 4.24,
+        "end": 4.64
+      },
+      {
+        "w": "el",
+        "start": 4.693,
+        "end": 4.8
+      },
+      {
+        "w": "botón",
+        "start": 4.84,
+        "end": 5.12
+      },
+      {
+        "w": "de",
+        "start": 5.147,
+        "end": 5.2
+      },
+      {
+        "w": "pedir.",
+        "start": 5.28,
+        "end": 5.76
+      },
+      {
+        "w": "¿Sabes",
+        "start": 6.04,
+        "end": 6.64
+      },
+      {
+        "w": "qué",
+        "start": 6.68,
+        "end": 6.8
+      },
+      {
+        "w": "le",
+        "start": 6.853,
+        "end": 6.96
+      },
+      {
+        "w": "faltaba?",
+        "start": 7,
+        "end": 7.6
+      },
+      {
+        "w": "Un",
+        "start": 7.84,
+        "end": 8.32
+      },
+      {
+        "w": "color",
+        "start": 8.387,
+        "end": 8.72
+      },
+      {
+        "w": "que",
+        "start": 8.8,
+        "end": 9.04
+      },
+      {
+        "w": "nadie",
+        "start": 9.14,
+        "end": 9.52
+      },
+      {
+        "w": "se",
+        "start": 9.573,
+        "end": 9.68
+      },
+      {
+        "w": "espera.",
+        "start": 9.749,
+        "end": 10.24
+      }
+    ],
+    [
+      {
+        "w": "Una",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "panadería",
+        "start": 0.2,
+        "end": 0.8
+      },
+      {
+        "w": "me",
+        "start": 0.853,
+        "end": 0.96
+      },
+      {
+        "w": "pidió",
+        "start": 1,
+        "end": 1.36
+      },
+      {
+        "w": "su",
+        "start": 1.387,
+        "end": 1.44
+      },
+      {
+        "w": "página.",
+        "start": 1.509,
+        "end": 2.32
+      },
+      {
+        "w": "La",
+        "start": 2.347,
+        "end": 2.4
+      },
+      {
+        "w": "hice",
+        "start": 2.44,
+        "end": 2.72
+      },
+      {
+        "w": "vinotinto",
+        "start": 2.8,
+        "end": 3.52
+      },
+      {
+        "w": "y",
+        "start": 3.56,
+        "end": 3.6
+      },
+      {
+        "w": "beige,",
+        "start": 3.68,
+        "end": 4.32
+      },
+      {
+        "w": "elegante.",
+        "start": 4.384,
+        "end": 5.12
+      },
+      {
+        "w": "Y",
+        "start": 5.24,
+        "end": 5.36
+      },
+      {
+        "w": "el",
+        "start": 5.387,
+        "end": 5.44
+      },
+      {
+        "w": "botón",
+        "start": 5.5,
+        "end": 5.76
+      },
+      {
+        "w": "de",
+        "start": 5.813,
+        "end": 5.92
+      },
+      {
+        "w": "pedir…",
+        "start": 5.96,
+        "end": 6.68
+      },
+      {
+        "w": "también",
+        "start": 6.725,
+        "end": 7.04
+      },
+      {
+        "w": "vinotinto.",
+        "start": 7.1,
+        "end": 8.08
+      },
+      {
+        "w": "Pasó",
+        "start": 8.16,
+        "end": 8.48
+      },
+      {
+        "w": "una",
+        "start": 8.52,
+        "end": 8.64
+      },
+      {
+        "w": "semana:",
+        "start": 8.709,
+        "end": 9.52
+      },
+      {
+        "w": "cero",
+        "start": 9.56,
+        "end": 9.76
+      },
+      {
+        "w": "pedidos.",
+        "start": 9.82,
+        "end": 10.6
+      },
+      {
+        "w": "La",
+        "start": 10.667,
+        "end": 10.8
+      },
+      {
+        "w": "gente",
+        "start": 10.853,
+        "end": 11.12
+      },
+      {
+        "w": "entraba,",
+        "start": 11.168,
+        "end": 11.6
+      },
+      {
+        "w": "miraba",
+        "start": 11.7,
+        "end": 12.24
+      },
+      {
+        "w": "y",
+        "start": 12.48,
+        "end": 12.72
+      },
+      {
+        "w": "se",
+        "start": 12.8,
+        "end": 12.96
+      },
+      {
+        "w": "iba.",
+        "start": 13.04,
+        "end": 13.36
+      }
+    ],
+    [
+      {
+        "w": "Lo",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "curioso",
+        "start": 0.2,
+        "end": 0.72
+      },
+      {
+        "w": "es",
+        "start": 0.853,
+        "end": 1.12
+      },
+      {
+        "w": "que,",
+        "start": 1.16,
+        "end": 1.44
+      },
+      {
+        "w": "cuando",
+        "start": 1.463,
+        "end": 1.6
+      },
+      {
+        "w": "encontré",
+        "start": 1.66,
+        "end": 2.12
+      },
+      {
+        "w": "el",
+        "start": 2.133,
+        "end": 2.16
+      },
+      {
+        "w": "color",
+        "start": 2.213,
+        "end": 2.48
+      },
+      {
+        "w": "correcto,",
+        "start": 2.53,
+        "end": 3.36
+      },
+      {
+        "w": "casi",
+        "start": 3.424,
+        "end": 3.68
+      },
+      {
+        "w": "lo",
+        "start": 3.76,
+        "end": 3.92
+      },
+      {
+        "w": "vuelvo",
+        "start": 3.984,
+        "end": 4.28
+      },
+      {
+        "w": "a",
+        "start": 4.3,
+        "end": 4.32
+      },
+      {
+        "w": "arruinar.",
+        "start": 4.34,
+        "end": 4.8
+      },
+      {
+        "w": "Ya",
+        "start": 4.96,
+        "end": 5.28
+      },
+      {
+        "w": "vas",
+        "start": 5.34,
+        "end": 5.52
+      },
+      {
+        "w": "a",
+        "start": 5.56,
+        "end": 5.6
+      },
+      {
+        "w": "ver",
+        "start": 5.64,
+        "end": 5.76
+      },
+      {
+        "w": "por",
+        "start": 5.82,
+        "end": 6
+      },
+      {
+        "w": "qué.",
+        "start": 6.04,
+        "end": 6.32
+      }
+    ],
+    [
+      {
+        "w": "Mira:",
+        "start": 0,
+        "end": 0.64
+      },
+      {
+        "w": "diez",
+        "start": 0.68,
+        "end": 0.92
+      },
+      {
+        "w": "bolitas",
+        "start": 0.95,
+        "end": 1.36
+      },
+      {
+        "w": "de",
+        "start": 1.387,
+        "end": 1.44
+      },
+      {
+        "w": "plastilina.",
+        "start": 1.493,
+        "end": 2.16
+      },
+      {
+        "w": "Seis",
+        "start": 2.347,
+        "end": 2.8
+      },
+      {
+        "w": "vinotinto,",
+        "start": 2.86,
+        "end": 3.92
+      },
+      {
+        "w": "tres",
+        "start": 3.952,
+        "end": 4.08
+      },
+      {
+        "w": "beige…",
+        "start": 4.16,
+        "end": 4.64
+      },
+      {
+        "w": "y",
+        "start": 4.88,
+        "end": 5.12
+      },
+      {
+        "w": "una",
+        "start": 5.18,
+        "end": 5.36
+      },
+      {
+        "w": "dorada.",
+        "start": 5.42,
+        "end": 5.92
+      },
+      {
+        "w": "¿Cuál",
+        "start": 6.2,
+        "end": 6.68
+      },
+      {
+        "w": "miraste",
+        "start": 6.71,
+        "end": 7.04
+      },
+      {
+        "w": "primero?",
+        "start": 7.09,
+        "end": 7.6
+      },
+      {
+        "w": "La",
+        "start": 7.787,
+        "end": 8.16
+      },
+      {
+        "w": "dorada.",
+        "start": 8.22,
+        "end": 8.72
+      },
+      {
+        "w": "Tu",
+        "start": 8.827,
+        "end": 9.04
+      },
+      {
+        "w": "ojo",
+        "start": 9.16,
+        "end": 9.52
+      },
+      {
+        "w": "siempre",
+        "start": 9.57,
+        "end": 9.92
+      },
+      {
+        "w": "busca",
+        "start": 9.987,
+        "end": 10.32
+      },
+      {
+        "w": "lo",
+        "start": 10.4,
+        "end": 10.56
+      },
+      {
+        "w": "que",
+        "start": 10.62,
+        "end": 10.8
+      },
+      {
+        "w": "es",
+        "start": 10.88,
+        "end": 11.04
+      },
+      {
+        "w": "distinto.",
+        "start": 11.088,
+        "end": 11.76
+      }
+    ],
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "la",
+        "start": 0.107,
+        "end": 0.16
+      },
+      {
+        "w": "calle",
+        "start": 0.24,
+        "end": 0.64
+      },
+      {
+        "w": "pasa",
+        "start": 0.688,
+        "end": 0.88
+      },
+      {
+        "w": "igual:",
+        "start": 0.947,
+        "end": 1.6
+      },
+      {
+        "w": "entre",
+        "start": 1.653,
+        "end": 1.92
+      },
+      {
+        "w": "carros",
+        "start": 1.98,
+        "end": 2.32
+      },
+      {
+        "w": "grises,",
+        "start": 2.347,
+        "end": 2.96
+      },
+      {
+        "w": "un",
+        "start": 2.987,
+        "end": 3.04
+      },
+      {
+        "w": "taxi",
+        "start": 3.104,
+        "end": 3.36
+      },
+      {
+        "w": "amarillo",
+        "start": 3.413,
+        "end": 3.84
+      },
+      {
+        "w": "se",
+        "start": 3.947,
+        "end": 4.16
+      },
+      {
+        "w": "ve",
+        "start": 4.213,
+        "end": 4.32
+      },
+      {
+        "w": "de",
+        "start": 4.373,
+        "end": 4.48
+      },
+      {
+        "w": "una.",
+        "start": 4.56,
+        "end": 4.88
+      },
+      {
+        "w": "Por",
+        "start": 5,
+        "end": 5.36
+      },
+      {
+        "w": "eso",
+        "start": 5.42,
+        "end": 5.6
+      },
+      {
+        "w": "los",
+        "start": 5.64,
+        "end": 5.76
+      },
+      {
+        "w": "chalecos",
+        "start": 5.787,
+        "end": 6.24
+      },
+      {
+        "w": "de",
+        "start": 6.267,
+        "end": 6.32
+      },
+      {
+        "w": "los",
+        "start": 6.36,
+        "end": 6.48
+      },
+      {
+        "w": "trabajadores",
+        "start": 6.526,
+        "end": 7.28
+      },
+      {
+        "w": "son",
+        "start": 7.36,
+        "end": 7.6
+      },
+      {
+        "w": "naranja",
+        "start": 7.64,
+        "end": 8.16
+      },
+      {
+        "w": "fosforescente.",
+        "start": 8.22,
+        "end": 9.12
+      }
+    ],
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "diseño",
+        "start": 0.16,
+        "end": 0.64
+      },
+      {
+        "w": "esto",
+        "start": 0.736,
+        "end": 1.12
+      },
+      {
+        "w": "se",
+        "start": 1.147,
+        "end": 1.2
+      },
+      {
+        "w": "llama",
+        "start": 1.253,
+        "end": 1.52
+      },
+      {
+        "w": "la",
+        "start": 1.573,
+        "end": 1.68
+      },
+      {
+        "w": "regla",
+        "start": 1.76,
+        "end": 2.08
+      },
+      {
+        "w": "sesenta,",
+        "start": 2.16,
+        "end": 2.96
+      },
+      {
+        "w": "treinta,",
+        "start": 2.98,
+        "end": 3.36
+      },
+      {
+        "w": "diez.",
+        "start": 3.4,
+        "end": 4.32
+      },
+      {
+        "w": "Sesenta",
+        "start": 4.36,
+        "end": 4.64
+      },
+      {
+        "w": "por",
+        "start": 4.7,
+        "end": 4.88
+      },
+      {
+        "w": "ciento",
+        "start": 4.92,
+        "end": 5.2
+      },
+      {
+        "w": "es",
+        "start": 5.28,
+        "end": 5.44
+      },
+      {
+        "w": "el",
+        "start": 5.467,
+        "end": 5.52
+      },
+      {
+        "w": "color",
+        "start": 5.587,
+        "end": 5.92
+      },
+      {
+        "w": "primario,",
+        "start": 5.968,
+        "end": 6.64
+      },
+      {
+        "w": "el",
+        "start": 6.693,
+        "end": 6.8
+      },
+      {
+        "w": "de",
+        "start": 6.827,
+        "end": 6.88
+      },
+      {
+        "w": "tu",
+        "start": 6.933,
+        "end": 7.04
+      },
+      {
+        "w": "marca,",
+        "start": 7.107,
+        "end": 7.68
+      },
+      {
+        "w": "en",
+        "start": 7.707,
+        "end": 7.76
+      },
+      {
+        "w": "los",
+        "start": 7.82,
+        "end": 8
+      },
+      {
+        "w": "fondos",
+        "start": 8.064,
+        "end": 8.4
+      },
+      {
+        "w": "grandes.",
+        "start": 8.48,
+        "end": 9.12
+      },
+      {
+        "w": "Treinta,",
+        "start": 9.28,
+        "end": 10.16
+      },
+      {
+        "w": "el",
+        "start": 10.213,
+        "end": 10.32
+      },
+      {
+        "w": "secundario,",
+        "start": 10.38,
+        "end": 11.04
+      },
+      {
+        "w": "que",
+        "start": 11.1,
+        "end": 11.28
+      },
+      {
+        "w": "lo",
+        "start": 11.307,
+        "end": 11.36
+      },
+      {
+        "w": "acompaña.",
+        "start": 11.413,
+        "end": 12
+      },
+      {
+        "w": "Y",
+        "start": 12.24,
+        "end": 12.48
+      },
+      {
+        "w": "diez,",
+        "start": 12.56,
+        "end": 13.12
+      },
+      {
+        "w": "el",
+        "start": 13.147,
+        "end": 13.2
+      },
+      {
+        "w": "color",
+        "start": 13.28,
+        "end": 13.68
+      },
+      {
+        "w": "de",
+        "start": 13.707,
+        "end": 13.76
+      },
+      {
+        "w": "acento:",
+        "start": 13.84,
+        "end": 14.72
+      },
+      {
+        "w": "solo",
+        "start": 14.768,
+        "end": 14.96
+      },
+      {
+        "w": "donde",
+        "start": 15,
+        "end": 15.2
+      },
+      {
+        "w": "quieres",
+        "start": 15.24,
+        "end": 15.52
+      },
+      {
+        "w": "que",
+        "start": 15.54,
+        "end": 15.6
+      },
+      {
+        "w": "la",
+        "start": 15.653,
+        "end": 15.76
+      },
+      {
+        "w": "persona",
+        "start": 15.84,
+        "end": 16.4
+      },
+      {
+        "w": "haga",
+        "start": 16.52,
+        "end": 16.8
+      },
+      {
+        "w": "clic.",
+        "start": 16.896,
+        "end": 17.36
+      }
+    ],
+    [
+      {
+        "w": "Los",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "colores",
+        "start": 0.2,
+        "end": 0.56
+      },
+      {
+        "w": "y",
+        "start": 0.6,
+        "end": 0.64
+      },
+      {
+        "w": "los",
+        "start": 0.68,
+        "end": 0.8
+      },
+      {
+        "w": "botones",
+        "start": 0.86,
+        "end": 1.36
+      },
+      {
+        "w": "son",
+        "start": 1.48,
+        "end": 1.84
+      },
+      {
+        "w": "la",
+        "start": 1.893,
+        "end": 2
+      },
+      {
+        "w": "UI:",
+        "start": 2.08,
+        "end": 2.72
+      },
+      {
+        "w": "cómo",
+        "start": 2.784,
+        "end": 3.04
+      },
+      {
+        "w": "se",
+        "start": 3.12,
+        "end": 3.28
+      },
+      {
+        "w": "ve.",
+        "start": 3.36,
+        "end": 3.6
+      },
+      {
+        "w": "Que",
+        "start": 3.72,
+        "end": 4.08
+      },
+      {
+        "w": "el",
+        "start": 4.107,
+        "end": 4.16
+      },
+      {
+        "w": "usuario",
+        "start": 4.21,
+        "end": 4.56
+      },
+      {
+        "w": "encuentre",
+        "start": 4.61,
+        "end": 5.04
+      },
+      {
+        "w": "ese",
+        "start": 5.1,
+        "end": 5.28
+      },
+      {
+        "w": "botón",
+        "start": 5.34,
+        "end": 5.6
+      },
+      {
+        "w": "sin",
+        "start": 5.66,
+        "end": 5.84
+      },
+      {
+        "w": "pensar",
+        "start": 5.92,
+        "end": 6.4
+      },
+      {
+        "w": "es",
+        "start": 6.587,
+        "end": 6.96
+      },
+      {
+        "w": "la",
+        "start": 7.04,
+        "end": 7.2
+      },
+      {
+        "w": "UX:",
+        "start": 7.32,
+        "end": 8.32
+      },
+      {
+        "w": "cómo",
+        "start": 8.384,
+        "end": 8.64
+      },
+      {
+        "w": "se",
+        "start": 8.693,
+        "end": 8.8
+      },
+      {
+        "w": "siente",
+        "start": 8.88,
+        "end": 9.2
+      },
+      {
+        "w": "usarla.",
+        "start": 9.264,
+        "end": 9.76
+      },
+      {
+        "w": "Y",
+        "start": 10,
+        "end": 10.24
+      },
+      {
+        "w": "tiene",
+        "start": 10.293,
+        "end": 10.56
+      },
+      {
+        "w": "nombre:",
+        "start": 10.617,
+        "end": 11.36
+      },
+      {
+        "w": "efecto",
+        "start": 11.453,
+        "end": 12
+      },
+      {
+        "w": "Von Restorff.",
+        "start": 12.16,
+        "end": 13.36
+      },
+      {
+        "w": "Lo",
+        "start": 13.493,
+        "end": 13.76
+      },
+      {
+        "w": "que",
+        "start": 13.8,
+        "end": 13.92
+      },
+      {
+        "w": "se",
+        "start": 13.973,
+        "end": 14.08
+      },
+      {
+        "w": "sale",
+        "start": 14.128,
+        "end": 14.32
+      },
+      {
+        "w": "del",
+        "start": 14.36,
+        "end": 14.48
+      },
+      {
+        "w": "grupo,",
+        "start": 14.547,
+        "end": 15.08
+      },
+      {
+        "w": "se",
+        "start": 15.147,
+        "end": 15.28
+      },
+      {
+        "w": "nota",
+        "start": 15.36,
+        "end": 15.68
+      },
+      {
+        "w": "y",
+        "start": 15.88,
+        "end": 16.08
+      },
+      {
+        "w": "se",
+        "start": 16.133,
+        "end": 16.24
+      },
+      {
+        "w": "recuerda",
+        "start": 16.32,
+        "end": 16.8
+      },
+      {
+        "w": "más.",
+        "start": 16.88,
+        "end": 17.28
+      }
+    ],
+    [
+      {
+        "w": "Un",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "truco:",
+        "start": 0.213,
+        "end": 0.64
+      },
+      {
+        "w": "muchas",
+        "start": 0.743,
+        "end": 1.36
+      },
+      {
+        "w": "veces",
+        "start": 1.427,
+        "end": 1.76
+      },
+      {
+        "w": "el",
+        "start": 1.867,
+        "end": 2.08
+      },
+      {
+        "w": "acento",
+        "start": 2.12,
+        "end": 2.56
+      },
+      {
+        "w": "está",
+        "start": 2.624,
+        "end": 2.88
+      },
+      {
+        "w": "al",
+        "start": 2.96,
+        "end": 3.12
+      },
+      {
+        "w": "frente",
+        "start": 3.166,
+        "end": 3.44
+      },
+      {
+        "w": "en",
+        "start": 3.493,
+        "end": 3.6
+      },
+      {
+        "w": "el",
+        "start": 3.653,
+        "end": 3.76
+      },
+      {
+        "w": "círculo",
+        "start": 3.813,
+        "end": 4.24
+      },
+      {
+        "w": "de",
+        "start": 4.267,
+        "end": 4.32
+      },
+      {
+        "w": "colores.",
+        "start": 4.36,
+        "end": 5.24
+      },
+      {
+        "w": "Azul",
+        "start": 5.36,
+        "end": 5.68
+      },
+      {
+        "w": "marino",
+        "start": 5.72,
+        "end": 6.08
+      },
+      {
+        "w": "con",
+        "start": 6.12,
+        "end": 6.24
+      },
+      {
+        "w": "amarillo.",
+        "start": 6.293,
+        "end": 7.2
+      },
+      {
+        "w": "Verde",
+        "start": 7.267,
+        "end": 7.6
+      },
+      {
+        "w": "botella",
+        "start": 7.66,
+        "end": 8.08
+      },
+      {
+        "w": "con",
+        "start": 8.14,
+        "end": 8.32
+      },
+      {
+        "w": "fucsia.",
+        "start": 8.4,
+        "end": 9.04
+      },
+      {
+        "w": "Chocolate",
+        "start": 9.144,
+        "end": 10.08
+      },
+      {
+        "w": "con",
+        "start": 10.16,
+        "end": 10.4
+      },
+      {
+        "w": "azul",
+        "start": 10.507,
+        "end": 10.8
+      },
+      {
+        "w": "cobalto.",
+        "start": 10.88,
+        "end": 11.52
+      }
+    ],
+    [
+      {
+        "w": "Si",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "esto",
+        "start": 0.144,
+        "end": 0.4
+      },
+      {
+        "w": "te",
+        "start": 0.427,
+        "end": 0.48
+      },
+      {
+        "w": "está",
+        "start": 0.528,
+        "end": 0.72
+      },
+      {
+        "w": "aclarando",
+        "start": 0.8,
+        "end": 1.36
+      },
+      {
+        "w": "todo,",
+        "start": 1.424,
+        "end": 2
+      },
+      {
+        "w": "sigue",
+        "start": 2.053,
+        "end": 2.32
+      },
+      {
+        "w": "a",
+        "start": 2.38,
+        "end": 2.44
+      },
+      {
+        "w": "TanoSoft:",
+        "start": 2.47,
+        "end": 3.28
+      },
+      {
+        "w": "así",
+        "start": 3.36,
+        "end": 3.6
+      },
+      {
+        "w": "de",
+        "start": 3.627,
+        "end": 3.68
+      },
+      {
+        "w": "sencillo",
+        "start": 3.72,
+        "end": 4.24
+      },
+      {
+        "w": "te",
+        "start": 4.293,
+        "end": 4.4
+      },
+      {
+        "w": "explico",
+        "start": 4.46,
+        "end": 4.96
+      },
+      {
+        "w": "cada",
+        "start": 5.04,
+        "end": 5.36
+      },
+      {
+        "w": "tema.",
+        "start": 5.44,
+        "end": 5.84
+      }
+    ],
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "código",
+        "start": 0.16,
+        "end": 0.64
+      },
+      {
+        "w": "es",
+        "start": 0.773,
+        "end": 1.04
+      },
+      {
+        "w": "facilito.",
+        "start": 1.11,
+        "end": 1.76
+      },
+      {
+        "w": "En",
+        "start": 1.92,
+        "end": 2.24
+      },
+      {
+        "w": "CSS",
+        "start": 2.3,
+        "end": 2.8
+      },
+      {
+        "w": "guardo",
+        "start": 2.867,
+        "end": 3.28
+      },
+      {
+        "w": "los",
+        "start": 3.3,
+        "end": 3.36
+      },
+      {
+        "w": "tres",
+        "start": 3.408,
+        "end": 3.6
+      },
+      {
+        "w": "colores",
+        "start": 3.66,
+        "end": 4.08
+      },
+      {
+        "w": "en",
+        "start": 4.16,
+        "end": 4.32
+      },
+      {
+        "w": "variables:",
+        "start": 4.392,
+        "end": 5.44
+      },
+      {
+        "w": "primario,",
+        "start": 5.488,
+        "end": 6.16
+      },
+      {
+        "w": "secundario",
+        "start": 6.22,
+        "end": 6.88
+      },
+      {
+        "w": "y",
+        "start": 7,
+        "end": 7.12
+      },
+      {
+        "w": "acento.",
+        "start": 7.2,
+        "end": 7.84
+      },
+      {
+        "w": "Al",
+        "start": 8,
+        "end": 8.32
+      },
+      {
+        "w": "botón",
+        "start": 8.38,
+        "end": 8.72
+      },
+      {
+        "w": "le",
+        "start": 8.827,
+        "end": 9.04
+      },
+      {
+        "w": "pongo",
+        "start": 9.08,
+        "end": 9.36
+      },
+      {
+        "w": "el",
+        "start": 9.387,
+        "end": 9.44
+      },
+      {
+        "w": "acento.",
+        "start": 9.48,
+        "end": 10
+      },
+      {
+        "w": "Cambio",
+        "start": 10.144,
+        "end": 10.88
+      },
+      {
+        "w": "una",
+        "start": 10.96,
+        "end": 11.2
+      },
+      {
+        "w": "sola",
+        "start": 11.264,
+        "end": 11.52
+      },
+      {
+        "w": "línea…",
+        "start": 11.6,
+        "end": 12.4
+      },
+      {
+        "w": "y",
+        "start": 12.44,
+        "end": 12.48
+      },
+      {
+        "w": "mira.",
+        "start": 12.54,
+        "end": 12.96
+      }
+    ],
+    [
+      {
+        "w": "Pero",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "w": "ojo,",
+        "start": 0.36,
+        "end": 0.96
+      },
+      {
+        "w": "aquí",
+        "start": 1.04,
+        "end": 1.36
+      },
+      {
+        "w": "me",
+        "start": 1.387,
+        "end": 1.44
+      },
+      {
+        "w": "equivoqué:",
+        "start": 1.48,
+        "end": 2.48
+      },
+      {
+        "w": "dejé",
+        "start": 2.54,
+        "end": 2.8
+      },
+      {
+        "w": "el",
+        "start": 2.827,
+        "end": 2.88
+      },
+      {
+        "w": "botón",
+        "start": 2.94,
+        "end": 3.2
+      },
+      {
+        "w": "dorado",
+        "start": 3.26,
+        "end": 3.6
+      },
+      {
+        "w": "sobre",
+        "start": 3.653,
+        "end": 3.92
+      },
+      {
+        "w": "el",
+        "start": 3.947,
+        "end": 4
+      },
+      {
+        "w": "fondo",
+        "start": 4.067,
+        "end": 4.4
+      },
+      {
+        "w": "beige…",
+        "start": 4.467,
+        "end": 5.199
+      },
+      {
+        "w": "¡y",
+        "start": 5.2,
+        "end": 5.28
+      },
+      {
+        "w": "casi",
+        "start": 5.376,
+        "end": 5.76
+      },
+      {
+        "w": "desaparece!",
+        "start": 5.82,
+        "end": 6.64
+      },
+      {
+        "w": "Uno",
+        "start": 6.84,
+        "end": 7.44
+      },
+      {
+        "w": "coma",
+        "start": 7.488,
+        "end": 7.68
+      },
+      {
+        "w": "tres",
+        "start": 7.744,
+        "end": 8
+      },
+      {
+        "w": "a",
+        "start": 8.2,
+        "end": 8.4
+      },
+      {
+        "w": "uno",
+        "start": 8.48,
+        "end": 8.72
+      },
+      {
+        "w": "de",
+        "start": 8.747,
+        "end": 8.8
+      },
+      {
+        "w": "contraste.",
+        "start": 8.867,
+        "end": 9.6
+      },
+      {
+        "w": "Para",
+        "start": 9.696,
+        "end": 10.08
+      },
+      {
+        "w": "un",
+        "start": 10.107,
+        "end": 10.16
+      },
+      {
+        "w": "botón",
+        "start": 10.22,
+        "end": 10.56
+      },
+      {
+        "w": "se",
+        "start": 10.613,
+        "end": 10.72
+      },
+      {
+        "w": "recomienda",
+        "start": 10.773,
+        "end": 11.36
+      },
+      {
+        "w": "mínimo",
+        "start": 11.44,
+        "end": 11.92
+      },
+      {
+        "w": "tres",
+        "start": 11.984,
+        "end": 12.24
+      },
+      {
+        "w": "a",
+        "start": 12.32,
+        "end": 12.4
+      },
+      {
+        "w": "uno.",
+        "start": 12.46,
+        "end": 12.72
+      }
+    ],
+    [
+      {
+        "w": "Lo",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "pasé",
+        "start": 0.22,
+        "end": 0.48
+      },
+      {
+        "w": "sobre",
+        "start": 0.52,
+        "end": 0.72
+      },
+      {
+        "w": "el",
+        "start": 0.773,
+        "end": 0.88
+      },
+      {
+        "w": "vinotinto:",
+        "start": 0.92,
+        "end": 1.92
+      },
+      {
+        "w": "casi",
+        "start": 2,
+        "end": 2.32
+      },
+      {
+        "w": "seis",
+        "start": 2.416,
+        "end": 2.8
+      },
+      {
+        "w": "a",
+        "start": 2.88,
+        "end": 2.96
+      },
+      {
+        "w": "uno.",
+        "start": 3.04,
+        "end": 3.56
+      },
+      {
+        "w": "Ahí",
+        "start": 3.653,
+        "end": 3.92
+      },
+      {
+        "w": "sí",
+        "start": 4.027,
+        "end": 4.24
+      },
+      {
+        "w": "brilla.",
+        "start": 4.267,
+        "end": 5
+      },
+      {
+        "w": "Aprendí",
+        "start": 5.18,
+        "end": 5.68
+      },
+      {
+        "w": "que",
+        "start": 5.7,
+        "end": 5.76
+      },
+      {
+        "w": "el",
+        "start": 5.787,
+        "end": 5.84
+      },
+      {
+        "w": "acento",
+        "start": 5.92,
+        "end": 6.32
+      },
+      {
+        "w": "no",
+        "start": 6.373,
+        "end": 6.48
+      },
+      {
+        "w": "basta:",
+        "start": 6.56,
+        "end": 7.2
+      },
+      {
+        "w": "tiene",
+        "start": 7.24,
+        "end": 7.44
+      },
+      {
+        "w": "que",
+        "start": 7.48,
+        "end": 7.6
+      },
+      {
+        "w": "contrastar",
+        "start": 7.653,
+        "end": 8.24
+      },
+      {
+        "w": "con",
+        "start": 8.32,
+        "end": 8.56
+      },
+      {
+        "w": "lo",
+        "start": 8.613,
+        "end": 8.72
+      },
+      {
+        "w": "que",
+        "start": 8.76,
+        "end": 8.88
+      },
+      {
+        "w": "tiene",
+        "start": 8.96,
+        "end": 9.36
+      },
+      {
+        "w": "detrás.",
+        "start": 9.424,
+        "end": 10.2
+      },
+      {
+        "w": "Y",
+        "start": 10.34,
+        "end": 10.48
+      },
+      {
+        "w": "empezaron",
+        "start": 10.547,
+        "end": 11.04
+      },
+      {
+        "w": "a",
+        "start": 11.08,
+        "end": 11.12
+      },
+      {
+        "w": "llegar",
+        "start": 11.177,
+        "end": 11.52
+      },
+      {
+        "w": "los",
+        "start": 11.56,
+        "end": 11.68
+      },
+      {
+        "w": "pedidos.",
+        "start": 11.72,
+        "end": 12.4
+      }
+    ],
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "TanoSoft",
+        "start": 0.22,
+        "end": 0.8
+      },
+      {
+        "w": "cuidamos",
+        "start": 0.88,
+        "end": 1.52
+      },
+      {
+        "w": "hasta",
+        "start": 1.56,
+        "end": 1.76
+      },
+      {
+        "w": "el",
+        "start": 1.787,
+        "end": 1.84
+      },
+      {
+        "w": "color",
+        "start": 1.907,
+        "end": 2.24
+      },
+      {
+        "w": "de",
+        "start": 2.32,
+        "end": 2.48
+      },
+      {
+        "w": "un",
+        "start": 2.533,
+        "end": 2.64
+      },
+      {
+        "w": "botón:",
+        "start": 2.7,
+        "end": 3.6
+      },
+      {
+        "w": "hacemos",
+        "start": 3.64,
+        "end": 4.08
+      },
+      {
+        "w": "tu",
+        "start": 4.107,
+        "end": 4.16
+      },
+      {
+        "w": "página",
+        "start": 4.24,
+        "end": 4.72
+      },
+      {
+        "w": "o",
+        "start": 4.84,
+        "end": 4.96
+      },
+      {
+        "w": "tu",
+        "start": 4.987,
+        "end": 5.04
+      },
+      {
+        "w": "programa",
+        "start": 5.129,
+        "end": 5.84
+      },
+      {
+        "w": "a",
+        "start": 5.88,
+        "end": 5.92
+      },
+      {
+        "w": "la",
+        "start": 5.973,
+        "end": 6.08
+      },
+      {
+        "w": "medida,",
+        "start": 6.149,
+        "end": 6.96
+      },
+      {
+        "w": "pensado",
+        "start": 6.992,
+        "end": 7.36
+      },
+      {
+        "w": "para",
+        "start": 7.392,
+        "end": 7.52
+      },
+      {
+        "w": "que",
+        "start": 7.56,
+        "end": 7.68
+      },
+      {
+        "w": "tus",
+        "start": 7.74,
+        "end": 7.92
+      },
+      {
+        "w": "clientes",
+        "start": 8.009,
+        "end": 8.72
+      },
+      {
+        "w": "den",
+        "start": 8.8,
+        "end": 9.04
+      },
+      {
+        "w": "clic.",
+        "start": 9.104,
+        "end": 9.52
+      }
+    ],
+    [
+      {
+        "w": "Te",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "dejo",
+        "start": 0.133,
+        "end": 0.4
+      },
+      {
+        "w": "tres",
+        "start": 0.464,
+        "end": 0.72
+      },
+      {
+        "w": "paletas",
+        "start": 0.773,
+        "end": 1.2
+      },
+      {
+        "w": "con",
+        "start": 1.24,
+        "end": 1.36
+      },
+      {
+        "w": "sus",
+        "start": 1.42,
+        "end": 1.6
+      },
+      {
+        "w": "códigos,",
+        "start": 1.64,
+        "end": 2.24
+      },
+      {
+        "w": "listas",
+        "start": 2.32,
+        "end": 2.72
+      },
+      {
+        "w": "para",
+        "start": 2.768,
+        "end": 2.96
+      },
+      {
+        "w": "copiar.",
+        "start": 3.02,
+        "end": 3.52
+      },
+      {
+        "w": "Guárdalas",
+        "start": 3.707,
+        "end": 4.48
+      },
+      {
+        "w": "con",
+        "start": 4.54,
+        "end": 4.72
+      },
+      {
+        "w": "un",
+        "start": 4.747,
+        "end": 4.8
+      },
+      {
+        "w": "pantallazo.",
+        "start": 4.864,
+        "end": 5.76
+      }
+    ],
+    [
+      {
+        "w": "Ahora",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "w": "tú:",
+        "start": 0.4,
+        "end": 0.64
+      },
+      {
+        "w": "si",
+        "start": 0.8,
+        "end": 1.12
+      },
+      {
+        "w": "tu",
+        "start": 1.173,
+        "end": 1.28
+      },
+      {
+        "w": "marca",
+        "start": 1.333,
+        "end": 1.6
+      },
+      {
+        "w": "es",
+        "start": 1.627,
+        "end": 1.68
+      },
+      {
+        "w": "verde",
+        "start": 1.733,
+        "end": 2
+      },
+      {
+        "w": "bosque",
+        "start": 2.06,
+        "end": 2.32
+      },
+      {
+        "w": "y",
+        "start": 2.36,
+        "end": 2.4
+      },
+      {
+        "w": "blanco,",
+        "start": 2.469,
+        "end": 3.28
+      },
+      {
+        "w": "¿de",
+        "start": 3.32,
+        "end": 3.44
+      },
+      {
+        "w": "qué",
+        "start": 3.46,
+        "end": 3.52
+      },
+      {
+        "w": "color",
+        "start": 3.573,
+        "end": 3.84
+      },
+      {
+        "w": "pondrías",
+        "start": 3.888,
+        "end": 4.4
+      },
+      {
+        "w": "el",
+        "start": 4.427,
+        "end": 4.48
+      },
+      {
+        "w": "botón",
+        "start": 4.54,
+        "end": 4.8
+      },
+      {
+        "w": "de",
+        "start": 4.827,
+        "end": 4.88
+      },
+      {
+        "w": "comprar,",
+        "start": 4.96,
+        "end": 5.76
+      },
+      {
+        "w": "y",
+        "start": 5.8,
+        "end": 5.84
+      },
+      {
+        "w": "por",
+        "start": 5.9,
+        "end": 6.08
+      },
+      {
+        "w": "qué?",
+        "start": 6.14,
+        "end": 6.48
+      }
+    ],
+    [
+      {
+        "w": "Respóndeme",
+        "start": 0,
+        "end": 0.56
+      },
+      {
+        "w": "en",
+        "start": 0.613,
+        "end": 0.72
+      },
+      {
+        "w": "los",
+        "start": 0.76,
+        "end": 0.88
+      },
+      {
+        "w": "comentarios;",
+        "start": 0.94,
+        "end": 1.92
+      },
+      {
+        "w": "las",
+        "start": 1.96,
+        "end": 2.08
+      },
+      {
+        "w": "mejores",
+        "start": 2.15,
+        "end": 2.64
+      },
+      {
+        "w": "respuestas",
+        "start": 2.704,
+        "end": 3.36
+      },
+      {
+        "w": "salen",
+        "start": 3.48,
+        "end": 3.92
+      },
+      {
+        "w": "en",
+        "start": 3.973,
+        "end": 4.08
+      },
+      {
+        "w": "el",
+        "start": 4.133,
+        "end": 4.24
+      },
+      {
+        "w": "próximo",
+        "start": 4.29,
+        "end": 4.64
+      },
+      {
+        "w": "episodio,",
+        "start": 4.688,
+        "end": 6
+      },
+      {
+        "w": "donde",
+        "start": 6.053,
+        "end": 6.32
+      },
+      {
+        "w": "te",
+        "start": 6.373,
+        "end": 6.48
+      },
+      {
+        "w": "cuento",
+        "start": 6.507,
+        "end": 6.8
+      },
+      {
+        "w": "por",
+        "start": 6.86,
+        "end": 7.04
+      },
+      {
+        "w": "qué",
+        "start": 7.12,
+        "end": 7.36
+      },
+      {
+        "w": "la",
+        "start": 7.387,
+        "end": 7.44
+      },
+      {
+        "w": "letra",
+        "start": 7.52,
+        "end": 7.92
+      },
+      {
+        "w": "también",
+        "start": 7.99,
+        "end": 8.48
+      },
+      {
+        "w": "vende.",
+        "start": 8.52,
+        "end": 9.32
+      },
+      {
+        "w": "Dale",
+        "start": 9.392,
+        "end": 9.68
+      },
+      {
+        "w": "like",
+        "start": 9.776,
+        "end": 10.16
+      },
+      {
+        "w": "y",
+        "start": 10.2,
+        "end": 10.24
+      },
+      {
+        "w": "sigue",
+        "start": 10.32,
+        "end": 10.72
+      },
+      {
+        "w": "a",
+        "start": 10.88,
+        "end": 11.04
+      },
+      {
+        "w": "TanoSoft.",
+        "start": 11.1,
+        "end": 12
+      }
+    ]
+  ],
+  "voiceId": "uCQe5kObQIjtylU0HL3m"
+}
