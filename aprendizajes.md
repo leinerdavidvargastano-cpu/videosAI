@@ -382,3 +382,11 @@ Detalle de cada repo y su revisión en [recursos.md](recursos.md#3d-física-y-ef
 - **Mini páginas como los reels del usuario:** fichas de color con nombre y HEX al lado de una página pequeña que usa esa paleta; las paletas salen de las referencias que mandó.
 - **Acercamiento a un elemento de un componente escalado:** con `transformOrigin: 0 0`, para centrar el punto (px, py) del componente en (cx, cy) de la pantalla: `x = cx − px·s`, `y = cy − py·s`. El primer intento apuntó a los panes en vez del botón.
 - **Duración:** 2.396 caracteres a 1,25 dieron 2:25 de voz (2:29 con el aire).
+
+## Python vs JavaScript línea por línea (TanoSoft, pedido del usuario, 2026-12-13)
+- **Probar antes de grabar:** cada fragmento se corrió con `python -I` y `node` en el scratchpad; los errores en pantalla (`IndentationError: expected an indented block after function definition on line 1`, `unexpected indent`, `SyntaxError: expected ':'`, `TypeError: can only concatenate str (not "int") to str`) son copiados de la salida.
+- **Corregir la idea del pedido con cuidado:** «en Python no se pueden dejar espacios» se convirtió en «los espacios del inicio son las llaves de Python»: es lo correcto y además da la sorpresa del video.
+- **JetBrains Mono une los signos:** `==` y `===` salen como un solo símbolo largo (ligaduras). En un video para principiantes confunde: `fontVariantLigatures: "none"` y `fontFeatureSettings: '"calt" 0, "liga" 0'` en el componente de la línea de código.
+- **Espacios visibles:** en las líneas con sangría se dibujan los espacios como `·` amarillos encima del código (`dots` en `Editor`); así «4 espacios = { }» se entiende sin palabras.
+- **Tecla con un signo pequeño:** la comilla invertida casi no se ve en la tecla aunque la letra sea grande; lo que la explica es el código con `${nombre}` resaltado debajo.
+- **Duración:** 2.535 caracteres a 1,25 dieron 2:32 de voz.

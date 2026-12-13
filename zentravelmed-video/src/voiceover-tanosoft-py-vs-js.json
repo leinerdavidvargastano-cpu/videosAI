@@ -1,0 +1,2321 @@
+{
+  "seconds": [
+    9.04,
+    6.96,
+    17.12,
+    14.72,
+    23.44,
+    15.28,
+    22.08,
+    5.68,
+    21.28,
+    12.8,
+    7.84,
+    18.88,
+    9.92
+  ],
+  "words": [
+    [
+      {
+        "w": "Python",
+        "start": 0,
+        "end": 0.56
+      },
+      {
+        "w": "o",
+        "start": 0.64,
+        "end": 0.72
+      },
+      {
+        "w": "JavaScript:",
+        "start": 0.8,
+        "end": 1.52
+      },
+      {
+        "w": "¿cuál",
+        "start": 1.64,
+        "end": 1.92
+      },
+      {
+        "w": "aprendo",
+        "start": 1.966,
+        "end": 2.32
+      },
+      {
+        "w": "primero?",
+        "start": 2.37,
+        "end": 2.8
+      },
+      {
+        "w": "Te",
+        "start": 2.987,
+        "end": 3.36
+      },
+      {
+        "w": "los",
+        "start": 3.4,
+        "end": 3.52
+      },
+      {
+        "w": "pongo",
+        "start": 3.56,
+        "end": 3.84
+      },
+      {
+        "w": "lado",
+        "start": 3.904,
+        "end": 4.16
+      },
+      {
+        "w": "a",
+        "start": 4.2,
+        "end": 4.24
+      },
+      {
+        "w": "lado,",
+        "start": 4.304,
+        "end": 4.72
+      },
+      {
+        "w": "línea",
+        "start": 4.787,
+        "end": 5.12
+      },
+      {
+        "w": "por",
+        "start": 5.18,
+        "end": 5.36
+      },
+      {
+        "w": "línea…",
+        "start": 5.44,
+        "end": 6.08
+      },
+      {
+        "w": "y",
+        "start": 6.12,
+        "end": 6.16
+      },
+      {
+        "w": "al",
+        "start": 6.187,
+        "end": 6.24
+      },
+      {
+        "w": "final",
+        "start": 6.307,
+        "end": 6.64
+      },
+      {
+        "w": "te",
+        "start": 6.773,
+        "end": 7.04
+      },
+      {
+        "w": "hago",
+        "start": 7.08,
+        "end": 7.28
+      },
+      {
+        "w": "un",
+        "start": 7.307,
+        "end": 7.36
+      },
+      {
+        "w": "examen",
+        "start": 7.44,
+        "end": 7.84
+      },
+      {
+        "w": "de",
+        "start": 7.893,
+        "end": 8
+      },
+      {
+        "w": "tres",
+        "start": 8.048,
+        "end": 8.24
+      },
+      {
+        "w": "preguntas.",
+        "start": 8.304,
+        "end": 9.04
+      }
+    ],
+    [
+      {
+        "w": "Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "hay",
+        "start": 0.12,
+        "end": 0.24
+      },
+      {
+        "w": "un",
+        "start": 0.267,
+        "end": 0.32
+      },
+      {
+        "w": "error",
+        "start": 0.387,
+        "end": 0.72
+      },
+      {
+        "w": "que",
+        "start": 0.76,
+        "end": 0.88
+      },
+      {
+        "w": "hace",
+        "start": 0.928,
+        "end": 1.12
+      },
+      {
+        "w": "sufrir",
+        "start": 1.173,
+        "end": 1.52
+      },
+      {
+        "w": "a",
+        "start": 1.56,
+        "end": 1.6
+      },
+      {
+        "w": "casi",
+        "start": 1.68,
+        "end": 2
+      },
+      {
+        "w": "todo",
+        "start": 2.064,
+        "end": 2.32
+      },
+      {
+        "w": "el",
+        "start": 2.347,
+        "end": 2.4
+      },
+      {
+        "w": "que",
+        "start": 2.44,
+        "end": 2.56
+      },
+      {
+        "w": "empieza",
+        "start": 2.6,
+        "end": 2.96
+      },
+      {
+        "w": "con",
+        "start": 3,
+        "end": 3.12
+      },
+      {
+        "w": "Python.",
+        "start": 3.2,
+        "end": 3.76
+      },
+      {
+        "w": "Tiene",
+        "start": 3.92,
+        "end": 4.32
+      },
+      {
+        "w": "que",
+        "start": 4.36,
+        "end": 4.48
+      },
+      {
+        "w": "ver",
+        "start": 4.52,
+        "end": 4.64
+      },
+      {
+        "w": "con",
+        "start": 4.7,
+        "end": 4.88
+      },
+      {
+        "w": "los",
+        "start": 4.92,
+        "end": 5.04
+      },
+      {
+        "w": "espacios.",
+        "start": 5.1,
+        "end": 5.76
+      },
+      {
+        "w": "Ya",
+        "start": 5.867,
+        "end": 6.08
+      },
+      {
+        "w": "vas",
+        "start": 6.14,
+        "end": 6.32
+      },
+      {
+        "w": "a",
+        "start": 6.36,
+        "end": 6.4
+      },
+      {
+        "w": "ver.",
+        "start": 6.46,
+        "end": 6.96
+      }
+    ],
+    [
+      {
+        "w": "Primero,",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "w": "para",
+        "start": 0.464,
+        "end": 0.72
+      },
+      {
+        "w": "qué",
+        "start": 0.78,
+        "end": 0.96
+      },
+      {
+        "w": "sirven.",
+        "start": 1.02,
+        "end": 1.52
+      },
+      {
+        "w": "JavaScript",
+        "start": 1.8,
+        "end": 2.8
+      },
+      {
+        "w": "es",
+        "start": 2.88,
+        "end": 3.04
+      },
+      {
+        "w": "el",
+        "start": 3.067,
+        "end": 3.12
+      },
+      {
+        "w": "lenguaje",
+        "start": 3.16,
+        "end": 3.52
+      },
+      {
+        "w": "que",
+        "start": 3.58,
+        "end": 3.76
+      },
+      {
+        "w": "el",
+        "start": 3.787,
+        "end": 3.84
+      },
+      {
+        "w": "navegador",
+        "start": 3.888,
+        "end": 4.32
+      },
+      {
+        "w": "entiende",
+        "start": 4.38,
+        "end": 4.8
+      },
+      {
+        "w": "de",
+        "start": 4.853,
+        "end": 4.96
+      },
+      {
+        "w": "fábrica:",
+        "start": 4.98,
+        "end": 5.84
+      },
+      {
+        "w": "botones,",
+        "start": 5.9,
+        "end": 6.72
+      },
+      {
+        "w": "formularios,",
+        "start": 6.768,
+        "end": 7.68
+      },
+      {
+        "w": "animaciones.",
+        "start": 7.728,
+        "end": 8.88
+      },
+      {
+        "w": "Python",
+        "start": 8.96,
+        "end": 9.52
+      },
+      {
+        "w": "manda",
+        "start": 9.64,
+        "end": 10
+      },
+      {
+        "w": "en",
+        "start": 10.027,
+        "end": 10.08
+      },
+      {
+        "w": "datos,",
+        "start": 10.16,
+        "end": 10.64
+      },
+      {
+        "w": "inteligencia",
+        "start": 10.7,
+        "end": 11.36
+      },
+      {
+        "w": "artificial",
+        "start": 11.418,
+        "end": 12
+      },
+      {
+        "w": "y",
+        "start": 12.2,
+        "end": 12.4
+      },
+      {
+        "w": "en",
+        "start": 12.453,
+        "end": 12.56
+      },
+      {
+        "w": "automatizar",
+        "start": 12.62,
+        "end": 13.28
+      },
+      {
+        "w": "tareas",
+        "start": 13.36,
+        "end": 13.76
+      },
+      {
+        "w": "aburridas.",
+        "start": 13.813,
+        "end": 14.48
+      },
+      {
+        "w": "Y",
+        "start": 14.64,
+        "end": 14.8
+      },
+      {
+        "w": "los",
+        "start": 14.86,
+        "end": 15.04
+      },
+      {
+        "w": "dos",
+        "start": 15.1,
+        "end": 15.28
+      },
+      {
+        "w": "también",
+        "start": 15.34,
+        "end": 15.76
+      },
+      {
+        "w": "trabajan",
+        "start": 15.817,
+        "end": 16.24
+      },
+      {
+        "w": "en",
+        "start": 16.293,
+        "end": 16.4
+      },
+      {
+        "w": "el",
+        "start": 16.427,
+        "end": 16.48
+      },
+      {
+        "w": "servidor.",
+        "start": 16.533,
+        "end": 17.12
+      }
+    ],
+    [
+      {
+        "w": "Las",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "w": "variables.",
+        "start": 0.32,
+        "end": 1.36
+      },
+      {
+        "w": "En",
+        "start": 1.467,
+        "end": 1.68
+      },
+      {
+        "w": "Python",
+        "start": 1.72,
+        "end": 2.08
+      },
+      {
+        "w": "escribes:",
+        "start": 2.107,
+        "end": 2.96
+      },
+      {
+        "w": "nombre,",
+        "start": 3.006,
+        "end": 3.52
+      },
+      {
+        "w": "igual,",
+        "start": 3.6,
+        "end": 4.32
+      },
+      {
+        "w": "Ana.",
+        "start": 4.4,
+        "end": 4.72
+      },
+      {
+        "w": "Y",
+        "start": 4.92,
+        "end": 5.12
+      },
+      {
+        "w": "listo.",
+        "start": 5.184,
+        "end": 5.6
+      },
+      {
+        "w": "En",
+        "start": 5.76,
+        "end": 6.08
+      },
+      {
+        "w": "JavaScript",
+        "start": 6.12,
+        "end": 6.64
+      },
+      {
+        "w": "le",
+        "start": 6.667,
+        "end": 6.72
+      },
+      {
+        "w": "pones",
+        "start": 6.76,
+        "end": 7.04
+      },
+      {
+        "w": "antes",
+        "start": 7.107,
+        "end": 7.44
+      },
+      {
+        "w": "let,",
+        "start": 7.6,
+        "end": 8.28
+      },
+      {
+        "w": "o",
+        "start": 8.38,
+        "end": 8.48
+      },
+      {
+        "w": "const",
+        "start": 8.573,
+        "end": 9.04
+      },
+      {
+        "w": "si",
+        "start": 9.147,
+        "end": 9.36
+      },
+      {
+        "w": "nunca",
+        "start": 9.413,
+        "end": 9.68
+      },
+      {
+        "w": "va",
+        "start": 9.733,
+        "end": 9.84
+      },
+      {
+        "w": "a",
+        "start": 9.98,
+        "end": 10.12
+      },
+      {
+        "w": "cambiar.",
+        "start": 10.155,
+        "end": 10.48
+      },
+      {
+        "w": "En",
+        "start": 10.667,
+        "end": 11.04
+      },
+      {
+        "w": "los",
+        "start": 11.08,
+        "end": 11.2
+      },
+      {
+        "w": "dos,",
+        "start": 11.28,
+        "end": 11.68
+      },
+      {
+        "w": "la",
+        "start": 11.707,
+        "end": 11.76
+      },
+      {
+        "w": "variable",
+        "start": 11.813,
+        "end": 12.24
+      },
+      {
+        "w": "sabe",
+        "start": 12.288,
+        "end": 12.48
+      },
+      {
+        "w": "sola",
+        "start": 12.544,
+        "end": 12.8
+      },
+      {
+        "w": "si",
+        "start": 12.88,
+        "end": 13.04
+      },
+      {
+        "w": "guarda",
+        "start": 13.086,
+        "end": 13.36
+      },
+      {
+        "w": "texto",
+        "start": 13.44,
+        "end": 13.84
+      },
+      {
+        "w": "o",
+        "start": 13.96,
+        "end": 14.08
+      },
+      {
+        "w": "un",
+        "start": 14.133,
+        "end": 14.24
+      },
+      {
+        "w": "número.",
+        "start": 14.297,
+        "end": 14.72
+      }
+    ],
+    [
+      {
+        "w": "Las",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "w": "comillas:",
+        "start": 0.3,
+        "end": 0.96
+      },
+      {
+        "w": "los",
+        "start": 1.12,
+        "end": 1.6
+      },
+      {
+        "w": "dos",
+        "start": 1.64,
+        "end": 1.76
+      },
+      {
+        "w": "aceptan",
+        "start": 1.827,
+        "end": 2.32
+      },
+      {
+        "w": "dobles",
+        "start": 2.427,
+        "end": 2.88
+      },
+      {
+        "w": "o",
+        "start": 2.96,
+        "end": 3.04
+      },
+      {
+        "w": "sencillas,",
+        "start": 3.12,
+        "end": 3.84
+      },
+      {
+        "w": "da",
+        "start": 3.893,
+        "end": 4
+      },
+      {
+        "w": "lo",
+        "start": 4.053,
+        "end": 4.16
+      },
+      {
+        "w": "mismo.",
+        "start": 4.227,
+        "end": 4.92
+      },
+      {
+        "w": "Pero",
+        "start": 4.992,
+        "end": 5.28
+      },
+      {
+        "w": "JavaScript",
+        "start": 5.32,
+        "end": 6
+      },
+      {
+        "w": "tiene",
+        "start": 6.053,
+        "end": 6.32
+      },
+      {
+        "w": "una",
+        "start": 6.38,
+        "end": 6.56
+      },
+      {
+        "w": "tercera,",
+        "start": 6.62,
+        "end": 7.12
+      },
+      {
+        "w": "la",
+        "start": 7.253,
+        "end": 7.52
+      },
+      {
+        "w": "comilla",
+        "start": 7.62,
+        "end": 8.16
+      },
+      {
+        "w": "invertida,",
+        "start": 8.217,
+        "end": 9
+      },
+      {
+        "w": "para",
+        "start": 9.04,
+        "end": 9.2
+      },
+      {
+        "w": "meter",
+        "start": 9.253,
+        "end": 9.52
+      },
+      {
+        "w": "variables",
+        "start": 9.576,
+        "end": 10.08
+      },
+      {
+        "w": "dentro",
+        "start": 10.126,
+        "end": 10.4
+      },
+      {
+        "w": "del",
+        "start": 10.44,
+        "end": 10.56
+      },
+      {
+        "w": "texto.",
+        "start": 10.64,
+        "end": 11.12
+      },
+      {
+        "w": "Python",
+        "start": 11.36,
+        "end": 11.92
+      },
+      {
+        "w": "lo",
+        "start": 11.973,
+        "end": 12.08
+      },
+      {
+        "w": "hace",
+        "start": 12.128,
+        "end": 12.32
+      },
+      {
+        "w": "con",
+        "start": 12.38,
+        "end": 12.56
+      },
+      {
+        "w": "una",
+        "start": 12.62,
+        "end": 12.8
+      },
+      {
+        "w": "efe",
+        "start": 12.92,
+        "end": 13.2
+      },
+      {
+        "w": "antes",
+        "start": 13.28,
+        "end": 13.68
+      },
+      {
+        "w": "de",
+        "start": 13.707,
+        "end": 13.76
+      },
+      {
+        "w": "las",
+        "start": 13.82,
+        "end": 14
+      },
+      {
+        "w": "comillas.",
+        "start": 14.04,
+        "end": 14.72
+      },
+      {
+        "w": "¿Y",
+        "start": 14.92,
+        "end": 15.2
+      },
+      {
+        "w": "el",
+        "start": 15.253,
+        "end": 15.36
+      },
+      {
+        "w": "punto",
+        "start": 15.413,
+        "end": 15.68
+      },
+      {
+        "w": "y",
+        "start": 15.72,
+        "end": 15.76
+      },
+      {
+        "w": "coma?",
+        "start": 15.824,
+        "end": 16.16
+      },
+      {
+        "w": "En",
+        "start": 16.453,
+        "end": 17.04
+      },
+      {
+        "w": "JavaScript",
+        "start": 17.12,
+        "end": 17.76
+      },
+      {
+        "w": "cierra",
+        "start": 17.947,
+        "end": 18.48
+      },
+      {
+        "w": "cada",
+        "start": 18.544,
+        "end": 18.8
+      },
+      {
+        "w": "línea,",
+        "start": 18.853,
+        "end": 19.36
+      },
+      {
+        "w": "aunque",
+        "start": 19.406,
+        "end": 19.68
+      },
+      {
+        "w": "casi",
+        "start": 19.76,
+        "end": 20.08
+      },
+      {
+        "w": "siempre",
+        "start": 20.13,
+        "end": 20.48
+      },
+      {
+        "w": "es",
+        "start": 20.56,
+        "end": 20.72
+      },
+      {
+        "w": "opcional.",
+        "start": 20.76,
+        "end": 21.36
+      },
+      {
+        "w": "En",
+        "start": 21.493,
+        "end": 21.76
+      },
+      {
+        "w": "Python",
+        "start": 21.84,
+        "end": 22.4
+      },
+      {
+        "w": "no",
+        "start": 22.48,
+        "end": 22.64
+      },
+      {
+        "w": "hace",
+        "start": 22.688,
+        "end": 22.88
+      },
+      {
+        "w": "falta.",
+        "start": 22.96,
+        "end": 23.44
+      }
+    ],
+    [
+      {
+        "w": "Las",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "w": "funciones.",
+        "start": 0.32,
+        "end": 1.12
+      },
+      {
+        "w": "Python",
+        "start": 1.36,
+        "end": 1.92
+      },
+      {
+        "w": "dice",
+        "start": 1.984,
+        "end": 2.24
+      },
+      {
+        "w": "def,",
+        "start": 2.38,
+        "end": 2.88
+      },
+      {
+        "w": "el",
+        "start": 3.013,
+        "end": 3.28
+      },
+      {
+        "w": "nombre,",
+        "start": 3.337,
+        "end": 4.08
+      },
+      {
+        "w": "los",
+        "start": 4.12,
+        "end": 4.24
+      },
+      {
+        "w": "paréntesis…",
+        "start": 4.3,
+        "end": 5.36
+      },
+      {
+        "w": "y",
+        "start": 5.4,
+        "end": 5.44
+      },
+      {
+        "w": "dos",
+        "start": 5.54,
+        "end": 5.84
+      },
+      {
+        "w": "puntos.",
+        "start": 5.92,
+        "end": 6.56
+      },
+      {
+        "w": "Esos",
+        "start": 6.747,
+        "end": 7.28
+      },
+      {
+        "w": "dos",
+        "start": 7.32,
+        "end": 7.44
+      },
+      {
+        "w": "puntos",
+        "start": 7.52,
+        "end": 8
+      },
+      {
+        "w": "avisan:",
+        "start": 8.08,
+        "end": 8.96
+      },
+      {
+        "w": "aquí",
+        "start": 9.024,
+        "end": 9.28
+      },
+      {
+        "w": "empieza",
+        "start": 9.34,
+        "end": 9.76
+      },
+      {
+        "w": "un",
+        "start": 9.787,
+        "end": 9.84
+      },
+      {
+        "w": "bloque.",
+        "start": 9.909,
+        "end": 10.4
+      },
+      {
+        "w": "JavaScript",
+        "start": 10.68,
+        "end": 11.68
+      },
+      {
+        "w": "dice",
+        "start": 11.792,
+        "end": 12.24
+      },
+      {
+        "w": "function",
+        "start": 12.36,
+        "end": 12.96
+      },
+      {
+        "w": "y",
+        "start": 13.12,
+        "end": 13.28
+      },
+      {
+        "w": "encierra",
+        "start": 13.34,
+        "end": 13.92
+      },
+      {
+        "w": "todo",
+        "start": 14,
+        "end": 14.32
+      },
+      {
+        "w": "entre",
+        "start": 14.373,
+        "end": 14.64
+      },
+      {
+        "w": "llaves.",
+        "start": 14.667,
+        "end": 15.28
+      }
+    ],
+    [
+      {
+        "w": "Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "aquí",
+        "start": 0.144,
+        "end": 0.4
+      },
+      {
+        "w": "está",
+        "start": 0.448,
+        "end": 0.64
+      },
+      {
+        "w": "el",
+        "start": 0.667,
+        "end": 0.72
+      },
+      {
+        "w": "error",
+        "start": 0.773,
+        "end": 1.04
+      },
+      {
+        "w": "que",
+        "start": 1.08,
+        "end": 1.2
+      },
+      {
+        "w": "te",
+        "start": 1.227,
+        "end": 1.28
+      },
+      {
+        "w": "prometí.",
+        "start": 1.328,
+        "end": 2.2
+      },
+      {
+        "w": "En",
+        "start": 2.32,
+        "end": 2.56
+      },
+      {
+        "w": "Python,",
+        "start": 2.6,
+        "end": 3.28
+      },
+      {
+        "w": "los",
+        "start": 3.32,
+        "end": 3.44
+      },
+      {
+        "w": "espacios",
+        "start": 3.52,
+        "end": 4
+      },
+      {
+        "w": "al",
+        "start": 4.053,
+        "end": 4.16
+      },
+      {
+        "w": "inicio",
+        "start": 4.217,
+        "end": 4.56
+      },
+      {
+        "w": "de",
+        "start": 4.587,
+        "end": 4.64
+      },
+      {
+        "w": "la",
+        "start": 4.667,
+        "end": 4.72
+      },
+      {
+        "w": "línea",
+        "start": 4.8,
+        "end": 5.2
+      },
+      {
+        "w": "no",
+        "start": 5.333,
+        "end": 5.6
+      },
+      {
+        "w": "son",
+        "start": 5.66,
+        "end": 5.84
+      },
+      {
+        "w": "adorno:",
+        "start": 5.893,
+        "end": 6.72
+      },
+      {
+        "w": "son",
+        "start": 6.78,
+        "end": 6.96
+      },
+      {
+        "w": "las",
+        "start": 7.02,
+        "end": 7.2
+      },
+      {
+        "w": "llaves.",
+        "start": 7.253,
+        "end": 7.92
+      },
+      {
+        "w": "Si",
+        "start": 8.107,
+        "end": 8.48
+      },
+      {
+        "w": "no",
+        "start": 8.507,
+        "end": 8.56
+      },
+      {
+        "w": "metes",
+        "start": 8.62,
+        "end": 8.96
+      },
+      {
+        "w": "el",
+        "start": 8.987,
+        "end": 9.04
+      },
+      {
+        "w": "return",
+        "start": 9.109,
+        "end": 9.52
+      },
+      {
+        "w": "hacia",
+        "start": 9.573,
+        "end": 9.84
+      },
+      {
+        "w": "adentro,",
+        "start": 9.867,
+        "end": 10.48
+      },
+      {
+        "w": "Python",
+        "start": 10.52,
+        "end": 11.04
+      },
+      {
+        "w": "no",
+        "start": 11.093,
+        "end": 11.2
+      },
+      {
+        "w": "corre:",
+        "start": 11.267,
+        "end": 11.92
+      },
+      {
+        "w": "error",
+        "start": 11.987,
+        "end": 12.32
+      },
+      {
+        "w": "de",
+        "start": 12.373,
+        "end": 12.48
+      },
+      {
+        "w": "sangría.",
+        "start": 12.528,
+        "end": 13.04
+      },
+      {
+        "w": "Y",
+        "start": 13.28,
+        "end": 13.52
+      },
+      {
+        "w": "si",
+        "start": 13.573,
+        "end": 13.68
+      },
+      {
+        "w": "dejas",
+        "start": 13.733,
+        "end": 14
+      },
+      {
+        "w": "un",
+        "start": 14.027,
+        "end": 14.08
+      },
+      {
+        "w": "espacio",
+        "start": 14.14,
+        "end": 14.56
+      },
+      {
+        "w": "de",
+        "start": 14.613,
+        "end": 14.72
+      },
+      {
+        "w": "más",
+        "start": 14.82,
+        "end": 15.12
+      },
+      {
+        "w": "donde",
+        "start": 15.187,
+        "end": 15.52
+      },
+      {
+        "w": "no",
+        "start": 15.573,
+        "end": 15.68
+      },
+      {
+        "w": "va,",
+        "start": 15.76,
+        "end": 16.28
+      },
+      {
+        "w": "también",
+        "start": 16.325,
+        "end": 16.64
+      },
+      {
+        "w": "falla.",
+        "start": 16.704,
+        "end": 17.2
+      },
+      {
+        "w": "En",
+        "start": 17.387,
+        "end": 17.76
+      },
+      {
+        "w": "JavaScript",
+        "start": 17.8,
+        "end": 18.4
+      },
+      {
+        "w": "puedes",
+        "start": 18.491,
+        "end": 19.04
+      },
+      {
+        "w": "pegarlo",
+        "start": 19.08,
+        "end": 19.52
+      },
+      {
+        "w": "todo",
+        "start": 19.6,
+        "end": 19.92
+      },
+      {
+        "w": "a",
+        "start": 19.96,
+        "end": 20
+      },
+      {
+        "w": "la",
+        "start": 20.027,
+        "end": 20.08
+      },
+      {
+        "w": "izquierda",
+        "start": 20.16,
+        "end": 20.72
+      },
+      {
+        "w": "y",
+        "start": 20.84,
+        "end": 20.96
+      },
+      {
+        "w": "funciona",
+        "start": 21.031,
+        "end": 21.6
+      },
+      {
+        "w": "igual.",
+        "start": 21.653,
+        "end": 22.08
+      }
+    ],
+    [
+      {
+        "w": "Si",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "estás",
+        "start": 0.12,
+        "end": 0.32
+      },
+      {
+        "w": "aprendiendo",
+        "start": 0.366,
+        "end": 0.8
+      },
+      {
+        "w": "a",
+        "start": 0.84,
+        "end": 0.88
+      },
+      {
+        "w": "programar,",
+        "start": 0.92,
+        "end": 1.68
+      },
+      {
+        "w": "sigue",
+        "start": 1.733,
+        "end": 2
+      },
+      {
+        "w": "a",
+        "start": 2.04,
+        "end": 2.08
+      },
+      {
+        "w": "TanoSoft:",
+        "start": 2.14,
+        "end": 3.12
+      },
+      {
+        "w": "cada",
+        "start": 3.168,
+        "end": 3.36
+      },
+      {
+        "w": "semana",
+        "start": 3.429,
+        "end": 3.84
+      },
+      {
+        "w": "te",
+        "start": 3.92,
+        "end": 4.08
+      },
+      {
+        "w": "pongo",
+        "start": 4.14,
+        "end": 4.32
+      },
+      {
+        "w": "a",
+        "start": 4.36,
+        "end": 4.4
+      },
+      {
+        "w": "prueba",
+        "start": 4.446,
+        "end": 4.72
+      },
+      {
+        "w": "con",
+        "start": 4.78,
+        "end": 4.96
+      },
+      {
+        "w": "algo",
+        "start": 5.008,
+        "end": 5.2
+      },
+      {
+        "w": "nuevo.",
+        "start": 5.267,
+        "end": 5.68
+      }
+    ],
+    [
+      {
+        "w": "¿Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "cuál",
+        "start": 0.133,
+        "end": 0.32
+      },
+      {
+        "w": "es",
+        "start": 0.373,
+        "end": 0.48
+      },
+      {
+        "w": "más",
+        "start": 0.52,
+        "end": 0.64
+      },
+      {
+        "w": "difícil?",
+        "start": 0.71,
+        "end": 1.28
+      },
+      {
+        "w": "Mira",
+        "start": 1.6,
+        "end": 2.08
+      },
+      {
+        "w": "esto:",
+        "start": 2.144,
+        "end": 2.401
+      },
+      {
+        "w": "cinco",
+        "start": 2.533,
+        "end": 3.2
+      },
+      {
+        "w": "entre",
+        "start": 3.267,
+        "end": 3.6
+      },
+      {
+        "w": "comillas,",
+        "start": 3.66,
+        "end": 4.48
+      },
+      {
+        "w": "más",
+        "start": 4.54,
+        "end": 4.72
+      },
+      {
+        "w": "tres.",
+        "start": 4.816,
+        "end": 5.28
+      },
+      {
+        "w": "Python",
+        "start": 5.64,
+        "end": 6.32
+      },
+      {
+        "w": "te",
+        "start": 6.4,
+        "end": 6.56
+      },
+      {
+        "w": "para",
+        "start": 6.592,
+        "end": 6.72
+      },
+      {
+        "w": "en",
+        "start": 6.747,
+        "end": 6.8
+      },
+      {
+        "w": "seco:",
+        "start": 6.88,
+        "end": 7.6
+      },
+      {
+        "w": "no",
+        "start": 7.653,
+        "end": 7.76
+      },
+      {
+        "w": "se",
+        "start": 7.813,
+        "end": 7.92
+      },
+      {
+        "w": "puede",
+        "start": 7.96,
+        "end": 8.16
+      },
+      {
+        "w": "sumar",
+        "start": 8.22,
+        "end": 8.56
+      },
+      {
+        "w": "texto",
+        "start": 8.64,
+        "end": 9.04
+      },
+      {
+        "w": "con",
+        "start": 9.08,
+        "end": 9.2
+      },
+      {
+        "w": "número.",
+        "start": 9.257,
+        "end": 9.68
+      },
+      {
+        "w": "JavaScript",
+        "start": 9.92,
+        "end": 10.72
+      },
+      {
+        "w": "no",
+        "start": 10.8,
+        "end": 10.96
+      },
+      {
+        "w": "se",
+        "start": 11.013,
+        "end": 11.12
+      },
+      {
+        "w": "queja…",
+        "start": 11.18,
+        "end": 11.72
+      },
+      {
+        "w": "y",
+        "start": 11.82,
+        "end": 11.92
+      },
+      {
+        "w": "te",
+        "start": 11.973,
+        "end": 12.08
+      },
+      {
+        "w": "responde",
+        "start": 12.14,
+        "end": 12.72
+      },
+      {
+        "w": "cincuenta",
+        "start": 12.88,
+        "end": 13.36
+      },
+      {
+        "w": "y",
+        "start": 13.44,
+        "end": 13.52
+      },
+      {
+        "w": "tres.",
+        "start": 13.552,
+        "end": 14
+      },
+      {
+        "w": "Por",
+        "start": 14.14,
+        "end": 14.56
+      },
+      {
+        "w": "eso",
+        "start": 14.6,
+        "end": 14.72
+      },
+      {
+        "w": "Python",
+        "start": 14.8,
+        "end": 15.2
+      },
+      {
+        "w": "se",
+        "start": 15.253,
+        "end": 15.36
+      },
+      {
+        "w": "suele",
+        "start": 15.4,
+        "end": 15.6
+      },
+      {
+        "w": "recomendar",
+        "start": 15.653,
+        "end": 16.24
+      },
+      {
+        "w": "para",
+        "start": 16.272,
+        "end": 16.4
+      },
+      {
+        "w": "empezar:",
+        "start": 16.453,
+        "end": 16.96
+      },
+      {
+        "w": "se",
+        "start": 17.12,
+        "end": 17.44
+      },
+      {
+        "w": "lee",
+        "start": 17.5,
+        "end": 17.68
+      },
+      {
+        "w": "como",
+        "start": 17.728,
+        "end": 17.92
+      },
+      {
+        "w": "inglés",
+        "start": 17.968,
+        "end": 18.24
+      },
+      {
+        "w": "sencillo",
+        "start": 18.28,
+        "end": 18.72
+      },
+      {
+        "w": "y",
+        "start": 18.88,
+        "end": 19.04
+      },
+      {
+        "w": "te",
+        "start": 19.093,
+        "end": 19.2
+      },
+      {
+        "w": "avisa",
+        "start": 19.253,
+        "end": 19.6
+      },
+      {
+        "w": "cuando",
+        "start": 19.669,
+        "end": 20.08
+      },
+      {
+        "w": "algo",
+        "start": 20.144,
+        "end": 20.4
+      },
+      {
+        "w": "no",
+        "start": 20.48,
+        "end": 20.64
+      },
+      {
+        "w": "cuadra.",
+        "start": 20.72,
+        "end": 21.28
+      }
+    ],
+    [
+      {
+        "w": "Mi",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "consejo:",
+        "start": 0.147,
+        "end": 0.72
+      },
+      {
+        "w": "si",
+        "start": 0.853,
+        "end": 1.12
+      },
+      {
+        "w": "sueñas",
+        "start": 1.18,
+        "end": 1.6
+      },
+      {
+        "w": "con",
+        "start": 1.64,
+        "end": 1.76
+      },
+      {
+        "w": "páginas",
+        "start": 1.84,
+        "end": 2.4
+      },
+      {
+        "w": "y",
+        "start": 2.52,
+        "end": 2.64
+      },
+      {
+        "w": "apps,",
+        "start": 2.72,
+        "end": 3.28
+      },
+      {
+        "w": "JavaScript.",
+        "start": 3.36,
+        "end": 4.08
+      },
+      {
+        "w": "Si",
+        "start": 4.213,
+        "end": 4.48
+      },
+      {
+        "w": "te",
+        "start": 4.533,
+        "end": 4.64
+      },
+      {
+        "w": "llaman",
+        "start": 4.667,
+        "end": 4.96
+      },
+      {
+        "w": "los",
+        "start": 5,
+        "end": 5.12
+      },
+      {
+        "w": "datos",
+        "start": 5.2,
+        "end": 5.6
+      },
+      {
+        "w": "o",
+        "start": 5.68,
+        "end": 5.76
+      },
+      {
+        "w": "la",
+        "start": 5.787,
+        "end": 5.84
+      },
+      {
+        "w": "inteligencia",
+        "start": 5.89,
+        "end": 6.4
+      },
+      {
+        "w": "artificial,",
+        "start": 6.458,
+        "end": 7.12
+      },
+      {
+        "w": "Python.",
+        "start": 7.28,
+        "end": 7.92
+      },
+      {
+        "w": "La",
+        "start": 8.053,
+        "end": 8.32
+      },
+      {
+        "w": "lógica",
+        "start": 8.4,
+        "end": 8.88
+      },
+      {
+        "w": "es",
+        "start": 8.96,
+        "end": 9.12
+      },
+      {
+        "w": "la",
+        "start": 9.147,
+        "end": 9.2
+      },
+      {
+        "w": "misma,",
+        "start": 9.267,
+        "end": 9.84
+      },
+      {
+        "w": "así",
+        "start": 9.9,
+        "end": 10.08
+      },
+      {
+        "w": "que",
+        "start": 10.1,
+        "end": 10.16
+      },
+      {
+        "w": "el",
+        "start": 10.187,
+        "end": 10.24
+      },
+      {
+        "w": "segundo",
+        "start": 10.3,
+        "end": 10.72
+      },
+      {
+        "w": "te",
+        "start": 10.8,
+        "end": 10.96
+      },
+      {
+        "w": "va",
+        "start": 11.013,
+        "end": 11.12
+      },
+      {
+        "w": "a",
+        "start": 11.16,
+        "end": 11.2
+      },
+      {
+        "w": "costar",
+        "start": 11.264,
+        "end": 11.68
+      },
+      {
+        "w": "mucho",
+        "start": 11.76,
+        "end": 12.16
+      },
+      {
+        "w": "menos.",
+        "start": 12.24,
+        "end": 12.8
+      }
+    ],
+    [
+      {
+        "w": "Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "si",
+        "start": 0.133,
+        "end": 0.24
+      },
+      {
+        "w": "tu",
+        "start": 0.293,
+        "end": 0.4
+      },
+      {
+        "w": "negocio",
+        "start": 0.45,
+        "end": 0.8
+      },
+      {
+        "w": "necesita",
+        "start": 0.853,
+        "end": 1.28
+      },
+      {
+        "w": "una",
+        "start": 1.32,
+        "end": 1.44
+      },
+      {
+        "w": "página",
+        "start": 1.509,
+        "end": 1.92
+      },
+      {
+        "w": "o",
+        "start": 2.04,
+        "end": 2.16
+      },
+      {
+        "w": "un",
+        "start": 2.187,
+        "end": 2.24
+      },
+      {
+        "w": "programa,",
+        "start": 2.293,
+        "end": 3.12
+      },
+      {
+        "w": "en",
+        "start": 3.173,
+        "end": 3.28
+      },
+      {
+        "w": "TanoSoft",
+        "start": 3.34,
+        "end": 3.92
+      },
+      {
+        "w": "lo",
+        "start": 4,
+        "end": 4.16
+      },
+      {
+        "w": "construimos",
+        "start": 4.206,
+        "end": 4.8
+      },
+      {
+        "w": "a",
+        "start": 4.92,
+        "end": 5.04
+      },
+      {
+        "w": "tu",
+        "start": 5.093,
+        "end": 5.2
+      },
+      {
+        "w": "medida,",
+        "start": 5.257,
+        "end": 5.84
+      },
+      {
+        "w": "en",
+        "start": 5.867,
+        "end": 5.92
+      },
+      {
+        "w": "el",
+        "start": 5.973,
+        "end": 6.08
+      },
+      {
+        "w": "lenguaje",
+        "start": 6.12,
+        "end": 6.56
+      },
+      {
+        "w": "que",
+        "start": 6.6,
+        "end": 6.72
+      },
+      {
+        "w": "mejor",
+        "start": 6.8,
+        "end": 7.2
+      },
+      {
+        "w": "le",
+        "start": 7.227,
+        "end": 7.28
+      },
+      {
+        "w": "sirva.",
+        "start": 7.34,
+        "end": 7.84
+      }
+    ],
+    [
+      {
+        "w": "Ahora",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "w": "sí,",
+        "start": 0.4,
+        "end": 0.8
+      },
+      {
+        "w": "el",
+        "start": 0.853,
+        "end": 0.96
+      },
+      {
+        "w": "examen.",
+        "start": 1.056,
+        "end": 1.68
+      },
+      {
+        "w": "Uno:",
+        "start": 1.88,
+        "end": 2.96
+      },
+      {
+        "w": "en",
+        "start": 3.013,
+        "end": 3.12
+      },
+      {
+        "w": "JavaScript,",
+        "start": 3.2,
+        "end": 3.92
+      },
+      {
+        "w": "¿qué",
+        "start": 4.04,
+        "end": 4.24
+      },
+      {
+        "w": "muestra",
+        "start": 4.31,
+        "end": 4.8
+      },
+      {
+        "w": "dos",
+        "start": 4.94,
+        "end": 5.36
+      },
+      {
+        "w": "entre",
+        "start": 5.427,
+        "end": 5.76
+      },
+      {
+        "w": "comillas",
+        "start": 5.82,
+        "end": 6.4
+      },
+      {
+        "w": "más",
+        "start": 6.5,
+        "end": 6.8
+      },
+      {
+        "w": "dos?",
+        "start": 6.92,
+        "end": 7.44
+      },
+      {
+        "w": "Dos:",
+        "start": 7.74,
+        "end": 8.8
+      },
+      {
+        "w": "¿qué",
+        "start": 9,
+        "end": 9.28
+      },
+      {
+        "w": "le",
+        "start": 9.307,
+        "end": 9.36
+      },
+      {
+        "w": "falta",
+        "start": 9.453,
+        "end": 9.92
+      },
+      {
+        "w": "a",
+        "start": 10.04,
+        "end": 10.16
+      },
+      {
+        "w": "esta",
+        "start": 10.24,
+        "end": 10.56
+      },
+      {
+        "w": "línea",
+        "start": 10.627,
+        "end": 10.96
+      },
+      {
+        "w": "de",
+        "start": 11.013,
+        "end": 11.12
+      },
+      {
+        "w": "Python?",
+        "start": 11.2,
+        "end": 11.76
+      },
+      {
+        "w": "Tres:",
+        "start": 12.24,
+        "end": 13.12
+      },
+      {
+        "w": "¿qué",
+        "start": 13.36,
+        "end": 13.88
+      },
+      {
+        "w": "palabra",
+        "start": 13.915,
+        "end": 14.16
+      },
+      {
+        "w": "usa",
+        "start": 14.22,
+        "end": 14.4
+      },
+      {
+        "w": "Python",
+        "start": 14.48,
+        "end": 14.96
+      },
+      {
+        "w": "para",
+        "start": 14.992,
+        "end": 15.12
+      },
+      {
+        "w": "crear",
+        "start": 15.2,
+        "end": 15.6
+      },
+      {
+        "w": "una",
+        "start": 15.72,
+        "end": 16.08
+      },
+      {
+        "w": "función?",
+        "start": 16.15,
+        "end": 16.72
+      },
+      {
+        "w": "Responde",
+        "start": 16.86,
+        "end": 17.6
+      },
+      {
+        "w": "en",
+        "start": 17.68,
+        "end": 17.84
+      },
+      {
+        "w": "los",
+        "start": 17.88,
+        "end": 18
+      },
+      {
+        "w": "comentarios.",
+        "start": 18.06,
+        "end": 18.88
+      }
+    ],
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "unos",
+        "start": 0.208,
+        "end": 0.4
+      },
+      {
+        "w": "días",
+        "start": 0.512,
+        "end": 0.96
+      },
+      {
+        "w": "fijo",
+        "start": 1,
+        "end": 1.28
+      },
+      {
+        "w": "las",
+        "start": 1.32,
+        "end": 1.44
+      },
+      {
+        "w": "respuestas",
+        "start": 1.504,
+        "end": 2.08
+      },
+      {
+        "w": "en",
+        "start": 2.107,
+        "end": 2.16
+      },
+      {
+        "w": "los",
+        "start": 2.2,
+        "end": 2.32
+      },
+      {
+        "w": "comentarios.",
+        "start": 2.38,
+        "end": 3.12
+      },
+      {
+        "w": "Y",
+        "start": 3.32,
+        "end": 3.52
+      },
+      {
+        "w": "en",
+        "start": 3.547,
+        "end": 3.6
+      },
+      {
+        "w": "el",
+        "start": 3.627,
+        "end": 3.68
+      },
+      {
+        "w": "próximo",
+        "start": 3.75,
+        "end": 4.24
+      },
+      {
+        "w": "video:",
+        "start": 4.307,
+        "end": 4.8
+      },
+      {
+        "w": "por",
+        "start": 4.9,
+        "end": 5.2
+      },
+      {
+        "w": "qué",
+        "start": 5.24,
+        "end": 5.36
+      },
+      {
+        "w": "la",
+        "start": 5.387,
+        "end": 5.44
+      },
+      {
+        "w": "letra",
+        "start": 5.52,
+        "end": 5.92
+      },
+      {
+        "w": "también",
+        "start": 6,
+        "end": 6.56
+      },
+      {
+        "w": "vende.",
+        "start": 6.64,
+        "end": 7.12
+      },
+      {
+        "w": "Dale",
+        "start": 7.248,
+        "end": 7.76
+      },
+      {
+        "w": "like",
+        "start": 7.84,
+        "end": 8.16
+      },
+      {
+        "w": "y",
+        "start": 8.24,
+        "end": 8.32
+      },
+      {
+        "w": "sigue",
+        "start": 8.387,
+        "end": 8.72
+      },
+      {
+        "w": "a",
+        "start": 8.88,
+        "end": 9.04
+      },
+      {
+        "w": "TanoSoft.",
+        "start": 9.1,
+        "end": 9.92
+      }
+    ]
+  ],
+  "voiceId": "uCQe5kObQIjtylU0HL3m"
+}

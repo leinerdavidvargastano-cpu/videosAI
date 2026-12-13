@@ -71,6 +71,7 @@ import { MiniTanixPresentacion, TANIX_PRES_TOTAL, TanixPresentacion } from "./ta
 import { MiniTanixPoo, TANIX_POO_TOTAL, TanixPoo } from "./tanosoft/serie/tanixPoo";
 import { MiniTanixReactNext, TANIX_REACT_NEXT_TOTAL, TanixReactNext } from "./tanosoft/serie/tanixReactNext";
 import { MiniTanixColor, TANIX_COLOR_TOTAL, TanixColor } from "./tanosoft/serie/tanixColor";
+import { MiniPyVsJs, PY_VS_JS_TOTAL, PyVsJs } from "./tanosoft/serie/pyVsJs";
 import { MiniTanixBienvenida, TANIX_BIENVENIDA_TOTAL, TanixBienvenida } from "./tanosoft/serie/tanixBienvenida";
 import { EdayInsumos, MiniEdayInsumos } from "./edaycopy/insumos";
 import { EdayErrores, MiniEdayErrores } from "./edaycopy/errores";
@@ -221,6 +222,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="TanoSoft-TanixBienvenida" component={withCover(TanixBienvenida, MiniTanixBienvenida)} width={1920} height={1080} fps={30} durationInFrames={TANIX_BIENVENIDA_TOTAL} />
       <Composition id="TanoSoft-TanixReactNext" component={withCover(TanixReactNext, MiniTanixReactNext)} width={1080} height={1920} fps={30} durationInFrames={TANIX_REACT_NEXT_TOTAL} />
       <Composition id="TanoSoft-TanixColor" component={withCover(TanixColor, MiniTanixColor)} width={1080} height={1920} fps={30} durationInFrames={TANIX_COLOR_TOTAL} />
+      <Composition id="TanoSoft-PyVsJs" component={withCover(PyVsJs, MiniPyVsJs)} width={1080} height={1920} fps={30} durationInFrames={PY_VS_JS_TOTAL} />
       <Composition id="TanoSoft-TanixPoo" component={withCover(TanixPoo, MiniTanixPoo)} width={1080} height={1920} fps={30} durationInFrames={TANIX_POO_TOTAL} />
       <Composition id="TanoSoft-GTA6" component={withCover(TanoGta6.Component, MiniGta6)} width={1080} height={1920} fps={30} durationInFrames={TanoGta6.total} />
       <Composition id="EdayCopy-Insumos" component={withCover(EdayInsumos.Component, MiniEdayInsumos)} width={1080} height={1920} fps={30} durationInFrames={EdayInsumos.total} />

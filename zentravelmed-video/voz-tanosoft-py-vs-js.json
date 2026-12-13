@@ -1,0 +1,71 @@
+{
+  "nota": "TanoSoft · Python vs JavaScript línea por línea (pedido del usuario 2026-12-13): para qué sirven, variables, comillas y signos, funciones y los dos puntos, la sangría de Python (sorpresa), dificultad (\"5\" + 3), veredicto, venta, examen de 3 preguntas. Distinto del video viejo «Python o JavaScript» (5 rounds, Monty Python): aquí todo es código lado a lado. Ejecuta: npm run voz -- --video tanosoft-py-vs-js",
+  "voz": "uCQe5kObQIjtylU0HL3m",
+  "voz_nombre": "Brian C. - Professional Latin Narrator (voz de TANIX)",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pantalla": {
+    "Yavascript": "JavaScript",
+    "Páiton": "Python",
+    "Tanosóft": "TanoSoft",
+    "fánkshon": "function"
+  },
+  "verificacion": "Código probado el 2026-12-13 con Python 3.12.10 y Node 26.13.1: nombre = \"Ana\" / let nombre = \"Ana\"; f\"Hola, {nombre}\" y `Hola, ${nombre}` dan «Hola, Ana»; 'Hola' == \"Hola\" es True/true (comillas dobles y sencillas valen igual); \"5\" + 3 → Python TypeError «can only concatenate str (not \"int\") to str», JavaScript 53; \"2\" + 2 → \"22\"; def sin sangría en el return → IndentationError: expected an indented block after function definition on line 1; espacio de más al inicio → IndentationError: unexpected indent; if sin dos puntos → SyntaxError: expected ':'; la función de JavaScript con el return pegado a la izquierda corre igual. El punto y coma en JavaScript es opcional en la mayoría de casos (inserción automática de punto y coma). Respuestas del examen: 1) \"22\"; 2) los dos puntos al final (if edad > 18:); 3) def.",
+  "escenas": [
+    {
+      "pieza": "Gancho",
+      "texto": "Páiton o Yavascript: ¿cuál aprendo primero? Te los pongo lado a lado, línea por línea… y al final te hago un examen de tres preguntas."
+    },
+    {
+      "pieza": "Curiosidad",
+      "texto": "Y hay un error que hace sufrir a casi todo el que empieza con Páiton. Tiene que ver con los espacios. Ya vas a ver."
+    },
+    {
+      "pieza": "Para qué sirven",
+      "texto": "Primero, para qué sirven. Yavascript es el lenguaje que el navegador entiende de fábrica: botones, formularios, animaciones. Páiton manda en datos, inteligencia artificial y en automatizar tareas aburridas. Y los dos también trabajan en el servidor."
+    },
+    {
+      "pieza": "Variables",
+      "texto": "Las variables. En Páiton escribes: nombre, igual, Ana. Y listo. En Yavascript le pones antes let, o const si nunca va a cambiar. En los dos, la variable sabe sola si guarda texto o un número."
+    },
+    {
+      "pieza": "Comillas y signos",
+      "texto": "Las comillas: los dos aceptan dobles o sencillas, da lo mismo. Pero Yavascript tiene una tercera, la comilla invertida, para meter variables dentro del texto. Páiton lo hace con una efe antes de las comillas. ¿Y el punto y coma? En Yavascript cierra cada línea, aunque casi siempre es opcional. En Páiton no hace falta."
+    },
+    {
+      "pieza": "Funciones",
+      "texto": "Las funciones. Páiton dice def, el nombre, los paréntesis… y dos puntos. Esos dos puntos avisan: aquí empieza un bloque. Yavascript dice fánkshon y encierra todo entre llaves."
+    },
+    {
+      "pieza": "Sangría",
+      "texto": "Y aquí está el error que te prometí. En Páiton, los espacios al inicio de la línea no son adorno: son las llaves. Si no metes el return hacia adentro, Páiton no corre: error de sangría. Y si dejas un espacio de más donde no va, también falla. En Yavascript puedes pegarlo todo a la izquierda y funciona igual."
+    },
+    {
+      "pieza": "Seguir",
+      "texto": "Si estás aprendiendo a programar, sigue a Tanosóft: cada semana te pongo a prueba con algo nuevo."
+    },
+    {
+      "pieza": "Dificultad",
+      "texto": "¿Y cuál es más difícil? Mira esto: cinco entre comillas, más tres. Páiton te para en seco: no se puede sumar texto con número. Yavascript no se queja… y te responde cincuenta y tres. Por eso Páiton se suele recomendar para empezar: se lee como inglés sencillo y te avisa cuando algo no cuadra."
+    },
+    {
+      "pieza": "Veredicto",
+      "texto": "Mi consejo: si sueñas con páginas y apps, Yavascript. Si te llaman los datos o la inteligencia artificial, Páiton. La lógica es la misma, así que el segundo te va a costar mucho menos."
+    },
+    {
+      "pieza": "Venta",
+      "texto": "Y si tu negocio necesita una página o un programa, en Tanosóft lo construimos a tu medida, en el lenguaje que mejor le sirva."
+    },
+    {
+      "pieza": "Examen",
+      "texto": "Ahora sí, el examen. Uno: en Yavascript, ¿qué muestra dos entre comillas más dos? Dos: ¿qué le falta a esta línea de Páiton? Tres: ¿qué palabra usa Páiton para crear una función? Responde en los comentarios."
+    },
+    {
+      "pieza": "Cierre",
+      "texto": "En unos días fijo las respuestas en los comentarios. Y en el próximo video: por qué la letra también vende. Dale like y sigue a Tanosóft."
+    }
+  ]
+}
