@@ -407,3 +407,10 @@ Detalle de cada repo y su revisión en [recursos.md](recursos.md#3d-física-y-ef
 - **Silueta sobre fondo oscuro:** `brightness(0)` deja el emoji negro e invisible; se usa `brightness(0) invert(1)`.
 - **Marcar partes de una letra con círculos es frágil:** no se sabe dónde quedan los remates. Funcionó mejor hacer parpadear toda la letra en rojo.
 - **Duración:** 2.638 caracteres a velocidad 1,25 dieron 2:38 de voz.
+
+## ¿Qué le pasa a tu cuerpo cuando vuelas? (Zen Travel, pedido del usuario, 2026-12-14)
+- **Que se entienda sin voz:** el oído es un corte dibujado en SVG (canal, tímpano, cámara de aire, huesecillos, cóclea y trompa de Eustaquio hasta la garganta) con un solo componente `Ear` y 5 perillas: `bulge` (tímpano hundido), `press` (cuántas moléculas de aire hay afuera), `open` (trompa abierta), `flow` (aire que sube por la trompa) y `pain` (pulso rojo). Cada plano solo cambia esas perillas y la cámara (`EarCam`, zoom a un punto), así la historia (baja el avión → se hunde → duele → tragas → vuelve) se ve en pantalla.
+- **Zoom de foto a dibujo:** la foto de la cabina escala ×9 hacia la cabeza de un pasajero y, mientras se acerca, el corte del oído entra desenfocado y crece. Se siente como «entrar» al oído.
+- **Demostraciones caseras:** el paquete de papas inflado (suelo vs. avión) explica la expansión de gases mejor que una cifra; las perillas de volumen explican «se apaga el sabor»; el higrómetro y la pierna con glóbulos que corren más rápido cuando el tobillo bombea.
+- **Datos:** la FAA limita la presión de cabina a la de 8.000 pies (2.438 m), de ahí «casi como estar en Bogotá» (2.640 m). El «30 % menos sabor» del estudio de Lufthansa no se halló en la fuente original: la voz dice solo «sientes menos». «Un tercio más» sale de la ley de Boyle (101 → 75 kPa).
+- **Número de la lista:** el círculo lima de Zen (`ZenNum`) se estaciona arriba a la izquierda en y 175 y tamaño 100; más abajo tapaba los títulos.

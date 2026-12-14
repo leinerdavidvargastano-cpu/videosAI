@@ -1,0 +1,31 @@
+{
+  "nota": "Zen Travel Medellín · ¿Qué le pasa a tu cuerpo cuando vuelas? (pedido del usuario 2026-12-14): oídos, barriga, sabor, aire seco y piernas, con animación que explique sola (corte del oído, tímpano que se hunde, trompa que se abre). Lista de 5, la sorpresa es la 3.ª (el sabor). Regalo: lista para revisar antes de aterrizar. Ejecuta: npm run voz -- --video zen-avion",
+  "voz": "yfUfwZTRubVrsUZWqzwp",
+  "voz_nombre": "Lina - Colombian Warm & Confident (voz fija de Zen Travel Medellín)",
+  "modelo": "eleven_v3",
+  "ajustes": { "stability": 0.5 },
+  "timestamps": true,
+  "pantalla": {
+    "Sen": "Zen",
+    "Trável": "Travel",
+    "veinte por ciento": "20 %",
+    "dos mil cuatrocientos": "2.400",
+    "dos mil seiscientos": "2.600"
+  },
+  "verificacion": "Comprobado el 2026-12-14. Oído: la trompa de Eustaquio iguala la presión del oído medio y se abre al tragar, bostezar o masticar chicle; el dolor es típico al despegar y sobre todo al descender; a los bebés, tetero o chupo al bajar y mantenerlos despiertos (Mayo Clinic 'Airplane ear', https://www.mayoclinic.org/diseases-conditions/airplane-ear/symptoms-causes/syc-20351701; Harvard Health 'Barotrauma'). Cabina: la norma FAA 14 CFR 25.841 exige que la presión no pase de la de 8.000 pies (2.438 m); Bogotá está a unos 2.640 m y Medellín a unos 1.495 m. Gases: a menor presión el gas atrapado se expande (FAA, Trapped Gas, https://www.faa.gov/pilots/training/airman_education/topics_of_interest/trapped_gas/); por la ley de Boyle, a la presión de 2.438 m (≈75 kPa frente a 101 kPa) un gas ocupa ≈1,35 veces su volumen: 'más o menos un tercio'. Sabor: estudio encargado por Lufthansa (Fraunhofer, 2010): en cabina baja la percepción de lo salado y lo dulce, y el jugo de tomate sabe mejor (NBC News, Gulf News, The Conversation); no se dice el 30 % porque no se halló el estudio original. Humedad: la OMS (International Travel and Health) indica humedad en cabina normalmente por debajo del 20 %. Piernas: OMS 2007 (estudio WRIGHT): en viajes de más de 4 horas sube el riesgo de coágulos; mover los tobillos arriba y abajo y caminar ayuda (https://www.who.int/news/item/29-06-2007-study-results-released-on-travel-and-blood-clots; CDC). Ventanas redondas: tras los accidentes del De Havilland Comet (1954) las ventanas de los aviones son redondeadas para repartir la tensión (tema del próximo video).",
+  "escenas": [
+    { "pieza": "Gancho", "texto": "¿Por qué te duelen los oídos cuando el avión va a aterrizar? Mira lo que le pasa a tu cuerpo allá arriba." },
+    { "pieza": "Curiosidad", "texto": "Y al final te digo a qué ciudad de Colombia se parece la cabina de un avión." },
+    { "pieza": "Oídos", "texto": "Uno: tus oídos. Detrás del tímpano hay una cámara de aire. Cuando el avión baja, la presión de afuera sube, empuja el tímpano hacia adentro… y duele." },
+    { "pieza": "Solución", "texto": "La salida es un tubito que va del oído a la garganta: la trompa de Eustaquio. Se abre cuando tragas, bostezas o masticas chicle. Por eso, chicle al despegar y al aterrizar, y a los bebés, tetero o chupo cuando el avión baja." },
+    { "pieza": "Barriga", "texto": "Dos: tu barriga. Allá arriba los gases de tu cuerpo se inflan más o menos un tercio, igual que este paquete de papas. Por eso te sientes hinchado: antes de volar, mejor sin gaseosa ni comida pesada." },
+    { "pieza": "Seguir", "texto": "Si esto te sirve para tu próximo viaje, sigue a Sen Trável Medellín." },
+    { "pieza": "Sabor", "texto": "Tres, y esta casi nadie la sabe: en el avión sientes menos lo salado y lo dulce. El aire seco y la presión le bajan el volumen a tu lengua. Por eso la comida sabe a poco… y el jugo de tomate sabe mejor." },
+    { "pieza": "Aire seco", "texto": "Cuatro: el aire de la cabina es muy seco, casi siempre con menos del veinte por ciento de humedad. Toma agua, aunque no tengas sed." },
+    { "pieza": "Piernas", "texto": "Cinco: tus piernas. En vuelos de más de cuatro horas la sangre circula más lento. Mueve los tobillos arriba y abajo, y camina un poco de vez en cuando." },
+    { "pieza": "Regalo", "texto": "Tómale captura a esta lista para tu próximo aterrizaje: despierto, chicle en la boca, agua a la mano y tragar seguido." },
+    { "pieza": "La ciudad", "texto": "¿Y la ciudad? La cabina tiene la presión de una montaña de hasta dos mil cuatrocientos metros. Bogotá está a unos dos mil seiscientos: volar es casi como estar en Bogotá." },
+    { "pieza": "Venta", "texto": "¿Ya tienes en mente tu próximo vuelo? En Sen Trável Medellín una persona arma tu viaje contigo, a tu ritmo y a tu medida." },
+    { "pieza": "Final", "texto": "En el próximo video: por qué las ventanas del avión son redondas. ¿A ti también te duelen los oídos al aterrizar? Cuéntanos aquí abajo." }
+  ]
+}
