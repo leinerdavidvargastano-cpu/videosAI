@@ -148,3 +148,4 @@ Lo que se ha aprendido haciendo cada video, para que el próximo salga mejor y m
 - Los golpes (hit, sello, latido) chocaban con el bajo de la música: highpass 200 Hz y sello −4 dB. Poner whoosh solo en una de cada dos transiciones y rotar los ids.
 - **Límite:** la carpeta `sonidos/` tiene solo 6 whooshes, así que la nota de «variedad» queda baja. Para subirla hay que agregar más whooshes/swipes reales a `sonidos/`.
 - Pregunta para comentar: chips con opciones + comentario que se escribe solo (usar `Array.from` para no partir emojis).
+- **Escenas 3D: renderizar con `--concurrency=1`.** Con `--concurrency=3` el WebGL falló en muchos frames de las escenas 3D (MP C6004, 2026-12-14): salían en blanco y el video «parpadeaba». Revisar antes de entregar: buscar frames planos con ffmpeg (escala 54×96, varianza baja).
