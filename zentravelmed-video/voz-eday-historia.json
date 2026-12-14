@@ -1,5 +1,5 @@
 {
-  "nota": "EdayCopy Digital · La historia de EdayCopy Digital, contada para que quien la ve se identifique (pedido del usuario 2026-12-14: 'resume la historia', 'quiero que empatices con el que esté viendo el video'). Fuente: relato de la dueña (transcripción privada, no está en el repo). Sin cifras de dinero, deudas, ni nombres de proveedores o clientes. Ejecuta: npm run voz -- --video eday-historia Pedido extra: 'que vea lo duro que fue, cómo poco a poco fue creciendo EdayCopy'.",
+  "nota": "EdayCopy Digital · La historia de EdayCopy Digital, contada para que quien la ve se identifique (pedido del usuario 2026-12-14: 'resume la historia', 'quiero que empatices con el que esté viendo el video'). Fuente: relato de la dueña (transcripción privada, no está en el repo). Sin cifras de dinero, deudas, ni nombres de proveedores o clientes. Ejecuta: npm run voz -- --video eday-historia Pedido extra: 'que vea lo duro que fue, cómo poco a poco fue creciendo EdayCopy'. Cambio del usuario (2026-12-14): no empezar con 'si estás empezando tu negocio'; contar la historia de una vez ('así empezó EdayCopy Digital') y mostrar el crecimiento: de unas cuantas fotocopiadoras en papelerías y colegios a hoy prestar servicio a grandes empresas y bancos.",
   "voz": "uCQe5kObQIjtylU0HL3m",
   "voz_nombre": "Brian C. - Professional Latin Narrator",
   "modelo": "eleven_v3",
@@ -12,11 +12,11 @@
     "Copi": "",
     "dos mil diecinueve": "2019"
   },
-  "verificacion": "Relato de la dueña (2026-12-14): Eduardo técnico; comienzos duros en Bogotá; fax prestado y hoja escrita para ofrecer servicio técnico a empresas; primer negocio de copias en un colegio; primeras máquinas en alquiler; los clientes pedían el servicio de Eduardo; Dayana vendía tóner por internet (Facebook, OLX) y escribía a empresas por WhatsApp; nombre Eday = Eduardo + Dayana, azul su color favorito, Digital por digitalización de documentos; Cámara de Comercio en octubre de 2019; factura electrónica desde 2020; la pandemia cerró los colegios y con ellos el negocio de copias; 'todos los días algo se vende, algo se hace'. 'Pasamos muchísima hambre' en Bogotá (relato de la dueña); los clientes se fueron recomendando ('que el alquiler acá, que el alquiler allá, así se fue expandiendo').",
+  "verificacion": "Relato de la dueña (2026-12-14): Eduardo técnico; comienzos duros en Bogotá; fax prestado y hoja escrita para ofrecer servicio técnico a empresas; primer negocio de copias en un colegio; primeras máquinas en alquiler; los clientes pedían el servicio de Eduardo; Dayana vendía tóner por internet (Facebook, OLX) y escribía a empresas por WhatsApp; nombre Eday = Eduardo + Dayana, azul su color favorito, Digital por digitalización de documentos; Cámara de Comercio en octubre de 2019; factura electrónica desde 2020; la pandemia cerró los colegios y con ellos el negocio de copias; 'todos los días algo se vende, algo se hace'. 'Pasamos muchísima hambre' en Bogotá (relato de la dueña); los clientes se fueron recomendando ('que el alquiler acá, que el alquiler allá, así se fue expandiendo'). Usuario (2026-12-14): empezaron con unas cuantas fotocopiadoras en papelerías y colegios; hoy prestan servicio a grandes empresas y bancos.",
   "escenas": [
     {
       "pieza": "Gancho",
-      "texto": "Si estás empezando tu negocio con casi nada… esta historia es para ti."
+      "texto": "Así empezó Edai Copi Digital… con casi nada."
     },
     {
       "pieza": "Bogotá",
@@ -24,7 +24,7 @@
     },
     {
       "pieza": "Medellín",
-      "texto": "Ya en Medellín, empezaron con una pequeña fotocopiadora en un colegio, y unas pocas máquinas en alquiler. Los clientes pedían que fuera Eduardo quien les arreglara la máquina… y cada cliente traía a otro."
+      "texto": "Ya en Medellín, empezaron con unas cuantas fotocopiadoras en papelerías y colegios. Los clientes pedían que fuera Eduardo quien les arreglara la máquina… y cada cliente traía a otro."
     },
     {
       "pieza": "Dayana",
@@ -40,7 +40,7 @@
     },
     {
       "pieza": "Hoy",
-      "texto": "Paso a paso: primero un fax prestado, luego un colegio, luego las empresas. Hoy, todos los días algo se vende y algo se repara. No somos gigantes… pero seguimos con las mismas ganas del primer día."
+      "texto": "Paso a paso: primero un fax prestado, luego unas cuantas fotocopiadoras en papelerías y colegios… y hoy, le prestamos servicio a grandes empresas y bancos. No somos gigantes… pero seguimos con las mismas ganas del primer día."
     },
     {
       "pieza": "Empatía y pregunta",
