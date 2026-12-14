@@ -1,0 +1,2004 @@
+{
+  "seconds": [
+    7.44,
+    4.72,
+    19.6,
+    12,
+    15.6,
+    11.52,
+    11.2,
+    10.08,
+    12.64,
+    7.84,
+    14.64,
+    7.28,
+    9.92,
+    8.56
+  ],
+  "words": [
+    [
+      {
+        "w": "¿Cómo",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "w": "un",
+        "start": 0.293,
+        "end": 0.4
+      },
+      {
+        "w": "solo",
+        "start": 0.464,
+        "end": 0.72
+      },
+      {
+        "w": "hombre",
+        "start": 0.777,
+        "end": 1.12
+      },
+      {
+        "w": "llevó",
+        "start": 1.168,
+        "end": 1.44
+      },
+      {
+        "w": "al",
+        "start": 1.467,
+        "end": 1.52
+      },
+      {
+        "w": "mundo",
+        "start": 1.573,
+        "end": 1.84
+      },
+      {
+        "w": "entero",
+        "start": 1.88,
+        "end": 2.24
+      },
+      {
+        "w": "a",
+        "start": 2.28,
+        "end": 2.32
+      },
+      {
+        "w": "la",
+        "start": 2.347,
+        "end": 2.4
+      },
+      {
+        "w": "guerra",
+        "start": 2.434,
+        "end": 2.64
+      },
+      {
+        "w": "más",
+        "start": 2.72,
+        "end": 2.96
+      },
+      {
+        "w": "grande",
+        "start": 3.017,
+        "end": 3.36
+      },
+      {
+        "w": "de",
+        "start": 3.387,
+        "end": 3.44
+      },
+      {
+        "w": "la",
+        "start": 3.467,
+        "end": 3.52
+      },
+      {
+        "w": "historia?",
+        "start": 3.582,
+        "end": 4.16
+      },
+      {
+        "w": "Esta",
+        "start": 4.336,
+        "end": 5.04
+      },
+      {
+        "w": "es",
+        "start": 5.093,
+        "end": 5.2
+      },
+      {
+        "w": "la",
+        "start": 5.253,
+        "end": 5.36
+      },
+      {
+        "w": "Segunda",
+        "start": 5.4,
+        "end": 5.76
+      },
+      {
+        "w": "Guerra",
+        "start": 5.787,
+        "end": 6
+      },
+      {
+        "w": "Mundial,",
+        "start": 6.048,
+        "end": 6.72
+      },
+      {
+        "w": "resumida.",
+        "start": 6.76,
+        "end": 7.44
+      }
+    ],
+    [
+      {
+        "w": "Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "al",
+        "start": 0.133,
+        "end": 0.24
+      },
+      {
+        "w": "final",
+        "start": 0.293,
+        "end": 0.56
+      },
+      {
+        "w": "te",
+        "start": 0.693,
+        "end": 0.96
+      },
+      {
+        "w": "dejo",
+        "start": 1.013,
+        "end": 1.2
+      },
+      {
+        "w": "3",
+        "start": 1.248,
+        "end": 1.44
+      },
+      {
+        "w": "lugares",
+        "start": 1.5,
+        "end": 1.92
+      },
+      {
+        "w": "de",
+        "start": 1.947,
+        "end": 2
+      },
+      {
+        "w": "esta",
+        "start": 2.064,
+        "end": 2.32
+      },
+      {
+        "w": "guerra",
+        "start": 2.377,
+        "end": 2.72
+      },
+      {
+        "w": "que",
+        "start": 2.78,
+        "end": 2.96
+      },
+      {
+        "w": "hoy",
+        "start": 3.04,
+        "end": 3.28
+      },
+      {
+        "w": "todavía",
+        "start": 3.34,
+        "end": 3.76
+      },
+      {
+        "w": "puedes",
+        "start": 3.817,
+        "end": 4.16
+      },
+      {
+        "w": "visitar.",
+        "start": 4.213,
+        "end": 4.72
+      }
+    ],
+    [
+      {
+        "w": "Primero,",
+        "start": 0,
+        "end": 0.8
+      },
+      {
+        "w": "¿quién",
+        "start": 0.84,
+        "end": 1.04
+      },
+      {
+        "w": "era",
+        "start": 1.08,
+        "end": 1.2
+      },
+      {
+        "w": "Hitler?",
+        "start": 1.28,
+        "end": 1.76
+      },
+      {
+        "w": "Nació",
+        "start": 2.16,
+        "end": 2.88
+      },
+      {
+        "w": "en",
+        "start": 2.907,
+        "end": 2.96
+      },
+      {
+        "w": "Austria",
+        "start": 3.02,
+        "end": 3.44
+      },
+      {
+        "w": "en",
+        "start": 3.493,
+        "end": 3.6
+      },
+      {
+        "w": "1889,",
+        "start": 3.64,
+        "end": 5.6
+      },
+      {
+        "w": "fue",
+        "start": 5.62,
+        "end": 5.68
+      },
+      {
+        "w": "soldado",
+        "start": 5.744,
+        "end": 6.16
+      },
+      {
+        "w": "en",
+        "start": 6.187,
+        "end": 6.24
+      },
+      {
+        "w": "la",
+        "start": 6.267,
+        "end": 6.32
+      },
+      {
+        "w": "Primera",
+        "start": 6.384,
+        "end": 6.72
+      },
+      {
+        "w": "Guerra",
+        "start": 6.773,
+        "end": 7.28
+      },
+      {
+        "w": "y",
+        "start": 7.44,
+        "end": 7.6
+      },
+      {
+        "w": "luego",
+        "start": 7.64,
+        "end": 7.84
+      },
+      {
+        "w": "dirigió",
+        "start": 7.9,
+        "end": 8.32
+      },
+      {
+        "w": "el",
+        "start": 8.347,
+        "end": 8.4
+      },
+      {
+        "w": "partido",
+        "start": 8.45,
+        "end": 8.8
+      },
+      {
+        "w": "nazi.",
+        "start": 8.88,
+        "end": 9.72
+      },
+      {
+        "w": "En",
+        "start": 9.867,
+        "end": 10.16
+      },
+      {
+        "w": "1933",
+        "start": 10.2,
+        "end": 11.52
+      },
+      {
+        "w": "llegó",
+        "start": 11.584,
+        "end": 11.92
+      },
+      {
+        "w": "al",
+        "start": 11.947,
+        "end": 12
+      },
+      {
+        "w": "poder",
+        "start": 12.053,
+        "end": 12.32
+      },
+      {
+        "w": "en",
+        "start": 12.347,
+        "end": 12.4
+      },
+      {
+        "w": "Alemania,",
+        "start": 12.46,
+        "end": 13.28
+      },
+      {
+        "w": "la",
+        "start": 13.333,
+        "end": 13.44
+      },
+      {
+        "w": "volvió",
+        "start": 13.48,
+        "end": 13.84
+      },
+      {
+        "w": "una",
+        "start": 13.88,
+        "end": 14
+      },
+      {
+        "w": "dictadura,",
+        "start": 14.048,
+        "end": 15.04
+      },
+      {
+        "w": "persiguió",
+        "start": 15.088,
+        "end": 15.48
+      },
+      {
+        "w": "a",
+        "start": 15.5,
+        "end": 15.52
+      },
+      {
+        "w": "los",
+        "start": 15.56,
+        "end": 15.68
+      },
+      {
+        "w": "judíos",
+        "start": 15.74,
+        "end": 16.16
+      },
+      {
+        "w": "y",
+        "start": 16.2,
+        "end": 16.24
+      },
+      {
+        "w": "a",
+        "start": 16.28,
+        "end": 16.32
+      },
+      {
+        "w": "sus",
+        "start": 16.34,
+        "end": 16.4
+      },
+      {
+        "w": "opositores,",
+        "start": 16.48,
+        "end": 17.6
+      },
+      {
+        "w": "y",
+        "start": 17.64,
+        "end": 17.68
+      },
+      {
+        "w": "quiso",
+        "start": 17.733,
+        "end": 18
+      },
+      {
+        "w": "ganar",
+        "start": 18.06,
+        "end": 18.32
+      },
+      {
+        "w": "territorio",
+        "start": 18.382,
+        "end": 18.959
+      },
+      {
+        "w": "a",
+        "start": 18.96,
+        "end": 18.961
+      },
+      {
+        "w": "la",
+        "start": 19.013,
+        "end": 19.12
+      },
+      {
+        "w": "fuerza.",
+        "start": 19.168,
+        "end": 19.6
+      }
+    ],
+    [
+      {
+        "w": "Así",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "w": "se",
+        "start": 0.267,
+        "end": 0.32
+      },
+      {
+        "w": "armaron",
+        "start": 0.373,
+        "end": 0.8
+      },
+      {
+        "w": "2",
+        "start": 0.86,
+        "end": 1.04
+      },
+      {
+        "w": "bandos.",
+        "start": 1.104,
+        "end": 1.84
+      },
+      {
+        "w": "El",
+        "start": 1.947,
+        "end": 2.16
+      },
+      {
+        "w": "Eje:",
+        "start": 2.24,
+        "end": 2.56
+      },
+      {
+        "w": "Alemania,",
+        "start": 2.7,
+        "end": 3.6
+      },
+      {
+        "w": "Italia",
+        "start": 3.68,
+        "end": 4.16
+      },
+      {
+        "w": "y",
+        "start": 4.2,
+        "end": 4.24
+      },
+      {
+        "w": "Japón.",
+        "start": 4.3,
+        "end": 4.72
+      },
+      {
+        "w": "Y",
+        "start": 5.04,
+        "end": 5.36
+      },
+      {
+        "w": "los",
+        "start": 5.4,
+        "end": 5.52
+      },
+      {
+        "w": "Aliados:",
+        "start": 5.56,
+        "end": 6.4
+      },
+      {
+        "w": "el",
+        "start": 6.453,
+        "end": 6.56
+      },
+      {
+        "w": "Reino",
+        "start": 6.613,
+        "end": 6.88
+      },
+      {
+        "w": "Unido",
+        "start": 6.96,
+        "end": 7.2
+      },
+      {
+        "w": "y",
+        "start": 7.24,
+        "end": 7.28
+      },
+      {
+        "w": "Francia,",
+        "start": 7.347,
+        "end": 8.08
+      },
+      {
+        "w": "a",
+        "start": 8.24,
+        "end": 8.4
+      },
+      {
+        "w": "los",
+        "start": 8.44,
+        "end": 8.56
+      },
+      {
+        "w": "que",
+        "start": 8.6,
+        "end": 8.72
+      },
+      {
+        "w": "después",
+        "start": 8.77,
+        "end": 9.12
+      },
+      {
+        "w": "se",
+        "start": 9.147,
+        "end": 9.2
+      },
+      {
+        "w": "sumaron",
+        "start": 9.24,
+        "end": 9.6
+      },
+      {
+        "w": "la",
+        "start": 9.653,
+        "end": 9.76
+      },
+      {
+        "w": "Unión",
+        "start": 9.813,
+        "end": 10
+      },
+      {
+        "w": "Soviética",
+        "start": 10.06,
+        "end": 10.64
+      },
+      {
+        "w": "y",
+        "start": 10.72,
+        "end": 10.8
+      },
+      {
+        "w": "Estados",
+        "start": 10.86,
+        "end": 11.28
+      },
+      {
+        "w": "Unidos.",
+        "start": 11.349,
+        "end": 12
+      }
+    ],
+    [
+      {
+        "w": "El",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "1",
+        "start": 0.12,
+        "end": 0.4
+      },
+      {
+        "w": "de",
+        "start": 0.427,
+        "end": 0.48
+      },
+      {
+        "w": "septiembre",
+        "start": 0.544,
+        "end": 1.12
+      },
+      {
+        "w": "de",
+        "start": 1.147,
+        "end": 1.2
+      },
+      {
+        "w": "1939,",
+        "start": 1.26,
+        "end": 2.88
+      },
+      {
+        "w": "Alemania",
+        "start": 3.02,
+        "end": 3.68
+      },
+      {
+        "w": "invadió",
+        "start": 3.72,
+        "end": 4.12
+      },
+      {
+        "w": "Polonia,",
+        "start": 4.15,
+        "end": 4.88
+      },
+      {
+        "w": "y",
+        "start": 4.92,
+        "end": 4.96
+      },
+      {
+        "w": "el",
+        "start": 4.987,
+        "end": 5.04
+      },
+      {
+        "w": "Reino",
+        "start": 5.093,
+        "end": 5.36
+      },
+      {
+        "w": "Unido",
+        "start": 5.44,
+        "end": 5.68
+      },
+      {
+        "w": "y",
+        "start": 5.72,
+        "end": 5.76
+      },
+      {
+        "w": "Francia",
+        "start": 5.813,
+        "end": 6.24
+      },
+      {
+        "w": "le",
+        "start": 6.267,
+        "end": 6.32
+      },
+      {
+        "w": "declararon",
+        "start": 6.377,
+        "end": 6.88
+      },
+      {
+        "w": "la",
+        "start": 6.933,
+        "end": 7.04
+      },
+      {
+        "w": "guerra.",
+        "start": 7.097,
+        "end": 8.16
+      },
+      {
+        "w": "En",
+        "start": 8.24,
+        "end": 8.4
+      },
+      {
+        "w": "pocos",
+        "start": 8.48,
+        "end": 8.72
+      },
+      {
+        "w": "meses",
+        "start": 8.773,
+        "end": 9.04
+      },
+      {
+        "w": "cayeron",
+        "start": 9.08,
+        "end": 9.44
+      },
+      {
+        "w": "Dinamarca,",
+        "start": 9.48,
+        "end": 10.32
+      },
+      {
+        "w": "Noruega,",
+        "start": 10.36,
+        "end": 11.12
+      },
+      {
+        "w": "Holanda,",
+        "start": 11.16,
+        "end": 11.92
+      },
+      {
+        "w": "Bélgica…",
+        "start": 11.96,
+        "end": 13.04
+      },
+      {
+        "w": "y",
+        "start": 13.08,
+        "end": 13.12
+      },
+      {
+        "w": "en",
+        "start": 13.173,
+        "end": 13.28
+      },
+      {
+        "w": "junio",
+        "start": 13.34,
+        "end": 13.6
+      },
+      {
+        "w": "de",
+        "start": 13.627,
+        "end": 13.68
+      },
+      {
+        "w": "1940,",
+        "start": 13.72,
+        "end": 15.173
+      },
+      {
+        "w": "Francia.",
+        "start": 15.204,
+        "end": 15.6
+      }
+    ],
+    [
+      {
+        "w": "El",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "Reino",
+        "start": 0.133,
+        "end": 0.32
+      },
+      {
+        "w": "Unido",
+        "start": 0.4,
+        "end": 0.72
+      },
+      {
+        "w": "quedó",
+        "start": 0.752,
+        "end": 0.96
+      },
+      {
+        "w": "casi",
+        "start": 1.024,
+        "end": 1.28
+      },
+      {
+        "w": "solo",
+        "start": 1.36,
+        "end": 1.68
+      },
+      {
+        "w": "y",
+        "start": 1.84,
+        "end": 2
+      },
+      {
+        "w": "aguantó",
+        "start": 2.053,
+        "end": 2.4
+      },
+      {
+        "w": "los",
+        "start": 2.44,
+        "end": 2.56
+      },
+      {
+        "w": "bombardeos",
+        "start": 2.62,
+        "end": 3.12
+      },
+      {
+        "w": "desde",
+        "start": 3.16,
+        "end": 3.36
+      },
+      {
+        "w": "el",
+        "start": 3.387,
+        "end": 3.44
+      },
+      {
+        "w": "aire.",
+        "start": 3.504,
+        "end": 3.84
+      },
+      {
+        "w": "Entonces,",
+        "start": 4.06,
+        "end": 5.44
+      },
+      {
+        "w": "en",
+        "start": 5.467,
+        "end": 5.52
+      },
+      {
+        "w": "junio",
+        "start": 5.58,
+        "end": 5.84
+      },
+      {
+        "w": "de",
+        "start": 5.867,
+        "end": 5.92
+      },
+      {
+        "w": "1941,",
+        "start": 5.96,
+        "end": 7.84
+      },
+      {
+        "w": "Hitler",
+        "start": 7.92,
+        "end": 8.24
+      },
+      {
+        "w": "rompió",
+        "start": 8.3,
+        "end": 8.64
+      },
+      {
+        "w": "su",
+        "start": 8.693,
+        "end": 8.8
+      },
+      {
+        "w": "pacto",
+        "start": 8.864,
+        "end": 9.2
+      },
+      {
+        "w": "con",
+        "start": 9.22,
+        "end": 9.28
+      },
+      {
+        "w": "Stalin",
+        "start": 9.36,
+        "end": 9.84
+      },
+      {
+        "w": "y",
+        "start": 9.92,
+        "end": 10
+      },
+      {
+        "w": "atacó",
+        "start": 10.053,
+        "end": 10.4
+      },
+      {
+        "w": "la",
+        "start": 10.427,
+        "end": 10.48
+      },
+      {
+        "w": "Unión",
+        "start": 10.533,
+        "end": 10.72
+      },
+      {
+        "w": "Soviética.",
+        "start": 10.78,
+        "end": 11.52
+      }
+    ],
+    [
+      {
+        "w": "Al",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "otro",
+        "start": 0.208,
+        "end": 0.4
+      },
+      {
+        "w": "lado",
+        "start": 0.448,
+        "end": 0.64
+      },
+      {
+        "w": "del",
+        "start": 0.68,
+        "end": 0.8
+      },
+      {
+        "w": "mundo,",
+        "start": 0.853,
+        "end": 1.44
+      },
+      {
+        "w": "Japón",
+        "start": 1.5,
+        "end": 1.84
+      },
+      {
+        "w": "avanzaba",
+        "start": 1.893,
+        "end": 2.4
+      },
+      {
+        "w": "por",
+        "start": 2.44,
+        "end": 2.56
+      },
+      {
+        "w": "Asia,",
+        "start": 2.624,
+        "end": 3.44
+      },
+      {
+        "w": "y",
+        "start": 3.48,
+        "end": 3.52
+      },
+      {
+        "w": "el",
+        "start": 3.547,
+        "end": 3.6
+      },
+      {
+        "w": "7",
+        "start": 3.68,
+        "end": 3.92
+      },
+      {
+        "w": "de",
+        "start": 3.973,
+        "end": 4.08
+      },
+      {
+        "w": "diciembre",
+        "start": 4.128,
+        "end": 4.56
+      },
+      {
+        "w": "de",
+        "start": 4.587,
+        "end": 4.64
+      },
+      {
+        "w": "1941",
+        "start": 4.7,
+        "end": 6.32
+      },
+      {
+        "w": "atacó",
+        "start": 6.453,
+        "end": 6.96
+      },
+      {
+        "w": "Pearl",
+        "start": 7.027,
+        "end": 7.36
+      },
+      {
+        "w": "Harbor.",
+        "start": 7.44,
+        "end": 7.92
+      },
+      {
+        "w": "Ese",
+        "start": 8.36,
+        "end": 8.96
+      },
+      {
+        "w": "día",
+        "start": 9.04,
+        "end": 9.28
+      },
+      {
+        "w": "Estados",
+        "start": 9.36,
+        "end": 9.92
+      },
+      {
+        "w": "Unidos",
+        "start": 9.977,
+        "end": 10.32
+      },
+      {
+        "w": "entró",
+        "start": 10.368,
+        "end": 10.64
+      },
+      {
+        "w": "a",
+        "start": 10.68,
+        "end": 10.72
+      },
+      {
+        "w": "la",
+        "start": 10.747,
+        "end": 10.8
+      },
+      {
+        "w": "guerra.",
+        "start": 10.846,
+        "end": 11.2
+      }
+    ],
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "1942",
+        "start": 0.18,
+        "end": 1.6
+      },
+      {
+        "w": "todo",
+        "start": 1.712,
+        "end": 2.16
+      },
+      {
+        "w": "cambió",
+        "start": 2.192,
+        "end": 2.48
+      },
+      {
+        "w": "de",
+        "start": 2.507,
+        "end": 2.56
+      },
+      {
+        "w": "rumbo:",
+        "start": 2.62,
+        "end": 3.52
+      },
+      {
+        "w": "Japón",
+        "start": 3.6,
+        "end": 4
+      },
+      {
+        "w": "perdió",
+        "start": 4.04,
+        "end": 4.32
+      },
+      {
+        "w": "en",
+        "start": 4.347,
+        "end": 4.4
+      },
+      {
+        "w": "Midway,",
+        "start": 4.48,
+        "end": 5.36
+      },
+      {
+        "w": "Alemania",
+        "start": 5.42,
+        "end": 6
+      },
+      {
+        "w": "en",
+        "start": 6.027,
+        "end": 6.08
+      },
+      {
+        "w": "El",
+        "start": 6.107,
+        "end": 6.16
+      },
+      {
+        "w": "Alamein,",
+        "start": 6.213,
+        "end": 7.04
+      },
+      {
+        "w": "y",
+        "start": 7.08,
+        "end": 7.12
+      },
+      {
+        "w": "a",
+        "start": 7.16,
+        "end": 7.2
+      },
+      {
+        "w": "comienzos",
+        "start": 7.24,
+        "end": 7.68
+      },
+      {
+        "w": "del",
+        "start": 7.72,
+        "end": 7.84
+      },
+      {
+        "w": "1943",
+        "start": 7.867,
+        "end": 8.56
+      },
+      {
+        "w": "se",
+        "start": 8.64,
+        "end": 8.8
+      },
+      {
+        "w": "rindió",
+        "start": 8.88,
+        "end": 9.2
+      },
+      {
+        "w": "en",
+        "start": 9.227,
+        "end": 9.28
+      },
+      {
+        "w": "Stalingrado.",
+        "start": 9.333,
+        "end": 10.08
+      }
+    ],
+    [
+      {
+        "w": "Antes",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "w": "de",
+        "start": 0.267,
+        "end": 0.32
+      },
+      {
+        "w": "los",
+        "start": 0.36,
+        "end": 0.48
+      },
+      {
+        "w": "3",
+        "start": 0.512,
+        "end": 0.64
+      },
+      {
+        "w": "lugares,",
+        "start": 0.71,
+        "end": 1.36
+      },
+      {
+        "w": "un",
+        "start": 1.387,
+        "end": 1.44
+      },
+      {
+        "w": "dato:",
+        "start": 1.52,
+        "end": 2.4
+      },
+      {
+        "w": "Colombia",
+        "start": 2.462,
+        "end": 2.96
+      },
+      {
+        "w": "también",
+        "start": 3.01,
+        "end": 3.36
+      },
+      {
+        "w": "entró.",
+        "start": 3.424,
+        "end": 3.84
+      },
+      {
+        "w": "En",
+        "start": 4.08,
+        "end": 4.56
+      },
+      {
+        "w": "1943,",
+        "start": 4.58,
+        "end": 6.32
+      },
+      {
+        "w": "después",
+        "start": 6.36,
+        "end": 6.64
+      },
+      {
+        "w": "de",
+        "start": 6.667,
+        "end": 6.72
+      },
+      {
+        "w": "que",
+        "start": 6.76,
+        "end": 6.88
+      },
+      {
+        "w": "hundieran",
+        "start": 6.92,
+        "end": 7.28
+      },
+      {
+        "w": "goletas",
+        "start": 7.333,
+        "end": 7.76
+      },
+      {
+        "w": "colombianas",
+        "start": 7.806,
+        "end": 8.32
+      },
+      {
+        "w": "en",
+        "start": 8.373,
+        "end": 8.48
+      },
+      {
+        "w": "el",
+        "start": 8.507,
+        "end": 8.56
+      },
+      {
+        "w": "Caribe,",
+        "start": 8.62,
+        "end": 9.44
+      },
+      {
+        "w": "el",
+        "start": 9.467,
+        "end": 9.52
+      },
+      {
+        "w": "país",
+        "start": 9.584,
+        "end": 9.84
+      },
+      {
+        "w": "se",
+        "start": 9.893,
+        "end": 10
+      },
+      {
+        "w": "declaró",
+        "start": 10.046,
+        "end": 10.4
+      },
+      {
+        "w": "en",
+        "start": 10.453,
+        "end": 10.56
+      },
+      {
+        "w": "estado",
+        "start": 10.606,
+        "end": 10.88
+      },
+      {
+        "w": "de",
+        "start": 10.907,
+        "end": 10.96
+      },
+      {
+        "w": "beligerancia",
+        "start": 11.02,
+        "end": 11.68
+      },
+      {
+        "w": "contra",
+        "start": 11.726,
+        "end": 12
+      },
+      {
+        "w": "Alemania.",
+        "start": 12.06,
+        "end": 12.64
+      }
+    ],
+    [
+      {
+        "w": "El",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "6",
+        "start": 0.128,
+        "end": 0.32
+      },
+      {
+        "w": "de",
+        "start": 0.347,
+        "end": 0.4
+      },
+      {
+        "w": "junio",
+        "start": 0.46,
+        "end": 0.72
+      },
+      {
+        "w": "de",
+        "start": 0.747,
+        "end": 0.8
+      },
+      {
+        "w": "1944,",
+        "start": 0.84,
+        "end": 2.8
+      },
+      {
+        "w": "los",
+        "start": 2.84,
+        "end": 2.96
+      },
+      {
+        "w": "Aliados",
+        "start": 3,
+        "end": 3.44
+      },
+      {
+        "w": "desembarcaron",
+        "start": 3.48,
+        "end": 4.08
+      },
+      {
+        "w": "en",
+        "start": 4.133,
+        "end": 4.24
+      },
+      {
+        "w": "Normandía.",
+        "start": 4.288,
+        "end": 4.96
+      },
+      {
+        "w": "Alemania",
+        "start": 5.14,
+        "end": 6
+      },
+      {
+        "w": "quedó",
+        "start": 6.032,
+        "end": 6.24
+      },
+      {
+        "w": "atrapada",
+        "start": 6.26,
+        "end": 6.64
+      },
+      {
+        "w": "entre",
+        "start": 6.68,
+        "end": 6.88
+      },
+      {
+        "w": "2",
+        "start": 6.96,
+        "end": 7.2
+      },
+      {
+        "w": "frentes.",
+        "start": 7.24,
+        "end": 7.84
+      }
+    ],
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "abril",
+        "start": 0.133,
+        "end": 0.4
+      },
+      {
+        "w": "de",
+        "start": 0.427,
+        "end": 0.48
+      },
+      {
+        "w": "1945",
+        "start": 0.52,
+        "end": 1.92
+      },
+      {
+        "w": "los",
+        "start": 2.06,
+        "end": 2.48
+      },
+      {
+        "w": "soviéticos",
+        "start": 2.533,
+        "end": 3.12
+      },
+      {
+        "w": "llegaron",
+        "start": 3.152,
+        "end": 3.52
+      },
+      {
+        "w": "a",
+        "start": 3.56,
+        "end": 3.6
+      },
+      {
+        "w": "Berlín.",
+        "start": 3.64,
+        "end": 4.56
+      },
+      {
+        "w": "Hitler",
+        "start": 4.64,
+        "end": 5.12
+      },
+      {
+        "w": "se",
+        "start": 5.2,
+        "end": 5.36
+      },
+      {
+        "w": "quitó",
+        "start": 5.408,
+        "end": 5.68
+      },
+      {
+        "w": "la",
+        "start": 5.707,
+        "end": 5.76
+      },
+      {
+        "w": "vida",
+        "start": 5.808,
+        "end": 6
+      },
+      {
+        "w": "el",
+        "start": 6.027,
+        "end": 6.08
+      },
+      {
+        "w": "30",
+        "start": 6.14,
+        "end": 6.4
+      },
+      {
+        "w": "de",
+        "start": 6.453,
+        "end": 6.56
+      },
+      {
+        "w": "abril",
+        "start": 6.627,
+        "end": 6.96
+      },
+      {
+        "w": "y",
+        "start": 7.16,
+        "end": 7.36
+      },
+      {
+        "w": "Alemania",
+        "start": 7.42,
+        "end": 7.84
+      },
+      {
+        "w": "se",
+        "start": 7.893,
+        "end": 8
+      },
+      {
+        "w": "rindió",
+        "start": 8.06,
+        "end": 8.32
+      },
+      {
+        "w": "el",
+        "start": 8.347,
+        "end": 8.4
+      },
+      {
+        "w": "8",
+        "start": 8.48,
+        "end": 8.64
+      },
+      {
+        "w": "de",
+        "start": 8.693,
+        "end": 8.8
+      },
+      {
+        "w": "mayo.",
+        "start": 8.88,
+        "end": 9.68
+      },
+      {
+        "w": "Japón",
+        "start": 9.8,
+        "end": 10.32
+      },
+      {
+        "w": "se",
+        "start": 10.373,
+        "end": 10.48
+      },
+      {
+        "w": "rindió",
+        "start": 10.52,
+        "end": 10.8
+      },
+      {
+        "w": "tras",
+        "start": 10.848,
+        "end": 11.04
+      },
+      {
+        "w": "las",
+        "start": 11.08,
+        "end": 11.2
+      },
+      {
+        "w": "bombas",
+        "start": 11.264,
+        "end": 11.6
+      },
+      {
+        "w": "de",
+        "start": 11.627,
+        "end": 11.68
+      },
+      {
+        "w": "Hiroshima",
+        "start": 11.728,
+        "end": 12.16
+      },
+      {
+        "w": "y",
+        "start": 12.2,
+        "end": 12.24
+      },
+      {
+        "w": "Nagasaki,",
+        "start": 12.28,
+        "end": 13.04
+      },
+      {
+        "w": "y",
+        "start": 13.08,
+        "end": 13.12
+      },
+      {
+        "w": "firmó",
+        "start": 13.184,
+        "end": 13.52
+      },
+      {
+        "w": "el",
+        "start": 13.547,
+        "end": 13.6
+      },
+      {
+        "w": "2",
+        "start": 13.64,
+        "end": 13.76
+      },
+      {
+        "w": "de",
+        "start": 13.813,
+        "end": 13.92
+      },
+      {
+        "w": "septiembre.",
+        "start": 13.968,
+        "end": 14.64
+      }
+    ],
+    [
+      {
+        "w": "Murieron",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "w": "entre",
+        "start": 0.52,
+        "end": 0.72
+      },
+      {
+        "w": "70",
+        "start": 0.78,
+        "end": 1.2
+      },
+      {
+        "w": "y",
+        "start": 1.24,
+        "end": 1.28
+      },
+      {
+        "w": "85",
+        "start": 1.32,
+        "end": 1.92
+      },
+      {
+        "w": "millones",
+        "start": 1.973,
+        "end": 2.4
+      },
+      {
+        "w": "de",
+        "start": 2.453,
+        "end": 2.56
+      },
+      {
+        "w": "personas,",
+        "start": 2.613,
+        "end": 3.44
+      },
+      {
+        "w": "entre",
+        "start": 3.493,
+        "end": 3.76
+      },
+      {
+        "w": "ellas",
+        "start": 3.813,
+        "end": 4.08
+      },
+      {
+        "w": "6 millones",
+        "start": 4.176,
+        "end": 4.96
+      },
+      {
+        "w": "de",
+        "start": 5.013,
+        "end": 5.12
+      },
+      {
+        "w": "judíos",
+        "start": 5.18,
+        "end": 5.6
+      },
+      {
+        "w": "asesinados",
+        "start": 5.653,
+        "end": 6.24
+      },
+      {
+        "w": "en",
+        "start": 6.293,
+        "end": 6.4
+      },
+      {
+        "w": "el",
+        "start": 6.427,
+        "end": 6.48
+      },
+      {
+        "w": "Holocausto.",
+        "start": 6.536,
+        "end": 7.28
+      }
+    ],
+    [
+      {
+        "w": "Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "los",
+        "start": 0.12,
+        "end": 0.24
+      },
+      {
+        "w": "3",
+        "start": 0.288,
+        "end": 0.48
+      },
+      {
+        "w": "lugares",
+        "start": 0.54,
+        "end": 0.96
+      },
+      {
+        "w": "que",
+        "start": 0.98,
+        "end": 1.04
+      },
+      {
+        "w": "te",
+        "start": 1.093,
+        "end": 1.2
+      },
+      {
+        "w": "prometí:",
+        "start": 1.232,
+        "end": 2.24
+      },
+      {
+        "w": "las",
+        "start": 2.28,
+        "end": 2.4
+      },
+      {
+        "w": "playas",
+        "start": 2.464,
+        "end": 2.8
+      },
+      {
+        "w": "de",
+        "start": 2.827,
+        "end": 2.88
+      },
+      {
+        "w": "Normandía,",
+        "start": 2.928,
+        "end": 3.48
+      },
+      {
+        "w": "en",
+        "start": 3.493,
+        "end": 3.52
+      },
+      {
+        "w": "Francia;",
+        "start": 3.587,
+        "end": 4.32
+      },
+      {
+        "w": "el",
+        "start": 4.347,
+        "end": 4.4
+      },
+      {
+        "w": "memorial",
+        "start": 4.444,
+        "end": 4.8
+      },
+      {
+        "w": "de",
+        "start": 4.853,
+        "end": 4.96
+      },
+      {
+        "w": "Pearl",
+        "start": 5,
+        "end": 5.2
+      },
+      {
+        "w": "Harbor,",
+        "start": 5.28,
+        "end": 5.68
+      },
+      {
+        "w": "en",
+        "start": 5.707,
+        "end": 5.76
+      },
+      {
+        "w": "Hawái;",
+        "start": 5.82,
+        "end": 6.24
+      },
+      {
+        "w": "y",
+        "start": 6.4,
+        "end": 6.56
+      },
+      {
+        "w": "en",
+        "start": 6.587,
+        "end": 6.64
+      },
+      {
+        "w": "Berlín,",
+        "start": 6.7,
+        "end": 7.44
+      },
+      {
+        "w": "el",
+        "start": 7.467,
+        "end": 7.52
+      },
+      {
+        "w": "Memorial",
+        "start": 7.573,
+        "end": 8
+      },
+      {
+        "w": "a",
+        "start": 8.04,
+        "end": 8.08
+      },
+      {
+        "w": "los",
+        "start": 8.12,
+        "end": 8.24
+      },
+      {
+        "w": "Judíos",
+        "start": 8.28,
+        "end": 8.64
+      },
+      {
+        "w": "Asesinados",
+        "start": 8.693,
+        "end": 9.28
+      },
+      {
+        "w": "de",
+        "start": 9.307,
+        "end": 9.36
+      },
+      {
+        "w": "Europa.",
+        "start": 9.417,
+        "end": 9.92
+      }
+    ],
+    [
+      {
+        "w": "¿Cuál",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "w": "visitarías",
+        "start": 0.293,
+        "end": 0.88
+      },
+      {
+        "w": "primero?",
+        "start": 0.94,
+        "end": 1.44
+      },
+      {
+        "w": "Te",
+        "start": 1.6,
+        "end": 1.92
+      },
+      {
+        "w": "leo",
+        "start": 1.98,
+        "end": 2.159
+      },
+      {
+        "w": "en",
+        "start": 2.16,
+        "end": 2.162
+      },
+      {
+        "w": "los",
+        "start": 2.201,
+        "end": 2.321
+      },
+      {
+        "w": "comentarios.",
+        "start": 2.374,
+        "end": 3.441
+      },
+      {
+        "w": "Y",
+        "start": 3.481,
+        "end": 3.521
+      },
+      {
+        "w": "si",
+        "start": 3.574,
+        "end": 3.681
+      },
+      {
+        "w": "quieres",
+        "start": 3.731,
+        "end": 4.081
+      },
+      {
+        "w": "ir,",
+        "start": 4.134,
+        "end": 4.641
+      },
+      {
+        "w": "en",
+        "start": 4.694,
+        "end": 4.801
+      },
+      {
+        "w": "Zen",
+        "start": 4.861,
+        "end": 5.041
+      },
+      {
+        "w": "Travel",
+        "start": 5.094,
+        "end": 5.441
+      },
+      {
+        "w": "Medellín",
+        "start": 5.481,
+        "end": 5.921
+      },
+      {
+        "w": "te",
+        "start": 6.001,
+        "end": 6.161
+      },
+      {
+        "w": "arma",
+        "start": 6.209,
+        "end": 6.401
+      },
+      {
+        "w": "el",
+        "start": 6.428,
+        "end": 6.481
+      },
+      {
+        "w": "viaje",
+        "start": 6.521,
+        "end": 6.801
+      },
+      {
+        "w": "una",
+        "start": 6.841,
+        "end": 6.961
+      },
+      {
+        "w": "persona,",
+        "start": 7.031,
+        "end": 7.681
+      },
+      {
+        "w": "a",
+        "start": 7.721,
+        "end": 7.761
+      },
+      {
+        "w": "tu",
+        "start": 7.841,
+        "end": 8.001
+      },
+      {
+        "w": "medida.",
+        "start": 8.07,
+        "end": 8.561
+      }
+    ]
+  ],
+  "voiceId": "yfUfwZTRubVrsUZWqzwp"
+}

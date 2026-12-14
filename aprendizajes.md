@@ -439,3 +439,12 @@ Detalle de cada repo y su revisión en [recursos.md](recursos.md#3d-física-y-ef
 - **Marcas de corte**: «el» y «y» aparecen muchas veces; usa palabras únicas («vocero», «tramo», «soldados») o una que solo aparezca después de la marca anterior.
 - **Subtítulos**: todo texto por debajo de ~y 1250 choca con la caja de subtítulos (contadores, frases en máquina). Revisar la vista previa a escala 0.4 antes del render final lo detectó a tiempo.
 - **Datos con matiz**: los 155 km son el muro de concreto, no el alambre de la primera noche; dos periodistas dicen haber hecho la pregunta a Schabowski, así que no se nombra a ninguno.
+
+## La Segunda Guerra Mundial, resumida (Zen Travel, pedido del usuario, 2026-12-14)
+
+- **Nueva estructura: gancho + bucle.** Justo después del gancho se anuncia lo que se llevan al final («tres lugares que hoy puedes visitar»), con 3 cartas boca abajo. A mitad del video vuelven en pequeño («antes de los tres lugares, un dato…») y al final se voltean (rotateY con `backfaceVisibility: hidden`) y queda una lista de 3 s para captura. Regla en INSTRUCCIONES.md (punto 2 de la estructura).
+- **Mapas de guerra que se mueven:** `Mapa` usa `geoMercator().rotate([-lon, 0]).center([0, lat])` en vez de `center([lon, lat])`, así funciona también en el Pacífico (cruza el antimeridiano). Componentes nuevos: `Flechas` (curva cuadrática que se dibuja con punta) y `Puntos` (pin o estallido de batalla). Las flechas del Eje van en naranja: en rojo no se veían sobre los países ocupados.
+- **historical-basemaps 1938/1945 del mundo entero** pesan ~1,5 MB cada uno: redondear a 2 decimales, quitar puntos repetidos e islas de menos de 0,15° deja los dos en 1,1 MB. Ojo: «Denmark» incluye Groenlandia (se quitó la parte al oeste de -15°) y en 1938 Austria ya está dentro de «Germany».
+- **Subtítulos con años compuestos:** el mapa `pantalla` aplica la primera frase que coincide, así que «mil novecientos cuarenta» se comía «mil novecientos cuarenta y uno» → «1940 y uno». Ordenar las claves de la más larga a la más corta. Para no volver a pagar la voz, se corrigió el `voiceover-*.json` uniendo las palabras con un script.
+- **Temas sensibles:** retrato de Hitler recortado por encima del brazalete (nada de esvásticas en pantalla); Holocausto con una vela y el número, sin fotos de víctimas; batallas como estallidos dibujados en el mapa.
+- **Wikimedia ocupado:** la búsqueda devuelve `cirrussearch-too-busy-error` dentro de un 200 (no un 429). `cs.py` ahora reintenta con espera cuando ve ese error.

@@ -55,11 +55,10 @@ La meta es **audiencia**: que la gente vea lo que sea, pero que **se quede viend
 ## Estructura de cada video (misma sintaxis, palabras distintas)
 
 1. **Gancho** (2–3 s, con voz desde el primer segundo: nunca silencio ni una escena muda al inicio, aunque el prompt maestro empiece así; 2026-12-11) del banco `ganchos.md`: lista con número («las 5 cosas… la cuarta te va a volar la cabeza»), «¿cuál es la diferencia…?», «si vas a hacer X, mira este video», etc.
-2. **Curiosidad que se resuelve al final** en los primeros ~8 s (2026-12-06; reemplaza a «quédate hasta el final, te tengo un regalo», que suena raro). Nunca pedir que se queden ni anunciar «un regalo»: se deja una pregunta abierta, y el regalo llega al final como sorpresa. Ejemplos (cambiar las palabras en cada video):
-   - «Y lo más raro de esta historia no es eso… ya vas a ver.»
-   - «Hay un truco que casi nadie usa, y te lo muestro antes de terminar.»
-   - «¿Sabes cómo terminó? Nadie se lo esperaba.»
-   - «Guarda esa pregunta, que la respuesta te va a sorprender.»
+2. **Bucle de expectativa justo después del gancho** (2026-12-14, pedido del usuario: «haz un gancho, después un bucle que los tenga a la expectativa, avisa que se va a llevar algo al final del video»). Reemplaza a la regla del 2026-12-06 que prohibía anunciar el regalo: ahora **sí se anuncia** que al final se llevan algo concreto (sin la frase gastada «quédate hasta el final, te tengo un regalo»), y se recuerda una vez a mitad del video. Al final se entrega lo prometido, en pantalla para tomar captura. Cada video lo dice con otras palabras. Ejemplos:
+   - «Y al final te dejo los 3 lugares de esta historia que hoy puedes visitar.»
+   - «Antes de terminar te doy el dato que casi nadie conoce.»
+   - «Guárdate este video: al final viene la lista para revisar.»
 3. **Contenido** en puntos con número, cada ejemplo en su propio ambiente. Uno de los puntos debe sorprender de verdad.
 4. **Llamado a seguir** a mitad del video («sigue la página para aprender más»).
 5. **El regalo**: algo útil y comprobado, para tomar captura (2–3 s extra en pantalla).

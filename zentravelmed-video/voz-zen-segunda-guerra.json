@@ -1,0 +1,94 @@
+{
+  "nota": "Zen Travel Medellín · La Segunda Guerra Mundial en 2 minutos (pedido del usuario 2026-12-14: nueva forma = gancho + bucle que anuncia lo que se llevan al final; mapa con los bandos y las peleas por territorio; resumen de quién era Hitler). Ejecuta: npm run voz -- --video zen-segunda-guerra",
+  "voz": "yfUfwZTRubVrsUZWqzwp",
+  "voz_nombre": "Lina - Colombian Warm & Confident (voz fija de Zen Travel Medellín)",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pantalla": {
+    "mil novecientos cuarenta y cuatro": "1944",
+    "mil novecientos cuarenta y cinco": "1945",
+    "mil ochocientos ochenta y nueve": "1889",
+    "mil novecientos treinta y nueve": "1939",
+    "mil novecientos cuarenta y tres": "1943",
+    "mil novecientos treinta y tres": "1933",
+    "mil novecientos cuarenta y uno": "1941",
+    "mil novecientos cuarenta y dos": "1942",
+    "mil novecientos cuarenta": "1940",
+    "ochenta y cinco": "85",
+    "cuarenta y tres": "1943",
+    "seis millones": "6 millones",
+    "treinta": "30",
+    "setenta": "70",
+    "Trável": "Travel",
+    "Jítler": "Hitler",
+    "Járbor": "Harbor",
+    "siete": "7",
+    "seis": "6",
+    "ocho": "8",
+    "tres": "3",
+    "Sen": "Zen",
+    "dos": "2"
+  },
+  "verificacion": "Comprobado el 2026-12-14 (links en GUION-ZEN-SEGUNDA-GUERRA.md). Hitler: nació el 20-4-1889 en Braunau am Inn (Austria-Hungría); soldado en la Primera Guerra; líder del partido nazi; canciller el 30-1-1933, dictadura; se suicidó el 30-4-1945 en su búnker de Berlín (USHMM). Alemania invade Polonia el 1-9-1939; Reino Unido y Francia declaran la guerra el 3-9 (USHMM). Armisticio de Francia el 22-6-1940 (USHMM). Alemania invade la URSS el 22-6-1941 rompiendo el pacto de no agresión de 1939 (USHMM). Japón ataca Pearl Harbor el 7-12-1941; EE. UU. declara la guerra al día siguiente (USHMM). Midway, junio de 1942; El Alamein, octubre-noviembre de 1942; rendición alemana en Stalingrado, 2-2-1943. Desembarco de Normandía 6-6-1944 (PBS). Rendición alemana 7/8-5-1945 (IWM); Japón anuncia la rendición en agosto tras Hiroshima y Nagasaki y firma el 2-9-1945 en el Missouri (History). Muertos: 70 a 85 millones según la mayoría de estimaciones (Statista); 6 millones de judíos asesinados en el Holocausto (USHMM). Colombia: tras el hundimiento de goletas colombianas en el Caribe (Resolute, Roamar, Ruby), declaró el estado de beligerancia contra Alemania a finales de noviembre de 1943 (Semana; FRUS 1943). Lugares: playas del desembarco y cementerio americano en Normandía; Memorial del USS Arizona en Pearl Harbor; Memorial a los Judíos Asesinados de Europa en Berlín.",
+  "escenas": [
+    {
+      "pieza": "Gancho",
+      "texto": "¿Cómo un solo hombre llevó al mundo entero a la guerra más grande de la historia? Esta es la Segunda Guerra Mundial, resumida."
+    },
+    {
+      "pieza": "Bucle",
+      "texto": "Y al final te dejo tres lugares de esta guerra que hoy todavía puedes visitar."
+    },
+    {
+      "pieza": "Hitler",
+      "texto": "Primero, ¿quién era Jítler? Nació en Austria en mil ochocientos ochenta y nueve, fue soldado en la Primera Guerra y luego dirigió el partido nazi. En mil novecientos treinta y tres llegó al poder en Alemania, la volvió una dictadura, persiguió a los judíos y a sus opositores, y quiso ganar territorio a la fuerza."
+    },
+    {
+      "pieza": "Bandos",
+      "texto": "Así se armaron dos bandos. El Eje: Alemania, Italia y Japón. Y los Aliados: el Reino Unido y Francia, a los que después se sumaron la Unión Soviética y Estados Unidos."
+    },
+    {
+      "pieza": "Polonia y Francia",
+      "texto": "El primero de septiembre de mil novecientos treinta y nueve, Alemania invadió Polonia, y el Reino Unido y Francia le declararon la guerra. En pocos meses cayeron Dinamarca, Noruega, Holanda, Bélgica… y en junio de mil novecientos cuarenta, Francia."
+    },
+    {
+      "pieza": "Inglaterra y la URSS",
+      "texto": "El Reino Unido quedó casi solo y aguantó los bombardeos desde el aire. Entonces, en junio de mil novecientos cuarenta y uno, Jítler rompió su pacto con Stalin y atacó la Unión Soviética."
+    },
+    {
+      "pieza": "Pacífico",
+      "texto": "Al otro lado del mundo, Japón avanzaba por Asia, y el siete de diciembre de mil novecientos cuarenta y uno atacó Pearl Járbor. Ese día Estados Unidos entró a la guerra."
+    },
+    {
+      "pieza": "El giro",
+      "texto": "En mil novecientos cuarenta y dos todo cambió de rumbo: Japón perdió en Midway, Alemania en El Alamein, y a comienzos del cuarenta y tres se rindió en Stalingrado."
+    },
+    {
+      "pieza": "Colombia",
+      "texto": "Antes de los tres lugares, un dato: Colombia también entró. En mil novecientos cuarenta y tres, después de que hundieran goletas colombianas en el Caribe, el país se declaró en estado de beligerancia contra Alemania."
+    },
+    {
+      "pieza": "Normandía",
+      "texto": "El seis de junio de mil novecientos cuarenta y cuatro, los Aliados desembarcaron en Normandía. Alemania quedó atrapada entre dos frentes."
+    },
+    {
+      "pieza": "El final",
+      "texto": "En abril de mil novecientos cuarenta y cinco los soviéticos llegaron a Berlín. Jítler se quitó la vida el treinta de abril y Alemania se rindió el ocho de mayo. Japón se rindió tras las bombas de Hiroshima y Nagasaki, y firmó el dos de septiembre."
+    },
+    {
+      "pieza": "El costo",
+      "texto": "Murieron entre setenta y ochenta y cinco millones de personas, entre ellas seis millones de judíos asesinados en el Holocausto."
+    },
+    {
+      "pieza": "Los tres lugares",
+      "texto": "Y los tres lugares que te prometí: las playas de Normandía, en Francia; el memorial de Pearl Járbor, en Hawái; y en Berlín, el Memorial a los Judíos Asesinados de Europa."
+    },
+    {
+      "pieza": "Cierre",
+      "texto": "¿Cuál visitarías primero? Te leo en los comentarios. Y si quieres ir, en Sen Trável Medellín te arma el viaje una persona, a tu medida."
+    }
+  ]
+}
