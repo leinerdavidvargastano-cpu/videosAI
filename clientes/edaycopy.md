@@ -78,3 +78,4 @@ Transcripción tal cual (audio del cliente):
   - «¿Qué tóner ponerle a tu fotocopiadora?» (`EdayCopy-Que-Toner`, GUION-EDAY-QUE-TONER.md): código exacto, 4 tipos, rendimiento al 5 % (Ricoh IM 430 → 418126, 17.400 págs.). Pregunta: «¿y tú cuál usas?».
   - «5 errores que todo el mundo comete» (`EdayCopy-5-Errores-Todos`, GUION-EDAY-ERRORES-TODOS.md). Pregunta: «¿cuál has cometido tú?».
   - «5 malos hábitos que dañan tu fotocopiadora» (`EdayCopy-5-Malos-Habitos`, GUION-EDAY-HABITOS.md). Pregunta: «¿cuál hay en tu oficina?».
+- 2026-12-14 · «Ricoh MP C6004 remanufacturada» (`EdayCopy-MPC6004`, GUION-EDAY-MPC6004.md): con el volante del usuario; 60 ppm color/BN, 1200 dpi, SPDF 220 hojas, fax opcional (catálogo oficial Ricoh). Pregunta: «¿cuántas copias saca tu negocio al mes?».

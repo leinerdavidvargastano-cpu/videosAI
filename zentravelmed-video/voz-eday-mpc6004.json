@@ -1,0 +1,27 @@
+{
+  "nota": "EdayCopy Digital · Ricoh MP C6004 remanufacturada (a color, 60 ppm). Pedido del usuario (2026-12-14) con su volante. Sin precios. Pregunta para comentar. Ejecuta: npm run voz -- --video eday-mpc6004",
+  "voz": "uCQe5kObQIjtylU0HL3m",
+  "voz_nombre": "Brian C. - Professional Latin Narrator",
+  "modelo": "eleven_v3",
+  "ajustes": { "stability": 0.5 },
+  "timestamps": true,
+  "pantalla": {
+    "Edai": "EdayCopy",
+    "Copi": "",
+    "eme pe ce seis mil cuatro": "MP C6004",
+    "sesenta": "60",
+    "mil doscientos por mil doscientos": "1200 × 1200",
+    "doscientas veinte": "220",
+    "tres": "3"
+  },
+  "verificacion": "Catálogo oficial Ricoh MP C4504/MP C6004 (ricoh-americalatina.com/files/18665/mpc4504.pdf): MP C6004 60 ppm B/N y a todo color (carta); primera copia 4,5 s color / 3,1 s B/N; resolución de impresión máx. 1200 x 1200 dpi; alimentador SPDF de una sola pasada, 220 hojas, escaneo hasta 180 ipm dúplex; escanea a color; Smart Operation Panel de 10,1\"; fax OPCIONAL (Facsimile Specifications (Optional)); papel hasta 300 g/m2. Equipos usados de Estados Unidos, una generación atrás, revisados por EdayCopy: dato del cliente (clientes/edaycopy.md). 'Remanufacturada, calidad garantizada': texto del volante del cliente. Máquinas de oficina a color = documentación; publicidad pesada = máquina Pro: enseñanza del cliente.",
+  "escenas": [
+    { "pieza": "Gancho", "texto": "Sesenta páginas por minuto… a todo color. Y no tienes que pagar una máquina nueva." },
+    { "pieza": "¿Cuál es?", "texto": "Es la Ricoh eme pe ce seis mil cuatro, remanufacturada. Viene de Estados Unidos, una generación atrás… y en Edai Copi Digital la revisamos antes de entregarla." },
+    { "pieza": "Velocidad", "texto": "Saca sesenta páginas por minuto, a color o en blanco y negro, a la misma velocidad. Y la primera copia en blanco y negro sale en unos tres segundos." },
+    { "pieza": "Lo que trae", "texto": "Imprime a mil doscientos por mil doscientos puntos por pulgada. Copia y escanea a color, y su alimentador lee las dos caras de una sola pasada: hasta doscientas veinte hojas. Y si necesitas fax, se le puede agregar." },
+    { "pieza": "Para quién", "texto": "Es para empresas y centros de copiado con mucho volumen: documentos, informes, presentaciones. Pero ojo: si tu negocio es la publicidad pesada, eso es trabajo de una máquina Pro." },
+    { "pieza": "Pregunta", "texto": "¿Cuántas copias saca tu negocio al mes? Cuéntanos en los comentarios." },
+    { "pieza": "Cierre", "texto": "En Edai Copi Digital la tenemos remanufacturada, con calidad garantizada. Escríbenos por WhatsApp." }
+  ]
+}
