@@ -1,0 +1,778 @@
+{
+ "seconds": [
+  5.41,
+  11,
+  9.95,
+  14.11,
+  13.09,
+  4.6,
+  6.77
+ ],
+ "words": [
+  [
+   {
+    "w": "60",
+    "start": 0,
+    "end": 0.48
+   },
+   {
+    "w": "páginas",
+    "start": 0.587,
+    "end": 1.12
+   },
+   {
+    "w": "por",
+    "start": 1.16,
+    "end": 1.28
+   },
+   {
+    "w": "minuto…",
+    "start": 1.32,
+    "end": 2.08
+   },
+   {
+    "w": "a",
+    "start": 2.16,
+    "end": 2.24
+   },
+   {
+    "w": "todo",
+    "start": 2.304,
+    "end": 2.56
+   },
+   {
+    "w": "color.",
+    "start": 2.627,
+    "end": 3.04
+   },
+   {
+    "w": "Y",
+    "start": 3.2,
+    "end": 3.36
+   },
+   {
+    "w": "no",
+    "start": 3.413,
+    "end": 3.52
+   },
+   {
+    "w": "tienes",
+    "start": 3.566,
+    "end": 3.84
+   },
+   {
+    "w": "que",
+    "start": 3.86,
+    "end": 3.92
+   },
+   {
+    "w": "pagar",
+    "start": 3.973,
+    "end": 4.24
+   },
+   {
+    "w": "una",
+    "start": 4.28,
+    "end": 4.4
+   },
+   {
+    "w": "máquina",
+    "start": 4.453,
+    "end": 4.88
+   },
+   {
+    "w": "nueva.",
+    "start": 4.947,
+    "end": 5.36
+   }
+  ],
+  [
+   {
+    "w": "Es",
+    "start": 0,
+    "end": 0.08
+   },
+   {
+    "w": "la",
+    "start": 0.107,
+    "end": 0.16
+   },
+   {
+    "w": "Ricoh",
+    "start": 0.24,
+    "end": 0.64
+   },
+   {
+    "w": "MP C6004,",
+    "start": 0.773,
+    "end": 2.8
+   },
+   {
+    "w": "remanufacturada.",
+    "start": 2.88,
+    "end": 3.92
+   },
+   {
+    "w": "Viene",
+    "start": 4.053,
+    "end": 4.48
+   },
+   {
+    "w": "de",
+    "start": 4.507,
+    "end": 4.56
+   },
+   {
+    "w": "Estados",
+    "start": 4.62,
+    "end": 5.04
+   },
+   {
+    "w": "Unidos,",
+    "start": 5.109,
+    "end": 5.72
+   },
+   {
+    "w": "una",
+    "start": 5.77,
+    "end": 5.92
+   },
+   {
+    "w": "generación",
+    "start": 5.973,
+    "end": 6.56
+   },
+   {
+    "w": "atrás…",
+    "start": 6.62,
+    "end": 7.04
+   },
+   {
+    "w": "y",
+    "start": 7.24,
+    "end": 7.44
+   },
+   {
+    "w": "en",
+    "start": 7.467,
+    "end": 7.52
+   },
+   {
+    "w": "EdayCopy",
+    "start": 7.573,
+    "end": 8.36
+   },
+   {
+    "w": "Digital",
+    "start": 8.395,
+    "end": 8.64
+   },
+   {
+    "w": "la",
+    "start": 8.773,
+    "end": 9.04
+   },
+   {
+    "w": "revisamos",
+    "start": 9.093,
+    "end": 9.68
+   },
+   {
+    "w": "antes",
+    "start": 9.773,
+    "end": 10.24
+   },
+   {
+    "w": "de",
+    "start": 10.267,
+    "end": 10.32
+   },
+   {
+    "w": "entregarla.",
+    "start": 10.34,
+    "end": 10.96
+   }
+  ],
+  [
+   {
+    "w": "Saca",
+    "start": 0,
+    "end": 0.32
+   },
+   {
+    "w": "60",
+    "start": 0.4,
+    "end": 0.88
+   },
+   {
+    "w": "páginas",
+    "start": 0.987,
+    "end": 1.44
+   },
+   {
+    "w": "por",
+    "start": 1.48,
+    "end": 1.6
+   },
+   {
+    "w": "minuto,",
+    "start": 1.66,
+    "end": 2.48
+   },
+   {
+    "w": "a",
+    "start": 2.52,
+    "end": 2.56
+   },
+   {
+    "w": "color",
+    "start": 2.64,
+    "end": 3.04
+   },
+   {
+    "w": "o",
+    "start": 3.16,
+    "end": 3.28
+   },
+   {
+    "w": "en",
+    "start": 3.307,
+    "end": 3.36
+   },
+   {
+    "w": "blanco",
+    "start": 3.406,
+    "end": 3.68
+   },
+   {
+    "w": "y",
+    "start": 3.72,
+    "end": 3.76
+   },
+   {
+    "w": "negro,",
+    "start": 3.813,
+    "end": 4.24
+   },
+   {
+    "w": "a",
+    "start": 4.32,
+    "end": 4.4
+   },
+   {
+    "w": "la",
+    "start": 4.453,
+    "end": 4.56
+   },
+   {
+    "w": "misma",
+    "start": 4.627,
+    "end": 4.96
+   },
+   {
+    "w": "velocidad.",
+    "start": 5.024,
+    "end": 5.68
+   },
+   {
+    "w": "Y",
+    "start": 5.96,
+    "end": 6.24
+   },
+   {
+    "w": "la",
+    "start": 6.293,
+    "end": 6.4
+   },
+   {
+    "w": "primera",
+    "start": 6.44,
+    "end": 6.72
+   },
+   {
+    "w": "copia",
+    "start": 6.78,
+    "end": 7.04
+   },
+   {
+    "w": "en",
+    "start": 7.067,
+    "end": 7.12
+   },
+   {
+    "w": "blanco",
+    "start": 7.166,
+    "end": 7.44
+   },
+   {
+    "w": "y",
+    "start": 7.54,
+    "end": 7.64
+   },
+   {
+    "w": "negro",
+    "start": 7.673,
+    "end": 7.84
+   },
+   {
+    "w": "sale",
+    "start": 7.936,
+    "end": 8.32
+   },
+   {
+    "w": "en",
+    "start": 8.373,
+    "end": 8.48
+   },
+   {
+    "w": "unos",
+    "start": 8.544,
+    "end": 8.8
+   },
+   {
+    "w": "3",
+    "start": 8.864,
+    "end": 9.12
+   },
+   {
+    "w": "segundos.",
+    "start": 9.191,
+    "end": 9.92
+   }
+  ],
+  [
+   {
+    "w": "Imprime",
+    "start": 0,
+    "end": 0.4
+   },
+   {
+    "w": "a",
+    "start": 0.44,
+    "end": 0.48
+   },
+   {
+    "w": "1200 × 1200",
+    "start": 0.52,
+    "end": 2.24
+   },
+   {
+    "w": "puntos",
+    "start": 2.309,
+    "end": 2.72
+   },
+   {
+    "w": "por",
+    "start": 2.76,
+    "end": 2.88
+   },
+   {
+    "w": "pulgada.",
+    "start": 2.94,
+    "end": 3.8
+   },
+   {
+    "w": "Copia",
+    "start": 3.89,
+    "end": 4.32
+   },
+   {
+    "w": "y",
+    "start": 4.44,
+    "end": 4.56
+   },
+   {
+    "w": "escanea",
+    "start": 4.62,
+    "end": 5.04
+   },
+   {
+    "w": "a",
+    "start": 5.08,
+    "end": 5.12
+   },
+   {
+    "w": "color,",
+    "start": 5.187,
+    "end": 5.92
+   },
+   {
+    "w": "y",
+    "start": 5.96,
+    "end": 6
+   },
+   {
+    "w": "su",
+    "start": 6.027,
+    "end": 6.08
+   },
+   {
+    "w": "alimentador",
+    "start": 6.14,
+    "end": 6.8
+   },
+   {
+    "w": "lee",
+    "start": 6.86,
+    "end": 7.04
+   },
+   {
+    "w": "las",
+    "start": 7.08,
+    "end": 7.2
+   },
+   {
+    "w": "dos",
+    "start": 7.24,
+    "end": 7.36
+   },
+   {
+    "w": "caras",
+    "start": 7.42,
+    "end": 7.76
+   },
+   {
+    "w": "de",
+    "start": 7.84,
+    "end": 8
+   },
+   {
+    "w": "una",
+    "start": 8.08,
+    "end": 8.32
+   },
+   {
+    "w": "sola",
+    "start": 8.368,
+    "end": 8.56
+   },
+   {
+    "w": "pasada:",
+    "start": 8.62,
+    "end": 9.44
+   },
+   {
+    "w": "hasta",
+    "start": 9.493,
+    "end": 9.76
+   },
+   {
+    "w": "220",
+    "start": 9.82,
+    "end": 10.72
+   },
+   {
+    "w": "hojas.",
+    "start": 10.8,
+    "end": 11.28
+   },
+   {
+    "w": "Y",
+    "start": 11.52,
+    "end": 11.76
+   },
+   {
+    "w": "si",
+    "start": 11.787,
+    "end": 11.84
+   },
+   {
+    "w": "necesitas",
+    "start": 11.893,
+    "end": 12.48
+   },
+   {
+    "w": "fax,",
+    "start": 12.56,
+    "end": 12.96
+   },
+   {
+    "w": "se",
+    "start": 13.013,
+    "end": 13.12
+   },
+   {
+    "w": "le",
+    "start": 13.147,
+    "end": 13.2
+   },
+   {
+    "w": "puede",
+    "start": 13.253,
+    "end": 13.52
+   },
+   {
+    "w": "agregar.",
+    "start": 13.58,
+    "end": 14.08
+   }
+  ],
+  [
+   {
+    "w": "Es",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "w": "para",
+    "start": 0.192,
+    "end": 0.32
+   },
+   {
+    "w": "empresas",
+    "start": 0.373,
+    "end": 0.8
+   },
+   {
+    "w": "y",
+    "start": 0.84,
+    "end": 0.88
+   },
+   {
+    "w": "centros",
+    "start": 0.928,
+    "end": 1.28
+   },
+   {
+    "w": "de",
+    "start": 1.307,
+    "end": 1.36
+   },
+   {
+    "w": "copiado",
+    "start": 1.42,
+    "end": 1.84
+   },
+   {
+    "w": "con",
+    "start": 1.92,
+    "end": 2.16
+   },
+   {
+    "w": "mucho",
+    "start": 2.227,
+    "end": 2.56
+   },
+   {
+    "w": "volumen:",
+    "start": 2.613,
+    "end": 3.44
+   },
+   {
+    "w": "documentos,",
+    "start": 3.52,
+    "end": 4.48
+   },
+   {
+    "w": "informes,",
+    "start": 4.56,
+    "end": 5.48
+   },
+   {
+    "w": "presentaciones.",
+    "start": 5.515,
+    "end": 6.48
+   },
+   {
+    "w": "Pero",
+    "start": 6.592,
+    "end": 7.04
+   },
+   {
+    "w": "ojo:",
+    "start": 7.12,
+    "end": 7.44
+   },
+   {
+    "w": "si",
+    "start": 7.547,
+    "end": 7.76
+   },
+   {
+    "w": "tu",
+    "start": 7.813,
+    "end": 7.92
+   },
+   {
+    "w": "negocio",
+    "start": 7.97,
+    "end": 8.32
+   },
+   {
+    "w": "es",
+    "start": 8.373,
+    "end": 8.48
+   },
+   {
+    "w": "la",
+    "start": 8.533,
+    "end": 8.64
+   },
+   {
+    "w": "publicidad",
+    "start": 8.697,
+    "end": 9.36
+   },
+   {
+    "w": "pesada,",
+    "start": 9.42,
+    "end": 10.16
+   },
+   {
+    "w": "eso",
+    "start": 10.24,
+    "end": 10.48
+   },
+   {
+    "w": "es",
+    "start": 10.56,
+    "end": 10.72
+   },
+   {
+    "w": "trabajo",
+    "start": 10.79,
+    "end": 11.28
+   },
+   {
+    "w": "de",
+    "start": 11.36,
+    "end": 11.52
+   },
+   {
+    "w": "una",
+    "start": 11.62,
+    "end": 11.92
+   },
+   {
+    "w": "máquina",
+    "start": 12.053,
+    "end": 12.56
+   },
+   {
+    "w": "Pro.",
+    "start": 12.66,
+    "end": 13.04
+   }
+  ],
+  [
+   {
+    "w": "¿Cuántas",
+    "start": 0,
+    "end": 0.48
+   },
+   {
+    "w": "copias",
+    "start": 0.54,
+    "end": 0.96
+   },
+   {
+    "w": "saca",
+    "start": 1.04,
+    "end": 1.36
+   },
+   {
+    "w": "tu",
+    "start": 1.387,
+    "end": 1.44
+   },
+   {
+    "w": "negocio",
+    "start": 1.5,
+    "end": 1.92
+   },
+   {
+    "w": "al",
+    "start": 1.947,
+    "end": 2
+   },
+   {
+    "w": "mes?",
+    "start": 2.08,
+    "end": 2.4
+   },
+   {
+    "w": "Cuéntanos",
+    "start": 2.587,
+    "end": 3.36
+   },
+   {
+    "w": "en",
+    "start": 3.413,
+    "end": 3.52
+   },
+   {
+    "w": "los",
+    "start": 3.54,
+    "end": 3.6
+   },
+   {
+    "w": "comentarios.",
+    "start": 3.673,
+    "end": 4.56
+   }
+  ],
+  [
+   {
+    "w": "En",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "w": "EdayCopy",
+    "start": 0.187,
+    "end": 0.72
+   },
+   {
+    "w": "Digital",
+    "start": 0.78,
+    "end": 1.2
+   },
+   {
+    "w": "la",
+    "start": 1.307,
+    "end": 1.52
+   },
+   {
+    "w": "tenemos",
+    "start": 1.59,
+    "end": 2.08
+   },
+   {
+    "w": "remanufacturada,",
+    "start": 2.16,
+    "end": 3.6
+   },
+   {
+    "w": "con",
+    "start": 3.64,
+    "end": 3.76
+   },
+   {
+    "w": "calidad",
+    "start": 3.82,
+    "end": 4.24
+   },
+   {
+    "w": "garantizada.",
+    "start": 4.286,
+    "end": 5.04
+   },
+   {
+    "w": "Escríbenos",
+    "start": 5.14,
+    "end": 5.84
+   },
+   {
+    "w": "por",
+    "start": 5.9,
+    "end": 6.08
+   },
+   {
+    "w": "WhatsApp.",
+    "start": 6.133,
+    "end": 6.72
+   }
+  ]
+ ],
+ "voiceId": "uCQe5kObQIjtylU0HL3m"
+}
