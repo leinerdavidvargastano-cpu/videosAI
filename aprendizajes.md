@@ -398,3 +398,12 @@ Detalle de cada repo y su revisión en [recursos.md](recursos.md#3d-física-y-ef
 - **El ««» rompe el mapa `pantalla`:** «Anyular» entre comillas latinas quedó como «Anyular en los subtítulos, porque la palabra empieza por «. Se corrigió reemplazando el texto en `boca-*.json` y `voiceover-*.json`. Mejor no pegar comillas a una palabra fonética.
 - **Letras pixeladas y números:** en Pixelify Sans el 2 parece un 8 a tamaño mediano; los nombres de usuario van en la letra normal (DM Sans).
 - **Duración:** 2.049 caracteres a 1,25 dieron 2:02 de voz.
+
+## Por qué la letra también vende (TanoSoft, pedido del usuario, 2026-12-13)
+- **Usar las fuentes de verdad:** cada familia se muestra escrita en su propia letra (Playfair, Montserrat, Great Vibes…), cargada con `@remotion/google-fonts`. Así el video enseña lo que dice.
+- **Comic Sans no está en Google Fonts:** usar `"Comic Sans MS", Comic Neue` como respaldo. Comic Neue solo admite `subsets: ["latin"]`; con `latin-ext` falla el chequeo de tipos.
+- **Demostraciones que funcionaron:** «peligro» redondo frente a afilado; el mismo botón en el computador y en el celular con desenfoque; dos líneas de CSS que cambian la página en vivo; el globo del perro que pasa de Times a Comic Sans.
+- **Transición nueva:** una «A» gigante en otra fuente en cada corte. Es barata y va con el tema.
+- **Silueta sobre fondo oscuro:** `brightness(0)` deja el emoji negro e invisible; se usa `brightness(0) invert(1)`.
+- **Marcar partes de una letra con círculos es frágil:** no se sabe dónde quedan los remates. Funcionó mejor hacer parpadear toda la letra en rojo.
+- **Duración:** 2.638 caracteres a velocidad 1,25 dieron 2:38 de voz.

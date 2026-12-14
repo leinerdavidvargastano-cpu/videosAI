@@ -1,0 +1,89 @@
+{
+  "nota": "TanoSoft · Por qué la letra también vende (tipografía), prometido en los videos del color, Python vs JavaScript y comentarios (pedido del usuario 2026-12-13). Método de enseñanza con TANIX: tarjeta del abogado en Comic Sans → plastilina (PELIGRO redondo vs afilado) → vida real (letreros, menús) → serif / sans serif / manuscrita → 3 reglas (2 letras, 16 px, 45–75 caracteres) → CSS font-family → TANIX se equivoca (botón en manuscrita) y corrige → el perro de Comic Sans → regalo 3 parejas de Google Fonts → reto. Ejecuta: npm run voz -- --video tanosoft-letra",
+  "voz": "uCQe5kObQIjtylU0HL3m",
+  "voz_nombre": "Brian C. - Professional Latin Narrator (voz de TANIX)",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pantalla": {
+    "Cómic": "Comic",
+    "Taims Niu Róman": "Times New Roman",
+    "sérif": "serif",
+    "sérif,": "serif,",
+    "font fámili": "font-family",
+    "Gugol": "Google",
+    "Bringjerst": "Bringhurst",
+    "Vínsent Conér": "Vincent Connare",
+    "ese ese": "CSS",
+    "Tanosóft": "TanoSoft"
+  },
+  "verificacion": "Comic Sans: Vincent Connare (Microsoft) la diseñó en 1994 porque el perro animado de Microsoft Bob hablaba en globos con Times New Roman, que le pareció muy formal para un programa infantil; se publicó en 1995 con Windows 95 Plus! (en.wikipedia.org/wiki/Comic_Sans; qz.com/944927; myfonts.com historia de Comic Sans). Largo de línea: Robert Bringhurst, The Elements of Typographic Style, 45–75 caracteres, ideal 66 (en.wikipedia.org/wiki/Line_length; webtypography.net/2.1.2). 16 px: tamaño de letra predeterminado de los navegadores (font-size: medium); el video lo da como consejo, no como norma. «Máximo dos letras por diseño» se presenta como regla de diseñadores, no como ley. Las 3 parejas del regalo son fuentes gratis de Google Fonts (Playfair Display + Source Sans 3, Montserrat + Open Sans, Bebas Neue + Roboto). El abogado es una historia de ejemplo de TANIX.",
+  "escenas": [
+    {
+      "pieza": "Gancho",
+      "texto": "Esta tarjeta de abogado tiene todo bien… menos una cosa. ¿La ves? La letra."
+    },
+    {
+      "pieza": "Historia",
+      "texto": "Un abogado me pidió su tarjeta. Quería verse moderno, y yo, muy creativo, la hice en Cómic Sans. Al otro día me llamó: ningún cliente lo tomaba en serio."
+    },
+    {
+      "pieza": "Curiosidad",
+      "texto": "Y lo más chistoso: esa letra nació por culpa de un perro que hablaba. Al final te cuento."
+    },
+    {
+      "pieza": "Plastilina",
+      "texto": "Mira estas dos palabras de plastilina. Las dos dicen peligro: una con letras redonditas y gorditas, la otra con puntas afiladas. ¿Cuál te asusta? La letra habla antes de que la leas."
+    },
+    {
+      "pieza": "Vida real",
+      "texto": "En la carretera, los letreros usan letras grandes y simples, porque los lees a toda velocidad. Y fíjate en los menús: el restaurante elegante usa letras finas con remates; el de hamburguesas, letras gruesas y redondas."
+    },
+    {
+      "pieza": "Enseñanza",
+      "texto": "Esto se llama tipografía. Hay tres familias grandes. Sérif, con esos piecitos en las puntas: se siente clásica y seria. Sans sérif, sin piecitos: limpia y moderna, la de casi todas las apps. Y manuscrita, que parece escrita a mano: linda en un título corto, difícil en un párrafo."
+    },
+    {
+      "pieza": "Seguir",
+      "texto": "Si quieres que tu marca se vea profesional, sigue a Tanosóft: esta serie de diseño apenas empieza."
+    },
+    {
+      "pieza": "Reglas",
+      "texto": "Tres reglas de diseñador. Una: máximo dos letras por diseño, una para títulos y otra para el texto. Dos: los navegadores traen dieciséis píxeles por defecto; en el texto, no bajes de ahí. Tres: ni líneas eternas ni cortitas. El libro clásico de Robert Bringjerst recomienda entre cuarenta y cinco y setenta y cinco caracteres por línea."
+    },
+    {
+      "pieza": "Código",
+      "texto": "En código es así: en ese ese, la propiedad font fámili elige la letra. Al texto le pongo una sans sérif de dieciséis píxeles, y a los títulos, una sérif. Cambio dos líneas… y mira: la misma página se ve elegante."
+    },
+    {
+      "pieza": "El error",
+      "texto": "Y aquí me volví a equivocar: puse el botón de comprar en letra manuscrita, finita. En el computador se veía hermosa; en el celular, nadie entendía qué decía. La cambié por una sans sérif gruesa, y se lee de una."
+    },
+    {
+      "pieza": "Final de la historia",
+      "texto": "Al abogado le rehíce la tarjeta con una sérif sobria. Me volvió a llamar… pero para pedirme su página web."
+    },
+    {
+      "pieza": "El perro",
+      "texto": "¿Y el perro? En mil novecientos noventa y cuatro, Vínsent Conér, de Microsoft, vio un perrito animado que hablaba en globos con Taims Niu Róman, una letra de periódico. Le pareció demasiado seria para un programa de niños, y dibujó letras de cómic. Así nació Cómic Sans."
+    },
+    {
+      "pieza": "Venta",
+      "texto": "En Tanosóft cuidamos hasta la letra de un botón: hacemos tu página o tu sistema a la medida, para que se lea y venda."
+    },
+    {
+      "pieza": "Regalo",
+      "texto": "Te dejo tres parejas de letras gratis de Gugol Fonts que combinan perfecto. Sácale pantallazo."
+    },
+    {
+      "pieza": "Reto",
+      "texto": "Tu reto: ¿qué letra le pondrías a una funeraria… y cuál a una heladería? Te leo en los comentarios."
+    },
+    {
+      "pieza": "Cierre",
+      "texto": "En el próximo video: el espacio en blanco, porque lo que no pones también vende. Sigue a Tanosóft."
+    }
+  ]
+}
