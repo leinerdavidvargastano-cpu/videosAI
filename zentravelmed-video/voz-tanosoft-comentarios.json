@@ -1,0 +1,76 @@
+{
+  "nota": "TanoSoft · Respondiendo comentarios del video de React y Next.js (pedido del usuario 2026-12-13): WooCommerce (rápido, hay que optimizarlo; trampa: el carrito fuera de la caché) y Angular (señales como hoja de Excel, computed, zoneless desde Angular 21), React + IA, veredicto: depende del proyecto. Ejecuta: npm run voz -- --video tanosoft-comentarios",
+  "voz": "uCQe5kObQIjtylU0HL3m",
+  "voz_nombre": "Brian C. - Professional Latin Narrator (voz de TANIX)",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pantalla": {
+    "Riáct": "React",
+    "Uucomers": "WooCommerce",
+    "Uórdpres": "WordPress",
+    "Tanosóft": "TanoSoft",
+    "Éxel": "Excel",
+    "Anyular": "Angular",
+    "Zoun yei es": "Zone.js",
+    "Nekst yei es": "Next.js",
+    "uve cero": "v0"
+  },
+  "verificacion": "WooCommerce: complemento gratis y de código abierto para WordPress (woocommerce.com, wordpress.org/plugins/woocommerce). Caché en tiendas: las páginas de carrito, pago y cuenta deben excluirse de la caché (guía de WP Rocket, wp-rocket.me/blog/wordpress-caching/); si se guardan, un cliente puede ver un carrito que no es el suyo o vacío. Angular: señales con signal(), computed(), set() y update() (angular.dev/guide/signals); detección de cambios sin Zone.js estable en Angular 20.2 y predeterminada en proyectos nuevos desde Angular 21, noviembre de 2025 (v21.angular.dev/guide/zoneless; heise.de/-11086368; infoq.com/news/2025/11/angular-21-released). v0 de Vercel genera interfaces en React/Next.js. Comentarios de @fbnbnz y @isaacaguirre247, públicos en el video de React de la cuenta.",
+  "escenas": [
+    {
+      "pieza": "Gancho",
+      "texto": "En el video de Riáct me dejaron dos comentarios… y los dos tienen un punto que casi nadie conoce."
+    },
+    {
+      "pieza": "Curiosidad",
+      "texto": "Y uno esconde una trampa que deja tiendas virtuales sin vender. Ya vas a ver cuál."
+    },
+    {
+      "pieza": "Comentario 1",
+      "texto": "Primero: «Con Uucomers trabajas rápido y casi todo está resuelto». Es verdad. Uucomers es un complemento gratis de Uórdpres que convierte tu página en tienda: productos, carrito y pagos, casi como armar fichas de LEGO."
+    },
+    {
+      "pieza": "Optimizar",
+      "texto": "Y tiene razón en lo otro: hay que optimizarlo. Imágenes livianas, un buen hosting y caché, que es guardar la página ya armada para no construirla en cada visita."
+    },
+    {
+      "pieza": "La trampa",
+      "texto": "Pero aquí está la trampa: si la caché guarda también el carrito, un cliente puede ver un carrito que no es el suyo, o vacío. El carrito, el pago y la cuenta van siempre por fuera de la caché."
+    },
+    {
+      "pieza": "Seguir",
+      "texto": "Si te gusta que responda comentarios, sigue a Tanosóft y deja el tuyo: el próximo puede salir en un video."
+    },
+    {
+      "pieza": "Comentario 2",
+      "texto": "Segundo: «Anyular es como Riáct, pero trabaja con señales y sin zonas». Piensa en una hoja de Éxel: si cambias una celda, solo se recalculan las que dependen de ella, no toda la hoja. Eso es una señal."
+    },
+    {
+      "pieza": "Código",
+      "texto": "En Anyular se escribe así: contador es una señal que empieza en cero, y doble es un computed que multiplica el contador por dos. Cambias el contador… y el doble se actualiza solo."
+    },
+    {
+      "pieza": "Sin zonas",
+      "texto": "¿Y lo de sin zonas? Antes, Anyular usaba una librería llamada Zoun yei es que, con cada clic, le avisaba que revisara todos los componentes. Con las señales ya no hace falta: desde Anyular veintiuno, los proyectos nuevos vienen sin Zoun yei es."
+    },
+    {
+      "pieza": "Riáct e IA",
+      "texto": "Y sobre Riáct con Nekst yei es y la inteligencia artificial: herramientas que crean páginas con IA, como uve cero, escriben en Riáct. Por eso lo ves tanto ahí."
+    },
+    {
+      "pieza": "Veredicto",
+      "texto": "¿Entonces cuál gana? Ninguno, siempre. Una tienda que necesitas ya: Uucomers. Una aplicación grande de empresa: Anyular o Riáct. Depende del proyecto."
+    },
+    {
+      "pieza": "Venta",
+      "texto": "Eso hacemos en Tanosóft: escogemos la herramienta según tu negocio y lo construimos a tu medida."
+    },
+    {
+      "pieza": "Cierre",
+      "texto": "¿Y tú con cuál trabajas: Uucomers, Anyular o Riáct? Te leo en los comentarios. Gracias a los dos por comentar, y en el próximo video: por qué la letra también vende."
+    }
+  ]
+}

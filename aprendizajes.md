@@ -390,3 +390,11 @@ Detalle de cada repo y su revisión en [recursos.md](recursos.md#3d-física-y-ef
 - **Espacios visibles:** en las líneas con sangría se dibujan los espacios como `·` amarillos encima del código (`dots` en `Editor`); así «4 espacios = { }» se entiende sin palabras.
 - **Tecla con un signo pequeño:** la comilla invertida casi no se ve en la tecla aunque la letra sea grande; lo que la explica es el código con `${nombre}` resaltado debajo.
 - **Duración:** 2.535 caracteres a 1,25 dieron 2:32 de voz.
+
+## Respondo sus comentarios: WooCommerce y Angular (TanoSoft, pedido del usuario, 2026-12-13)
+- **Formato de respuesta a comentarios:** la tarjeta del comentario (avatar gris, @usuario, texto tal cual con su ortografía, «Responder») abre cada parte y resalta en amarillo la frase que se va a explicar (`hl`, que cambia con la voz: «señales» → «Zoneless»). Al final se agradece con el @ y se invita a comentar: «tu comentario puede ser el próximo».
+- **Darles la razón y sumar algo:** en vez de discutir, cada comentario se confirma y se le agrega un dato que casi nadie sabe (la caché del carrito en WooCommerce; Angular 21 sin Zone.js por defecto).
+- **Señales con una hoja de Excel:** cambiar A1 y que solo B1 y C1 se enciendan en verde es la forma más rápida de ver la reactividad fina; luego el mismo efecto con `signal`/`computed` y cajas que pasan de 0/0 a 5/10.
+- **El ««» rompe el mapa `pantalla`:** «Anyular» entre comillas latinas quedó como «Anyular en los subtítulos, porque la palabra empieza por «. Se corrigió reemplazando el texto en `boca-*.json` y `voiceover-*.json`. Mejor no pegar comillas a una palabra fonética.
+- **Letras pixeladas y números:** en Pixelify Sans el 2 parece un 8 a tamaño mediano; los nombres de usuario van en la letra normal (DM Sans).
+- **Duración:** 2.049 caracteres a 1,25 dieron 2:02 de voz.
