@@ -1,1149 +1,1099 @@
 {
- "seconds": [
-  4.99,
-  16.67,
-  13.01,
-  7.89,
-  10.27,
-  11.08,
-  15.49,
-  9.95,
-  3.79
- ],
- "words": [
-  [
-   {
-    "w": "Si",
-    "start": 0,
-    "end": 0.08
-   },
-   {
-    "w": "estás",
-    "start": 0.12,
-    "end": 0.32
-   },
-   {
-    "w": "empezando",
-    "start": 0.387,
-    "end": 0.88
-   },
-   {
-    "w": "tu",
-    "start": 0.933,
-    "end": 1.04
-   },
-   {
-    "w": "negocio",
-    "start": 1.12,
-    "end": 1.68
-   },
-   {
-    "w": "con",
-    "start": 1.72,
-    "end": 1.84
-   },
-   {
-    "w": "casi",
-    "start": 1.92,
-    "end": 2.24
-   },
-   {
-    "w": "nada…",
-    "start": 2.32,
-    "end": 2.96
-   },
-   {
-    "w": "esta",
-    "start": 3.024,
-    "end": 3.28
-   },
-   {
-    "w": "historia",
-    "start": 3.369,
-    "end": 4.08
-   },
-   {
-    "w": "es",
-    "start": 4.16,
-    "end": 4.32
-   },
-   {
-    "w": "para",
-    "start": 4.352,
-    "end": 4.48
-   },
-   {
-    "w": "ti.",
-    "start": 4.613,
-    "end": 4.96
-   }
+  "seconds": [
+    3.71,
+    16.67,
+    12.28,
+    7.89,
+    10.27,
+    11.08,
+    15.57,
+    9.95,
+    3.79
   ],
-  [
-   {
-    "w": "Todo",
-    "start": 0,
-    "end": 0.32
-   },
-   {
-    "w": "empezó",
-    "start": 0.387,
-    "end": 0.8
-   },
-   {
-    "w": "en",
-    "start": 0.827,
-    "end": 0.88
-   },
-   {
-    "w": "Bogotá.",
-    "start": 0.92,
-    "end": 1.44
-   },
-   {
-    "w": "Eduardo",
-    "start": 1.56,
-    "end": 2.4
-   },
-   {
-    "w": "era",
-    "start": 2.5,
-    "end": 2.8
-   },
-   {
-    "w": "técnico",
-    "start": 2.864,
-    "end": 3.28
-   },
-   {
-    "w": "de",
-    "start": 3.307,
-    "end": 3.36
-   },
-   {
-    "w": "fotocopiadoras…",
-    "start": 3.42,
-    "end": 4.72
-   },
-   {
-    "w": "y",
-    "start": 4.76,
-    "end": 4.8
-   },
-   {
-    "w": "hubo",
-    "start": 4.84,
-    "end": 5.04
-   },
-   {
-    "w": "días",
-    "start": 5.152,
-    "end": 5.6
-   },
-   {
-    "w": "en",
-    "start": 5.627,
-    "end": 5.68
-   },
-   {
-    "w": "que",
-    "start": 5.74,
-    "end": 5.92
-   },
-   {
-    "w": "no",
-    "start": 6,
-    "end": 6.16
-   },
-   {
-    "w": "alcanzaba",
-    "start": 6.227,
-    "end": 6.8
-   },
-   {
-    "w": "ni",
-    "start": 6.853,
-    "end": 6.96
-   },
-   {
-    "w": "para",
-    "start": 7.008,
-    "end": 7.2
-   },
-   {
-    "w": "comer.",
-    "start": 7.267,
-    "end": 7.68
-   },
-   {
-    "w": "Con",
-    "start": 7.82,
-    "end": 8.24
-   },
-   {
-    "w": "un",
-    "start": 8.267,
-    "end": 8.32
-   },
-   {
-    "w": "fax",
-    "start": 8.42,
-    "end": 8.72
-   },
-   {
-    "w": "prestado",
-    "start": 8.773,
-    "end": 9.36
-   },
-   {
-    "w": "y",
-    "start": 9.48,
-    "end": 9.6
-   },
-   {
-    "w": "una",
-    "start": 9.68,
-    "end": 9.92
-   },
-   {
-    "w": "hoja",
-    "start": 9.973,
-    "end": 10.16
-   },
-   {
-    "w": "escrita",
-    "start": 10.217,
-    "end": 10.64
-   },
-   {
-    "w": "a",
-    "start": 10.68,
-    "end": 10.72
-   },
-   {
-    "w": "mano,",
-    "start": 10.8,
-    "end": 11.44
-   },
-   {
-    "w": "le",
-    "start": 11.467,
-    "end": 11.52
-   },
-   {
-    "w": "ofrecían",
-    "start": 11.573,
-    "end": 12.08
-   },
-   {
-    "w": "servicio",
-    "start": 12.124,
-    "end": 12.48
-   },
-   {
-    "w": "técnico",
-    "start": 12.544,
-    "end": 12.96
-   },
-   {
-    "w": "a",
-    "start": 13,
-    "end": 13.04
-   },
-   {
-    "w": "las",
-    "start": 13.08,
-    "end": 13.2
-   },
-   {
-    "w": "empresas.",
-    "start": 13.262,
-    "end": 13.92
-   },
-   {
-    "w": "Así",
-    "start": 14.107,
-    "end": 14.64
-   },
-   {
-    "w": "llegaron",
-    "start": 14.736,
-    "end": 15.36
-   },
-   {
-    "w": "los",
-    "start": 15.38,
-    "end": 15.44
-   },
-   {
-    "w": "primeros",
-    "start": 15.509,
-    "end": 16
-   },
-   {
-    "w": "clientes.",
-    "start": 16.062,
-    "end": 16.64
-   }
+  "words": [
+    [
+      {
+        "w": "Así",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "w": "empezó",
+        "start": 0.307,
+        "end": 0.8
+      },
+      {
+        "w": "EdayCopy",
+        "start": 0.933,
+        "end": 2
+      },
+      {
+        "w": "Digital…",
+        "start": 2.04,
+        "end": 2.72
+      },
+      {
+        "w": "con",
+        "start": 2.76,
+        "end": 2.88
+      },
+      {
+        "w": "casi",
+        "start": 2.944,
+        "end": 3.2
+      },
+      {
+        "w": "nada.",
+        "start": 3.264,
+        "end": 3.68
+      }
+    ],
+    [
+      {
+        "w": "Todo",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "w": "empezó",
+        "start": 0.387,
+        "end": 0.8
+      },
+      {
+        "w": "en",
+        "start": 0.827,
+        "end": 0.88
+      },
+      {
+        "w": "Bogotá.",
+        "start": 0.92,
+        "end": 1.44
+      },
+      {
+        "w": "Eduardo",
+        "start": 1.56,
+        "end": 2.4
+      },
+      {
+        "w": "era",
+        "start": 2.5,
+        "end": 2.8
+      },
+      {
+        "w": "técnico",
+        "start": 2.864,
+        "end": 3.28
+      },
+      {
+        "w": "de",
+        "start": 3.307,
+        "end": 3.36
+      },
+      {
+        "w": "fotocopiadoras…",
+        "start": 3.42,
+        "end": 4.72
+      },
+      {
+        "w": "y",
+        "start": 4.76,
+        "end": 4.8
+      },
+      {
+        "w": "hubo",
+        "start": 4.84,
+        "end": 5.04
+      },
+      {
+        "w": "días",
+        "start": 5.152,
+        "end": 5.6
+      },
+      {
+        "w": "en",
+        "start": 5.627,
+        "end": 5.68
+      },
+      {
+        "w": "que",
+        "start": 5.74,
+        "end": 5.92
+      },
+      {
+        "w": "no",
+        "start": 6,
+        "end": 6.16
+      },
+      {
+        "w": "alcanzaba",
+        "start": 6.227,
+        "end": 6.8
+      },
+      {
+        "w": "ni",
+        "start": 6.853,
+        "end": 6.96
+      },
+      {
+        "w": "para",
+        "start": 7.008,
+        "end": 7.2
+      },
+      {
+        "w": "comer.",
+        "start": 7.267,
+        "end": 7.68
+      },
+      {
+        "w": "Con",
+        "start": 7.82,
+        "end": 8.24
+      },
+      {
+        "w": "un",
+        "start": 8.267,
+        "end": 8.32
+      },
+      {
+        "w": "fax",
+        "start": 8.42,
+        "end": 8.72
+      },
+      {
+        "w": "prestado",
+        "start": 8.773,
+        "end": 9.36
+      },
+      {
+        "w": "y",
+        "start": 9.48,
+        "end": 9.6
+      },
+      {
+        "w": "una",
+        "start": 9.68,
+        "end": 9.92
+      },
+      {
+        "w": "hoja",
+        "start": 9.973,
+        "end": 10.16
+      },
+      {
+        "w": "escrita",
+        "start": 10.217,
+        "end": 10.64
+      },
+      {
+        "w": "a",
+        "start": 10.68,
+        "end": 10.72
+      },
+      {
+        "w": "mano,",
+        "start": 10.8,
+        "end": 11.44
+      },
+      {
+        "w": "le",
+        "start": 11.467,
+        "end": 11.52
+      },
+      {
+        "w": "ofrecían",
+        "start": 11.573,
+        "end": 12.08
+      },
+      {
+        "w": "servicio",
+        "start": 12.124,
+        "end": 12.48
+      },
+      {
+        "w": "técnico",
+        "start": 12.544,
+        "end": 12.96
+      },
+      {
+        "w": "a",
+        "start": 13,
+        "end": 13.04
+      },
+      {
+        "w": "las",
+        "start": 13.08,
+        "end": 13.2
+      },
+      {
+        "w": "empresas.",
+        "start": 13.262,
+        "end": 13.92
+      },
+      {
+        "w": "Así",
+        "start": 14.107,
+        "end": 14.64
+      },
+      {
+        "w": "llegaron",
+        "start": 14.736,
+        "end": 15.36
+      },
+      {
+        "w": "los",
+        "start": 15.38,
+        "end": 15.44
+      },
+      {
+        "w": "primeros",
+        "start": 15.509,
+        "end": 16
+      },
+      {
+        "w": "clientes.",
+        "start": 16.062,
+        "end": 16.64
+      }
+    ],
+    [
+      {
+        "w": "Ya",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "en",
+        "start": 0.187,
+        "end": 0.24
+      },
+      {
+        "w": "Medellín,",
+        "start": 0.3,
+        "end": 0.96
+      },
+      {
+        "w": "empezaron",
+        "start": 1.013,
+        "end": 1.52
+      },
+      {
+        "w": "con",
+        "start": 1.56,
+        "end": 1.68
+      },
+      {
+        "w": "unas",
+        "start": 1.728,
+        "end": 1.92
+      },
+      {
+        "w": "cuantas",
+        "start": 1.947,
+        "end": 2.32
+      },
+      {
+        "w": "fotocopiadoras",
+        "start": 2.38,
+        "end": 3.2
+      },
+      {
+        "w": "en",
+        "start": 3.253,
+        "end": 3.36
+      },
+      {
+        "w": "papelerías",
+        "start": 3.42,
+        "end": 4.24
+      },
+      {
+        "w": "y",
+        "start": 4.32,
+        "end": 4.4
+      },
+      {
+        "w": "colegios.",
+        "start": 4.48,
+        "end": 5.28
+      },
+      {
+        "w": "Los",
+        "start": 5.4,
+        "end": 5.76
+      },
+      {
+        "w": "clientes",
+        "start": 5.813,
+        "end": 6.24
+      },
+      {
+        "w": "pedían",
+        "start": 6.3,
+        "end": 6.64
+      },
+      {
+        "w": "que",
+        "start": 6.66,
+        "end": 6.72
+      },
+      {
+        "w": "fuera",
+        "start": 6.773,
+        "end": 7.04
+      },
+      {
+        "w": "Eduardo",
+        "start": 7.14,
+        "end": 7.84
+      },
+      {
+        "w": "quien",
+        "start": 7.867,
+        "end": 8
+      },
+      {
+        "w": "les",
+        "start": 8.06,
+        "end": 8.24
+      },
+      {
+        "w": "arreglara",
+        "start": 8.293,
+        "end": 8.72
+      },
+      {
+        "w": "la",
+        "start": 8.747,
+        "end": 8.8
+      },
+      {
+        "w": "máquina…",
+        "start": 8.88,
+        "end": 9.68
+      },
+      {
+        "w": "y",
+        "start": 9.72,
+        "end": 9.76
+      },
+      {
+        "w": "cada",
+        "start": 9.84,
+        "end": 10.16
+      },
+      {
+        "w": "cliente",
+        "start": 10.23,
+        "end": 10.72
+      },
+      {
+        "w": "traía",
+        "start": 10.82,
+        "end": 11.44
+      },
+      {
+        "w": "a",
+        "start": 11.6,
+        "end": 11.76
+      },
+      {
+        "w": "otro.",
+        "start": 11.824,
+        "end": 12.24
+      }
+    ],
+    [
+      {
+        "w": "Dayana",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "w": "vendía",
+        "start": 0.448,
+        "end": 0.8
+      },
+      {
+        "w": "tóner",
+        "start": 0.88,
+        "end": 1.28
+      },
+      {
+        "w": "por",
+        "start": 1.3,
+        "end": 1.36
+      },
+      {
+        "w": "internet,",
+        "start": 1.422,
+        "end": 2.239
+      },
+      {
+        "w": "y",
+        "start": 2.24,
+        "end": 2.241
+      },
+      {
+        "w": "le",
+        "start": 2.293,
+        "end": 2.4
+      },
+      {
+        "w": "escribía",
+        "start": 2.44,
+        "end": 2.8
+      },
+      {
+        "w": "a",
+        "start": 2.84,
+        "end": 2.88
+      },
+      {
+        "w": "las",
+        "start": 2.92,
+        "end": 3.04
+      },
+      {
+        "w": "empresas,",
+        "start": 3.111,
+        "end": 3.84
+      },
+      {
+        "w": "una",
+        "start": 3.92,
+        "end": 4.16
+      },
+      {
+        "w": "por",
+        "start": 4.22,
+        "end": 4.4
+      },
+      {
+        "w": "una,",
+        "start": 4.46,
+        "end": 4.72
+      },
+      {
+        "w": "por",
+        "start": 4.74,
+        "end": 4.8
+      },
+      {
+        "w": "WhatsApp.",
+        "start": 4.853,
+        "end": 5.76
+      },
+      {
+        "w": "Solo",
+        "start": 5.792,
+        "end": 5.92
+      },
+      {
+        "w": "con",
+        "start": 5.98,
+        "end": 6.16
+      },
+      {
+        "w": "ganas",
+        "start": 6.22,
+        "end": 6.8
+      },
+      {
+        "w": "y",
+        "start": 6.84,
+        "end": 6.88
+      },
+      {
+        "w": "constancia.",
+        "start": 6.947,
+        "end": 7.84
+      }
+    ],
+    [
+      {
+        "w": "¿Y",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "el",
+        "start": 0.187,
+        "end": 0.24
+      },
+      {
+        "w": "nombre?",
+        "start": 0.297,
+        "end": 1.12
+      },
+      {
+        "w": "Eday",
+        "start": 1.2,
+        "end": 1.52
+      },
+      {
+        "w": "es",
+        "start": 1.653,
+        "end": 1.92
+      },
+      {
+        "w": "Eduardo",
+        "start": 2,
+        "end": 2.56
+      },
+      {
+        "w": "y",
+        "start": 2.72,
+        "end": 2.88
+      },
+      {
+        "w": "Dayana.",
+        "start": 2.94,
+        "end": 3.44
+      },
+      {
+        "w": "El",
+        "start": 3.653,
+        "end": 4.08
+      },
+      {
+        "w": "azul,",
+        "start": 4.133,
+        "end": 4.64
+      },
+      {
+        "w": "su",
+        "start": 4.693,
+        "end": 4.8
+      },
+      {
+        "w": "color",
+        "start": 4.867,
+        "end": 5.2
+      },
+      {
+        "w": "favorito.",
+        "start": 5.267,
+        "end": 5.92
+      },
+      {
+        "w": "Y",
+        "start": 6.12,
+        "end": 6.32
+      },
+      {
+        "w": "Digital,",
+        "start": 6.38,
+        "end": 7.04
+      },
+      {
+        "w": "porque",
+        "start": 7.074,
+        "end": 7.28
+      },
+      {
+        "w": "en",
+        "start": 7.307,
+        "end": 7.36
+      },
+      {
+        "w": "esa",
+        "start": 7.42,
+        "end": 7.6
+      },
+      {
+        "w": "época",
+        "start": 7.68,
+        "end": 8.08
+      },
+      {
+        "w": "ella",
+        "start": 8.176,
+        "end": 8.56
+      },
+      {
+        "w": "digitalizaba",
+        "start": 8.62,
+        "end": 9.36
+      },
+      {
+        "w": "documentos.",
+        "start": 9.425,
+        "end": 10.24
+      }
+    ],
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "octubre",
+        "start": 0.14,
+        "end": 0.56
+      },
+      {
+        "w": "de",
+        "start": 0.587,
+        "end": 0.64
+      },
+      {
+        "w": "2019",
+        "start": 0.7,
+        "end": 1.6
+      },
+      {
+        "w": "la",
+        "start": 1.76,
+        "end": 2.08
+      },
+      {
+        "w": "registraron",
+        "start": 2.13,
+        "end": 2.72
+      },
+      {
+        "w": "en",
+        "start": 2.747,
+        "end": 2.8
+      },
+      {
+        "w": "la",
+        "start": 2.827,
+        "end": 2.88
+      },
+      {
+        "w": "Cámara",
+        "start": 2.96,
+        "end": 3.28
+      },
+      {
+        "w": "de",
+        "start": 3.307,
+        "end": 3.36
+      },
+      {
+        "w": "Comercio.",
+        "start": 3.42,
+        "end": 4.08
+      },
+      {
+        "w": "Luego",
+        "start": 4.28,
+        "end": 4.8
+      },
+      {
+        "w": "la",
+        "start": 4.907,
+        "end": 5.12
+      },
+      {
+        "w": "pandemia",
+        "start": 5.168,
+        "end": 5.68
+      },
+      {
+        "w": "cerró",
+        "start": 5.744,
+        "end": 6.08
+      },
+      {
+        "w": "los",
+        "start": 6.12,
+        "end": 6.24
+      },
+      {
+        "w": "colegios…",
+        "start": 6.293,
+        "end": 7.2
+      },
+      {
+        "w": "y",
+        "start": 7.24,
+        "end": 7.28
+      },
+      {
+        "w": "con",
+        "start": 7.34,
+        "end": 7.52
+      },
+      {
+        "w": "ellos,",
+        "start": 7.587,
+        "end": 8
+      },
+      {
+        "w": "el",
+        "start": 8.053,
+        "end": 8.16
+      },
+      {
+        "w": "negocio",
+        "start": 8.23,
+        "end": 8.72
+      },
+      {
+        "w": "de",
+        "start": 8.747,
+        "end": 8.8
+      },
+      {
+        "w": "copias.",
+        "start": 8.86,
+        "end": 9.44
+      },
+      {
+        "w": "Pero",
+        "start": 9.536,
+        "end": 9.92
+      },
+      {
+        "w": "no",
+        "start": 10,
+        "end": 10.16
+      },
+      {
+        "w": "se",
+        "start": 10.213,
+        "end": 10.32
+      },
+      {
+        "w": "rindieron.",
+        "start": 10.36,
+        "end": 11.04
+      }
+    ],
+    [
+      {
+        "w": "Paso",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "w": "a",
+        "start": 0.36,
+        "end": 0.4
+      },
+      {
+        "w": "paso:",
+        "start": 0.48,
+        "end": 1.28
+      },
+      {
+        "w": "primero",
+        "start": 1.32,
+        "end": 1.6
+      },
+      {
+        "w": "un",
+        "start": 1.627,
+        "end": 1.68
+      },
+      {
+        "w": "fax",
+        "start": 1.76,
+        "end": 2
+      },
+      {
+        "w": "prestado,",
+        "start": 2.067,
+        "end": 3.04
+      },
+      {
+        "w": "luego",
+        "start": 3.08,
+        "end": 3.28
+      },
+      {
+        "w": "unas",
+        "start": 3.344,
+        "end": 3.6
+      },
+      {
+        "w": "cuantas",
+        "start": 3.653,
+        "end": 4
+      },
+      {
+        "w": "fotocopiadoras",
+        "start": 4.04,
+        "end": 4.8
+      },
+      {
+        "w": "en",
+        "start": 4.827,
+        "end": 4.88
+      },
+      {
+        "w": "papelerías",
+        "start": 4.94,
+        "end": 5.6
+      },
+      {
+        "w": "y",
+        "start": 5.64,
+        "end": 5.68
+      },
+      {
+        "w": "colegios…",
+        "start": 5.747,
+        "end": 6.72
+      },
+      {
+        "w": "y",
+        "start": 6.76,
+        "end": 6.8
+      },
+      {
+        "w": "hoy,",
+        "start": 6.88,
+        "end": 7.2
+      },
+      {
+        "w": "le",
+        "start": 7.307,
+        "end": 7.52
+      },
+      {
+        "w": "prestamos",
+        "start": 7.573,
+        "end": 8
+      },
+      {
+        "w": "servicio",
+        "start": 8.053,
+        "end": 8.48
+      },
+      {
+        "w": "a",
+        "start": 8.52,
+        "end": 8.56
+      },
+      {
+        "w": "grandes",
+        "start": 8.63,
+        "end": 9.12
+      },
+      {
+        "w": "empresas",
+        "start": 9.173,
+        "end": 9.6
+      },
+      {
+        "w": "y",
+        "start": 9.68,
+        "end": 9.76
+      },
+      {
+        "w": "bancos.",
+        "start": 9.824,
+        "end": 10.4
+      },
+      {
+        "w": "No",
+        "start": 10.613,
+        "end": 11.04
+      },
+      {
+        "w": "somos",
+        "start": 11.1,
+        "end": 11.36
+      },
+      {
+        "w": "gigantes…",
+        "start": 11.42,
+        "end": 12.08
+      },
+      {
+        "w": "pero",
+        "start": 12.16,
+        "end": 12.48
+      },
+      {
+        "w": "seguimos",
+        "start": 12.512,
+        "end": 12.96
+      },
+      {
+        "w": "con",
+        "start": 13,
+        "end": 13.12
+      },
+      {
+        "w": "las",
+        "start": 13.2,
+        "end": 13.44
+      },
+      {
+        "w": "mismas",
+        "start": 13.52,
+        "end": 13.92
+      },
+      {
+        "w": "ganas",
+        "start": 14,
+        "end": 14.4
+      },
+      {
+        "w": "del",
+        "start": 14.46,
+        "end": 14.64
+      },
+      {
+        "w": "primer",
+        "start": 14.697,
+        "end": 15.04
+      },
+      {
+        "w": "día.",
+        "start": 15.14,
+        "end": 15.52
+      }
+    ],
+    [
+      {
+        "w": "Si",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "hoy",
+        "start": 0.12,
+        "end": 0.24
+      },
+      {
+        "w": "te",
+        "start": 0.267,
+        "end": 0.32
+      },
+      {
+        "w": "está",
+        "start": 0.368,
+        "end": 0.56
+      },
+      {
+        "w": "costando,",
+        "start": 0.624,
+        "end": 1.36
+      },
+      {
+        "w": "no",
+        "start": 1.44,
+        "end": 1.6
+      },
+      {
+        "w": "estás",
+        "start": 1.68,
+        "end": 2
+      },
+      {
+        "w": "solo:",
+        "start": 2.064,
+        "end": 2.88
+      },
+      {
+        "w": "todo",
+        "start": 2.944,
+        "end": 3.2
+      },
+      {
+        "w": "gran",
+        "start": 3.232,
+        "end": 3.36
+      },
+      {
+        "w": "negocio",
+        "start": 3.44,
+        "end": 4
+      },
+      {
+        "w": "empezó",
+        "start": 4.12,
+        "end": 4.8
+      },
+      {
+        "w": "pequeño.",
+        "start": 4.853,
+        "end": 5.44
+      },
+      {
+        "w": "¿Y",
+        "start": 5.64,
+        "end": 5.84
+      },
+      {
+        "w": "tú",
+        "start": 5.92,
+        "end": 6.08
+      },
+      {
+        "w": "cómo",
+        "start": 6.16,
+        "end": 6.48
+      },
+      {
+        "w": "empezaste",
+        "start": 6.52,
+        "end": 6.96
+      },
+      {
+        "w": "el",
+        "start": 6.987,
+        "end": 7.04
+      },
+      {
+        "w": "tuyo?",
+        "start": 7.08,
+        "end": 7.84
+      },
+      {
+        "w": "Cuéntanos",
+        "start": 7.867,
+        "end": 8.4
+      },
+      {
+        "w": "en",
+        "start": 8.507,
+        "end": 8.72
+      },
+      {
+        "w": "los",
+        "start": 8.76,
+        "end": 8.88
+      },
+      {
+        "w": "comentarios.",
+        "start": 8.953,
+        "end": 9.92
+      }
+    ],
+    [
+      {
+        "w": "EdayCopy",
+        "start": 0,
+        "end": 0.96
+      },
+      {
+        "w": "Digital.",
+        "start": 1.04,
+        "end": 1.68
+      },
+      {
+        "w": "Escríbenos",
+        "start": 1.84,
+        "end": 2.8
+      },
+      {
+        "w": "por",
+        "start": 2.86,
+        "end": 3.04
+      },
+      {
+        "w": "WhatsApp.",
+        "start": 3.111,
+        "end": 3.76
+      }
+    ]
   ],
-  [
-   {
-    "w": "Ya",
-    "start": 0,
-    "end": 0.08
-   },
-   {
-    "w": "en",
-    "start": 0.107,
-    "end": 0.16
-   },
-   {
-    "w": "Medellín,",
-    "start": 0.2,
-    "end": 0.88
-   },
-   {
-    "w": "empezaron",
-    "start": 0.933,
-    "end": 1.36
-   },
-   {
-    "w": "con",
-    "start": 1.4,
-    "end": 1.52
-   },
-   {
-    "w": "una",
-    "start": 1.56,
-    "end": 1.68
-   },
-   {
-    "w": "pequeña",
-    "start": 1.747,
-    "end": 2.24
-   },
-   {
-    "w": "fotocopiadora",
-    "start": 2.3,
-    "end": 3.12
-   },
-   {
-    "w": "en",
-    "start": 3.253,
-    "end": 3.52
-   },
-   {
-    "w": "un",
-    "start": 3.547,
-    "end": 3.6
-   },
-   {
-    "w": "colegio,",
-    "start": 3.68,
-    "end": 4.24
-   },
-   {
-    "w": "y",
-    "start": 4.36,
-    "end": 4.48
-   },
-   {
-    "w": "unas",
-    "start": 4.528,
-    "end": 4.72
-   },
-   {
-    "w": "pocas",
-    "start": 4.78,
-    "end": 5.04
-   },
-   {
-    "w": "máquinas",
-    "start": 5.093,
-    "end": 5.52
-   },
-   {
-    "w": "en",
-    "start": 5.573,
-    "end": 5.68
-   },
-   {
-    "w": "alquiler.",
-    "start": 5.733,
-    "end": 6.24
-   },
-   {
-    "w": "Los",
-    "start": 6.38,
-    "end": 6.8
-   },
-   {
-    "w": "clientes",
-    "start": 6.844,
-    "end": 7.2
-   },
-   {
-    "w": "pedían",
-    "start": 7.24,
-    "end": 7.6
-   },
-   {
-    "w": "que",
-    "start": 7.62,
-    "end": 7.68
-   },
-   {
-    "w": "fuera",
-    "start": 7.733,
-    "end": 8
-   },
-   {
-    "w": "Eduardo",
-    "start": 8.1,
-    "end": 8.8
-   },
-   {
-    "w": "quien",
-    "start": 8.827,
-    "end": 8.96
-   },
-   {
-    "w": "les",
-    "start": 9,
-    "end": 9.12
-   },
-   {
-    "w": "arreglara",
-    "start": 9.147,
-    "end": 9.6
-   },
-   {
-    "w": "la",
-    "start": 9.627,
-    "end": 9.68
-   },
-   {
-    "w": "máquina…",
-    "start": 9.733,
-    "end": 10.4
-   },
-   {
-    "w": "y",
-    "start": 10.44,
-    "end": 10.48
-   },
-   {
-    "w": "cada",
-    "start": 10.56,
-    "end": 10.88
-   },
-   {
-    "w": "cliente",
-    "start": 10.95,
-    "end": 11.44
-   },
-   {
-    "w": "traía",
-    "start": 11.54,
-    "end": 12.16
-   },
-   {
-    "w": "a",
-    "start": 12.32,
-    "end": 12.48
-   },
-   {
-    "w": "otro.",
-    "start": 12.56,
-    "end": 12.96
-   }
-  ],
-  [
-   {
-    "w": "Dayana",
-    "start": 0,
-    "end": 0.4
-   },
-   {
-    "w": "vendía",
-    "start": 0.448,
-    "end": 0.8
-   },
-   {
-    "w": "tóner",
-    "start": 0.88,
-    "end": 1.28
-   },
-   {
-    "w": "por",
-    "start": 1.3,
-    "end": 1.36
-   },
-   {
-    "w": "internet,",
-    "start": 1.422,
-    "end": 2.239
-   },
-   {
-    "w": "y",
-    "start": 2.24,
-    "end": 2.241
-   },
-   {
-    "w": "le",
-    "start": 2.293,
-    "end": 2.4
-   },
-   {
-    "w": "escribía",
-    "start": 2.44,
-    "end": 2.8
-   },
-   {
-    "w": "a",
-    "start": 2.84,
-    "end": 2.88
-   },
-   {
-    "w": "las",
-    "start": 2.92,
-    "end": 3.04
-   },
-   {
-    "w": "empresas,",
-    "start": 3.111,
-    "end": 3.84
-   },
-   {
-    "w": "una",
-    "start": 3.92,
-    "end": 4.16
-   },
-   {
-    "w": "por",
-    "start": 4.22,
-    "end": 4.4
-   },
-   {
-    "w": "una,",
-    "start": 4.46,
-    "end": 4.72
-   },
-   {
-    "w": "por",
-    "start": 4.74,
-    "end": 4.8
-   },
-   {
-    "w": "WhatsApp.",
-    "start": 4.853,
-    "end": 5.76
-   },
-   {
-    "w": "Solo",
-    "start": 5.792,
-    "end": 5.92
-   },
-   {
-    "w": "con",
-    "start": 5.98,
-    "end": 6.16
-   },
-   {
-    "w": "ganas",
-    "start": 6.22,
-    "end": 6.8
-   },
-   {
-    "w": "y",
-    "start": 6.84,
-    "end": 6.88
-   },
-   {
-    "w": "constancia.",
-    "start": 6.947,
-    "end": 7.84
-   }
-  ],
-  [
-   {
-    "w": "¿Y",
-    "start": 0,
-    "end": 0.16
-   },
-   {
-    "w": "el",
-    "start": 0.187,
-    "end": 0.24
-   },
-   {
-    "w": "nombre?",
-    "start": 0.297,
-    "end": 1.12
-   },
-   {
-    "w": "Eday",
-    "start": 1.2,
-    "end": 1.52
-   },
-   {
-    "w": "es",
-    "start": 1.653,
-    "end": 1.92
-   },
-   {
-    "w": "Eduardo",
-    "start": 2,
-    "end": 2.56
-   },
-   {
-    "w": "y",
-    "start": 2.72,
-    "end": 2.88
-   },
-   {
-    "w": "Dayana.",
-    "start": 2.94,
-    "end": 3.44
-   },
-   {
-    "w": "El",
-    "start": 3.653,
-    "end": 4.08
-   },
-   {
-    "w": "azul,",
-    "start": 4.133,
-    "end": 4.64
-   },
-   {
-    "w": "su",
-    "start": 4.693,
-    "end": 4.8
-   },
-   {
-    "w": "color",
-    "start": 4.867,
-    "end": 5.2
-   },
-   {
-    "w": "favorito.",
-    "start": 5.267,
-    "end": 5.92
-   },
-   {
-    "w": "Y",
-    "start": 6.12,
-    "end": 6.32
-   },
-   {
-    "w": "Digital,",
-    "start": 6.38,
-    "end": 7.04
-   },
-   {
-    "w": "porque",
-    "start": 7.074,
-    "end": 7.28
-   },
-   {
-    "w": "en",
-    "start": 7.307,
-    "end": 7.36
-   },
-   {
-    "w": "esa",
-    "start": 7.42,
-    "end": 7.6
-   },
-   {
-    "w": "época",
-    "start": 7.68,
-    "end": 8.08
-   },
-   {
-    "w": "ella",
-    "start": 8.176,
-    "end": 8.56
-   },
-   {
-    "w": "digitalizaba",
-    "start": 8.62,
-    "end": 9.36
-   },
-   {
-    "w": "documentos.",
-    "start": 9.425,
-    "end": 10.24
-   }
-  ],
-  [
-   {
-    "w": "En",
-    "start": 0,
-    "end": 0.08
-   },
-   {
-    "w": "octubre",
-    "start": 0.14,
-    "end": 0.56
-   },
-   {
-    "w": "de",
-    "start": 0.587,
-    "end": 0.64
-   },
-   {
-    "w": "2019",
-    "start": 0.7,
-    "end": 1.6
-   },
-   {
-    "w": "la",
-    "start": 1.76,
-    "end": 2.08
-   },
-   {
-    "w": "registraron",
-    "start": 2.13,
-    "end": 2.72
-   },
-   {
-    "w": "en",
-    "start": 2.747,
-    "end": 2.8
-   },
-   {
-    "w": "la",
-    "start": 2.827,
-    "end": 2.88
-   },
-   {
-    "w": "Cámara",
-    "start": 2.96,
-    "end": 3.28
-   },
-   {
-    "w": "de",
-    "start": 3.307,
-    "end": 3.36
-   },
-   {
-    "w": "Comercio.",
-    "start": 3.42,
-    "end": 4.08
-   },
-   {
-    "w": "Luego",
-    "start": 4.28,
-    "end": 4.8
-   },
-   {
-    "w": "la",
-    "start": 4.907,
-    "end": 5.12
-   },
-   {
-    "w": "pandemia",
-    "start": 5.168,
-    "end": 5.68
-   },
-   {
-    "w": "cerró",
-    "start": 5.744,
-    "end": 6.08
-   },
-   {
-    "w": "los",
-    "start": 6.12,
-    "end": 6.24
-   },
-   {
-    "w": "colegios…",
-    "start": 6.293,
-    "end": 7.2
-   },
-   {
-    "w": "y",
-    "start": 7.24,
-    "end": 7.28
-   },
-   {
-    "w": "con",
-    "start": 7.34,
-    "end": 7.52
-   },
-   {
-    "w": "ellos,",
-    "start": 7.587,
-    "end": 8
-   },
-   {
-    "w": "el",
-    "start": 8.053,
-    "end": 8.16
-   },
-   {
-    "w": "negocio",
-    "start": 8.23,
-    "end": 8.72
-   },
-   {
-    "w": "de",
-    "start": 8.747,
-    "end": 8.8
-   },
-   {
-    "w": "copias.",
-    "start": 8.86,
-    "end": 9.44
-   },
-   {
-    "w": "Pero",
-    "start": 9.536,
-    "end": 9.92
-   },
-   {
-    "w": "no",
-    "start": 10,
-    "end": 10.16
-   },
-   {
-    "w": "se",
-    "start": 10.213,
-    "end": 10.32
-   },
-   {
-    "w": "rindieron.",
-    "start": 10.36,
-    "end": 11.04
-   }
-  ],
-  [
-   {
-    "w": "Paso",
-    "start": 0,
-    "end": 0.48
-   },
-   {
-    "w": "a",
-    "start": 0.6,
-    "end": 0.72
-   },
-   {
-    "w": "paso:",
-    "start": 0.816,
-    "end": 1.68
-   },
-   {
-    "w": "primero",
-    "start": 1.72,
-    "end": 2
-   },
-   {
-    "w": "un",
-    "start": 2.027,
-    "end": 2.08
-   },
-   {
-    "w": "fax",
-    "start": 2.16,
-    "end": 2.4
-   },
-   {
-    "w": "prestado,",
-    "start": 2.453,
-    "end": 3.28
-   },
-   {
-    "w": "luego",
-    "start": 3.36,
-    "end": 3.76
-   },
-   {
-    "w": "un",
-    "start": 3.84,
-    "end": 4
-   },
-   {
-    "w": "colegio,",
-    "start": 4.067,
-    "end": 4.88
-   },
-   {
-    "w": "luego",
-    "start": 4.933,
-    "end": 5.2
-   },
-   {
-    "w": "las",
-    "start": 5.24,
-    "end": 5.36
-   },
-   {
-    "w": "empresas.",
-    "start": 5.44,
-    "end": 6.4
-   },
-   {
-    "w": "Hoy,",
-    "start": 6.48,
-    "end": 6.721
-   },
-   {
-    "w": "todos",
-    "start": 6.827,
-    "end": 7.36
-   },
-   {
-    "w": "los",
-    "start": 7.42,
-    "end": 7.6
-   },
-   {
-    "w": "días",
-    "start": 7.664,
-    "end": 7.92
-   },
-   {
-    "w": "algo",
-    "start": 8.016,
-    "end": 8.4
-   },
-   {
-    "w": "se",
-    "start": 8.453,
-    "end": 8.56
-   },
-   {
-    "w": "vende",
-    "start": 8.6,
-    "end": 8.96
-   },
-   {
-    "w": "y",
-    "start": 9.08,
-    "end": 9.2
-   },
-   {
-    "w": "algo",
-    "start": 9.264,
-    "end": 9.52
-   },
-   {
-    "w": "se",
-    "start": 9.573,
-    "end": 9.68
-   },
-   {
-    "w": "repara.",
-    "start": 9.733,
-    "end": 10.16
-   },
-   {
-    "w": "No",
-    "start": 10.373,
-    "end": 10.8
-   },
-   {
-    "w": "somos",
-    "start": 10.86,
-    "end": 11.2
-   },
-   {
-    "w": "gigantes…",
-    "start": 11.24,
-    "end": 12.16
-   },
-   {
-    "w": "pero",
-    "start": 12.192,
-    "end": 12.32
-   },
-   {
-    "w": "seguimos",
-    "start": 12.368,
-    "end": 12.88
-   },
-   {
-    "w": "con",
-    "start": 12.94,
-    "end": 13.12
-   },
-   {
-    "w": "las",
-    "start": 13.16,
-    "end": 13.28
-   },
-   {
-    "w": "mismas",
-    "start": 13.36,
-    "end": 13.76
-   },
-   {
-    "w": "ganas",
-    "start": 13.82,
-    "end": 14.24
-   },
-   {
-    "w": "del",
-    "start": 14.32,
-    "end": 14.56
-   },
-   {
-    "w": "primer",
-    "start": 14.617,
-    "end": 14.96
-   },
-   {
-    "w": "día.",
-    "start": 15.06,
-    "end": 15.44
-   }
-  ],
-  [
-   {
-    "w": "Si",
-    "start": 0,
-    "end": 0.08
-   },
-   {
-    "w": "hoy",
-    "start": 0.12,
-    "end": 0.24
-   },
-   {
-    "w": "te",
-    "start": 0.267,
-    "end": 0.32
-   },
-   {
-    "w": "está",
-    "start": 0.368,
-    "end": 0.56
-   },
-   {
-    "w": "costando,",
-    "start": 0.624,
-    "end": 1.36
-   },
-   {
-    "w": "no",
-    "start": 1.44,
-    "end": 1.6
-   },
-   {
-    "w": "estás",
-    "start": 1.68,
-    "end": 2
-   },
-   {
-    "w": "solo:",
-    "start": 2.064,
-    "end": 2.88
-   },
-   {
-    "w": "todo",
-    "start": 2.944,
-    "end": 3.2
-   },
-   {
-    "w": "gran",
-    "start": 3.232,
-    "end": 3.36
-   },
-   {
-    "w": "negocio",
-    "start": 3.44,
-    "end": 4
-   },
-   {
-    "w": "empezó",
-    "start": 4.12,
-    "end": 4.8
-   },
-   {
-    "w": "pequeño.",
-    "start": 4.853,
-    "end": 5.44
-   },
-   {
-    "w": "¿Y",
-    "start": 5.64,
-    "end": 5.84
-   },
-   {
-    "w": "tú",
-    "start": 5.92,
-    "end": 6.08
-   },
-   {
-    "w": "cómo",
-    "start": 6.16,
-    "end": 6.48
-   },
-   {
-    "w": "empezaste",
-    "start": 6.52,
-    "end": 6.96
-   },
-   {
-    "w": "el",
-    "start": 6.987,
-    "end": 7.04
-   },
-   {
-    "w": "tuyo?",
-    "start": 7.08,
-    "end": 7.84
-   },
-   {
-    "w": "Cuéntanos",
-    "start": 7.867,
-    "end": 8.4
-   },
-   {
-    "w": "en",
-    "start": 8.507,
-    "end": 8.72
-   },
-   {
-    "w": "los",
-    "start": 8.76,
-    "end": 8.88
-   },
-   {
-    "w": "comentarios.",
-    "start": 8.953,
-    "end": 9.92
-   }
-  ],
-  [
-   {
-    "w": "EdayCopy",
-    "start": 0,
-    "end": 0.96
-   },
-   {
-    "w": "Digital.",
-    "start": 1.04,
-    "end": 1.68
-   },
-   {
-    "w": "Escríbenos",
-    "start": 1.84,
-    "end": 2.8
-   },
-   {
-    "w": "por",
-    "start": 2.86,
-    "end": 3.04
-   },
-   {
-    "w": "WhatsApp.",
-    "start": 3.111,
-    "end": 3.76
-   }
-  ]
- ],
- "voiceId": "uCQe5kObQIjtylU0HL3m"
+  "voiceId": "uCQe5kObQIjtylU0HL3m"
 }

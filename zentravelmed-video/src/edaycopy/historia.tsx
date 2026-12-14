@@ -39,15 +39,20 @@ const Era: React.FC<{ t: string; a?: number }> = ({ t, a = 0 }) => <Chip text={t
 // ---------- 0 · Hook ----------
 const Gancho: React.FC = () => {
   const f = useCurrentFrame();
-  const g = interpolate(f, [at(0, "esta"), at(0, "ti") + 10], [0.35, 1], { ...clamp, easing: Easing.out(Easing.cubic) });
+  const g = interpolate(f, [at(0, "casi") - 4, at(0, "nada") + 14], [0.3, 1], { ...clamp, easing: Easing.out(Easing.cubic) });
   return (
-    <Dark tint="#2A2416">
-      <Center top={300} style={{ ...big(84), scale: String(pop(f, 0, 12)) }}>¿empezando tu negocio</Center>
-      <Center top={410} style={{ ...big(96, CMYK.y), scale: String(pop(f, at(0, "casi") - 4, 12)) }}>con casi nada?</Center>
-      <div style={{ position: "absolute", left: 540, top: 1000, translate: "-50% -50%", fontSize: 420, scale: String(g * pop(f, 4, 12)) }}>🌱</div>
-      <div style={{ position: "absolute", left: 340, right: 340, top: 1200, height: 30, borderRadius: "50%", background: "#5A3A1A", opacity: pop(f, 4, 10) }} />
-      <Center top={1290} style={{ ...big(70), opacity: pop(f, at(0, "esta"), 10) }}>esta historia es para ti 👇</Center>
-    </Dark>
+    <AbsoluteFill style={{ background: SEPIA }}>
+      <Center top={250} style={{ ...label(64, "#7A2E12"), letterSpacing: 8, scale: String(pop(f, 0, 10)) }}>ASÍ EMPEZÓ</Center>
+      <div style={{ position: "absolute", left: 0, right: 0, top: 360, display: "flex", justifyContent: "center", scale: String(pop(f, at(0, "edaycopy") - 4, 14)) }}>
+        <div style={{ background: "#FFFFFF", borderRadius: 44, padding: "28px 44px", boxShadow: "0 20px 40px rgba(60,35,10,0.3)" }}>
+          <EdayLogo width={460} />
+        </div>
+      </div>
+      <Center top={830} style={{ ...big(90, INK), opacity: pop(f, at(0, "casi") - 4, 10) }}>…con casi nada</Center>
+      <div style={{ position: "absolute", left: 540, top: 1130, translate: "-50% -50%", fontSize: 300, scale: String(g * pop(f, at(0, "casi") - 6, 12)) }}>🌱</div>
+      <div style={{ position: "absolute", left: 380, right: 380, top: 1270, height: 26, borderRadius: "50%", background: "#5A3A1A", opacity: pop(f, at(0, "casi") - 6, 10) }} />
+      <Grano />
+    </AbsoluteFill>
   );
 };
 
@@ -128,17 +133,18 @@ const Clientes: React.FC = () => {
 const T2 = startsAt(2, ["los"])[1];
 const Colegio: React.FC = () => {
   const f = useCurrentFrame();
-  const aAlq = at(2, "pocas");
+  const aP = at(2, "papelerías");
+  const aC = at(2, "colegios");
   return (
     <AbsoluteFill style={{ background: WARM }}>
       <Chip text="📍 Medellín" x={540} y={260} a={0} bg={CMYK.y} size={64} />
-      <Emoji e="🏫" x={540} y={720} size={380} a={at(2, "colegio") - 8} />
-      <Emoji e="🖨️" x={700} y={880} size={150} a={at(2, "fotocopiadora") - 4} />
-      <Center top={420} style={{ ...big(62, INK), opacity: pop(f, at(2, "pequeña") - 2, 8) }}>una pequeña fotocopiadora</Center>
-      {[0, 1, 2].map((k) => (
-        <Emoji key={k} e="🖨️" x={300 + k * 240} y={1160} size={130} a={aAlq + k * 5} />
-      ))}
-      <Chip text="unas pocas en alquiler" x={540} y={1320} a={at(2, "alquiler") - 2} bg={INK} fg="#FFFFFF" size={48} />
+      <Center top={400} style={{ ...big(66, INK), opacity: pop(f, at(2, "cuantas") - 2, 8) }}>unas cuantas fotocopiadoras</Center>
+      <Emoji e="🏪" x={300} y={760} size={280} a={aP - 4} />
+      <Emoji e="🖨️" x={410} y={890} size={120} a={aP + 2} />
+      <Center top={950} style={{ left: 60, right: 540, ...label(52, INK), opacity: pop(f, aP, 8) }}>papelerías</Center>
+      <Emoji e="🏫" x={780} y={760} size={280} a={aC - 4} />
+      <Emoji e="🖨️" x={890} y={890} size={120} a={aC + 2} />
+      <Center top={950} style={{ left: 540, right: 60, ...label(52, INK), opacity: pop(f, aC, 8) }}>colegios</Center>
     </AbsoluteFill>
   );
 };
@@ -280,8 +286,8 @@ const NoRindieron: React.FC = () => (
 const T6 = startsAt(6, ["hoy", "no"]);
 const ESCALONES = [
   { e: "📠", t: "fax prestado", w: "fax" },
-  { e: "🏫", t: "colegio", w: "colegio" },
-  { e: "🏢", t: "empresas", w: "empresas" },
+  { e: "🏪", t: "papelerías", w: "papelerías" },
+  { e: "🏫", t: "colegios", w: "colegios" },
 ];
 const Escalera: React.FC = () => {
   const f = useCurrentFrame();
@@ -304,13 +310,15 @@ const Escalera: React.FC = () => {
   );
 };
 const Hoy: React.FC = () => {
+  const f = useCurrentFrame();
   const t0 = T6[1];
   return (
     <AbsoluteFill>
       <Escena env="azul" person={{ ...OWNER, anim: "wave" }} />
-      <Chip text="HOY · todos los días" x={540} y={260} a={0} bg={INK} fg="#FFFFFF" size={54} />
-      <Chip text="✅ algo se vende" x={540} y={400} a={at(6, "vende", t0) - 2} bg={GREEN} fg="#FFFFFF" size={56} />
-      <Chip text="🔧 algo se repara" x={540} y={520} a={at(6, "repara", t0) - 2} bg={CMYK.y} size={56} />
+      <Text3D text="HOY" y={160} size={150} color="#FFFFFF" side="#0A2A66" at={0} enter="drop" />
+      <Chip text="🏢 grandes empresas" x={540} y={430} a={at(6, "grandes", t0) - 2} bg={GREEN} fg="#FFFFFF" size={60} />
+      <Chip text="🏦 y bancos" x={540} y={560} a={at(6, "bancos", t0) - 2} bg={CMYK.y} size={60} />
+      <Chip text="les prestamos servicio ✓" x={540} y={330} a={at(6, "servicio", t0) - 2} bg={INK} fg="#FFFFFF" size={40} />
     </AbsoluteFill>
   );
 };
@@ -404,7 +412,8 @@ export const HISTORIA_CUES: Cue[] = [
   { t: wt(1, "empresas"), type: "paper", from: "papel" },
   { t: wt(1, "clientes"), type: "pop" },
   { t: wt(2, "medellín"), type: "pop" },
-  { t: wt(2, "alquiler"), type: "pop" },
+  { t: wt(2, "papelerías"), type: "pop" },
+  { t: wt(2, "colegios"), type: "pop" },
   { t: wt(2, "cada"), type: "pop" },
   { t: wt(3, "escribía"), type: "key", from: "teclas" },
   { t: wt(3, "whatsapp"), type: "chime", from: "whatsapp" },
@@ -415,10 +424,11 @@ export const HISTORIA_CUES: Cue[] = [
   { t: wt(5, "cerró"), type: "hit" },
   { t: wt(5, "rindieron") - 0.2, type: "hit" },
   { t: wt(6, "fax"), type: "pop" },
-  { t: wt(6, "colegio"), type: "pop" },
+  { t: wt(6, "papelerías"), type: "pop" },
+  { t: wt(6, "colegios"), type: "pop" },
+  { t: wt(6, "hoy"), type: "hit" },
   { t: wt(6, "empresas"), type: "pop" },
-  { t: wt(6, "vende"), type: "x_monedas", from: "monedas" },
-  { t: wt(6, "repara"), type: "x_llave", from: "llave" },
+  { t: wt(6, "bancos"), type: "x_monedas", from: "monedas" },
   { t: wt(6, "ganas"), type: "riser" },
   { t: wt(7, "no"), type: "pop" },
   { t: wt(7, "pequeño"), type: "pop" },
@@ -432,11 +442,12 @@ export const EdayHistoria = { total: Base.total, Component: Base.Component };
 export const MiniEdayHistoria: React.FC = () => (
   <AbsoluteFill style={{ background: WARM }}>
     <Center top={170} style={{ ...label(60, "#7A2E12"), letterSpacing: 6 }}>NUESTRA HISTORIA</Center>
-    <Center top={270} style={big(120, INK)}>empezamos con</Center>
-    <Center top={420} style={big(120, "#C2410C")}>un fax prestado</Center>
+    <Center top={270} style={big(96, INK)}>de un fax prestado</Center>
+    <Center top={400} style={big(84, "#C2410C")}>a grandes empresas</Center>
+    <Center top={510} style={big(84, "#C2410C")}>y bancos</Center>
     <div style={{ position: "absolute", left: 270, top: 1000, translate: "-50% -50%", fontSize: 260 }}>📠</div>
     <div style={{ position: "absolute", left: 540, top: 1000, translate: "-50% -50%", ...big(120, INK) }}>➜</div>
-    <div style={{ position: "absolute", left: 810, top: 960, translate: "-50% -50%", fontSize: 360 }}>🌳</div>
+    <div style={{ position: "absolute", left: 810, top: 960, translate: "-50% -50%", fontSize: 320 }}>🏦</div>
     <Center top={1300} style={big(80, INK)}>así creció EdayCopy</Center>
     <div style={{ position: "absolute", left: 0, right: 0, top: 1520, display: "flex", justifyContent: "center" }}>
       <div style={{ background: "#FFFFFF", borderRadius: 40, padding: "24px 40px", boxShadow: "0 20px 40px rgba(0,0,0,0.2)" }}>
