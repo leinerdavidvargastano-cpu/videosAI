@@ -430,3 +430,12 @@ Detalle de cada repo y su revisión en [recursos.md](recursos.md#3d-física-y-ef
 - **Números que cambian mucho:** las cifras de escritorio de StatCounter de 2026 saltan de un mes a otro, así que se dijo «la mayoría» sin porcentaje. Solo se dieron números estables: 500 de 500 supercomputadores y casi 9 de cada 10 páginas web.
 - **Mapa `pantalla` con frases que se cruzan:** «ce ele ese,» quedó como «ce ls,» porque la frase «ele ese» se aplicó primero. «clir.» y «Línus Tórvalds,» no se mapearon. Se corrigieron a mano en `boca-*.json` y `voiceover-*.json`; una palabra vacía `""` sirve para borrar una. Los subtítulos filtran las palabras vacías.
 - **Duración:** 3.018 caracteres a velocidad 1,25 dieron 3:04 de voz. Es el más largo de la serie: para el próximo, no pasar de unos 2.600 caracteres.
+
+## El muro que se abrió por un error: caída del Muro de Berlín (Zen Travel, pedido del usuario, 2026-12-14)
+
+- **Segundo video de historia con la misma receta** que la Primera Guerra (`muroBerlin.tsx` copia Archivo, Ancha, Maquina, Titulo, Sello y Marca). Para no repetir el look, el pasado va con tinte frío azul gris en vez de sepia: cambia todo el ambiente con una sola capa.
+- **Mapas de 1960 y 1994** de historical-basemaps: traen «West Germany», «East Germany» y «Germany», pero **no Berlín Occidental**. Lo dibujé como un anillo aproximado de unos 20 puntos lon/lat (frontera real del muro: Bornholmer, Bernauer, Reichstag, Checkpoint Charlie, Treptow, Rudow, Potsdam…) y lo dije en el crédito («trazo aproximado»). A escala 50.000–90.000 los polígonos del país cubren toda la pantalla y sirven de fondo.
+- **Mostrar cada idea** (regla del 13-12): la fuga es un contador con muñequitos que cruzan de rojo a azul; «familias separadas por una calle» es una calle dibujada con una cerca que cae con rebote; la apertura es una talanquera que se levanta; los martillazos son la foto real que tiembla y suelta trocitos; «hoy se cruza a pie» es un antes/después con cortina.
+- **Marcas de corte**: «el» y «y» aparecen muchas veces; usa palabras únicas («vocero», «tramo», «soldados») o una que solo aparezca después de la marca anterior.
+- **Subtítulos**: todo texto por debajo de ~y 1250 choca con la caja de subtítulos (contadores, frases en máquina). Revisar la vista previa a escala 0.4 antes del render final lo detectó a tiempo.
+- **Datos con matiz**: los 155 km son el muro de concreto, no el alambre de la primera noche; dos periodistas dicen haber hecho la pregunta a Schabowski, así que no se nombra a ninguno.

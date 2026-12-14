@@ -1,0 +1,72 @@
+{
+  "nota": "Zen Travel Medellín · El muro que se abrió por un error: la caída del Muro de Berlín (pedido del usuario 2026-12-14: «otro video de historia similar» al de la Primera Guerra Mundial). Documental con fotos de archivo y mapas animados. Ejecuta: npm run voz -- --video zen-muro-berlin",
+  "voz": "yfUfwZTRubVrsUZWqzwp",
+  "voz_nombre": "Lina - Colombian Warm & Confident (voz fija de Zen Travel Medellín)",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pantalla": {
+    "Sen": "Zen",
+    "Trável": "Travel",
+    "Guénter": "Günter",
+    "Schabóvski": "Schabowski",
+    "Bornjólmer": "Bornholmer",
+    "veintiocho": "28",
+    "trece": "13",
+    "nueve": "9",
+    "tres": "3",
+    "mil novecientos cuarenta y nueve": "1949",
+    "mil novecientos sesenta y uno": "1961",
+    "mil novecientos ochenta y nueve": "1989",
+    "mil novecientos noventa": "1990",
+    "dos millones setecientas mil": "2,7 millones de",
+    "ciento cincuenta y cinco": "155",
+    "ciento cuarenta": "140",
+    "veintiún": "21"
+  },
+  "verificacion": "Comprobado el 2026-12-14 (links en GUION-ZEN-MURO-BERLIN.md). Alemania dividida tras 1945: República Federal (oeste) y República Democrática Alemana (este, comunista) desde 1949; Berlín, dentro de la RDA, dividido en sectores. Unos 2,7 millones de personas dejaron la RDA y Berlín Oriental entre 1949 y 1961 (berlin.de; German History in Documents). Madrugada del domingo 13 de agosto de 1961: tropas de la RDA cierran la frontera con alambre de púas, luego reemplazado por bloques y losas de concreto (berlin.de; Gobierno federal). Longitud total del muro alrededor de Berlín Occidental: unos 155 km (Gobierno federal). Al menos 140 personas murieron en el Muro entre 1961 y 1989 (Fundación Muro de Berlín / ZZF Potsdam). 9-11-1989: Günter Schabowski anuncia la nueva regla de viajes; preguntado desde cuándo, responde «sofort, unverzüglich» (de inmediato, sin demora); la noticia tenía embargo hasta las 4:00 del 10 de noviembre y la regla era con solicitud (bpb; Gobierno federal). Esa noche los guardias del paso de la calle Bornholmer dejan pasar a la gente (berlin.de). Reunificación: 3 de octubre de 1990. East Side Gallery: tramo más largo que queda (~1,3 km), pintado en 1990 por 118 artistas de 21 países (berlin.de; Wikipedia).",
+  "escenas": [
+    {
+      "pieza": "Gancho",
+      "texto": "Un muro partió una ciudad en dos durante veintiocho años… y se abrió por culpa de una respuesta equivocada. ¿Cómo pasó eso?"
+    },
+    {
+      "pieza": "Dividida",
+      "texto": "Después de la Segunda Guerra Mundial, Alemania quedó partida en dos: al oeste, la República Federal; al este, la República Democrática, comunista. Y Berlín, dentro del este, también quedó dividida."
+    },
+    {
+      "pieza": "La fuga",
+      "texto": "Entre mil novecientos cuarenta y nueve y mil novecientos sesenta y uno, unas dos millones setecientas mil personas se fueron del este al oeste, muchas por Berlín."
+    },
+    {
+      "pieza": "La noche",
+      "texto": "En la madrugada del trece de agosto de mil novecientos sesenta y uno, soldados del este cerraron la frontera con alambre de púas. Al despertar, familias enteras quedaron separadas por una calle."
+    },
+    {
+      "pieza": "El muro",
+      "texto": "El alambre se volvió concreto: unos ciento cincuenta y cinco kilómetros de muro, con torres de vigilancia. Al menos ciento cuarenta personas murieron allí."
+    },
+    {
+      "pieza": "El error",
+      "texto": "Hasta que, el nueve de noviembre de mil novecientos ochenta y nueve, el vocero Guénter Schabóvski anunció nuevas reglas para viajar. Un periodista preguntó: ¿desde cuándo? Él revisó sus papeles y dijo: de inmediato, sin demora. Pero eso no debía salir hasta la mañana siguiente."
+    },
+    {
+      "pieza": "Esa noche",
+      "texto": "Miles corrieron a la frontera. En la calle Bornjólmer, los guardias no aguantaron más y abrieron. Esa noche la gente se subió al muro, y en los días siguientes lo rompió a martillazos."
+    },
+    {
+      "pieza": "Un solo país",
+      "texto": "Menos de un año después, el tres de octubre de mil novecientos noventa, Alemania volvió a ser un solo país."
+    },
+    {
+      "pieza": "Hoy",
+      "texto": "Hoy caminas por donde estuvo el muro: el tramo más largo que queda lo pintaron artistas de veintiún países, y la Puerta de Brandeburgo, antes cerrada, se cruza a pie."
+    },
+    {
+      "pieza": "Cierre",
+      "texto": "¿Te imaginas despertar con un muro frente a tu casa? Cuéntanos. Y si quieres conocer Berlín, en Sen Trável Medellín te cotiza una persona, como tú lo deseas."
+    }
+  ]
+}

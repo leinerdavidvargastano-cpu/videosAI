@@ -1,0 +1,1367 @@
+{
+  "seconds": [
+    8,
+    12.8,
+    8.96,
+    11.36,
+    9.2,
+    20.08,
+    12.08,
+    6.48,
+    9.92,
+    9.12
+  ],
+  "words": [
+    [
+      {
+        "w": "Un",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "muro",
+        "start": 0.12,
+        "end": 0.4
+      },
+      {
+        "w": "partió",
+        "start": 0.448,
+        "end": 0.72
+      },
+      {
+        "w": "una",
+        "start": 0.76,
+        "end": 0.88
+      },
+      {
+        "w": "ciudad",
+        "start": 0.937,
+        "end": 1.28
+      },
+      {
+        "w": "en",
+        "start": 1.307,
+        "end": 1.36
+      },
+      {
+        "w": "dos",
+        "start": 1.44,
+        "end": 1.68
+      },
+      {
+        "w": "durante",
+        "start": 1.72,
+        "end": 2
+      },
+      {
+        "w": "28",
+        "start": 2.053,
+        "end": 2.56
+      },
+      {
+        "w": "años…",
+        "start": 2.656,
+        "end": 3.6
+      },
+      {
+        "w": "y",
+        "start": 3.64,
+        "end": 3.68
+      },
+      {
+        "w": "se",
+        "start": 3.733,
+        "end": 3.84
+      },
+      {
+        "w": "abrió",
+        "start": 3.867,
+        "end": 4.16
+      },
+      {
+        "w": "por",
+        "start": 4.22,
+        "end": 4.4
+      },
+      {
+        "w": "culpa",
+        "start": 4.453,
+        "end": 4.72
+      },
+      {
+        "w": "de",
+        "start": 4.747,
+        "end": 4.8
+      },
+      {
+        "w": "una",
+        "start": 4.84,
+        "end": 4.96
+      },
+      {
+        "w": "respuesta",
+        "start": 5.016,
+        "end": 5.52
+      },
+      {
+        "w": "equivocada.",
+        "start": 5.56,
+        "end": 6.16
+      },
+      {
+        "w": "¿Cómo",
+        "start": 6.6,
+        "end": 7.2
+      },
+      {
+        "w": "pasó",
+        "start": 7.28,
+        "end": 7.52
+      },
+      {
+        "w": "eso?",
+        "start": 7.6,
+        "end": 8
+      }
+    ],
+    [
+      {
+        "w": "Después",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "w": "de",
+        "start": 0.427,
+        "end": 0.48
+      },
+      {
+        "w": "la",
+        "start": 0.507,
+        "end": 0.56
+      },
+      {
+        "w": "Segunda",
+        "start": 0.62,
+        "end": 0.96
+      },
+      {
+        "w": "Guerra",
+        "start": 1.013,
+        "end": 1.2
+      },
+      {
+        "w": "Mundial,",
+        "start": 1.248,
+        "end": 2
+      },
+      {
+        "w": "Alemania",
+        "start": 2.06,
+        "end": 2.56
+      },
+      {
+        "w": "quedó",
+        "start": 2.592,
+        "end": 2.8
+      },
+      {
+        "w": "partida",
+        "start": 2.85,
+        "end": 3.2
+      },
+      {
+        "w": "en",
+        "start": 3.227,
+        "end": 3.28
+      },
+      {
+        "w": "dos:",
+        "start": 3.36,
+        "end": 4
+      },
+      {
+        "w": "al",
+        "start": 4.053,
+        "end": 4.16
+      },
+      {
+        "w": "oeste,",
+        "start": 4.2,
+        "end": 4.8
+      },
+      {
+        "w": "la",
+        "start": 4.827,
+        "end": 4.88
+      },
+      {
+        "w": "República",
+        "start": 4.96,
+        "end": 5.44
+      },
+      {
+        "w": "Federal;",
+        "start": 5.51,
+        "end": 6.32
+      },
+      {
+        "w": "al",
+        "start": 6.373,
+        "end": 6.48
+      },
+      {
+        "w": "este,",
+        "start": 6.544,
+        "end": 6.88
+      },
+      {
+        "w": "la",
+        "start": 7.013,
+        "end": 7.28
+      },
+      {
+        "w": "República",
+        "start": 7.34,
+        "end": 7.84
+      },
+      {
+        "w": "Democrática,",
+        "start": 7.897,
+        "end": 8.76
+      },
+      {
+        "w": "comunista.",
+        "start": 8.793,
+        "end": 9.36
+      },
+      {
+        "w": "Y",
+        "start": 9.6,
+        "end": 9.84
+      },
+      {
+        "w": "Berlín,",
+        "start": 9.88,
+        "end": 10.48
+      },
+      {
+        "w": "dentro",
+        "start": 10.526,
+        "end": 10.8
+      },
+      {
+        "w": "del",
+        "start": 10.84,
+        "end": 10.96
+      },
+      {
+        "w": "este,",
+        "start": 11.024,
+        "end": 11.52
+      },
+      {
+        "w": "también",
+        "start": 11.57,
+        "end": 11.92
+      },
+      {
+        "w": "quedó",
+        "start": 11.968,
+        "end": 12.24
+      },
+      {
+        "w": "dividida.",
+        "start": 12.28,
+        "end": 12.8
+      }
+    ],
+    [
+      {
+        "w": "Entre",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "w": "1949",
+        "start": 0.28,
+        "end": 1.6
+      },
+      {
+        "w": "y",
+        "start": 1.72,
+        "end": 1.84
+      },
+      {
+        "w": "1961,",
+        "start": 1.86,
+        "end": 3.44
+      },
+      {
+        "w": "unas",
+        "start": 3.552,
+        "end": 4
+      },
+      {
+        "w": "2,7 millones de",
+        "start": 4.04,
+        "end": 5.36
+      },
+      {
+        "w": "personas",
+        "start": 5.422,
+        "end": 5.92
+      },
+      {
+        "w": "se",
+        "start": 5.973,
+        "end": 6.08
+      },
+      {
+        "w": "fueron",
+        "start": 6.126,
+        "end": 6.4
+      },
+      {
+        "w": "del",
+        "start": 6.44,
+        "end": 6.56
+      },
+      {
+        "w": "este",
+        "start": 6.608,
+        "end": 6.8
+      },
+      {
+        "w": "al",
+        "start": 6.853,
+        "end": 6.96
+      },
+      {
+        "w": "oeste,",
+        "start": 7,
+        "end": 7.84
+      },
+      {
+        "w": "muchas",
+        "start": 7.886,
+        "end": 8.16
+      },
+      {
+        "w": "por",
+        "start": 8.22,
+        "end": 8.4
+      },
+      {
+        "w": "Berlín.",
+        "start": 8.44,
+        "end": 8.96
+      }
+    ],
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "la",
+        "start": 0.107,
+        "end": 0.16
+      },
+      {
+        "w": "madrugada",
+        "start": 0.22,
+        "end": 0.72
+      },
+      {
+        "w": "del",
+        "start": 0.76,
+        "end": 0.88
+      },
+      {
+        "w": "13",
+        "start": 0.94,
+        "end": 1.2
+      },
+      {
+        "w": "de",
+        "start": 1.253,
+        "end": 1.36
+      },
+      {
+        "w": "agosto",
+        "start": 1.406,
+        "end": 1.68
+      },
+      {
+        "w": "de",
+        "start": 1.733,
+        "end": 1.84
+      },
+      {
+        "w": "1961,",
+        "start": 1.88,
+        "end": 3.6
+      },
+      {
+        "w": "soldados",
+        "start": 3.68,
+        "end": 4.24
+      },
+      {
+        "w": "del",
+        "start": 4.28,
+        "end": 4.4
+      },
+      {
+        "w": "este",
+        "start": 4.448,
+        "end": 4.64
+      },
+      {
+        "w": "cerraron",
+        "start": 4.688,
+        "end": 5.12
+      },
+      {
+        "w": "la",
+        "start": 5.147,
+        "end": 5.2
+      },
+      {
+        "w": "frontera",
+        "start": 5.248,
+        "end": 5.68
+      },
+      {
+        "w": "con",
+        "start": 5.72,
+        "end": 5.84
+      },
+      {
+        "w": "alambre",
+        "start": 5.893,
+        "end": 6.24
+      },
+      {
+        "w": "de",
+        "start": 6.267,
+        "end": 6.32
+      },
+      {
+        "w": "púas.",
+        "start": 6.4,
+        "end": 7.24
+      },
+      {
+        "w": "Al",
+        "start": 7.387,
+        "end": 7.68
+      },
+      {
+        "w": "despertar,",
+        "start": 7.728,
+        "end": 8.72
+      },
+      {
+        "w": "familias",
+        "start": 8.773,
+        "end": 9.28
+      },
+      {
+        "w": "enteras",
+        "start": 9.333,
+        "end": 9.68
+      },
+      {
+        "w": "quedaron",
+        "start": 9.712,
+        "end": 10.08
+      },
+      {
+        "w": "separadas",
+        "start": 10.12,
+        "end": 10.64
+      },
+      {
+        "w": "por",
+        "start": 10.68,
+        "end": 10.8
+      },
+      {
+        "w": "una",
+        "start": 10.84,
+        "end": 10.96
+      },
+      {
+        "w": "calle.",
+        "start": 11.013,
+        "end": 11.36
+      }
+    ],
+    [
+      {
+        "w": "El",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "alambre",
+        "start": 0.213,
+        "end": 0.64
+      },
+      {
+        "w": "se",
+        "start": 0.693,
+        "end": 0.8
+      },
+      {
+        "w": "volvió",
+        "start": 0.84,
+        "end": 1.12
+      },
+      {
+        "w": "concreto:",
+        "start": 1.18,
+        "end": 2.24
+      },
+      {
+        "w": "unos",
+        "start": 2.288,
+        "end": 2.48
+      },
+      {
+        "w": "155",
+        "start": 2.52,
+        "end": 3.6
+      },
+      {
+        "w": "kilómetros",
+        "start": 3.66,
+        "end": 4.16
+      },
+      {
+        "w": "de",
+        "start": 4.187,
+        "end": 4.24
+      },
+      {
+        "w": "muro,",
+        "start": 4.32,
+        "end": 4.8
+      },
+      {
+        "w": "con",
+        "start": 4.82,
+        "end": 4.88
+      },
+      {
+        "w": "torres",
+        "start": 4.94,
+        "end": 5.28
+      },
+      {
+        "w": "de",
+        "start": 5.307,
+        "end": 5.36
+      },
+      {
+        "w": "vigilancia.",
+        "start": 5.413,
+        "end": 6.08
+      },
+      {
+        "w": "Al",
+        "start": 6.347,
+        "end": 6.88
+      },
+      {
+        "w": "menos",
+        "start": 6.92,
+        "end": 7.12
+      },
+      {
+        "w": "140",
+        "start": 7.16,
+        "end": 8.08
+      },
+      {
+        "w": "personas",
+        "start": 8.107,
+        "end": 8.32
+      },
+      {
+        "w": "murieron",
+        "start": 8.36,
+        "end": 8.8
+      },
+      {
+        "w": "allí.",
+        "start": 8.84,
+        "end": 9.2
+      }
+    ],
+    [
+      {
+        "w": "Hasta",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "w": "que,",
+        "start": 0.3,
+        "end": 0.88
+      },
+      {
+        "w": "el",
+        "start": 0.933,
+        "end": 1.04
+      },
+      {
+        "w": "9",
+        "start": 1.08,
+        "end": 1.28
+      },
+      {
+        "w": "de",
+        "start": 1.333,
+        "end": 1.44
+      },
+      {
+        "w": "noviembre",
+        "start": 1.48,
+        "end": 1.92
+      },
+      {
+        "w": "de",
+        "start": 1.947,
+        "end": 2
+      },
+      {
+        "w": "1989,",
+        "start": 2.06,
+        "end": 4.16
+      },
+      {
+        "w": "el",
+        "start": 4.213,
+        "end": 4.32
+      },
+      {
+        "w": "vocero",
+        "start": 4.38,
+        "end": 4.72
+      },
+      {
+        "w": "Günter",
+        "start": 4.8,
+        "end": 5.2
+      },
+      {
+        "w": "Schabowski",
+        "start": 5.24,
+        "end": 5.84
+      },
+      {
+        "w": "anunció",
+        "start": 5.943,
+        "end": 6.64
+      },
+      {
+        "w": "nuevas",
+        "start": 6.697,
+        "end": 7.04
+      },
+      {
+        "w": "reglas",
+        "start": 7.1,
+        "end": 7.44
+      },
+      {
+        "w": "para",
+        "start": 7.472,
+        "end": 7.6
+      },
+      {
+        "w": "viajar.",
+        "start": 7.64,
+        "end": 8.64
+      },
+      {
+        "w": "Un",
+        "start": 8.827,
+        "end": 9.2
+      },
+      {
+        "w": "periodista",
+        "start": 9.246,
+        "end": 9.76
+      },
+      {
+        "w": "preguntó:",
+        "start": 9.792,
+        "end": 10.4
+      },
+      {
+        "w": "¿desde",
+        "start": 10.64,
+        "end": 11.12
+      },
+      {
+        "w": "cuándo?",
+        "start": 11.173,
+        "end": 11.6
+      },
+      {
+        "w": "Él",
+        "start": 12.08,
+        "end": 12.64
+      },
+      {
+        "w": "revisó",
+        "start": 12.693,
+        "end": 12.961
+      },
+      {
+        "w": "sus",
+        "start": 13.02,
+        "end": 13.2
+      },
+      {
+        "w": "papeles",
+        "start": 13.26,
+        "end": 13.6
+      },
+      {
+        "w": "y",
+        "start": 13.68,
+        "end": 13.76
+      },
+      {
+        "w": "dijo:",
+        "start": 13.824,
+        "end": 14.24
+      },
+      {
+        "w": "de",
+        "start": 14.48,
+        "end": 14.96
+      },
+      {
+        "w": "inmediato,",
+        "start": 15.013,
+        "end": 15.92
+      },
+      {
+        "w": "sin",
+        "start": 15.98,
+        "end": 16.16
+      },
+      {
+        "w": "demora.",
+        "start": 16.22,
+        "end": 16.72
+      },
+      {
+        "w": "Pero",
+        "start": 16.896,
+        "end": 17.6
+      },
+      {
+        "w": "eso",
+        "start": 17.68,
+        "end": 17.92
+      },
+      {
+        "w": "no",
+        "start": 17.973,
+        "end": 18.08
+      },
+      {
+        "w": "debía",
+        "start": 18.12,
+        "end": 18.4
+      },
+      {
+        "w": "salir",
+        "start": 18.453,
+        "end": 18.72
+      },
+      {
+        "w": "hasta",
+        "start": 18.76,
+        "end": 18.96
+      },
+      {
+        "w": "la",
+        "start": 19.013,
+        "end": 19.12
+      },
+      {
+        "w": "mañana",
+        "start": 19.166,
+        "end": 19.44
+      },
+      {
+        "w": "siguiente.",
+        "start": 19.488,
+        "end": 20.08
+      }
+    ],
+    [
+      {
+        "w": "Miles",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "w": "corrieron",
+        "start": 0.44,
+        "end": 0.8
+      },
+      {
+        "w": "a",
+        "start": 0.84,
+        "end": 0.88
+      },
+      {
+        "w": "la",
+        "start": 0.907,
+        "end": 0.96
+      },
+      {
+        "w": "frontera.",
+        "start": 1.008,
+        "end": 1.52
+      },
+      {
+        "w": "En",
+        "start": 1.787,
+        "end": 2.32
+      },
+      {
+        "w": "la",
+        "start": 2.373,
+        "end": 2.48
+      },
+      {
+        "w": "calle",
+        "start": 2.533,
+        "end": 2.8
+      },
+      {
+        "w": "Bornholmer,",
+        "start": 2.864,
+        "end": 3.92
+      },
+      {
+        "w": "los",
+        "start": 3.96,
+        "end": 4.08
+      },
+      {
+        "w": "guardias",
+        "start": 4.12,
+        "end": 4.48
+      },
+      {
+        "w": "no",
+        "start": 4.533,
+        "end": 4.64
+      },
+      {
+        "w": "aguantaron",
+        "start": 4.693,
+        "end": 5.2
+      },
+      {
+        "w": "más",
+        "start": 5.28,
+        "end": 5.52
+      },
+      {
+        "w": "y",
+        "start": 5.6,
+        "end": 5.68
+      },
+      {
+        "w": "abrieron.",
+        "start": 5.733,
+        "end": 6.24
+      },
+      {
+        "w": "Esa",
+        "start": 6.6,
+        "end": 7.12
+      },
+      {
+        "w": "noche",
+        "start": 7.16,
+        "end": 7.36
+      },
+      {
+        "w": "la",
+        "start": 7.413,
+        "end": 7.52
+      },
+      {
+        "w": "gente",
+        "start": 7.573,
+        "end": 7.84
+      },
+      {
+        "w": "se",
+        "start": 7.893,
+        "end": 8
+      },
+      {
+        "w": "subió",
+        "start": 8.04,
+        "end": 8.24
+      },
+      {
+        "w": "al",
+        "start": 8.293,
+        "end": 8.4
+      },
+      {
+        "w": "muro,",
+        "start": 8.44,
+        "end": 9.2
+      },
+      {
+        "w": "y",
+        "start": 9.24,
+        "end": 9.28
+      },
+      {
+        "w": "en",
+        "start": 9.307,
+        "end": 9.36
+      },
+      {
+        "w": "los",
+        "start": 9.4,
+        "end": 9.52
+      },
+      {
+        "w": "días",
+        "start": 9.552,
+        "end": 9.68
+      },
+      {
+        "w": "siguientes",
+        "start": 9.738,
+        "end": 10.32
+      },
+      {
+        "w": "lo",
+        "start": 10.427,
+        "end": 10.64
+      },
+      {
+        "w": "rompió",
+        "start": 10.7,
+        "end": 11.12
+      },
+      {
+        "w": "a",
+        "start": 11.16,
+        "end": 11.2
+      },
+      {
+        "w": "martillazos.",
+        "start": 11.248,
+        "end": 12.08
+      }
+    ],
+    [
+      {
+        "w": "Menos",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "w": "de",
+        "start": 0.267,
+        "end": 0.32
+      },
+      {
+        "w": "un",
+        "start": 0.373,
+        "end": 0.48
+      },
+      {
+        "w": "año",
+        "start": 0.54,
+        "end": 0.72
+      },
+      {
+        "w": "después,",
+        "start": 0.78,
+        "end": 1.52
+      },
+      {
+        "w": "el",
+        "start": 1.573,
+        "end": 1.68
+      },
+      {
+        "w": "3",
+        "start": 1.728,
+        "end": 1.92
+      },
+      {
+        "w": "de",
+        "start": 1.947,
+        "end": 2
+      },
+      {
+        "w": "octubre",
+        "start": 2.04,
+        "end": 2.4
+      },
+      {
+        "w": "de",
+        "start": 2.427,
+        "end": 2.48
+      },
+      {
+        "w": "1990,",
+        "start": 2.54,
+        "end": 4
+      },
+      {
+        "w": "Alemania",
+        "start": 4.06,
+        "end": 4.64
+      },
+      {
+        "w": "volvió",
+        "start": 4.68,
+        "end": 4.96
+      },
+      {
+        "w": "a",
+        "start": 5,
+        "end": 5.04
+      },
+      {
+        "w": "ser",
+        "start": 5.1,
+        "end": 5.28
+      },
+      {
+        "w": "un",
+        "start": 5.36,
+        "end": 5.52
+      },
+      {
+        "w": "solo",
+        "start": 5.584,
+        "end": 5.84
+      },
+      {
+        "w": "país.",
+        "start": 5.952,
+        "end": 6.48
+      }
+    ],
+    [
+      {
+        "w": "Hoy",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "caminas",
+        "start": 0.22,
+        "end": 0.72
+      },
+      {
+        "w": "por",
+        "start": 0.74,
+        "end": 0.8
+      },
+      {
+        "w": "donde",
+        "start": 0.84,
+        "end": 1.04
+      },
+      {
+        "w": "estuvo",
+        "start": 1.08,
+        "end": 1.36
+      },
+      {
+        "w": "el",
+        "start": 1.387,
+        "end": 1.44
+      },
+      {
+        "w": "muro:",
+        "start": 1.48,
+        "end": 2.16
+      },
+      {
+        "w": "el",
+        "start": 2.187,
+        "end": 2.24
+      },
+      {
+        "w": "tramo",
+        "start": 2.293,
+        "end": 2.72
+      },
+      {
+        "w": "más",
+        "start": 2.78,
+        "end": 2.96
+      },
+      {
+        "w": "largo",
+        "start": 3.013,
+        "end": 3.28
+      },
+      {
+        "w": "que",
+        "start": 3.32,
+        "end": 3.44
+      },
+      {
+        "w": "queda",
+        "start": 3.507,
+        "end": 3.84
+      },
+      {
+        "w": "lo",
+        "start": 3.893,
+        "end": 4
+      },
+      {
+        "w": "pintaron",
+        "start": 4.048,
+        "end": 4.48
+      },
+      {
+        "w": "artistas",
+        "start": 4.537,
+        "end": 4.96
+      },
+      {
+        "w": "de",
+        "start": 4.987,
+        "end": 5.04
+      },
+      {
+        "w": "21",
+        "start": 5.093,
+        "end": 5.44
+      },
+      {
+        "w": "países,",
+        "start": 5.531,
+        "end": 6.56
+      },
+      {
+        "w": "y",
+        "start": 6.64,
+        "end": 6.72
+      },
+      {
+        "w": "la",
+        "start": 6.747,
+        "end": 6.8
+      },
+      {
+        "w": "Puerta",
+        "start": 6.853,
+        "end": 7.2
+      },
+      {
+        "w": "de",
+        "start": 7.227,
+        "end": 7.28
+      },
+      {
+        "w": "Brandeburgo,",
+        "start": 7.32,
+        "end": 8.08
+      },
+      {
+        "w": "antes",
+        "start": 8.133,
+        "end": 8.4
+      },
+      {
+        "w": "cerrada,",
+        "start": 8.448,
+        "end": 8.96
+      },
+      {
+        "w": "se",
+        "start": 9.013,
+        "end": 9.12
+      },
+      {
+        "w": "cruza",
+        "start": 9.18,
+        "end": 9.52
+      },
+      {
+        "w": "a",
+        "start": 9.6,
+        "end": 9.68
+      },
+      {
+        "w": "pie.",
+        "start": 9.72,
+        "end": 9.92
+      }
+    ],
+    [
+      {
+        "w": "¿Te",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "imaginas",
+        "start": 0.128,
+        "end": 0.64
+      },
+      {
+        "w": "despertar",
+        "start": 0.704,
+        "end": 1.28
+      },
+      {
+        "w": "con",
+        "start": 1.32,
+        "end": 1.44
+      },
+      {
+        "w": "un",
+        "start": 1.467,
+        "end": 1.52
+      },
+      {
+        "w": "muro",
+        "start": 1.6,
+        "end": 1.92
+      },
+      {
+        "w": "frente",
+        "start": 1.954,
+        "end": 2.16
+      },
+      {
+        "w": "a",
+        "start": 2.2,
+        "end": 2.24
+      },
+      {
+        "w": "tu",
+        "start": 2.267,
+        "end": 2.32
+      },
+      {
+        "w": "casa?",
+        "start": 2.4,
+        "end": 2.8
+      },
+      {
+        "w": "Cuéntanos.",
+        "start": 2.907,
+        "end": 3.76
+      },
+      {
+        "w": "Y",
+        "start": 3.8,
+        "end": 3.84
+      },
+      {
+        "w": "si",
+        "start": 3.893,
+        "end": 4
+      },
+      {
+        "w": "quieres",
+        "start": 4.04,
+        "end": 4.32
+      },
+      {
+        "w": "conocer",
+        "start": 4.37,
+        "end": 4.72
+      },
+      {
+        "w": "Berlín,",
+        "start": 4.76,
+        "end": 5.28
+      },
+      {
+        "w": "en",
+        "start": 5.333,
+        "end": 5.44
+      },
+      {
+        "w": "Zen",
+        "start": 5.48,
+        "end": 5.6
+      },
+      {
+        "w": "Travel",
+        "start": 5.653,
+        "end": 5.92
+      },
+      {
+        "w": "Medellín",
+        "start": 5.98,
+        "end": 6.4
+      },
+      {
+        "w": "te",
+        "start": 6.453,
+        "end": 6.56
+      },
+      {
+        "w": "cotiza",
+        "start": 6.6,
+        "end": 6.96
+      },
+      {
+        "w": "una",
+        "start": 7,
+        "end": 7.12
+      },
+      {
+        "w": "persona,",
+        "start": 7.19,
+        "end": 7.84
+      },
+      {
+        "w": "como",
+        "start": 7.888,
+        "end": 8.08
+      },
+      {
+        "w": "tú",
+        "start": 8.133,
+        "end": 8.24
+      },
+      {
+        "w": "lo",
+        "start": 8.293,
+        "end": 8.4
+      },
+      {
+        "w": "deseas.",
+        "start": 8.464,
+        "end": 9.12
+      }
+    ]
+  ],
+  "voiceId": "yfUfwZTRubVrsUZWqzwp"
+}
