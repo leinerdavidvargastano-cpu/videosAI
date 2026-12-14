@@ -414,3 +414,11 @@ Detalle de cada repo y su revisión en [recursos.md](recursos.md#3d-física-y-ef
 - **Demostraciones caseras:** el paquete de papas inflado (suelo vs. avión) explica la expansión de gases mejor que una cifra; las perillas de volumen explican «se apaga el sabor»; el higrómetro y la pierna con glóbulos que corren más rápido cuando el tobillo bombea.
 - **Datos:** la FAA limita la presión de cabina a la de 8.000 pies (2.438 m), de ahí «casi como estar en Bogotá» (2.640 m). El «30 % menos sabor» del estudio de Lufthansa no se halló en la fuente original: la voz dice solo «sientes menos». «Un tercio más» sale de la ley de Boyle (101 → 75 kPa).
 - **Número de la lista:** el círculo lima de Zen (`ZenNum`) se estaciona arriba a la izquierda en y 175 y tamaño 100; más abajo tapaba los títulos.
+
+## Angular: una tarjeta, 50 productos (TanoSoft, pedido del usuario, 2026-12-14)
+- **Compilar el código del video de verdad:** en el scratchpad, `npm i @angular/core@22 @angular/common@22 @angular/compiler@22 @angular/compiler-cli@22 @angular/platform-browser@22 rxjs typescript` y `node node_modules/@angular/compiler-cli/bundles/src/bin/ngc.js -p tsconfig.json`. El tsconfig necesita `rootDir` con el TypeScript nuevo. Así el error NG8001 que sale en pantalla es el texto exacto del compilador.
+- **No repetir el tema anterior:** las señales ya se vieron en el video de comentarios, así que este se centró en componentes y símbolos.
+- **El mismo objeto en todo el video:** la tarjeta de producto (`ProductCard`) es el sello, la web, el código, el error y el final. Ayuda a seguir la historia sin explicar de nuevo.
+- **Mapa `pantalla`:** las frases con espacio también sirven (`"app producto": "app-producto"`, `"ache te eme ele": "HTML"`). Hay que agregar variantes con coma y punto.
+- **Símbolos en cajas:** `{{ }}` se partía en dos líneas; se arregló con `whiteSpace: "nowrap"` y letra más pequeña. Los símbolos van en letra mono, nunca en la pixelada.
+- **Duración:** 2.662 caracteres a velocidad 1,25 dieron 2:41 de voz.

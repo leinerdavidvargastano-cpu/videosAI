@@ -1,0 +1,102 @@
+{
+  "nota": "TanoSoft · Angular: componentes (pedido del usuario 2026-12-14). Método TANIX: tienda con la tarjeta de producto copiada 50 veces → plastilina (sello) → vida real (ventanas de un edificio) → componente = HTML + TypeScript + CSS → símbolos {{ }}, [ ], ( ) → @for → TANIX olvida imports (NG8001 real, compilado con Angular 22.3.3) y corrige → el nombre viene de los < > del HTML → regalo chuleta de símbolos → reto. Ejecuta: npm run voz -- --video tanosoft-angular",
+  "voz": "uCQe5kObQIjtylU0HL3m",
+  "voz_nombre": "Brian C. - Professional Latin Narrator (voz de TANIX)",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pantalla": {
+    "Ányular": "Angular",
+    "Ányular,": "Angular,",
+    "Ányular.": "Angular.",
+    "Ányular?": "Angular?",
+    "Gugol": "Google",
+    "Gugol.": "Google.",
+    "Taip Script": "TypeScript",
+    "Taip Script,": "TypeScript,",
+    "ache te eme ele": "HTML",
+    "ache te eme ele,": "HTML,",
+    "ache te eme ele.": "HTML.",
+    "ese ese ese": "CSS",
+    "ese ese ese.": "CSS.",
+    "ímports": "imports",
+    "ímports.": "imports.",
+    "ímports,": "imports,",
+    "for": "@for",
+    "Tanosóft": "TanoSoft",
+    "Tanosóft.": "TanoSoft.",
+    "Tanosóft,": "TanoSoft,",
+    "Mishko Jévery": "Miško Hevery",
+    "app producto": "app-producto",
+    "app producto.": "app-producto."
+  },
+  "verificacion": "Código compilado con Angular 22.3.3 (ngc, strictTemplates): Producto con input('Pan'), signal y update; Tienda con imports: [Producto] y @for (p of productos; track p) compila. Sin imports da: error NG8001: 'app-producto' is not a known element (y NG8002 por [nombre]). Angular es de Google y se escribe en TypeScript. Nombre: Miško Hevery contó que Adam Abrons lo propuso porque el HTML usa signos de ángulo < > (InfoWorld; historia de Angular en Medium). Angular 22 salió en junio de 2026 (InfoQ; endoflife.date). [( )] se conoce como 'banana in a box' en la documentación de Angular.",
+  "escenas": [
+    {
+      "pieza": "Gancho",
+      "texto": "Esta tienda tiene cincuenta productos… y yo escribí la misma tarjeta cincuenta veces. ¿Adivinas qué pasó?"
+    },
+    {
+      "pieza": "Historia",
+      "texto": "Una panadería me pidió su tienda en línea. Copié y pegué la tarjeta de cada producto. Todo bien, hasta que la dueña dijo: cambia el botón de agregar a color verde. Cincuenta botones. Uno por uno. Y se me olvidaron tres."
+    },
+    {
+      "pieza": "Curiosidad",
+      "texto": "Esto se arregla con Ányular, de Gugol. Y su nombre esconde un detalle que tienes en la pantalla ahora mismo. Al final te lo cuento."
+    },
+    {
+      "pieza": "Plastilina",
+      "texto": "Mira este sello de plastilina. Lo hago una vez, y estampo, estampo, estampo. Si quiero otro dibujo, no repinto cada hoja: cambio el sello, y todas las copias nuevas salen cambiadas."
+    },
+    {
+      "pieza": "Vida real",
+      "texto": "Así se construyen los edificios: el arquitecto diseña una ventana y la repite en cada piso. En la web pasa igual: la tarjeta de un producto, un botón, un menú."
+    },
+    {
+      "pieza": "Enseñanza",
+      "texto": "En Ányular, ese sello se llama componente. Tiene tres partes: el ache te eme ele, que es lo que se ve; el Taip Script, que son los datos y las acciones; y el ese ese ese, que es la ropa."
+    },
+    {
+      "pieza": "Seguir",
+      "texto": "Si quieres aprender Ányular sin enredos, sigue a Tanosóft: vamos pieza por pieza."
+    },
+    {
+      "pieza": "Símbolos",
+      "texto": "Ahora, los tres símbolos que asustan a todos. Las dobles llaves muestran un dato: el nombre del producto. Los paréntesis escuchan: cuando hacen clic, se ejecuta agregar. Y los corchetes envían un dato desde afuera. Truco: corchetes entra, paréntesis sale."
+    },
+    {
+      "pieza": "Código",
+      "texto": "Mira el código real. El decorador Component le pone nombre a la etiqueta: app producto. Adentro, el contador empieza en cero, y cada clic le suma uno. Ahora, en la tienda, un for recorre la lista: pan, café, torta. Una sola tarjeta… tres productos."
+    },
+    {
+      "pieza": "El error",
+      "texto": "Y aquí me equivoqué. Guardé, y la pantalla quedó en blanco. El error decía: app producto no es un elemento conocido. Se me olvidó presentarlo: en la tienda faltaba ponerlo en ímports. Lo agregué, y aparecieron los tres productos."
+    },
+    {
+      "pieza": "Final de la historia",
+      "texto": "¿Y los botones verdes? Cambié una sola línea en el componente, y los cincuenta quedaron verdes. Esta vez no se me escapó ninguno."
+    },
+    {
+      "pieza": "El nombre",
+      "texto": "¿Y el detalle del nombre? Mira el ache te eme ele: todas las etiquetas van entre estos signos, que parecen ángulos. Ángulo, en inglés, angle. Por eso lo llamaron Ányular. Lo contó Mishko Jévery, uno de sus creadores."
+    },
+    {
+      "pieza": "Venta",
+      "texto": "En Tanosóft construimos tu sistema con piezas que se reutilizan: cambias una vez, y se actualiza en todo lado. Software a tu medida, que crece contigo."
+    },
+    {
+      "pieza": "Regalo",
+      "texto": "Te dejo la chuleta de los cuatro símbolos de Ányular, con el que casi nadie conoce: la banana en la caja. Guárdala para tu próximo proyecto."
+    },
+    {
+      "pieza": "Reto",
+      "texto": "Tu reto: quiero que un botón haga algo al darle clic. ¿Qué uso: llaves, corchetes o paréntesis? Escríbelo en los comentarios."
+    },
+    {
+      "pieza": "Cierre",
+      "texto": "En el próximo video: los servicios de Ányular, el mesero que lleva los datos a cada mesa. Sigue a Tanosóft."
+    }
+  ]
+}
