@@ -1,0 +1,2730 @@
+{
+  "seconds": [
+    9.44,
+    13.04,
+    11.28,
+    15.36,
+    20.08,
+    4.64,
+    28.08,
+    20.32,
+    12.08,
+    7.36,
+    17.44,
+    24.88,
+    10.8,
+    6.08,
+    15.44,
+    7.52
+  ],
+  "words": [
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "mi",
+        "start": 0.107,
+        "end": 0.16
+      },
+      {
+        "w": "computador,",
+        "start": 0.217,
+        "end": 0.96
+      },
+      {
+        "w": "esta",
+        "start": 1.008,
+        "end": 1.2
+      },
+      {
+        "w": "página",
+        "start": 1.257,
+        "end": 1.6
+      },
+      {
+        "w": "se",
+        "start": 1.653,
+        "end": 1.76
+      },
+      {
+        "w": "veía",
+        "start": 1.813,
+        "end": 2.08
+      },
+      {
+        "w": "perfecta.",
+        "start": 2.15,
+        "end": 2.8
+      },
+      {
+        "w": "La",
+        "start": 2.96,
+        "end": 3.28
+      },
+      {
+        "w": "subí",
+        "start": 3.34,
+        "end": 3.68
+      },
+      {
+        "w": "a",
+        "start": 3.82,
+        "end": 3.96
+      },
+      {
+        "w": "internet…",
+        "start": 3.991,
+        "end": 4.72
+      },
+      {
+        "w": "y",
+        "start": 4.76,
+        "end": 4.8
+      },
+      {
+        "w": "el",
+        "start": 4.853,
+        "end": 4.96
+      },
+      {
+        "w": "logo",
+        "start": 5.04,
+        "end": 5.36
+      },
+      {
+        "w": "desapareció.",
+        "start": 5.42,
+        "end": 6.32
+      },
+      {
+        "w": "El",
+        "start": 6.533,
+        "end": 6.96
+      },
+      {
+        "w": "culpable:",
+        "start": 7.024,
+        "end": 8
+      },
+      {
+        "w": "una",
+        "start": 8.08,
+        "end": 8.32
+      },
+      {
+        "w": "letra",
+        "start": 8.387,
+        "end": 8.72
+      },
+      {
+        "w": "mayúscula.",
+        "start": 8.78,
+        "end": 9.44
+      }
+    ],
+    [
+      {
+        "w": "Le",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "hice",
+        "start": 0.2,
+        "end": 0.4
+      },
+      {
+        "w": "la",
+        "start": 0.427,
+        "end": 0.48
+      },
+      {
+        "w": "página",
+        "start": 0.56,
+        "end": 1.04
+      },
+      {
+        "w": "a",
+        "start": 1.16,
+        "end": 1.28
+      },
+      {
+        "w": "una",
+        "start": 1.36,
+        "end": 1.6
+      },
+      {
+        "w": "veterinaria.",
+        "start": 1.65,
+        "end": 2.4
+      },
+      {
+        "w": "Trabajé",
+        "start": 2.56,
+        "end": 3.2
+      },
+      {
+        "w": "todo",
+        "start": 3.28,
+        "end": 3.6
+      },
+      {
+        "w": "en",
+        "start": 3.627,
+        "end": 3.68
+      },
+      {
+        "w": "mi",
+        "start": 3.733,
+        "end": 3.84
+      },
+      {
+        "w": "computador",
+        "start": 3.897,
+        "end": 4.48
+      },
+      {
+        "w": "con",
+        "start": 4.54,
+        "end": 4.72
+      },
+      {
+        "w": "Windows,",
+        "start": 4.8,
+        "end": 5.68
+      },
+      {
+        "w": "probé",
+        "start": 5.728,
+        "end": 6
+      },
+      {
+        "w": "cada",
+        "start": 6.048,
+        "end": 6.24
+      },
+      {
+        "w": "botón,",
+        "start": 6.3,
+        "end": 7.12
+      },
+      {
+        "w": "y",
+        "start": 7.16,
+        "end": 7.2
+      },
+      {
+        "w": "la",
+        "start": 7.253,
+        "end": 7.36
+      },
+      {
+        "w": "publiqué.",
+        "start": 7.42,
+        "end": 8.08
+      },
+      {
+        "w": "A",
+        "start": 8.28,
+        "end": 8.48
+      },
+      {
+        "w": "los",
+        "start": 8.54,
+        "end": 8.72
+      },
+      {
+        "w": "diez",
+        "start": 8.76,
+        "end": 9.16
+      },
+      {
+        "w": "minutos",
+        "start": 9.195,
+        "end": 9.44
+      },
+      {
+        "w": "me",
+        "start": 9.52,
+        "end": 9.68
+      },
+      {
+        "w": "escribió",
+        "start": 9.733,
+        "end": 10.16
+      },
+      {
+        "w": "la",
+        "start": 10.187,
+        "end": 10.24
+      },
+      {
+        "w": "dueña:",
+        "start": 10.3,
+        "end": 10.8
+      },
+      {
+        "w": "oye,",
+        "start": 11.04,
+        "end": 11.521
+      },
+      {
+        "w": "¿y",
+        "start": 11.68,
+        "end": 11.92
+      },
+      {
+        "w": "el",
+        "start": 11.947,
+        "end": 12
+      },
+      {
+        "w": "perrito",
+        "start": 12.04,
+        "end": 12.48
+      },
+      {
+        "w": "del",
+        "start": 12.52,
+        "end": 12.64
+      },
+      {
+        "w": "logo?",
+        "start": 12.704,
+        "end": 13.04
+      }
+    ],
+    [
+      {
+        "w": "El",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "servidor",
+        "start": 0.142,
+        "end": 0.64
+      },
+      {
+        "w": "donde",
+        "start": 0.707,
+        "end": 1.04
+      },
+      {
+        "w": "vivía",
+        "start": 1.08,
+        "end": 1.44
+      },
+      {
+        "w": "la",
+        "start": 1.467,
+        "end": 1.52
+      },
+      {
+        "w": "página",
+        "start": 1.6,
+        "end": 2.08
+      },
+      {
+        "w": "usaba",
+        "start": 2.213,
+        "end": 2.72
+      },
+      {
+        "w": "Linux.",
+        "start": 2.8,
+        "end": 3.36
+      },
+      {
+        "w": "Y",
+        "start": 3.6,
+        "end": 3.84
+      },
+      {
+        "w": "por",
+        "start": 3.9,
+        "end": 4.08
+      },
+      {
+        "w": "cierto:",
+        "start": 4.133,
+        "end": 4.76
+      },
+      {
+        "w": "el",
+        "start": 4.827,
+        "end": 4.96
+      },
+      {
+        "w": "pingüino",
+        "start": 5.024,
+        "end": 5.44
+      },
+      {
+        "w": "de",
+        "start": 5.493,
+        "end": 5.6
+      },
+      {
+        "w": "Linux",
+        "start": 5.64,
+        "end": 6.16
+      },
+      {
+        "w": "existe",
+        "start": 6.251,
+        "end": 6.8
+      },
+      {
+        "w": "porque",
+        "start": 6.846,
+        "end": 7.12
+      },
+      {
+        "w": "a",
+        "start": 7.16,
+        "end": 7.2
+      },
+      {
+        "w": "su",
+        "start": 7.253,
+        "end": 7.36
+      },
+      {
+        "w": "creador",
+        "start": 7.413,
+        "end": 7.84
+      },
+      {
+        "w": "lo",
+        "start": 7.973,
+        "end": 8.24
+      },
+      {
+        "w": "picó",
+        "start": 8.32,
+        "end": 8.64
+      },
+      {
+        "w": "uno",
+        "start": 8.74,
+        "end": 9.04
+      },
+      {
+        "w": "de",
+        "start": 9.093,
+        "end": 9.2
+      },
+      {
+        "w": "verdad.",
+        "start": 9.269,
+        "end": 10
+      },
+      {
+        "w": "Al",
+        "start": 10.107,
+        "end": 10.32
+      },
+      {
+        "w": "final",
+        "start": 10.373,
+        "end": 10.64
+      },
+      {
+        "w": "te",
+        "start": 10.693,
+        "end": 10.8
+      },
+      {
+        "w": "cuento.",
+        "start": 10.827,
+        "end": 11.28
+      }
+    ],
+    [
+      {
+        "w": "Mira",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "w": "estas",
+        "start": 0.293,
+        "end": 0.56
+      },
+      {
+        "w": "dos",
+        "start": 0.6,
+        "end": 0.72
+      },
+      {
+        "w": "casas",
+        "start": 0.8,
+        "end": 1.12
+      },
+      {
+        "w": "de",
+        "start": 1.147,
+        "end": 1.2
+      },
+      {
+        "w": "plastilina.",
+        "start": 1.253,
+        "end": 1.92
+      },
+      {
+        "w": "Windows",
+        "start": 2.32,
+        "end": 3.2
+      },
+      {
+        "w": "es",
+        "start": 3.307,
+        "end": 3.52
+      },
+      {
+        "w": "una",
+        "start": 3.56,
+        "end": 3.68
+      },
+      {
+        "w": "casa",
+        "start": 3.776,
+        "end": 4.16
+      },
+      {
+        "w": "amoblada:",
+        "start": 4.213,
+        "end": 5.12
+      },
+      {
+        "w": "pagas,",
+        "start": 5.18,
+        "end": 5.76
+      },
+      {
+        "w": "entras",
+        "start": 5.84,
+        "end": 6.32
+      },
+      {
+        "w": "y",
+        "start": 6.44,
+        "end": 6.56
+      },
+      {
+        "w": "todo",
+        "start": 6.656,
+        "end": 7.04
+      },
+      {
+        "w": "está",
+        "start": 7.088,
+        "end": 7.28
+      },
+      {
+        "w": "listo.",
+        "start": 7.344,
+        "end": 8.04
+      },
+      {
+        "w": "Linux",
+        "start": 8.22,
+        "end": 8.8
+      },
+      {
+        "w": "es",
+        "start": 8.933,
+        "end": 9.2
+      },
+      {
+        "w": "una",
+        "start": 9.24,
+        "end": 9.36
+      },
+      {
+        "w": "casa",
+        "start": 9.44,
+        "end": 9.76
+      },
+      {
+        "w": "gratis,",
+        "start": 9.84,
+        "end": 10.56
+      },
+      {
+        "w": "por",
+        "start": 10.6,
+        "end": 10.72
+      },
+      {
+        "w": "piezas:",
+        "start": 10.78,
+        "end": 11.52
+      },
+      {
+        "w": "la",
+        "start": 11.573,
+        "end": 11.68
+      },
+      {
+        "w": "armas",
+        "start": 11.74,
+        "end": 12
+      },
+      {
+        "w": "a",
+        "start": 12.04,
+        "end": 12.08
+      },
+      {
+        "w": "tu",
+        "start": 12.133,
+        "end": 12.24
+      },
+      {
+        "w": "gusto,",
+        "start": 12.307,
+        "end": 12.8
+      },
+      {
+        "w": "y",
+        "start": 12.84,
+        "end": 12.88
+      },
+      {
+        "w": "si",
+        "start": 12.933,
+        "end": 13.04
+      },
+      {
+        "w": "quieres,",
+        "start": 13.1,
+        "end": 13.68
+      },
+      {
+        "w": "cambias",
+        "start": 13.744,
+        "end": 14.16
+      },
+      {
+        "w": "hasta",
+        "start": 14.2,
+        "end": 14.4
+      },
+      {
+        "w": "las",
+        "start": 14.44,
+        "end": 14.56
+      },
+      {
+        "w": "paredes.",
+        "start": 14.627,
+        "end": 15.36
+      }
+    ],
+    [
+      {
+        "w": "¿Dónde",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "w": "vive",
+        "start": 0.384,
+        "end": 0.64
+      },
+      {
+        "w": "cada",
+        "start": 0.72,
+        "end": 1.04
+      },
+      {
+        "w": "uno?",
+        "start": 1.1,
+        "end": 1.36
+      },
+      {
+        "w": "En",
+        "start": 1.573,
+        "end": 2
+      },
+      {
+        "w": "la",
+        "start": 2.027,
+        "end": 2.08
+      },
+      {
+        "w": "mayoría",
+        "start": 2.13,
+        "end": 2.48
+      },
+      {
+        "w": "de",
+        "start": 2.533,
+        "end": 2.64
+      },
+      {
+        "w": "computadores",
+        "start": 2.686,
+        "end": 3.36
+      },
+      {
+        "w": "de",
+        "start": 3.387,
+        "end": 3.44
+      },
+      {
+        "w": "oficina",
+        "start": 3.493,
+        "end": 3.92
+      },
+      {
+        "w": "y",
+        "start": 3.96,
+        "end": 4
+      },
+      {
+        "w": "de",
+        "start": 4.053,
+        "end": 4.16
+      },
+      {
+        "w": "colegio,",
+        "start": 4.213,
+        "end": 4.641
+      },
+      {
+        "w": "Windows.",
+        "start": 4.84,
+        "end": 5.6
+      },
+      {
+        "w": "Pero",
+        "start": 5.712,
+        "end": 6.16
+      },
+      {
+        "w": "tu",
+        "start": 6.213,
+        "end": 6.32
+      },
+      {
+        "w": "celular",
+        "start": 6.37,
+        "end": 6.72
+      },
+      {
+        "w": "Android,",
+        "start": 6.78,
+        "end": 7.36
+      },
+      {
+        "w": "por",
+        "start": 7.4,
+        "end": 7.52
+      },
+      {
+        "w": "dentro,",
+        "start": 7.577,
+        "end": 8.08
+      },
+      {
+        "w": "corre",
+        "start": 8.133,
+        "end": 8.4
+      },
+      {
+        "w": "sobre",
+        "start": 8.453,
+        "end": 8.72
+      },
+      {
+        "w": "Linux.",
+        "start": 8.8,
+        "end": 9.36
+      },
+      {
+        "w": "Los",
+        "start": 9.54,
+        "end": 10.08
+      },
+      {
+        "w": "quinientos",
+        "start": 10.107,
+        "end": 10.56
+      },
+      {
+        "w": "supercomputadores",
+        "start": 10.613,
+        "end": 11.6
+      },
+      {
+        "w": "más",
+        "start": 11.7,
+        "end": 12
+      },
+      {
+        "w": "rápidos",
+        "start": 12.08,
+        "end": 12.56
+      },
+      {
+        "w": "del",
+        "start": 12.58,
+        "end": 12.64
+      },
+      {
+        "w": "mundo,",
+        "start": 12.707,
+        "end": 13.44
+      },
+      {
+        "w": "todos",
+        "start": 13.507,
+        "end": 13.84
+      },
+      {
+        "w": "con",
+        "start": 13.88,
+        "end": 14
+      },
+      {
+        "w": "Linux.",
+        "start": 14.08,
+        "end": 14.64
+      },
+      {
+        "w": "Y",
+        "start": 14.84,
+        "end": 15.04
+      },
+      {
+        "w": "casi",
+        "start": 15.12,
+        "end": 15.44
+      },
+      {
+        "w": "nueve",
+        "start": 15.5,
+        "end": 15.76
+      },
+      {
+        "w": "de",
+        "start": 15.813,
+        "end": 15.92
+      },
+      {
+        "w": "cada",
+        "start": 15.968,
+        "end": 16.16
+      },
+      {
+        "w": "diez",
+        "start": 16.2,
+        "end": 16.4
+      },
+      {
+        "w": "páginas",
+        "start": 16.453,
+        "end": 16.88
+      },
+      {
+        "w": "web",
+        "start": 16.94,
+        "end": 17.12
+      },
+      {
+        "w": "viven",
+        "start": 17.32,
+        "end": 17.76
+      },
+      {
+        "w": "en",
+        "start": 17.787,
+        "end": 17.84
+      },
+      {
+        "w": "servidores",
+        "start": 17.888,
+        "end": 18.48
+      },
+      {
+        "w": "de",
+        "start": 18.56,
+        "end": 18.72
+      },
+      {
+        "w": "la",
+        "start": 18.773,
+        "end": 18.88
+      },
+      {
+        "w": "familia",
+        "start": 18.94,
+        "end": 19.36
+      },
+      {
+        "w": "de",
+        "start": 19.387,
+        "end": 19.44
+      },
+      {
+        "w": "Linux.",
+        "start": 19.52,
+        "end": 20.08
+      }
+    ],
+    [
+      {
+        "w": "Si",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "quieres",
+        "start": 0.12,
+        "end": 0.4
+      },
+      {
+        "w": "entender",
+        "start": 0.453,
+        "end": 0.88
+      },
+      {
+        "w": "lo",
+        "start": 0.907,
+        "end": 0.96
+      },
+      {
+        "w": "que",
+        "start": 1,
+        "end": 1.12
+      },
+      {
+        "w": "pasa",
+        "start": 1.2,
+        "end": 1.52
+      },
+      {
+        "w": "detrás",
+        "start": 1.6,
+        "end": 2
+      },
+      {
+        "w": "de",
+        "start": 2.027,
+        "end": 2.08
+      },
+      {
+        "w": "tus",
+        "start": 2.12,
+        "end": 2.24
+      },
+      {
+        "w": "páginas,",
+        "start": 2.32,
+        "end": 3.12
+      },
+      {
+        "w": "sigue",
+        "start": 3.173,
+        "end": 3.44
+      },
+      {
+        "w": "a",
+        "start": 3.6,
+        "end": 3.76
+      },
+      {
+        "w": "TanoSoft.",
+        "start": 3.84,
+        "end": 4.64
+      }
+    ],
+    [
+      {
+        "w": "Tres",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "diferencias",
+        "start": 0.213,
+        "end": 0.8
+      },
+      {
+        "w": "que",
+        "start": 0.86,
+        "end": 1.04
+      },
+      {
+        "w": "todo",
+        "start": 1.12,
+        "end": 1.44
+      },
+      {
+        "w": "programador",
+        "start": 1.5,
+        "end": 2.24
+      },
+      {
+        "w": "debe",
+        "start": 2.32,
+        "end": 2.64
+      },
+      {
+        "w": "saber.",
+        "start": 2.72,
+        "end": 3.48
+      },
+      {
+        "w": "Uno,",
+        "start": 3.57,
+        "end": 4.16
+      },
+      {
+        "w": "las",
+        "start": 4.22,
+        "end": 4.4
+      },
+      {
+        "w": "rutas:",
+        "start": 4.48,
+        "end": 5.36
+      },
+      {
+        "w": "Windows",
+        "start": 5.4,
+        "end": 5.92
+      },
+      {
+        "w": "usa",
+        "start": 6,
+        "end": 6.24
+      },
+      {
+        "w": "una",
+        "start": 6.28,
+        "end": 6.4
+      },
+      {
+        "w": "letra",
+        "start": 6.453,
+        "end": 6.72
+      },
+      {
+        "w": "de",
+        "start": 6.747,
+        "end": 6.8
+      },
+      {
+        "w": "disco",
+        "start": 6.88,
+        "end": 7.28
+      },
+      {
+        "w": "y",
+        "start": 7.36,
+        "end": 7.44
+      },
+      {
+        "w": "la",
+        "start": 7.493,
+        "end": 7.6
+      },
+      {
+        "w": "barra",
+        "start": 7.66,
+        "end": 7.92
+      },
+      {
+        "w": "invertida;",
+        "start": 7.966,
+        "end": 8.8
+      },
+      {
+        "w": "Linux",
+        "start": 8.88,
+        "end": 9.44
+      },
+      {
+        "w": "empieza",
+        "start": 9.48,
+        "end": 9.84
+      },
+      {
+        "w": "en",
+        "start": 9.893,
+        "end": 10
+      },
+      {
+        "w": "una",
+        "start": 10.06,
+        "end": 10.24
+      },
+      {
+        "w": "barra",
+        "start": 10.3,
+        "end": 10.56
+      },
+      {
+        "w": "normal.",
+        "start": 10.629,
+        "end": 11.12
+      },
+      {
+        "w": "Dos,",
+        "start": 11.34,
+        "end": 12.24
+      },
+      {
+        "w": "los",
+        "start": 12.28,
+        "end": 12.4
+      },
+      {
+        "w": "comandos:",
+        "start": 12.46,
+        "end": 13.32
+      },
+      {
+        "w": "para",
+        "start": 13.376,
+        "end": 13.6
+      },
+      {
+        "w": "ver",
+        "start": 13.64,
+        "end": 13.76
+      },
+      {
+        "w": "tus",
+        "start": 13.8,
+        "end": 13.92
+      },
+      {
+        "w": "archivos,",
+        "start": 13.982,
+        "end": 14.56
+      },
+      {
+        "w": "en",
+        "start": 14.613,
+        "end": 14.72
+      },
+      {
+        "w": "Windows",
+        "start": 14.8,
+        "end": 15.28
+      },
+      {
+        "w": "escribes",
+        "start": 15.387,
+        "end": 16.08
+      },
+      {
+        "w": "dir;",
+        "start": 16.26,
+        "end": 17.2
+      },
+      {
+        "w": "en",
+        "start": 17.333,
+        "end": 17.6
+      },
+      {
+        "w": "Linux,",
+        "start": 17.64,
+        "end": 18.28
+      },
+      {
+        "w": "ls.",
+        "start": 18.33,
+        "end": 19.24
+      },
+      {
+        "w": "Para",
+        "start": 19.312,
+        "end": 19.6
+      },
+      {
+        "w": "limpiar",
+        "start": 19.66,
+        "end": 20
+      },
+      {
+        "w": "la",
+        "start": 20.053,
+        "end": 20.16
+      },
+      {
+        "w": "pantalla:",
+        "start": 20.213,
+        "end": 20.96
+      },
+      {
+        "w": "cls,",
+        "start": 21.067,
+        "end": 21.28
+      },
+      {
+        "w": "",
+        "start": 21.38,
+        "end": 22.16
+      },
+      {
+        "w": "o",
+        "start": 22.32,
+        "end": 22.48
+      },
+      {
+        "w": "clear.",
+        "start": 22.72,
+        "end": 24
+      },
+      {
+        "w": "Y",
+        "start": 24.24,
+        "end": 24.48
+      },
+      {
+        "w": "tres,",
+        "start": 24.544,
+        "end": 25.04
+      },
+      {
+        "w": "la",
+        "start": 25.093,
+        "end": 25.2
+      },
+      {
+        "w": "que",
+        "start": 25.24,
+        "end": 25.36
+      },
+      {
+        "w": "me",
+        "start": 25.413,
+        "end": 25.52
+      },
+      {
+        "w": "tumbó",
+        "start": 25.6,
+        "end": 26
+      },
+      {
+        "w": "la",
+        "start": 26.027,
+        "end": 26.08
+      },
+      {
+        "w": "página:",
+        "start": 26.149,
+        "end": 26.64
+      },
+      {
+        "w": "las",
+        "start": 26.76,
+        "end": 27.12
+      },
+      {
+        "w": "mayúsculas.",
+        "start": 27.18,
+        "end": 28.08
+      }
+    ],
+    [
+      {
+        "w": "Mira",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "w": "mi",
+        "start": 0.267,
+        "end": 0.32
+      },
+      {
+        "w": "código:",
+        "start": 0.389,
+        "end": 1.2
+      },
+      {
+        "w": "la",
+        "start": 1.227,
+        "end": 1.28
+      },
+      {
+        "w": "imagen",
+        "start": 1.36,
+        "end": 1.84
+      },
+      {
+        "w": "se",
+        "start": 1.893,
+        "end": 2
+      },
+      {
+        "w": "llama",
+        "start": 2.053,
+        "end": 2.32
+      },
+      {
+        "w": "Logo,",
+        "start": 2.464,
+        "end": 3.2
+      },
+      {
+        "w": "con",
+        "start": 3.26,
+        "end": 3.44
+      },
+      {
+        "w": "ele",
+        "start": 3.5,
+        "end": 3.68
+      },
+      {
+        "w": "mayúscula.",
+        "start": 3.74,
+        "end": 4.4
+      },
+      {
+        "w": "Pero",
+        "start": 4.48,
+        "end": 4.8
+      },
+      {
+        "w": "el",
+        "start": 4.827,
+        "end": 4.88
+      },
+      {
+        "w": "archivo",
+        "start": 4.92,
+        "end": 5.2
+      },
+      {
+        "w": "real",
+        "start": 5.28,
+        "end": 5.6
+      },
+      {
+        "w": "se",
+        "start": 5.68,
+        "end": 5.84
+      },
+      {
+        "w": "llamaba",
+        "start": 5.872,
+        "end": 6.24
+      },
+      {
+        "w": "logo,",
+        "start": 6.384,
+        "end": 7.08
+      },
+      {
+        "w": "en",
+        "start": 7.12,
+        "end": 7.2
+      },
+      {
+        "w": "minúscula.",
+        "start": 7.26,
+        "end": 7.921
+      },
+      {
+        "w": "Windows",
+        "start": 8.24,
+        "end": 8.96
+      },
+      {
+        "w": "dice:",
+        "start": 9.024,
+        "end": 9.36
+      },
+      {
+        "w": "da",
+        "start": 9.493,
+        "end": 9.76
+      },
+      {
+        "w": "igual,",
+        "start": 9.813,
+        "end": 10.24
+      },
+      {
+        "w": "es",
+        "start": 10.293,
+        "end": 10.4
+      },
+      {
+        "w": "el",
+        "start": 10.427,
+        "end": 10.48
+      },
+      {
+        "w": "mismo,",
+        "start": 10.547,
+        "end": 11.04
+      },
+      {
+        "w": "y",
+        "start": 11.12,
+        "end": 11.2
+      },
+      {
+        "w": "lo",
+        "start": 11.253,
+        "end": 11.36
+      },
+      {
+        "w": "muestra.",
+        "start": 11.41,
+        "end": 11.84
+      },
+      {
+        "w": "Linux",
+        "start": 12.12,
+        "end": 12.72
+      },
+      {
+        "w": "dice:",
+        "start": 12.784,
+        "end": 13.12
+      },
+      {
+        "w": "son",
+        "start": 13.24,
+        "end": 13.6
+      },
+      {
+        "w": "dos",
+        "start": 13.66,
+        "end": 13.84
+      },
+      {
+        "w": "nombres",
+        "start": 13.89,
+        "end": 14.24
+      },
+      {
+        "w": "distintos,",
+        "start": 14.29,
+        "end": 15
+      },
+      {
+        "w": "y",
+        "start": 15.06,
+        "end": 15.12
+      },
+      {
+        "w": "ese",
+        "start": 15.16,
+        "end": 15.28
+      },
+      {
+        "w": "archivo",
+        "start": 15.34,
+        "end": 15.76
+      },
+      {
+        "w": "no",
+        "start": 15.867,
+        "end": 16.08
+      },
+      {
+        "w": "existe.",
+        "start": 16.16,
+        "end": 16.72
+      },
+      {
+        "w": "Por",
+        "start": 16.8,
+        "end": 17.04
+      },
+      {
+        "w": "eso",
+        "start": 17.1,
+        "end": 17.28
+      },
+      {
+        "w": "en",
+        "start": 17.333,
+        "end": 17.44
+      },
+      {
+        "w": "mi",
+        "start": 17.467,
+        "end": 17.52
+      },
+      {
+        "w": "computador",
+        "start": 17.577,
+        "end": 18.16
+      },
+      {
+        "w": "funcionaba,",
+        "start": 18.21,
+        "end": 18.88
+      },
+      {
+        "w": "y",
+        "start": 18.96,
+        "end": 19.04
+      },
+      {
+        "w": "en",
+        "start": 19.067,
+        "end": 19.12
+      },
+      {
+        "w": "internet",
+        "start": 19.191,
+        "end": 19.76
+      },
+      {
+        "w": "no.",
+        "start": 19.893,
+        "end": 20.32
+      }
+    ],
+    [
+      {
+        "w": "Lo",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "arreglé",
+        "start": 0.187,
+        "end": 0.56
+      },
+      {
+        "w": "con",
+        "start": 0.6,
+        "end": 0.72
+      },
+      {
+        "w": "una",
+        "start": 0.76,
+        "end": 0.88
+      },
+      {
+        "w": "regla",
+        "start": 0.94,
+        "end": 1.2
+      },
+      {
+        "w": "que",
+        "start": 1.24,
+        "end": 1.36
+      },
+      {
+        "w": "ahora",
+        "start": 1.427,
+        "end": 1.76
+      },
+      {
+        "w": "uso",
+        "start": 1.9,
+        "end": 2.32
+      },
+      {
+        "w": "siempre:",
+        "start": 2.37,
+        "end": 3.36
+      },
+      {
+        "w": "nombres",
+        "start": 3.41,
+        "end": 3.76
+      },
+      {
+        "w": "de",
+        "start": 3.787,
+        "end": 3.84
+      },
+      {
+        "w": "archivo",
+        "start": 3.9,
+        "end": 4.32
+      },
+      {
+        "w": "en",
+        "start": 4.453,
+        "end": 4.72
+      },
+      {
+        "w": "minúscula,",
+        "start": 4.78,
+        "end": 5.68
+      },
+      {
+        "w": "sin",
+        "start": 5.72,
+        "end": 5.84
+      },
+      {
+        "w": "espacios",
+        "start": 5.9,
+        "end": 6.64
+      },
+      {
+        "w": "y",
+        "start": 6.68,
+        "end": 6.72
+      },
+      {
+        "w": "sin",
+        "start": 6.78,
+        "end": 6.96
+      },
+      {
+        "w": "tildes.",
+        "start": 7,
+        "end": 7.52
+      },
+      {
+        "w": "Cambié",
+        "start": 7.664,
+        "end": 8.32
+      },
+      {
+        "w": "una",
+        "start": 8.36,
+        "end": 8.48
+      },
+      {
+        "w": "letra,",
+        "start": 8.533,
+        "end": 9.12
+      },
+      {
+        "w": "volví",
+        "start": 9.18,
+        "end": 9.52
+      },
+      {
+        "w": "a",
+        "start": 9.62,
+        "end": 9.72
+      },
+      {
+        "w": "publicar…",
+        "start": 9.749,
+        "end": 10.48
+      },
+      {
+        "w": "y",
+        "start": 10.6,
+        "end": 10.72
+      },
+      {
+        "w": "apareció",
+        "start": 10.787,
+        "end": 11.36
+      },
+      {
+        "w": "el",
+        "start": 11.413,
+        "end": 11.519
+      },
+      {
+        "w": "perrito.",
+        "start": 11.52,
+        "end": 12.08
+      }
+    ],
+    [
+      {
+        "w": "La",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "dueña",
+        "start": 0.14,
+        "end": 0.48
+      },
+      {
+        "w": "me",
+        "start": 0.533,
+        "end": 0.64
+      },
+      {
+        "w": "mandó",
+        "start": 0.688,
+        "end": 0.96
+      },
+      {
+        "w": "una",
+        "start": 1,
+        "end": 1.12
+      },
+      {
+        "w": "foto",
+        "start": 1.2,
+        "end": 1.52
+      },
+      {
+        "w": "de",
+        "start": 1.547,
+        "end": 1.6
+      },
+      {
+        "w": "su",
+        "start": 1.653,
+        "end": 1.76
+      },
+      {
+        "w": "perro",
+        "start": 1.82,
+        "end": 2.08
+      },
+      {
+        "w": "de",
+        "start": 2.107,
+        "end": 2.16
+      },
+      {
+        "w": "verdad.",
+        "start": 2.24,
+        "end": 2.8
+      },
+      {
+        "w": "Ahora",
+        "start": 2.987,
+        "end": 3.52
+      },
+      {
+        "w": "es",
+        "start": 3.653,
+        "end": 3.92
+      },
+      {
+        "w": "el",
+        "start": 3.947,
+        "end": 4
+      },
+      {
+        "w": "logo,",
+        "start": 4.08,
+        "end": 4.72
+      },
+      {
+        "w": "y",
+        "start": 4.8,
+        "end": 4.88
+      },
+      {
+        "w": "se",
+        "start": 4.933,
+        "end": 5.04
+      },
+      {
+        "w": "llama",
+        "start": 5.107,
+        "end": 5.44
+      },
+      {
+        "w": "logo,",
+        "start": 5.584,
+        "end": 6.161
+      },
+      {
+        "w": "en",
+        "start": 6.32,
+        "end": 6.64
+      },
+      {
+        "w": "minúscula.",
+        "start": 6.68,
+        "end": 7.36
+      }
+    ],
+    [
+      {
+        "w": "Entonces,",
+        "start": 0,
+        "end": 0.72
+      },
+      {
+        "w": "¿cuál",
+        "start": 0.8,
+        "end": 1.04
+      },
+      {
+        "w": "aprender?",
+        "start": 1.093,
+        "end": 1.68
+      },
+      {
+        "w": "Para",
+        "start": 1.808,
+        "end": 2.32
+      },
+      {
+        "w": "juegos,",
+        "start": 2.4,
+        "end": 3.04
+      },
+      {
+        "w": "Excel",
+        "start": 3.12,
+        "end": 3.52
+      },
+      {
+        "w": "y",
+        "start": 3.6,
+        "end": 3.68
+      },
+      {
+        "w": "programas",
+        "start": 3.736,
+        "end": 4.24
+      },
+      {
+        "w": "de",
+        "start": 4.267,
+        "end": 4.32
+      },
+      {
+        "w": "oficina,",
+        "start": 4.347,
+        "end": 5.08
+      },
+      {
+        "w": "Windows.",
+        "start": 5.18,
+        "end": 5.84
+      },
+      {
+        "w": "Para",
+        "start": 5.936,
+        "end": 6.32
+      },
+      {
+        "w": "servidores",
+        "start": 6.368,
+        "end": 7.12
+      },
+      {
+        "w": "y",
+        "start": 7.16,
+        "end": 7.2
+      },
+      {
+        "w": "programar",
+        "start": 7.25,
+        "end": 7.68
+      },
+      {
+        "w": "en",
+        "start": 7.733,
+        "end": 7.84
+      },
+      {
+        "w": "serio,",
+        "start": 7.9,
+        "end": 8.48
+      },
+      {
+        "w": "Linux.",
+        "start": 8.56,
+        "end": 9.12
+      },
+      {
+        "w": "Lo",
+        "start": 9.28,
+        "end": 9.6
+      },
+      {
+        "w": "mejor:",
+        "start": 9.667,
+        "end": 10.24
+      },
+      {
+        "w": "los",
+        "start": 10.3,
+        "end": 10.48
+      },
+      {
+        "w": "dos.",
+        "start": 10.58,
+        "end": 10.96
+      },
+      {
+        "w": "Y",
+        "start": 11.16,
+        "end": 11.36
+      },
+      {
+        "w": "no",
+        "start": 11.387,
+        "end": 11.44
+      },
+      {
+        "w": "necesitas",
+        "start": 11.507,
+        "end": 12.24
+      },
+      {
+        "w": "otro",
+        "start": 12.304,
+        "end": 12.56
+      },
+      {
+        "w": "computador:",
+        "start": 12.617,
+        "end": 13.52
+      },
+      {
+        "w": "Windows",
+        "start": 13.6,
+        "end": 14.08
+      },
+      {
+        "w": "trae",
+        "start": 14.133,
+        "end": 14.48
+      },
+      {
+        "w": "WSL,",
+        "start": 14.6,
+        "end": 15.72
+      },
+      {
+        "w": "para",
+        "start": 15.76,
+        "end": 15.92
+      },
+      {
+        "w": "usar",
+        "start": 15.984,
+        "end": 16.24
+      },
+      {
+        "w": "Linux",
+        "start": 16.36,
+        "end": 16.8
+      },
+      {
+        "w": "por",
+        "start": 16.84,
+        "end": 16.96
+      },
+      {
+        "w": "dentro.",
+        "start": 17.017,
+        "end": 17.44
+      }
+    ],
+    [
+      {
+        "w": "¿Y",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "el",
+        "start": 0.213,
+        "end": 0.32
+      },
+      {
+        "w": "pingüino?",
+        "start": 0.368,
+        "end": 0.96
+      },
+      {
+        "w": "En",
+        "start": 1.12,
+        "end": 1.44
+      },
+      {
+        "w": "mil",
+        "start": 1.5,
+        "end": 1.68
+      },
+      {
+        "w": "novecientos",
+        "start": 1.733,
+        "end": 2.32
+      },
+      {
+        "w": "noventa",
+        "start": 2.373,
+        "end": 2.72
+      },
+      {
+        "w": "y",
+        "start": 2.76,
+        "end": 2.8
+      },
+      {
+        "w": "uno,",
+        "start": 2.86,
+        "end": 3.28
+      },
+      {
+        "w": "Linus",
+        "start": 3.4,
+        "end": 3.76
+      },
+      {
+        "w": "Torvalds,",
+        "start": 3.8,
+        "end": 4.56
+      },
+      {
+        "w": "un",
+        "start": 4.587,
+        "end": 4.64
+      },
+      {
+        "w": "estudiante",
+        "start": 4.7,
+        "end": 5.28
+      },
+      {
+        "w": "de",
+        "start": 5.307,
+        "end": 5.36
+      },
+      {
+        "w": "veintiún",
+        "start": 5.413,
+        "end": 5.84
+      },
+      {
+        "w": "años",
+        "start": 5.92,
+        "end": 6.24
+      },
+      {
+        "w": "en",
+        "start": 6.267,
+        "end": 6.32
+      },
+      {
+        "w": "Finlandia,",
+        "start": 6.38,
+        "end": 7.28
+      },
+      {
+        "w": "anunció",
+        "start": 7.337,
+        "end": 7.76
+      },
+      {
+        "w": "su",
+        "start": 7.813,
+        "end": 7.92
+      },
+      {
+        "w": "sistema",
+        "start": 8,
+        "end": 8.56
+      },
+      {
+        "w": "así:",
+        "start": 8.72,
+        "end": 9.28
+      },
+      {
+        "w": "es",
+        "start": 9.493,
+        "end": 9.92
+      },
+      {
+        "w": "solo",
+        "start": 9.952,
+        "end": 10.08
+      },
+      {
+        "w": "un",
+        "start": 10.107,
+        "end": 10.16
+      },
+      {
+        "w": "pasatiempo,",
+        "start": 10.22,
+        "end": 11.12
+      },
+      {
+        "w": "no",
+        "start": 11.2,
+        "end": 11.36
+      },
+      {
+        "w": "será",
+        "start": 11.408,
+        "end": 11.6
+      },
+      {
+        "w": "grande.",
+        "start": 11.669,
+        "end": 12.4
+      },
+      {
+        "w": "Años",
+        "start": 12.56,
+        "end": 12.88
+      },
+      {
+        "w": "después,",
+        "start": 12.95,
+        "end": 13.52
+      },
+      {
+        "w": "en",
+        "start": 13.573,
+        "end": 13.68
+      },
+      {
+        "w": "un",
+        "start": 13.707,
+        "end": 13.76
+      },
+      {
+        "w": "zoológico",
+        "start": 13.8,
+        "end": 14.4
+      },
+      {
+        "w": "de",
+        "start": 14.427,
+        "end": 14.48
+      },
+      {
+        "w": "Australia,",
+        "start": 14.536,
+        "end": 15.36
+      },
+      {
+        "w": "un",
+        "start": 15.413,
+        "end": 15.52
+      },
+      {
+        "w": "pingüino",
+        "start": 15.568,
+        "end": 16
+      },
+      {
+        "w": "pequeño",
+        "start": 16.053,
+        "end": 16.48
+      },
+      {
+        "w": "le",
+        "start": 16.533,
+        "end": 16.64
+      },
+      {
+        "w": "picó",
+        "start": 16.72,
+        "end": 17.04
+      },
+      {
+        "w": "el",
+        "start": 17.067,
+        "end": 17.12
+      },
+      {
+        "w": "dedo.",
+        "start": 17.18,
+        "end": 17.52
+      },
+      {
+        "w": "Él",
+        "start": 17.76,
+        "end": 18.08
+      },
+      {
+        "w": "bromeaba",
+        "start": 18.16,
+        "end": 18.56
+      },
+      {
+        "w": "que",
+        "start": 18.62,
+        "end": 18.8
+      },
+      {
+        "w": "le",
+        "start": 18.827,
+        "end": 18.88
+      },
+      {
+        "w": "dio",
+        "start": 18.96,
+        "end": 19.2
+      },
+      {
+        "w": "pingüinitis.",
+        "start": 19.28,
+        "end": 20.32
+      },
+      {
+        "w": "Y",
+        "start": 20.48,
+        "end": 20.64
+      },
+      {
+        "w": "así,",
+        "start": 20.74,
+        "end": 21.28
+      },
+      {
+        "w": "Linux",
+        "start": 21.4,
+        "end": 21.76
+      },
+      {
+        "w": "terminó",
+        "start": 21.817,
+        "end": 22.24
+      },
+      {
+        "w": "con",
+        "start": 22.3,
+        "end": 22.48
+      },
+      {
+        "w": "un",
+        "start": 22.533,
+        "end": 22.64
+      },
+      {
+        "w": "pingüino",
+        "start": 22.704,
+        "end": 23.2
+      },
+      {
+        "w": "de",
+        "start": 23.227,
+        "end": 23.28
+      },
+      {
+        "w": "mascota:",
+        "start": 23.344,
+        "end": 24.32
+      },
+      {
+        "w": "Tux.",
+        "start": 24.36,
+        "end": 24.88
+      }
+    ],
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "TanoSoft",
+        "start": 0.16,
+        "end": 0.88
+      },
+      {
+        "w": "probamos",
+        "start": 0.976,
+        "end": 1.6
+      },
+      {
+        "w": "tu",
+        "start": 1.653,
+        "end": 1.76
+      },
+      {
+        "w": "sistema",
+        "start": 1.81,
+        "end": 2.16
+      },
+      {
+        "w": "en",
+        "start": 2.187,
+        "end": 2.24
+      },
+      {
+        "w": "el",
+        "start": 2.293,
+        "end": 2.4
+      },
+      {
+        "w": "mismo",
+        "start": 2.467,
+        "end": 2.8
+      },
+      {
+        "w": "tipo",
+        "start": 2.864,
+        "end": 3.12
+      },
+      {
+        "w": "de",
+        "start": 3.147,
+        "end": 3.2
+      },
+      {
+        "w": "servidor",
+        "start": 3.262,
+        "end": 3.76
+      },
+      {
+        "w": "donde",
+        "start": 3.827,
+        "end": 4.16
+      },
+      {
+        "w": "va",
+        "start": 4.213,
+        "end": 4.32
+      },
+      {
+        "w": "a",
+        "start": 4.36,
+        "end": 4.4
+      },
+      {
+        "w": "vivir,",
+        "start": 4.46,
+        "end": 5.28
+      },
+      {
+        "w": "para",
+        "start": 5.312,
+        "end": 5.44
+      },
+      {
+        "w": "que",
+        "start": 5.48,
+        "end": 5.6
+      },
+      {
+        "w": "lo",
+        "start": 5.627,
+        "end": 5.68
+      },
+      {
+        "w": "que",
+        "start": 5.7,
+        "end": 5.76
+      },
+      {
+        "w": "funciona",
+        "start": 5.813,
+        "end": 6.24
+      },
+      {
+        "w": "en",
+        "start": 6.267,
+        "end": 6.32
+      },
+      {
+        "w": "el",
+        "start": 6.347,
+        "end": 6.4
+      },
+      {
+        "w": "computador,",
+        "start": 6.457,
+        "end": 7.28
+      },
+      {
+        "w": "funcione",
+        "start": 7.344,
+        "end": 7.92
+      },
+      {
+        "w": "en",
+        "start": 8,
+        "end": 8.16
+      },
+      {
+        "w": "internet.",
+        "start": 8.231,
+        "end": 8.88
+      },
+      {
+        "w": "Software",
+        "start": 8.978,
+        "end": 9.76
+      },
+      {
+        "w": "a",
+        "start": 9.88,
+        "end": 10
+      },
+      {
+        "w": "tu",
+        "start": 10.053,
+        "end": 10.16
+      },
+      {
+        "w": "medida.",
+        "start": 10.24,
+        "end": 10.8
+      }
+    ],
+    [
+      {
+        "w": "Te",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "dejo",
+        "start": 0.133,
+        "end": 0.4
+      },
+      {
+        "w": "la",
+        "start": 0.427,
+        "end": 0.48
+      },
+      {
+        "w": "chuleta",
+        "start": 0.533,
+        "end": 0.96
+      },
+      {
+        "w": "de",
+        "start": 1.013,
+        "end": 1.12
+      },
+      {
+        "w": "seis",
+        "start": 1.184,
+        "end": 1.44
+      },
+      {
+        "w": "comandos:",
+        "start": 1.5,
+        "end": 2.4
+      },
+      {
+        "w": "cómo",
+        "start": 2.432,
+        "end": 2.56
+      },
+      {
+        "w": "se",
+        "start": 2.587,
+        "end": 2.64
+      },
+      {
+        "w": "escriben",
+        "start": 2.693,
+        "end": 3.12
+      },
+      {
+        "w": "en",
+        "start": 3.173,
+        "end": 3.28
+      },
+      {
+        "w": "Windows",
+        "start": 3.32,
+        "end": 3.76
+      },
+      {
+        "w": "y",
+        "start": 3.84,
+        "end": 3.92
+      },
+      {
+        "w": "en",
+        "start": 3.947,
+        "end": 4
+      },
+      {
+        "w": "Linux.",
+        "start": 4.08,
+        "end": 4.72
+      },
+      {
+        "w": "Sácale",
+        "start": 4.88,
+        "end": 5.36
+      },
+      {
+        "w": "pantallazo.",
+        "start": 5.408,
+        "end": 6.08
+      }
+    ],
+    [
+      {
+        "w": "Tu",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "reto:",
+        "start": 0.16,
+        "end": 1.04
+      },
+      {
+        "w": "el",
+        "start": 1.093,
+        "end": 1.2
+      },
+      {
+        "w": "archivo",
+        "start": 1.26,
+        "end": 1.68
+      },
+      {
+        "w": "se",
+        "start": 1.733,
+        "end": 1.84
+      },
+      {
+        "w": "llama",
+        "start": 1.893,
+        "end": 2.16
+      },
+      {
+        "w": "Gato",
+        "start": 2.36,
+        "end": 2.88
+      },
+      {
+        "w": "punto",
+        "start": 2.96,
+        "end": 3.36
+      },
+      {
+        "w": "JPG,",
+        "start": 3.52,
+        "end": 4.96
+      },
+      {
+        "w": "con",
+        "start": 5.04,
+        "end": 5.28
+      },
+      {
+        "w": "mayúsculas,",
+        "start": 5.32,
+        "end": 6.28
+      },
+      {
+        "w": "y",
+        "start": 6.38,
+        "end": 6.48
+      },
+      {
+        "w": "en",
+        "start": 6.533,
+        "end": 6.64
+      },
+      {
+        "w": "el",
+        "start": 6.667,
+        "end": 6.72
+      },
+      {
+        "w": "código",
+        "start": 6.777,
+        "end": 7.12
+      },
+      {
+        "w": "escribiste",
+        "start": 7.173,
+        "end": 8.08
+      },
+      {
+        "w": "gato,",
+        "start": 8.2,
+        "end": 8.92
+      },
+      {
+        "w": "todo",
+        "start": 8.976,
+        "end": 9.2
+      },
+      {
+        "w": "en",
+        "start": 9.253,
+        "end": 9.36
+      },
+      {
+        "w": "minúscula.",
+        "start": 9.4,
+        "end": 10
+      },
+      {
+        "w": "En",
+        "start": 10.213,
+        "end": 10.64
+      },
+      {
+        "w": "Linux,",
+        "start": 10.68,
+        "end": 11.36
+      },
+      {
+        "w": "¿se",
+        "start": 11.4,
+        "end": 11.52
+      },
+      {
+        "w": "ve",
+        "start": 11.573,
+        "end": 11.68
+      },
+      {
+        "w": "la",
+        "start": 11.707,
+        "end": 11.76
+      },
+      {
+        "w": "foto,",
+        "start": 11.856,
+        "end": 12.4
+      },
+      {
+        "w": "sí",
+        "start": 12.533,
+        "end": 12.8
+      },
+      {
+        "w": "o",
+        "start": 12.92,
+        "end": 13.04
+      },
+      {
+        "w": "no?",
+        "start": 13.12,
+        "end": 13.36
+      },
+      {
+        "w": "Te",
+        "start": 13.627,
+        "end": 14.16
+      },
+      {
+        "w": "leo",
+        "start": 14.22,
+        "end": 14.4
+      },
+      {
+        "w": "en",
+        "start": 14.427,
+        "end": 14.48
+      },
+      {
+        "w": "los",
+        "start": 14.5,
+        "end": 14.56
+      },
+      {
+        "w": "comentarios.",
+        "start": 14.627,
+        "end": 15.44
+      }
+    ],
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "el",
+        "start": 0.107,
+        "end": 0.16
+      },
+      {
+        "w": "próximo",
+        "start": 0.22,
+        "end": 0.64
+      },
+      {
+        "w": "video:",
+        "start": 0.707,
+        "end": 1.12
+      },
+      {
+        "w": "la",
+        "start": 1.253,
+        "end": 1.52
+      },
+      {
+        "w": "terminal,",
+        "start": 1.582,
+        "end": 2.16
+      },
+      {
+        "w": "esa",
+        "start": 2.28,
+        "end": 2.64
+      },
+      {
+        "w": "pantalla",
+        "start": 2.684,
+        "end": 3.04
+      },
+      {
+        "w": "negra",
+        "start": 3.08,
+        "end": 3.36
+      },
+      {
+        "w": "que",
+        "start": 3.38,
+        "end": 3.44
+      },
+      {
+        "w": "asusta,",
+        "start": 3.493,
+        "end": 4.36
+      },
+      {
+        "w": "explicada",
+        "start": 4.411,
+        "end": 4.88
+      },
+      {
+        "w": "paso",
+        "start": 4.992,
+        "end": 5.44
+      },
+      {
+        "w": "a",
+        "start": 5.48,
+        "end": 5.52
+      },
+      {
+        "w": "paso.",
+        "start": 5.6,
+        "end": 6
+      },
+      {
+        "w": "Sigue",
+        "start": 6.16,
+        "end": 6.56
+      },
+      {
+        "w": "a",
+        "start": 6.64,
+        "end": 6.72
+      },
+      {
+        "w": "TanoSoft.",
+        "start": 6.76,
+        "end": 7.52
+      }
+    ]
+  ],
+  "voiceId": "uCQe5kObQIjtylU0HL3m"
+}

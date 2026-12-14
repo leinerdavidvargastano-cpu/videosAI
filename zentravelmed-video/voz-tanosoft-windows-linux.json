@@ -1,0 +1,102 @@
+{
+  "nota": "TanoSoft · Windows vs Linux (pedido del usuario 2026-12-14). Método TANIX: página de una veterinaria perfecta en Windows, el logo desaparece en el servidor Linux (Logo.png vs logo.png) → plastilina (casa amoblada vs casa por piezas) → dónde vive cada uno → rutas, comandos y mayúsculas → el error explicado y la regla de nombres → cuál aprender (WSL) → 1991 'solo un pasatiempo' y el pingüino de Canberra → chuleta de comandos → reto. Ejecuta: npm run voz -- --video tanosoft-windows-linux",
+  "voz": "uCQe5kObQIjtylU0HL3m",
+  "voz_nombre": "Brian C. - Professional Latin Narrator (voz de TANIX)",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pantalla": {
+    "Uíndous": "Windows",
+    "Uíndous,": "Windows,",
+    "Uíndous.": "Windows.",
+    "Uíndous:": "Windows:",
+    "Uíndous;": "Windows;",
+    "Línux": "Linux",
+    "Línux,": "Linux,",
+    "Línux.": "Linux.",
+    "Línux:": "Linux:",
+    "Línux;": "Linux;",
+    "Línux?": "Linux?",
+    "Línus Tórvalds,": "Linus Torvalds,",
+    "ele ese": "ls",
+    "ele ese.": "ls.",
+    "ce ele ese,": "cls,",
+    "clir.": "clear.",
+    "ge pe ge": "JPG",
+    "uve ese ele": "WSL",
+    "uve ese ele,": "WSL,",
+    "Tanosóft": "TanoSoft",
+    "Tanosóft.": "TanoSoft.",
+    "Tanosóft,": "TanoSoft,",
+    "Tanosóft:": "TanoSoft:"
+  },
+  "verificacion": "Mayúsculas: en Windows (NTFS) abrir Logo.png encuentra logo.png (probado en este PC con Python); en Linux los nombres distinguen mayúsculas, así que el servidor no lo encuentra. Supercomputadores: desde noviembre de 2017 los 500 de la lista TOP500 usan sistemas basados en Linux (Wikipedia TOP500; stackscale 2026). Web: W3Techs, Unix (familia que incluye Linux) en ~92% de los sitios con sistema conocido (2026). Android usa el núcleo Linux. Escritorio: Windows es el más usado (StatCounter; cifras 2026 varían, por eso no se da número). Linus Torvalds, 21 años, Universidad de Helsinki, 25 de agosto de 1991 en comp.os.minix: 'just a hobby, won't be big and professional like gnu'. Pingüino: lo picó un pingüino pequeño en el National Zoo & Aquarium de Canberra; él bromeó con la 'penguinitis'; Tux lo dibujó Larry Ewing en 1996 (Wikipedia Tux; How-To Geek). WSL: Subsistema de Windows para Linux, oficial de Microsoft. La veterinaria es una historia de ejemplo de TANIX.",
+  "escenas": [
+    {
+      "pieza": "Gancho",
+      "texto": "En mi computador, esta página se veía perfecta. La subí a internet… y el logo desapareció. El culpable: una letra mayúscula."
+    },
+    {
+      "pieza": "Historia",
+      "texto": "Le hice la página a una veterinaria. Trabajé todo en mi computador con Uíndous, probé cada botón, y la publiqué. A los diez minutos me escribió la dueña: oye, ¿y el perrito del logo?"
+    },
+    {
+      "pieza": "Curiosidad",
+      "texto": "El servidor donde vivía la página usaba Línux. Y por cierto: el pingüino de Línux existe porque a su creador lo picó uno de verdad. Al final te cuento."
+    },
+    {
+      "pieza": "Plastilina",
+      "texto": "Mira estas dos casas de plastilina. Uíndous es una casa amoblada: pagas, entras y todo está listo. Línux es una casa gratis, por piezas: la armas a tu gusto, y si quieres, cambias hasta las paredes."
+    },
+    {
+      "pieza": "Vida real",
+      "texto": "¿Dónde vive cada uno? En la mayoría de computadores de oficina y de colegio, Uíndous. Pero tu celular Android, por dentro, corre sobre Línux. Los quinientos supercomputadores más rápidos del mundo, todos con Línux. Y casi nueve de cada diez páginas web viven en servidores de la familia de Línux."
+    },
+    {
+      "pieza": "Seguir",
+      "texto": "Si quieres entender lo que pasa detrás de tus páginas, sigue a Tanosóft."
+    },
+    {
+      "pieza": "Diferencias",
+      "texto": "Tres diferencias que todo programador debe saber. Uno, las rutas: Uíndous usa una letra de disco y la barra invertida; Línux empieza en una barra normal. Dos, los comandos: para ver tus archivos, en Uíndous escribes dir; en Línux, ele ese. Para limpiar la pantalla: ce ele ese, o clir. Y tres, la que me tumbó la página: las mayúsculas."
+    },
+    {
+      "pieza": "El error",
+      "texto": "Mira mi código: la imagen se llama Logo, con ele mayúscula. Pero el archivo real se llamaba logo, en minúscula. Uíndous dice: da igual, es el mismo, y lo muestra. Línux dice: son dos nombres distintos, y ese archivo no existe. Por eso en mi computador funcionaba, y en internet no."
+    },
+    {
+      "pieza": "La solución",
+      "texto": "Lo arreglé con una regla que ahora uso siempre: nombres de archivo en minúscula, sin espacios y sin tildes. Cambié una letra, volví a publicar… y apareció el perrito."
+    },
+    {
+      "pieza": "Final de la historia",
+      "texto": "La dueña me mandó una foto de su perro de verdad. Ahora es el logo, y se llama logo, en minúscula."
+    },
+    {
+      "pieza": "Cuál aprender",
+      "texto": "Entonces, ¿cuál aprender? Para juegos, Excel y programas de oficina, Uíndous. Para servidores y programar en serio, Línux. Lo mejor: los dos. Y no necesitas otro computador: Uíndous trae uve ese ele, para usar Línux por dentro."
+    },
+    {
+      "pieza": "El pingüino",
+      "texto": "¿Y el pingüino? En mil novecientos noventa y uno, Línus Tórvalds, un estudiante de veintiún años en Finlandia, anunció su sistema así: es solo un pasatiempo, no será grande. Años después, en un zoológico de Australia, un pingüino pequeño le picó el dedo. Él bromeaba que le dio pingüinitis. Y así, Línux terminó con un pingüino de mascota: Tux."
+    },
+    {
+      "pieza": "Venta",
+      "texto": "En Tanosóft probamos tu sistema en el mismo tipo de servidor donde va a vivir, para que lo que funciona en el computador, funcione en internet. Software a tu medida."
+    },
+    {
+      "pieza": "Regalo",
+      "texto": "Te dejo la chuleta de seis comandos: cómo se escriben en Uíndous y en Línux. Sácale pantallazo."
+    },
+    {
+      "pieza": "Reto",
+      "texto": "Tu reto: el archivo se llama Gato punto ge pe ge, con mayúsculas, y en el código escribiste gato, todo en minúscula. En Línux, ¿se ve la foto, sí o no? Te leo en los comentarios."
+    },
+    {
+      "pieza": "Cierre",
+      "texto": "En el próximo video: la terminal, esa pantalla negra que asusta, explicada paso a paso. Sigue a Tanosóft."
+    }
+  ]
+}

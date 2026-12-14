@@ -422,3 +422,11 @@ Detalle de cada repo y su revisión en [recursos.md](recursos.md#3d-física-y-ef
 - **Mapa `pantalla`:** las frases con espacio también sirven (`"app producto": "app-producto"`, `"ache te eme ele": "HTML"`). Hay que agregar variantes con coma y punto.
 - **Símbolos en cajas:** `{{ }}` se partía en dos líneas; se arregló con `whiteSpace: "nowrap"` y letra más pequeña. Los símbolos van en letra mono, nunca en la pixelada.
 - **Duración:** 2.662 caracteres a velocidad 1,25 dieron 2:41 de voz.
+
+## Windows vs Linux (TanoSoft, pedido del usuario, 2026-12-14)
+- **El mejor gancho fue un error real de programador:** «en mi PC funciona y en internet no». Pasa por las mayúsculas (`Logo.png` frente a `logo.png`). Se probó la parte de Windows en este PC con Python.
+- **Comparaciones lado a lado:** dos terminales (`dir`/`ls`, `cls`/`clear`) y dos navegadores (✔ frente a ✘ 404). Se entienden sin explicación.
+- **Marcas sin logo:** Windows y Linux salen solo con nombre y colores. El pingüino es un emoji, no el dibujo oficial de Tux.
+- **Números que cambian mucho:** las cifras de escritorio de StatCounter de 2026 saltan de un mes a otro, así que se dijo «la mayoría» sin porcentaje. Solo se dieron números estables: 500 de 500 supercomputadores y casi 9 de cada 10 páginas web.
+- **Mapa `pantalla` con frases que se cruzan:** «ce ele ese,» quedó como «ce ls,» porque la frase «ele ese» se aplicó primero. «clir.» y «Línus Tórvalds,» no se mapearon. Se corrigieron a mano en `boca-*.json` y `voiceover-*.json`; una palabra vacía `""` sirve para borrar una. Los subtítulos filtran las palabras vacías.
+- **Duración:** 3.018 caracteres a velocidad 1,25 dieron 3:04 de voz. Es el más largo de la serie: para el próximo, no pasar de unos 2.600 caracteres.
