@@ -72,6 +72,7 @@ import { EdayRazones, MiniEdayRazones } from "./edaycopy/razones";
 import { CURIOSIDADES_CUES, EdayCuriosidades, MiniEdayCuriosidades } from "./edaycopy/curiosidades";
 import { EdayTonerTipos, MiniEdayTonerTipos, TONER_TIPOS_CUES } from "./edaycopy/tonerTipos";
 import { EdayMPC6004, MiniEdayMPC6004, MPC6004_CUES } from "./edaycopy/mpc6004";
+import { EdayHistoria, HISTORIA_CUES, MiniEdayHistoria } from "./edaycopy/historia";
 import { EdayErroresTodos, ERRORES_TODOS_CUES, MiniEdayErroresTodos } from "./edaycopy/erroresTodos";
 import { EdayHabitos, HABITOS_CUES, MiniEdayHabitos } from "./edaycopy/habitos";
 import { ZenOpiniones, MiniZenOpiniones } from "./marathon/opiniones";
@@ -219,6 +220,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="EdayCopy-Curiosidades" component={withCover(EdayCuriosidades.Component, MiniEdayCuriosidades)} width={1080} height={1920} fps={30} durationInFrames={EdayCuriosidades.total} defaultProps={{ cues: CURIOSIDADES_CUES }} />
       <Composition id="EdayCopy-Que-Toner" component={withCover(EdayTonerTipos.Component, MiniEdayTonerTipos)} width={1080} height={1920} fps={30} durationInFrames={EdayTonerTipos.total} defaultProps={{ cues: TONER_TIPOS_CUES }} />
       <Composition id="EdayCopy-MPC6004" component={withCover(EdayMPC6004.Component, MiniEdayMPC6004)} width={1080} height={1920} fps={30} durationInFrames={EdayMPC6004.total} defaultProps={{ cues: MPC6004_CUES }} />
+      <Composition id="EdayCopy-Historia" component={withCover(EdayHistoria.Component, MiniEdayHistoria)} width={1080} height={1920} fps={30} durationInFrames={EdayHistoria.total} defaultProps={{ cues: HISTORIA_CUES }} />
       <Composition id="EdayCopy-5-Errores-Todos" component={withCover(EdayErroresTodos.Component, MiniEdayErroresTodos)} width={1080} height={1920} fps={30} durationInFrames={EdayErroresTodos.total} defaultProps={{ cues: ERRORES_TODOS_CUES }} />
       <Composition id="EdayCopy-5-Malos-Habitos" component={withCover(EdayHabitos.Component, MiniEdayHabitos)} width={1080} height={1920} fps={30} durationInFrames={EdayHabitos.total} defaultProps={{ cues: HABITOS_CUES }} />
       <Composition id="Zen-Opiniones-Google" component={withCover(ZenOpiniones.Component, MiniZenOpiniones)} width={1080} height={1920} fps={30} durationInFrames={ZenOpiniones.total} />
@@ -255,6 +257,7 @@ export const RemotionRoot: React.FC = () => {
         <Still id="Miniatura-EdayCuriosidades" component={MiniEdayCuriosidades} width={1080} height={1920} />
         <Still id="Miniatura-EdayQueToner" component={MiniEdayTonerTipos} width={1080} height={1920} />
         <Still id="Miniatura-EdayMPC6004" component={MiniEdayMPC6004} width={1080} height={1920} />
+        <Still id="Miniatura-EdayHistoria" component={MiniEdayHistoria} width={1080} height={1920} />
         <Still id="Miniatura-EdayErroresTodos" component={MiniEdayErroresTodos} width={1080} height={1920} />
         <Still id="Miniatura-EdayHabitos" component={MiniEdayHabitos} width={1080} height={1920} />
         <Still id="Miniatura-ZenOpiniones" component={MiniZenOpiniones} width={1080} height={1920} />
