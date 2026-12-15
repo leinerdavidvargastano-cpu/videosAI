@@ -423,6 +423,8 @@ Detalle de cada repo y su revisión en [recursos.md](recursos.md#3d-física-y-ef
 - **Símbolos en cajas:** `{{ }}` se partía en dos líneas; se arregló con `whiteSpace: "nowrap"` y letra más pequeña. Los símbolos van en letra mono, nunca en la pixelada.
 - **Duración:** 2.662 caracteres a velocidad 1,25 dieron 2:41 de voz.
 
+- **Gancho rehecho (2026-12-15):** el primer gancho, «escribí la misma tarjeta 50 veces», no decía de qué trataba el video. Ahora abre preguntando «¿Qué es Angular y para qué sirve?». Como el gancho promete explicar qué es, se regeneró también la escena 3 para que lo defina. Regla: si el gancho hace una pregunta, el video tiene que responderla en voz.
+
 ## Windows vs Linux (TanoSoft, pedido del usuario, 2026-12-14)
 - **El mejor gancho fue un error real de programador:** «en mi PC funciona y en internet no». Pasa por las mayúsculas (`Logo.png` frente a `logo.png`). Se probó la parte de Windows en este PC con Python.
 - **Comparaciones lado a lado:** dos terminales (`dir`/`ls`, `cls`/`clear`) y dos navegadores (✔ frente a ✘ 404). Se entienden sin explicación.

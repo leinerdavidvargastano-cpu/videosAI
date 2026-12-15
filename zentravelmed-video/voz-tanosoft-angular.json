@@ -36,7 +36,7 @@
   "escenas": [
     {
       "pieza": "Gancho",
-      "texto": "Esta tienda tiene cincuenta productos… y yo escribí la misma tarjeta cincuenta veces. ¿Adivinas qué pasó?"
+      "texto": "¿Qué es Ányular y para qué sirve? ¿Y qué significan esos símbolos raros que asustan a todos? Te lo explico con una tienda donde escribí la misma tarjeta cincuenta veces. Y al final, te regalo la chuleta para que no se te olvide."
     },
     {
       "pieza": "Historia",
@@ -44,7 +44,7 @@
     },
     {
       "pieza": "Curiosidad",
-      "texto": "Esto se arregla con Ányular, de Gugol. Y su nombre esconde un detalle que tienes en la pantalla ahora mismo. Al final te lo cuento."
+      "texto": "Esto se arregla con Ányular, una herramienta de Gugol para construir páginas y aplicaciones web con piezas que se reutilizan. Y su nombre esconde un detalle que tienes en la pantalla ahora mismo. Al final te lo cuento."
     },
     {
       "pieza": "Plastilina",

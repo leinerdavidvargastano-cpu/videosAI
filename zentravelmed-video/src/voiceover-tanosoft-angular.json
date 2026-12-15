@@ -1,8 +1,8 @@
 {
   "seconds": [
-    6.96,
+    13.92,
     13.68,
-    8.88,
+    13.44,
     12.88,
     11.84,
     15.12,
@@ -20,84 +20,219 @@
   "words": [
     [
       {
-        "w": "Esta",
+        "w": "¿Qué",
         "start": 0,
-        "end": 0.24
+        "end": 0.08
       },
       {
-        "w": "tienda",
-        "start": 0.293,
-        "end": 0.64
+        "w": "es",
+        "start": 0.16,
+        "end": 0.32
       },
       {
-        "w": "tiene",
-        "start": 0.68,
+        "w": "Angular",
+        "start": 0.4,
         "end": 0.88
       },
       {
-        "w": "cincuenta",
-        "start": 1,
-        "end": 1.44
-      },
-      {
-        "w": "productos…",
-        "start": 1.512,
-        "end": 2.48
-      },
-      {
         "w": "y",
-        "start": 2.52,
-        "end": 2.56
+        "start": 0.96,
+        "end": 1.04
       },
       {
-        "w": "yo",
-        "start": 2.613,
-        "end": 2.72
-      },
-      {
-        "w": "escribí",
-        "start": 2.773,
-        "end": 3.28
-      },
-      {
-        "w": "la",
-        "start": 3.387,
-        "end": 3.6
-      },
-      {
-        "w": "misma",
-        "start": 3.667,
-        "end": 4
-      },
-      {
-        "w": "tarjeta",
-        "start": 4.06,
-        "end": 4.48
-      },
-      {
-        "w": "cincuenta",
-        "start": 4.56,
-        "end": 5.12
-      },
-      {
-        "w": "veces.",
-        "start": 5.2,
-        "end": 5.601
-      },
-      {
-        "w": "¿Adivinas",
-        "start": 5.76,
-        "end": 6.4
+        "w": "para",
+        "start": 1.088,
+        "end": 1.28
       },
       {
         "w": "qué",
-        "start": 6.44,
-        "end": 6.56
+        "start": 1.32,
+        "end": 1.44
       },
       {
-        "w": "pasó?",
-        "start": 6.62,
-        "end": 6.96
+        "w": "sirve?",
+        "start": 1.5,
+        "end": 1.921
+      },
+      {
+        "w": "¿Y",
+        "start": 2.12,
+        "end": 2.4
+      },
+      {
+        "w": "qué",
+        "start": 2.42,
+        "end": 2.48
+      },
+      {
+        "w": "significan",
+        "start": 2.533,
+        "end": 3.04
+      },
+      {
+        "w": "esos",
+        "start": 3.088,
+        "end": 3.28
+      },
+      {
+        "w": "símbolos",
+        "start": 3.333,
+        "end": 3.68
+      },
+      {
+        "w": "raros",
+        "start": 3.74,
+        "end": 4.08
+      },
+      {
+        "w": "que",
+        "start": 4.1,
+        "end": 4.16
+      },
+      {
+        "w": "asustan",
+        "start": 4.213,
+        "end": 4.64
+      },
+      {
+        "w": "a",
+        "start": 4.68,
+        "end": 4.72
+      },
+      {
+        "w": "todos?",
+        "start": 4.813,
+        "end": 5.52
+      },
+      {
+        "w": "Te",
+        "start": 5.6,
+        "end": 5.76
+      },
+      {
+        "w": "lo",
+        "start": 5.787,
+        "end": 5.84
+      },
+      {
+        "w": "explico",
+        "start": 5.9,
+        "end": 6.4
+      },
+      {
+        "w": "con",
+        "start": 6.46,
+        "end": 6.64
+      },
+      {
+        "w": "una",
+        "start": 6.68,
+        "end": 6.8
+      },
+      {
+        "w": "tienda",
+        "start": 6.853,
+        "end": 7.12
+      },
+      {
+        "w": "donde",
+        "start": 7.16,
+        "end": 7.36
+      },
+      {
+        "w": "escribí",
+        "start": 7.4,
+        "end": 7.84
+      },
+      {
+        "w": "la",
+        "start": 7.893,
+        "end": 8
+      },
+      {
+        "w": "misma",
+        "start": 8.067,
+        "end": 8.4
+      },
+      {
+        "w": "tarjeta",
+        "start": 8.46,
+        "end": 9.04
+      },
+      {
+        "w": "cincuenta",
+        "start": 9.16,
+        "end": 9.84
+      },
+      {
+        "w": "veces.",
+        "start": 9.947,
+        "end": 10.68
+      },
+      {
+        "w": "Y",
+        "start": 10.78,
+        "end": 10.88
+      },
+      {
+        "w": "al",
+        "start": 10.907,
+        "end": 10.96
+      },
+      {
+        "w": "final,",
+        "start": 11.027,
+        "end": 11.44
+      },
+      {
+        "w": "te",
+        "start": 11.467,
+        "end": 11.52
+      },
+      {
+        "w": "regalo",
+        "start": 11.56,
+        "end": 11.84
+      },
+      {
+        "w": "la",
+        "start": 11.867,
+        "end": 11.92
+      },
+      {
+        "w": "chuleta",
+        "start": 11.973,
+        "end": 12.4
+      },
+      {
+        "w": "para",
+        "start": 12.448,
+        "end": 12.64
+      },
+      {
+        "w": "que",
+        "start": 12.68,
+        "end": 12.8
+      },
+      {
+        "w": "no",
+        "start": 12.88,
+        "end": 13.04
+      },
+      {
+        "w": "se",
+        "start": 13.093,
+        "end": 13.2
+      },
+      {
+        "w": "te",
+        "start": 13.253,
+        "end": 13.36
+      },
+      {
+        "w": "olvide.",
+        "start": 13.387,
+        "end": 13.92
       }
     ],
     [
@@ -330,108 +465,173 @@
       },
       {
         "w": "Angular,",
-        "start": 1.28,
-        "end": 2.08
+        "start": 1.24,
+        "end": 2.16
       },
       {
-        "w": "de",
-        "start": 2.16,
+        "w": "una",
+        "start": 2.2,
         "end": 2.32
       },
       {
-        "w": "Google.",
-        "start": 2.36,
+        "w": "herramienta",
+        "start": 2.364,
         "end": 2.88
       },
       {
-        "w": "Y",
-        "start": 3.08,
-        "end": 3.28
+        "w": "de",
+        "start": 2.907,
+        "end": 2.96
       },
       {
-        "w": "su",
-        "start": 3.307,
+        "w": "Google",
+        "start": 3,
         "end": 3.36
       },
       {
-        "w": "nombre",
-        "start": 3.406,
-        "end": 3.68
+        "w": "para",
+        "start": 3.408,
+        "end": 3.6
       },
       {
-        "w": "esconde",
-        "start": 3.733,
-        "end": 4.16
+        "w": "construir",
+        "start": 3.646,
+        "end": 4.08
       },
       {
-        "w": "un",
-        "start": 4.213,
-        "end": 4.32
+        "w": "páginas",
+        "start": 4.16,
+        "end": 4.64
       },
       {
-        "w": "detalle",
-        "start": 4.38,
+        "w": "y",
+        "start": 4.72,
         "end": 4.8
       },
       {
-        "w": "que",
-        "start": 4.84,
-        "end": 4.96
+        "w": "aplicaciones",
+        "start": 4.827,
+        "end": 5.36
       },
       {
-        "w": "tienes",
-        "start": 5.04,
-        "end": 5.52
+        "w": "web",
+        "start": 5.42,
+        "end": 5.6
       },
       {
-        "w": "en",
-        "start": 5.6,
-        "end": 5.76
+        "w": "con",
+        "start": 5.68,
+        "end": 5.92
       },
       {
-        "w": "la",
-        "start": 5.787,
-        "end": 5.84
-      },
-      {
-        "w": "pantalla",
-        "start": 5.902,
+        "w": "piezas",
+        "start": 5.98,
         "end": 6.4
       },
       {
+        "w": "que",
+        "start": 6.44,
+        "end": 6.56
+      },
+      {
+        "w": "se",
+        "start": 6.613,
+        "end": 6.72
+      },
+      {
+        "w": "reutilizan.",
+        "start": 6.8,
+        "end": 7.6
+      },
+      {
+        "w": "Y",
+        "start": 7.76,
+        "end": 7.92
+      },
+      {
+        "w": "su",
+        "start": 7.973,
+        "end": 8.08
+      },
+      {
+        "w": "nombre",
+        "start": 8.137,
+        "end": 8.48
+      },
+      {
+        "w": "esconde",
+        "start": 8.587,
+        "end": 9.04
+      },
+      {
+        "w": "un",
+        "start": 9.067,
+        "end": 9.12
+      },
+      {
+        "w": "detalle",
+        "start": 9.17,
+        "end": 9.52
+      },
+      {
+        "w": "que",
+        "start": 9.56,
+        "end": 9.68
+      },
+      {
+        "w": "tienes",
+        "start": 9.726,
+        "end": 10
+      },
+      {
+        "w": "en",
+        "start": 10.027,
+        "end": 10.08
+      },
+      {
+        "w": "la",
+        "start": 10.133,
+        "end": 10.24
+      },
+      {
+        "w": "pantalla",
+        "start": 10.311,
+        "end": 10.88
+      },
+      {
         "w": "ahora",
-        "start": 6.493,
-        "end": 6.96
+        "start": 10.973,
+        "end": 11.44
       },
       {
         "w": "mismo.",
-        "start": 7.027,
-        "end": 7.44
+        "start": 11.507,
+        "end": 11.92
       },
       {
         "w": "Al",
-        "start": 7.573,
-        "end": 7.84
+        "start": 12.053,
+        "end": 12.32
       },
       {
         "w": "final",
-        "start": 7.893,
-        "end": 8.16
+        "start": 12.373,
+        "end": 12.64
       },
       {
         "w": "te",
-        "start": 8.187,
-        "end": 8.24
+        "start": 12.693,
+        "end": 12.8
       },
       {
         "w": "lo",
-        "start": 8.267,
-        "end": 8.32
+        "start": 12.827,
+        "end": 12.88
       },
       {
         "w": "cuento.",
-        "start": 8.373,
-        "end": 8.88
+        "start": 12.933,
+        "end": 13.44
       }
     ],
     [

@@ -47,9 +47,9 @@ const cue = (() => {
 })();
 
 const T = {
-  cincuenta: cue("cincuenta"), veces: cue("veces"), adivinas: cue("¿Adivinas"),
+  qEs: cue("¿Qué"), sirve: cue("sirve"), simbolos0: cue("símbolos"), asustan: cue("asustan"), tienda0: cue("tienda"), veces: cue("veces"), regalo0: cue("regalo"), chuleta0: cue("chuleta"),
   una: cue("Una"), copie: cue("Copié"), dijo: cue("dijo"), cambia: cue("cambia"), cincuenta2: cue("Cincuenta"), uno: cue("Uno"), olvidaron: cue("olvidaron"),
-  esto: cue("Esto"), angular: cue("Angular"), google: cue("Google"), nombre0: cue("nombre"), pantalla: cue("pantalla"), final: cue("final"),
+  esto: cue("Esto"), angular: cue("Angular"), google: cue("Google"), piezas0: cue("piezas"), nombre0: cue("nombre"), pantalla: cue("pantalla"), final: cue("final"),
   mira: cue("Mira"), sello: cue("sello"), est1: cue("estampo"), est2: cue("estampo"), est3: cue("estampo"), cambio: cue("cambio"), copias: cue("copias"),
   asi: cue("Así"), arquitecto: cue("arquitecto"), ventana: cue("ventana"), repite: cue("repite"), web: cue("web"), tarjeta: cue("tarjeta"), boton: cue("botón"), menu: cue("menú"),
   componente: cue("componente"), partes: cue("partes"), html: cue("HTML"), ts: cue("TypeScript"), css: cue("CSS"), ropa: cue("ropa"),
@@ -66,7 +66,7 @@ const T = {
 };
 
 const POSES: [number, number][] = [
-  [0, 9], [T.adivinas, 11], [T.una, 5], [T.cambia, 2], [T.uno, 13], [T.olvidaron, 9], [T.esto, 6], [T.pantalla, 11],
+  [0, 11], [T.sirve, 12], [T.asustan, 9], [T.tienda0, 13], [T.regalo0, 22], [T.una, 5], [T.cambia, 2], [T.uno, 13], [T.olvidaron, 9], [T.esto, 6], [T.pantalla, 11],
   [T.mira, 12], [T.asi, 5], [T.componente, 6], [T.si, 18], [T.ahora, 12], [T.mira2, 5], [T.sola, 15],
   [T.aqui, 9], [T.aparecieron, 4], [T.yBotones, 6], [T.estaVez, 21], [T.yNombre, 11], [T.llamaron, 7],
   [T.tanosoft, 17], [T.te, 22], [T.reto, 2], [T.proximo, 6], [T.sigue2, 4], [VOICE_END, 21],
@@ -166,9 +166,60 @@ const Stamp: React.FC<{ x: number; y: number; emoji: string; down: number }> = (
 type Shot = { from: number; draw: (f: number) => React.ReactNode };
 const SHOTS: Shot[] = [
   {
-    from: 0, // 50 identical cards
+    from: 0, // hook: what is Angular?
+    draw: (f) => (
+      <>
+        <Bg f={f} tone="#5A0A1E" />
+        <Title f={f} at={0} top={200} size={110} text="¿QUÉ ES" />
+        <div style={{ position: "absolute", left: 0, right: 0, top: 380, textAlign: "center", fontFamily: clay, fontSize: 220, color: NG, textShadow: `9px 9px 0 ${INK}`, scale: String(pop(f, 4, 12)), rotate: `${Math.sin(f / 8) * 2}deg` }}>Angular</div>
+        <div style={{ position: "absolute", left: 0, right: 0, top: 650, textAlign: "center", fontFamily: px, fontSize: 220, color: YEL, textShadow: `8px 8px 0 ${INK}`, scale: String(pop(f, 14)) }}>?</div>
+        <Tanix f={f} x={540} y={1560} s={1.15} />
+      </>
+    ),
+  },
+  {
+    from: T.sirve - 3, // what is it for: a web app built from pieces
     draw: (f) => {
-      const n = Math.min(50, Math.floor(interpolate(f, [0, T.veces], [6, 50], clamp)));
+      const parts = [["🧭 Menú", NG, 0], ["🍞", "#FFFFFF", 3], ["🥐", "#FFFFFF", 5], ["🎂", "#FFFFFF", 7], ["Agregar 🛒", GREEN, 10]] as const;
+      return (
+        <>
+          <AbsoluteFill style={{ background: "linear-gradient(180deg, #CDE8FF 0%, #8FC3F0 100%)" }} />
+          <Title f={f} at={T.sirve} top={100} size={76} color={INK} text="¿PARA QUÉ SIRVE?" font={clay} />
+          <div style={{ position: "absolute", left: 90, top: 280, width: 900, height: 860, background: "#FFFFFF", border: `8px solid ${INK}`, borderRadius: 20, boxShadow: `12px 12px 0 ${INK}`, overflow: "hidden" }}>
+            <div style={{ height: 50, background: "#DDD", display: "flex", alignItems: "center", gap: 10, paddingLeft: 18 }}>{[RED, YEL, GREEN].map((c) => <div key={c} style={{ width: 18, height: 18, borderRadius: 9, background: c }} />)}</div>
+            {parts.map(([t, c, d], i) => {
+              const p = interpolate(f, [T.sirve - 3 + d, T.sirve + d + 3], [0, 1], { ...clamp, easing: Easing.out(Easing.back(1.5)) });
+              const pos = i === 0 ? { left: 30, top: 80, width: 840, height: 110 } : i === 4 ? { left: 230, top: 640, width: 440, height: 120 } : { left: 30 + (i - 1) * 285, top: 240, width: 260, height: 340 };
+              return <div key={i} style={{ position: "absolute", ...pos, background: c, border: `6px solid ${INK}`, borderRadius: 18, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: sans, fontWeight: 800, fontSize: i === 1 || i === 2 || i === 3 ? 130 : 56, color: c === "#FFFFFF" ? INK : "#FFFFFF", translate: `0 ${(1 - p) * -900}px`, opacity: vis(p) }}>{t}</div>;
+            })}
+          </div>
+          <Title f={f} at={T.sirve + 10} top={1190} size={52} color={INK} text="PÁGINAS Y APPS POR PIEZAS" font={clay} />
+        </>
+      );
+    },
+  },
+  {
+    from: T.simbolos0 - 3, // the scary symbols
+    draw: (f) => {
+      const scare = f >= T.asustan;
+      return (
+        <>
+          <AbsoluteFill style={{ background: scare ? (Math.floor(f / 3) % 2 ? "#14121C" : "#2A0A14") : "#14121C" }} />
+          {["{{ }}", "( )", "[ ]", "[( )]"].map((t, i) => {
+            const p = pop(f, T.simbolos0 + i * 4);
+            const shake = scare ? Math.sin(f * 2 + i) * 14 : 0;
+            return <div key={t} style={{ position: "absolute", left: [80, 600, 120, 560][i], top: [260, 340, 700, 780][i], fontFamily: mono, fontSize: 150, color: [YEL, CYAN, ORANGE, "#FF79C6"][i], textShadow: `7px 7px 0 ${INK}`, whiteSpace: "nowrap", scale: String(p * (scare ? 1.15 : 1)), opacity: vis(p), translate: `${shake}px ${-shake}px`, fontVariantLigatures: "none" }}>{t}</div>;
+          })}
+          <Title f={f} at={T.asustan} top={1090} size={66} color={RED} text="¡LOS QUE ASUSTAN A TODOS!" />
+          <Tanix f={f} x={540} y={1560} s={1.0} />
+        </>
+      );
+    },
+  },
+  {
+    from: T.tienda0 - 3, // 50 identical cards
+    draw: (f) => {
+      const n = Math.min(50, Math.floor(interpolate(f, [T.tienda0, T.veces + 10], [6, 50], clamp)));
       return (
         <>
           <AbsoluteFill style={{ background: "#F3E3CC" }} />
@@ -177,11 +228,24 @@ const SHOTS: Shot[] = [
           </div>
           <div style={{ position: "absolute", left: 0, right: 0, top: 60, textAlign: "center", fontFamily: px, fontSize: 96, color: WINE, textShadow: `5px 5px 0 #FFFFFF` }}>×{n}</div>
           <Title f={f} at={T.veces} top={1050} size={70} text="LA MISMA TARJETA" />
-          <Title f={f} at={T.adivinas} top={1150} size={90} color={YEL} text="¿QUÉ PASÓ?" />
           <Tanix f={f} x={540} y={1560} s={1.1} />
         </>
       );
     },
+  },
+  {
+    from: T.regalo0 - 3, // gift teaser: the cheat sheet, blurred
+    draw: (f) => (
+      <>
+        <AbsoluteFill style={{ background: `linear-gradient(180deg, ${WINE} 0%, #3A0F1C 100%)` }} />
+        <PixelFx fx={confetti} x={540} y={300} scale={8} at={T.regalo0} />
+        <div style={{ position: "absolute", left: 150, top: 330, width: 780, height: 760, background: PAPER, border: `8px solid ${INK}`, boxShadow: `14px 14px 0 ${INK}`, rotate: "-3deg", padding: 50, boxSizing: "border-box", filter: "blur(9px)" }}>
+          {["{{ }}  mostrar", "( )    escuchar", "[ ]    enviar", "[( )]  los dos"].map((t) => <div key={t} style={{ fontFamily: mono, fontSize: 60, color: INK, marginBottom: 60, whiteSpace: "pre" }}>{t}</div>)}
+        </div>
+        <Title f={f} at={T.regalo0} top={110} size={72} color={YEL} text="🎁 LA CHULETA" />
+        <Title f={f} at={T.chuleta0} top={1200} size={84} text="AL FINAL" />
+      </>
+    ),
   },
   {
     from: T.una - 3, // copy & paste, then the green buttons
@@ -214,6 +278,11 @@ const SHOTS: Shot[] = [
         <Bg f={f} tone="#3A0614" />
         <div style={{ position: "absolute", left: 0, right: 0, top: 380, textAlign: "center", fontFamily: clay, fontSize: 190, color: NG, textShadow: `8px 8px 0 ${INK}`, scale: String(pop(f, T.angular, 12)), opacity: vis(pop(f, T.angular, 12)) }}>Angular</div>
         <Title f={f} at={T.google} top={620} size={56} text="HECHO POR GOOGLE" />
+        {f >= T.piezas0 && f < T.nombre0 ? (
+          <div style={{ position: "absolute", left: 0, right: 0, top: 740, display: "flex", justifyContent: "center", gap: 30 }}>
+            {[0, 1, 2].map((i) => <div key={i} style={{ scale: String(pop(f, T.piezas0 + i * 5)), opacity: vis(pop(f, T.piezas0 + i * 5)) }}><ProductCard emoji={EMO[i]} name={NAMES[i]} w={260} btn={GREEN} /></div>)}
+          </div>
+        ) : null}
         {f >= T.nombre0 ? (
           <div style={{ position: "absolute", left: 0, right: 0, top: 760, textAlign: "center", fontFamily: mono, fontSize: 200, color: "rgba(255,255,255,0.12)", letterSpacing: 120 }}>?</div>
         ) : null}
@@ -660,7 +729,7 @@ export const MiniAngular: React.FC = () => (
     </div>
     <div style={{ position: "absolute", left: 0, right: 0, top: 120, textAlign: "center", lineHeight: 1.0 }}>
       <div style={{ fontFamily: clay, fontSize: 170, color: NG, textShadow: `8px 8px 0 ${INK}` }}>Angular</div>
-      <div style={{ fontFamily: px, fontSize: 70, color: INK, marginTop: 20 }}>escribí esto 50 veces 😩</div>
+      <div style={{ fontFamily: px, fontSize: 70, color: INK, marginTop: 20 }}>¿qué es y para qué sirve?</div>
     </div>
     <div style={{ position: "absolute", left: 0, right: 0, top: 1050, textAlign: "center", fontFamily: mono, fontSize: 110, color: WINE, textShadow: `5px 5px 0 #FFFFFF`, fontVariantLigatures: "none" }}>{"{{ }}  [ ]  ( )"}</div>
     <Img src={staticFile("tanix/v2/pose-09.png")} style={{ position: "absolute", left: 540, bottom: 180, translate: "-50% 0", scale: "1.6", transformOrigin: "50% 100%", imageRendering: "pixelated" }} />

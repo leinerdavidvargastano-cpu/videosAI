@@ -1,4 +1,4 @@
-# TanoSoft · Angular: una tarjeta, 50 productos (vertical 9:16, 2:45)
+# TanoSoft · Angular: una tarjeta, 50 productos (vertical 9:16, 2:54)
 
 - **Pedido (2026-12-14):** «otro video de tanosoft tema: angular». En el video de comentarios ya se vieron las señales y Zoneless, así que este explica los **componentes** y los símbolos `{{ }}`, `[ ]` y `( )`.
 - **Método TANIX:** historia con problema (la tarjeta copiada 50 veces), sello de plastilina, edificio, enseñanza, código real, error de TANIX y su arreglo, curiosidad del nombre, regalo y reto.
@@ -10,7 +10,7 @@
 
 | Parte | Lo que se ve |
 |---|---|
-| Gancho | la misma tarjeta de pan se multiplica hasta ×50: «¿qué pasó?» |
+| Gancho (rehecho 2026-12-15 a pedido del usuario) | «¿Qué es Angular y para qué sirve? ¿Y qué significan esos símbolos raros?» en 5 cortes: «¿Qué es Angular?», una app que se arma por piezas, los símbolos {{ }} ( ) [ ] [( )] temblando, la tarjeta ×50 y la chuleta borrosa «al final». La curiosidad ahora define Angular: herramienta de Google para hacer páginas y apps con piezas reutilizables |
 | Historia | Ctrl + V, 50 tarjetas; la dueña pide el botón verde; contador de botones cambiados uno por uno; 3 quedan sin cambiar, marcados en rojo |
 | Curiosidad | «Angular, hecho por Google»; «el secreto está en su nombre» |
 | Plastilina | un sello de plastilina estampa 3 panes; cambia el sello y las copias nuevas salen con croissant |
@@ -41,7 +41,7 @@
 
 ## Descripción para publicar
 
-> Escribí la misma tarjeta 50 veces… y cuando pidieron cambiar un botón, se me escaparon 3 😅
+> ¿Qué es Angular y para qué sirve? 🤔 ¿Y qué significan esos símbolos raros que asustan a todos? Te lo explico con una tienda donde escribí la misma tarjeta 50 veces 😅
 > Angular lo arregla con componentes: un sello que haces una vez y reutilizas en todo lado. Te explico {{ }}, [ ] y ( ) sin enredos, con código real y el error que todos cometemos.
 > 🎁 Chuleta de símbolos al final (con la «banana en la caja»).
 > Reto: ¿qué símbolo usas para que un botón escuche el clic? 👇
