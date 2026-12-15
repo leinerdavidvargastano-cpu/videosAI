@@ -1,0 +1,99 @@
+{
+  "nota": "TanoSoft · ¿Qué es Express? (pedido del usuario 2026-12-15, anunciado al final del video de Node). Método TANIX: la barbería pide más (ver turnos, reservar, cancelar) y el servidor de Node puro se vuelve un monstruo de ifs → Express vive encima de Node → plastilina: edificio con un solo portero vs letreros con puertas (rutas) → antes/después del código → middleware = guardia → error real: sin express.json req.body es undefined → TJ Holowaychuk se despide de Node (2014) → venta → plantilla para copiar → reto: express.json debajo de las rutas → próximo: base de datos. Ejecuta: npm run voz -- --video tanosoft-express",
+  "voz": "uCQe5kObQIjtylU0HL3m",
+  "voz_nombre": "Brian C. - Professional Latin Narrator (voz de TANIX)",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pantalla": {
+    "Ékspres": "Express",
+    "Ékspres,": "Express,",
+    "Ékspres.": "Express.",
+    "Ékspres:": "Express:",
+    "Ékspres?": "Express?",
+    "Nóud": "Node",
+    "Nóud,": "Node,",
+    "Nóud.": "Node.",
+    "Nóud:": "Node:",
+    "app punto get": "app.get",
+    "app punto post": "app.post",
+    "app punto use": "app.use",
+    "express punto json": "express.json",
+    "req punto body": "req.body",
+    "andefáind": "undefined",
+    "andefáind.": "undefined.",
+    "¿Andefáind?": "¿Undefined?",
+    "mídelwer": "middleware",
+    "mídelwer.": "middleware.",
+    "mídelwer:": "middleware:",
+    "Tiyei Jolowáychuk": "TJ Holowaychuk",
+    "Tiyei Jolowáychuk.": "TJ Holowaychuk.",
+    "Gou,": "Go,",
+    "Tanosóft": "TanoSoft",
+    "Tanosóft.": "TanoSoft.",
+    "Tanosóft,": "TanoSoft,",
+    "Andefáind": "Undefined",
+    "Gou": "Go"
+  },
+  "verificacion": "Express: framework minimalista para servidores web sobre Node.js; creado por TJ Holowaychuk, primera versión en 2010 (GitHub: 22 de mayo de 2010; Wikipedia: 16 nov 2010). 'Farewell Node.js', 4 de julio de 2014: dice que ya no disfruta trabajar con Node y se pasa a Go (Medium de TJ). En junio de 2014 StrongLoop tomó el proyecto; hoy es proyecto de la OpenJS Foundation con un comité técnico. Descargas: api.npmjs.org, semana 2026-12-08 a 2026-12-14 = 227.455.182 → 'más de doscientos millones de veces por semana'. Versión actual 5.3.0. Código probado en este PC con Express 5.3.0: con app.use(express.json()) la reserva responde '¡Reservado a las 3:00 pm!'; sin él: 'TypeError: Cannot destructure property 'hora' of 'req.body' as it is undefined.'; con express.json debajo de las rutas: el mismo error (respuesta del reto: NO). Las reservas en un arreglo se pierden al reiniciar (viven en memoria). La barbería es la historia de ejemplo de TANIX que sigue del video de Node.",
+  "escenas": [
+    {
+      "pieza": "Gancho",
+      "texto": "¿Qué es Ékspres, y por qué casi todos los que aprenden Nóud terminan usándolo? ¿Qué le cambia a tu código? Te lo muestro con el servidor de la barbería, antes y después. Y al final te regalo la plantilla lista para copiar y pegar."
+    },
+    {
+      "pieza": "Historia",
+      "texto": "La barbería quedó feliz… y empezó a pedir más: ver los turnos, reservar, cancelar, ver los barberos. Con Nóud solo, mi servidor se volvió un monstruo: un si, otro si, otro si, revisando cada dirección a mano."
+    },
+    {
+      "pieza": "Curiosidad",
+      "texto": "Y su creador, cuatro años después de lanzarlo, se despidió de Nóud con una carta pública. Al final te cuento a dónde se fue."
+    },
+    {
+      "pieza": "Qué es",
+      "texto": "Ékspres no reemplaza a Nóud: vive encima de él. Es una herramienta pequeña que te da atajos para lo que todo servidor necesita: rutas, leer datos y responder. Y se descarga más de doscientos millones de veces por semana."
+    },
+    {
+      "pieza": "Plastilina",
+      "texto": "Imagina un edificio de plastilina. Sin Ékspres, tú eres el único portero: a cada visitante le preguntas a qué va, y lo llevas de la mano. Con Ékspres, el edificio tiene letreros: turnos, puerta uno; reservas, puerta dos. Cada quien llega solo a su puerta. Esas puertas se llaman rutas."
+    },
+    {
+      "pieza": "Antes y después",
+      "texto": "Mira el antes y el después. Con Nóud puro, un montón de líneas preguntando: ¿es esta dirección?, ¿es este método? Con Ékspres: app punto get para mostrar los turnos, y app punto post para reservar. Se lee casi como una frase: cuando pidan turnos, muéstralos."
+    },
+    {
+      "pieza": "Seguir",
+      "texto": "Si este antes y después te sirvió, sigue a Tanosóft. La plantilla para copiar te espera al final."
+    },
+    {
+      "pieza": "Middleware",
+      "texto": "Entre la puerta y el barbero hay un guardia: el mídelwer. Revisa a cada visitante antes de que entre. El más famoso es express punto json: abre el paquete que manda el celular, para que puedas leer los datos."
+    },
+    {
+      "pieza": "El error",
+      "texto": "Y aquí me caí. Probé reservar, y el servidor respondió: no puedo leer la hora, porque req punto body es andefáind. ¿Andefáind? ¡Si el celular sí la mandó! Se me olvidó el guardia: app punto use, express punto json. Lo puse arriba de las rutas, y la reserva entró: tres de la tarde, confirmada."
+    },
+    {
+      "pieza": "El creador",
+      "texto": "¿Y el creador? Se llama Tiyei Jolowáychuk. Lanzó Ékspres en dos mil diez, y en dos mil catorce publicó una carta: Adiós, Nóud. Dijo que ya no lo disfrutaba, y se fue a otro lenguaje: Gou, de Google. Ékspres siguió sin él, y hoy lo cuida una comunidad."
+    },
+    {
+      "pieza": "Venta",
+      "texto": "En Tanosóft armamos el servidor de tu negocio con rutas claras, para que crecer no se convierta en un monstruo de código. Tu idea, convertida en software."
+    },
+    {
+      "pieza": "Regalo",
+      "texto": "Aquí está la plantilla: pides Ékspres, creas la app, pones el guardia, tus dos rutas, y escuchas en el puerto. Guárdala para tu próximo proyecto."
+    },
+    {
+      "pieza": "Reto",
+      "texto": "Tu reto: si pongo el guardia debajo de las rutas, en vez de arriba… ¿la reserva funciona, sí o no? Cuéntamelo abajo."
+    },
+    {
+      "pieza": "Cierre",
+      "texto": "Pero ojo: si reinicio el servidor, las reservas se borran, porque viven en la memoria. En el próximo video las guardamos de verdad, en una base de datos. Sigue a Tanosóft."
+    }
+  ]
+}

@@ -485,3 +485,12 @@ Detalle de cada repo y su revisión en [recursos.md](recursos.md#3d-física-y-ef
 - **Dato con memoria, no con certeza:** lo de Flickr es un recuerdo de Ryan Dahl, por eso la voz dice «recuerda haber visto». npm no publica cifra oficial, así que se dijo «más de cuatro millones».
 - **Transición nueva:** un anillo verde que se cierra y se abre, con una bolita de JavaScript dando la vuelta (el ciclo de eventos).
 - **Animación de anagrama:** las letras N-O-D-E cambian de lugar en un arco hasta formar D-E-N-O. Sirve para cualquier dato de «mismas letras».
+
+## ¿Qué es Express? (TanoSoft, pedido del usuario, 2026-12-15)
+- **Serie con continuidad:** sigue la barbería del video de Node, y el final deja abierto el siguiente tema: si reinicias el servidor, las reservas se borran, así que el próximo video es la base de datos.
+- **Plastilina de rutas:** un edificio con puertas. Sin Express, un portero corre llevando a cada visitante; con Express, los letreros `/turnos` y `/reservas` reparten solos. La transición son esas mismas puertas cerrándose.
+- **El error y el reto salen de la misma prueba:** se corrieron tres servidores (con `express.json`, sin él y con él debajo de las rutas). El texto real del `TypeError` sale en pantalla.
+- **Cifras de la fuente oficial:** las descargas se tomaron de la API de npm (`api.npmjs.org/downloads/point/last-week/express`), no de páginas de terceros, que dan desde 30 hasta 145 millones.
+- **Curiosidad que no se pudo comprobar, descartada:** se decía en internet que TJ «no era una sola persona». No apareció fuente seria, así que se usó su carta de despedida (2014), que sí está documentada.
+- **Subtítulos:** una palabra con signos (`¿Andefáind?`) o con coma (`Gou,`) no se cambió con el mapa `pantalla` y hubo que corregirla a mano en el voiceover. Desde ahora se agregan al mapa las palabras sin signos.
+- **Reutilizar helpers:** `express.tsx` se armó tomando el encabezado y los helpers de `node.tsx` con un script, y solo se escribieron las escenas nuevas.
