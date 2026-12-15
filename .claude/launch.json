@@ -4,8 +4,45 @@
     {
       "name": "remotion-studio",
       "runtimeExecutable": "npm",
-      "runtimeArgs": ["--prefix", "zentravelmed-video", "run", "dev", "--", "--no-open", "--port", "3000"],
+      "runtimeArgs": [
+        "--prefix",
+        "zentravelmed-video",
+        "run",
+        "dev",
+        "--",
+        "--no-open",
+        "--port",
+        "3000"
+      ],
       "port": 3000
+    },
+    {
+      "name": "react-contador",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "5180",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "C:/Users/eduar/AppData/Local/Temp/claude/9ae206773e72c2cc/1e566cc0-1bf7-45c4-ac30-f639e89f9a9f/scratchpad/reactdemo"
+      ],
+      "port": 5180
+    },
+    {
+      "name": "funciones-consola",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "5181",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "C:/Users/eduar/AppData/Local/Temp/claude/9ae206773e72c2cc/1e566cc0-1bf7-45c4-ac30-f639e89f9a9f/scratchpad/fndemo"
+      ],
+      "port": 5181
     }
   ]
 }

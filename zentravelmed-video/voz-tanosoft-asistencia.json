@@ -1,0 +1,59 @@
+{
+  "nota": "TanoSoft · La app de asistencia de la iglesia (caso de TanoSoft, 2026-12-08; guion aprobado con «Me gusta, hazlo»). Estilo A (muñequitos 3D: el pastor y Andrés, el secretario) + pantallas de la app recreadas con datos de demostración en un celular y un portátil. Historia: el cuaderno de asistencia se pierde. 3 cosas que hace la app; sorprende la 3.ª (las gráficas). Regalo: checklist de 6 datos por culto. Próximo: el primer mensaje de internet. Ejecuta: npm run voz -- --video tanosoft-asistencia",
+  "voz": "uCQe5kObQIjtylU0HL3m",
+  "voz_nombre": "Brian C. - Professional Latin Narrator (voz fija de la serie TanoSoft)",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pantalla": {},
+  "verificacion": "Funciones de la app según el usuario (2026-12-08: registro por culto de niños, adolescentes, hermanos y visitas; gráficas de barras, día más asistido y picos), el README del proyecto (Next.js + Express + PostgreSQL; inicio con Asistencia, Noticias con hasta 4 fotos y Mapa de OpenStreetMap con el templo y los cultos de barrio) y tanosoft.onrender.com (IPUC Villanueva: asistencia, ofrendas, estadísticas, noticias y mapa). Los datos van en la base de datos del servidor, por eso no se pierden con el celular. Las pantallas del video son recreaciones con datos de demostración; ningún número es de la iglesia. Próximo video: primer mensaje de ARPANET (1969), «LOGIN», el sistema se cayó tras «LO» (relato de Leonard Kleinrock, UCLA).",
+  "escenas": [
+    {
+      "pieza": "Gancho",
+      "texto": "«Andrés, ¿cuántos hermanos vinieron el domingo?» Y Andrés… no tenía ni idea."
+    },
+    {
+      "pieza": "El problema",
+      "texto": "Todo lo anotaba en un cuaderno. Y el cuaderno se perdió. Justo hoy, que necesitaban la asistencia de cada culto: niños, adolescentes, hermanos y visitas."
+    },
+    {
+      "pieza": "La app existe",
+      "texto": "«Si tan solo existiera una aplicación para llevar todo esto…» Pues existe, y la hicimos nosotros. Pero lo mejor no es dónde se anota: es lo que te muestra después."
+    },
+    {
+      "pieza": "1 Anotar",
+      "texto": "Uno: al terminar el culto, el secretario abre la aplicación y escribe cuántos niños, adolescentes, hermanos y visitas llegaron. Queda guardado en el servidor, aunque se pierda el celular."
+    },
+    {
+      "pieza": "2 Inicio",
+      "texto": "Dos: en el inicio tiene todo a la mano. La asistencia, las noticias de la iglesia con fotos y un mapa con el templo y los cultos de barrio."
+    },
+    {
+      "pieza": "Seguir",
+      "texto": "Y lo que viene es lo que convence a cualquier pastor. Sigue a TanoSoft para ver el próximo programa que construyamos."
+    },
+    {
+      "pieza": "3 Gráficas",
+      "texto": "Tres: las gráficas. Barras por culto, el día más asistido y los picos del mes, sin sumar nada a mano. Lo que antes tomaba una tarde, ahora sale con un toque."
+    },
+    {
+      "pieza": "Final de la historia",
+      "texto": "El pastor volvió a llamar. Y esta vez, Andrés respondió antes de que terminara la pregunta."
+    },
+    {
+      "pieza": "Regalo",
+      "texto": "Te dejo lo que conviene anotar en cada culto, tengas aplicación o no: la fecha y el tipo de culto, los niños, los adolescentes, los hermanos, las visitas nuevas y quién hizo el registro. Tómale pantallazo."
+    },
+    {
+      "pieza": "Venta",
+      "texto": "Esto lo hicimos para una iglesia, pero puede ser tu tienda, tu colegio o tu taller. En TanoSoft creamos el programa que tu negocio necesita, hecho a la medida."
+    },
+    {
+      "pieza": "Comentarios y próximo",
+      "texto": "¿Y en tu iglesia cómo llevan la asistencia: cuaderno, Excel o de memoria? Cuéntamelo en los comentarios. En el próximo video: la programación orientada a objetos, explicada con un molde de galletas."
+    }
+  ],
+  "voz_local": "Default"
+}

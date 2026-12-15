@@ -62,6 +62,7 @@ import { MiniWow, TanoWow } from "./tanosoft/serie/wow";
 import { MiniGitDos, TanoGitDos } from "./tanosoft/serie/git";
 import { MiniReact, TanoReact } from "./tanosoft/serie/react";
 import { MiniFunciones, TanoFunciones } from "./tanosoft/serie/funciones";
+import { MiniAsistencia, TanoAsistencia } from "./tanosoft/serie/asistencia";
 import { MiniFuncionesVida, TanoFuncionesVida } from "./tanosoft/serie/funcionesVida";
 import { MiniSsdPlaca, TanoSsdPlaca } from "./tanosoft/serie/ssdPlaca";
 import { MiniIntel, TanoIntel } from "./tanosoft/serie/intel";
@@ -225,6 +226,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="TanoSoft-Git" component={withCover(TanoGitDos.Component, MiniGitDos)} width={1080} height={1920} fps={30} durationInFrames={TanoGitDos.total} />
       <Composition id="TanoSoft-React" component={withCover(TanoReact.Component, MiniReact)} width={1080} height={1920} fps={30} durationInFrames={TanoReact.total} />
       <Composition id="TanoSoft-Funciones" component={withCover(TanoFunciones.Component, MiniFunciones)} width={1080} height={1920} fps={30} durationInFrames={TanoFunciones.total} />
+      <Composition id="TanoSoft-Asistencia" component={withCover(TanoAsistencia.Component, MiniAsistencia)} width={1080} height={1920} fps={30} durationInFrames={TanoAsistencia.total} />
       <Composition id="TanoSoft-FuncionesVida" component={withCover(TanoFuncionesVida.Component, MiniFuncionesVida)} width={1080} height={1920} fps={30} durationInFrames={TanoFuncionesVida.total} />
       <Composition id="TanoSoft-SsdPlaca" component={withCover(TanoSsdPlaca.Component, MiniSsdPlaca)} width={1080} height={1920} fps={30} durationInFrames={TanoSsdPlaca.total} />
       <Composition id="TanoSoft-Intel" component={withCover(TanoIntel.Component, MiniIntel)} width={1080} height={1920} fps={30} durationInFrames={TanoIntel.total} />
@@ -307,6 +309,7 @@ export const RemotionRoot: React.FC = () => {
         <Still id="Miniatura-Git" component={MiniGitDos} width={1080} height={1920} />
         <Still id="Miniatura-React" component={MiniReact} width={1080} height={1920} />
         <Still id="Miniatura-Funciones" component={MiniFunciones} width={1080} height={1920} />
+        <Still id="Miniatura-Asistencia" component={MiniAsistencia} width={1080} height={1920} />
         <Still id="Miniatura-FuncionesVida" component={MiniFuncionesVida} width={1080} height={1920} />
         <Still id="Miniatura-SsdPlaca" component={MiniSsdPlaca} width={1080} height={1920} />
         <Still id="Miniatura-Intel" component={MiniIntel} width={1080} height={1920} />
