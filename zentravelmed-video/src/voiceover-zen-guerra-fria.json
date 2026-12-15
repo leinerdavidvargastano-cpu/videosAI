@@ -1,0 +1,1959 @@
+{
+  "seconds": [
+    8.8,
+    6.64,
+    11.44,
+    10.48,
+    9.44,
+    10.8,
+    7.12,
+    18.8,
+    12.88,
+    14.4,
+    13.68,
+    12.8,
+    7.52,
+    10.4
+  ],
+  "words": [
+    [
+      {
+        "w": "Durante",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "w": "casi",
+        "start": 0.384,
+        "end": 0.64
+      },
+      {
+        "w": "medio",
+        "start": 0.693,
+        "end": 0.96
+      },
+      {
+        "w": "siglo,",
+        "start": 1.02,
+        "end": 1.6
+      },
+      {
+        "w": "las",
+        "start": 1.64,
+        "end": 1.76
+      },
+      {
+        "w": "2",
+        "start": 1.8,
+        "end": 1.92
+      },
+      {
+        "w": "potencias",
+        "start": 1.98,
+        "end": 2.48
+      },
+      {
+        "w": "más",
+        "start": 2.54,
+        "end": 2.72
+      },
+      {
+        "w": "fuertes",
+        "start": 2.8,
+        "end": 3.2
+      },
+      {
+        "w": "del",
+        "start": 3.22,
+        "end": 3.28
+      },
+      {
+        "w": "mundo",
+        "start": 3.333,
+        "end": 3.6
+      },
+      {
+        "w": "estuvieron",
+        "start": 3.64,
+        "end": 4.08
+      },
+      {
+        "w": "en",
+        "start": 4.133,
+        "end": 4.24
+      },
+      {
+        "w": "guerra…",
+        "start": 4.274,
+        "end": 4.88
+      },
+      {
+        "w": "y",
+        "start": 4.96,
+        "end": 5.04
+      },
+      {
+        "w": "nunca",
+        "start": 5.08,
+        "end": 5.28
+      },
+      {
+        "w": "se",
+        "start": 5.333,
+        "end": 5.44
+      },
+      {
+        "w": "dispararon",
+        "start": 5.509,
+        "end": 6.08
+      },
+      {
+        "w": "directamente.",
+        "start": 6.126,
+        "end": 6.88
+      },
+      {
+        "w": "Esta",
+        "start": 7.04,
+        "end": 7.68
+      },
+      {
+        "w": "es",
+        "start": 7.76,
+        "end": 7.92
+      },
+      {
+        "w": "la",
+        "start": 7.973,
+        "end": 8.08
+      },
+      {
+        "w": "Guerra",
+        "start": 8.133,
+        "end": 8.32
+      },
+      {
+        "w": "Fría.",
+        "start": 8.4,
+        "end": 8.8
+      }
+    ],
+    [
+      {
+        "w": "Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "quédate",
+        "start": 0.12,
+        "end": 0.4
+      },
+      {
+        "w": "hasta",
+        "start": 0.44,
+        "end": 0.64
+      },
+      {
+        "w": "el",
+        "start": 0.667,
+        "end": 0.72
+      },
+      {
+        "w": "final:",
+        "start": 0.787,
+        "end": 1.44
+      },
+      {
+        "w": "te",
+        "start": 1.493,
+        "end": 1.6
+      },
+      {
+        "w": "dejo",
+        "start": 1.653,
+        "end": 1.84
+      },
+      {
+        "w": "toda",
+        "start": 1.936,
+        "end": 2.32
+      },
+      {
+        "w": "la",
+        "start": 2.373,
+        "end": 2.48
+      },
+      {
+        "w": "Guerra",
+        "start": 2.533,
+        "end": 2.8
+      },
+      {
+        "w": "Fría",
+        "start": 2.853,
+        "end": 3.12
+      },
+      {
+        "w": "en",
+        "start": 3.173,
+        "end": 3.28
+      },
+      {
+        "w": "una",
+        "start": 3.34,
+        "end": 3.52
+      },
+      {
+        "w": "sola",
+        "start": 3.616,
+        "end": 4
+      },
+      {
+        "w": "línea",
+        "start": 4.053,
+        "end": 4.32
+      },
+      {
+        "w": "de",
+        "start": 4.347,
+        "end": 4.4
+      },
+      {
+        "w": "tiempo,",
+        "start": 4.469,
+        "end": 5.2
+      },
+      {
+        "w": "para",
+        "start": 5.232,
+        "end": 5.36
+      },
+      {
+        "w": "que",
+        "start": 5.4,
+        "end": 5.52
+      },
+      {
+        "w": "le",
+        "start": 5.547,
+        "end": 5.6
+      },
+      {
+        "w": "tomes",
+        "start": 5.68,
+        "end": 6
+      },
+      {
+        "w": "captura.",
+        "start": 6.048,
+        "end": 6.64
+      }
+    ],
+    [
+      {
+        "w": "Todo",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "w": "empezó",
+        "start": 0.307,
+        "end": 0.72
+      },
+      {
+        "w": "en",
+        "start": 0.747,
+        "end": 0.8
+      },
+      {
+        "w": "1945.",
+        "start": 0.84,
+        "end": 2.48
+      },
+      {
+        "w": "La",
+        "start": 2.693,
+        "end": 3.12
+      },
+      {
+        "w": "Segunda",
+        "start": 3.16,
+        "end": 3.52
+      },
+      {
+        "w": "Guerra",
+        "start": 3.573,
+        "end": 3.84
+      },
+      {
+        "w": "la",
+        "start": 3.867,
+        "end": 3.92
+      },
+      {
+        "w": "ganaron",
+        "start": 3.98,
+        "end": 4.32
+      },
+      {
+        "w": "2",
+        "start": 4.4,
+        "end": 4.64
+      },
+      {
+        "w": "países",
+        "start": 4.697,
+        "end": 5.04
+      },
+      {
+        "w": "que",
+        "start": 5.08,
+        "end": 5.2
+      },
+      {
+        "w": "no",
+        "start": 5.253,
+        "end": 5.36
+      },
+      {
+        "w": "se",
+        "start": 5.413,
+        "end": 5.52
+      },
+      {
+        "w": "soportaban:",
+        "start": 5.573,
+        "end": 6.8
+      },
+      {
+        "w": "Estados",
+        "start": 6.85,
+        "end": 7.2
+      },
+      {
+        "w": "Unidos,",
+        "start": 7.257,
+        "end": 7.68
+      },
+      {
+        "w": "con",
+        "start": 7.7,
+        "end": 7.76
+      },
+      {
+        "w": "el",
+        "start": 7.813,
+        "end": 7.92
+      },
+      {
+        "w": "capitalismo…",
+        "start": 7.97,
+        "end": 9.2
+      },
+      {
+        "w": "y",
+        "start": 9.24,
+        "end": 9.28
+      },
+      {
+        "w": "la",
+        "start": 9.307,
+        "end": 9.36
+      },
+      {
+        "w": "Unión",
+        "start": 9.413,
+        "end": 9.68
+      },
+      {
+        "w": "Soviética,",
+        "start": 9.74,
+        "end": 10.4
+      },
+      {
+        "w": "con",
+        "start": 10.44,
+        "end": 10.56
+      },
+      {
+        "w": "el",
+        "start": 10.587,
+        "end": 10.64
+      },
+      {
+        "w": "comunismo.",
+        "start": 10.707,
+        "end": 11.44
+      }
+    ],
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "1946,",
+        "start": 0.12,
+        "end": 1.52
+      },
+      {
+        "w": "Winston",
+        "start": 1.63,
+        "end": 2.4
+      },
+      {
+        "w": "Churchill",
+        "start": 2.448,
+        "end": 2.88
+      },
+      {
+        "w": "dijo",
+        "start": 2.944,
+        "end": 3.2
+      },
+      {
+        "w": "que",
+        "start": 3.24,
+        "end": 3.36
+      },
+      {
+        "w": "un",
+        "start": 3.413,
+        "end": 3.52
+      },
+      {
+        "w": "telón",
+        "start": 3.58,
+        "end": 3.92
+      },
+      {
+        "w": "de",
+        "start": 3.947,
+        "end": 4
+      },
+      {
+        "w": "acero",
+        "start": 4.08,
+        "end": 4.4
+      },
+      {
+        "w": "había",
+        "start": 4.44,
+        "end": 4.64
+      },
+      {
+        "w": "caído",
+        "start": 4.72,
+        "end": 5.12
+      },
+      {
+        "w": "sobre",
+        "start": 5.147,
+        "end": 5.28
+      },
+      {
+        "w": "Europa.",
+        "start": 5.36,
+        "end": 6.24
+      },
+      {
+        "w": "El",
+        "start": 6.373,
+        "end": 6.64
+      },
+      {
+        "w": "oeste,",
+        "start": 6.68,
+        "end": 7.24
+      },
+      {
+        "w": "con",
+        "start": 7.27,
+        "end": 7.36
+      },
+      {
+        "w": "Estados",
+        "start": 7.41,
+        "end": 7.76
+      },
+      {
+        "w": "Unidos.",
+        "start": 7.829,
+        "end": 8.8
+      },
+      {
+        "w": "El",
+        "start": 8.853,
+        "end": 8.96
+      },
+      {
+        "w": "este,",
+        "start": 9.024,
+        "end": 9.36
+      },
+      {
+        "w": "con",
+        "start": 9.38,
+        "end": 9.44
+      },
+      {
+        "w": "los",
+        "start": 9.48,
+        "end": 9.6
+      },
+      {
+        "w": "soviéticos.",
+        "start": 9.627,
+        "end": 10.48
+      }
+    ],
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "1949",
+        "start": 0.18,
+        "end": 1.6
+      },
+      {
+        "w": "nació",
+        "start": 1.68,
+        "end": 2.08
+      },
+      {
+        "w": "la",
+        "start": 2.133,
+        "end": 2.24
+      },
+      {
+        "w": "OTAN.",
+        "start": 2.293,
+        "end": 3.04
+      },
+      {
+        "w": "Seis",
+        "start": 3.067,
+        "end": 3.2
+      },
+      {
+        "w": "años",
+        "start": 3.264,
+        "end": 3.52
+      },
+      {
+        "w": "después,",
+        "start": 3.58,
+        "end": 4.24
+      },
+      {
+        "w": "los",
+        "start": 4.28,
+        "end": 4.4
+      },
+      {
+        "w": "soviéticos",
+        "start": 4.453,
+        "end": 5.04
+      },
+      {
+        "w": "respondieron",
+        "start": 5.09,
+        "end": 5.76
+      },
+      {
+        "w": "con",
+        "start": 5.78,
+        "end": 5.84
+      },
+      {
+        "w": "el",
+        "start": 5.893,
+        "end": 6
+      },
+      {
+        "w": "Pacto",
+        "start": 6.064,
+        "end": 6.36
+      },
+      {
+        "w": "de",
+        "start": 6.373,
+        "end": 6.4
+      },
+      {
+        "w": "Varsovia.",
+        "start": 6.46,
+        "end": 7.12
+      },
+      {
+        "w": "El",
+        "start": 7.307,
+        "end": 7.68
+      },
+      {
+        "w": "mundo",
+        "start": 7.733,
+        "end": 8
+      },
+      {
+        "w": "quedó",
+        "start": 8.064,
+        "end": 8.6
+      },
+      {
+        "w": "partido",
+        "start": 8.635,
+        "end": 8.88
+      },
+      {
+        "w": "en",
+        "start": 8.907,
+        "end": 8.96
+      },
+      {
+        "w": "2.",
+        "start": 9.04,
+        "end": 9.44
+      }
+    ],
+    [
+      {
+        "w": "¿Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "por",
+        "start": 0.12,
+        "end": 0.24
+      },
+      {
+        "w": "qué",
+        "start": 0.28,
+        "end": 0.4
+      },
+      {
+        "w": "fría?",
+        "start": 0.48,
+        "end": 0.88
+      },
+      {
+        "w": "Porque",
+        "start": 1.04,
+        "end": 1.6
+      },
+      {
+        "w": "nunca",
+        "start": 1.653,
+        "end": 1.92
+      },
+      {
+        "w": "se",
+        "start": 1.973,
+        "end": 2.08
+      },
+      {
+        "w": "atacaron",
+        "start": 2.107,
+        "end": 2.48
+      },
+      {
+        "w": "de",
+        "start": 2.507,
+        "end": 2.56
+      },
+      {
+        "w": "frente.",
+        "start": 2.629,
+        "end": 3.12
+      },
+      {
+        "w": "Desde",
+        "start": 3.253,
+        "end": 3.92
+      },
+      {
+        "w": "1949,",
+        "start": 3.96,
+        "end": 5.84
+      },
+      {
+        "w": "los",
+        "start": 5.9,
+        "end": 6.08
+      },
+      {
+        "w": "2",
+        "start": 6.12,
+        "end": 6.24
+      },
+      {
+        "w": "tenían",
+        "start": 6.28,
+        "end": 6.64
+      },
+      {
+        "w": "la",
+        "start": 6.667,
+        "end": 6.72
+      },
+      {
+        "w": "bomba",
+        "start": 6.768,
+        "end": 6.961
+      },
+      {
+        "w": "atómica…",
+        "start": 7.013,
+        "end": 8
+      },
+      {
+        "w": "y",
+        "start": 8.04,
+        "end": 8.08
+      },
+      {
+        "w": "el",
+        "start": 8.107,
+        "end": 8.16
+      },
+      {
+        "w": "que",
+        "start": 8.2,
+        "end": 8.32
+      },
+      {
+        "w": "disparara",
+        "start": 8.377,
+        "end": 8.88
+      },
+      {
+        "w": "primero,",
+        "start": 8.93,
+        "end": 9.6
+      },
+      {
+        "w": "también",
+        "start": 9.64,
+        "end": 9.92
+      },
+      {
+        "w": "desaparecía.",
+        "start": 9.96,
+        "end": 10.8
+      }
+    ],
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "1986,",
+        "start": 0.2,
+        "end": 1.84
+      },
+      {
+        "w": "el",
+        "start": 1.867,
+        "end": 1.92
+      },
+      {
+        "w": "mundo",
+        "start": 1.987,
+        "end": 2.32
+      },
+      {
+        "w": "llegó",
+        "start": 2.368,
+        "end": 2.64
+      },
+      {
+        "w": "a",
+        "start": 2.68,
+        "end": 2.72
+      },
+      {
+        "w": "tener",
+        "start": 2.773,
+        "end": 3.04
+      },
+      {
+        "w": "unas",
+        "start": 3.088,
+        "end": 3.28
+      },
+      {
+        "w": "70.000",
+        "start": 3.34,
+        "end": 4.16
+      },
+      {
+        "w": "bombas",
+        "start": 4.224,
+        "end": 4.56
+      },
+      {
+        "w": "nucleares.",
+        "start": 4.613,
+        "end": 5.76
+      },
+      {
+        "w": "Hoy",
+        "start": 5.8,
+        "end": 5.92
+      },
+      {
+        "w": "quedan",
+        "start": 5.952,
+        "end": 6.24
+      },
+      {
+        "w": "unas",
+        "start": 6.288,
+        "end": 6.48
+      },
+      {
+        "w": "12.000.",
+        "start": 6.507,
+        "end": 7.12
+      }
+    ],
+    [
+      {
+        "w": "Entonces",
+        "start": 0,
+        "end": 0.56
+      },
+      {
+        "w": "pelearon",
+        "start": 0.64,
+        "end": 1.12
+      },
+      {
+        "w": "en",
+        "start": 1.173,
+        "end": 1.28
+      },
+      {
+        "w": "otra",
+        "start": 1.312,
+        "end": 1.44
+      },
+      {
+        "w": "cancha:",
+        "start": 1.52,
+        "end": 1.92
+      },
+      {
+        "w": "el",
+        "start": 2.107,
+        "end": 2.48
+      },
+      {
+        "w": "espacio.",
+        "start": 2.55,
+        "end": 3.2
+      },
+      {
+        "w": "Los",
+        "start": 3.46,
+        "end": 4.24
+      },
+      {
+        "w": "soviéticos",
+        "start": 4.293,
+        "end": 4.88
+      },
+      {
+        "w": "lanzaron",
+        "start": 4.928,
+        "end": 5.36
+      },
+      {
+        "w": "el",
+        "start": 5.413,
+        "end": 5.52
+      },
+      {
+        "w": "primer",
+        "start": 5.566,
+        "end": 5.84
+      },
+      {
+        "w": "satélite,",
+        "start": 5.9,
+        "end": 6.64
+      },
+      {
+        "w": "el",
+        "start": 6.693,
+        "end": 6.8
+      },
+      {
+        "w": "Sputnik,",
+        "start": 6.88,
+        "end": 7.68
+      },
+      {
+        "w": "en",
+        "start": 7.733,
+        "end": 7.84
+      },
+      {
+        "w": "1957…",
+        "start": 7.88,
+        "end": 9.52
+      },
+      {
+        "w": "y",
+        "start": 9.88,
+        "end": 10.24
+      },
+      {
+        "w": "mandaron",
+        "start": 10.288,
+        "end": 10.72
+      },
+      {
+        "w": "al",
+        "start": 10.773,
+        "end": 10.88
+      },
+      {
+        "w": "primer",
+        "start": 10.937,
+        "end": 11.28
+      },
+      {
+        "w": "hombre",
+        "start": 11.314,
+        "end": 11.52
+      },
+      {
+        "w": "al",
+        "start": 11.547,
+        "end": 11.6
+      },
+      {
+        "w": "espacio,",
+        "start": 11.66,
+        "end": 12.48
+      },
+      {
+        "w": "Yuri",
+        "start": 12.528,
+        "end": 12.72
+      },
+      {
+        "w": "Gagarin.",
+        "start": 12.76,
+        "end": 13.44
+      },
+      {
+        "w": "Pero",
+        "start": 13.664,
+        "end": 14.56
+      },
+      {
+        "w": "Estados",
+        "start": 14.61,
+        "end": 14.96
+      },
+      {
+        "w": "Unidos",
+        "start": 15.017,
+        "end": 15.36
+      },
+      {
+        "w": "pisó",
+        "start": 15.42,
+        "end": 15.68
+      },
+      {
+        "w": "primero",
+        "start": 15.73,
+        "end": 16.08
+      },
+      {
+        "w": "la",
+        "start": 16.133,
+        "end": 16.24
+      },
+      {
+        "w": "Luna,",
+        "start": 16.304,
+        "end": 16.96
+      },
+      {
+        "w": "en",
+        "start": 17.013,
+        "end": 17.12
+      },
+      {
+        "w": "1969.",
+        "start": 17.16,
+        "end": 18.8
+      }
+    ],
+    [
+      {
+        "w": "Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "se",
+        "start": 0.133,
+        "end": 0.24
+      },
+      {
+        "w": "pelearon",
+        "start": 0.293,
+        "end": 0.64
+      },
+      {
+        "w": "en",
+        "start": 0.693,
+        "end": 0.8
+      },
+      {
+        "w": "países",
+        "start": 0.857,
+        "end": 1.2
+      },
+      {
+        "w": "ajenos,",
+        "start": 1.24,
+        "end": 1.84
+      },
+      {
+        "w": "como",
+        "start": 1.872,
+        "end": 2
+      },
+      {
+        "w": "Corea.",
+        "start": 2.064,
+        "end": 2.48
+      },
+      {
+        "w": "Ahí",
+        "start": 2.72,
+        "end": 3.28
+      },
+      {
+        "w": "entra",
+        "start": 3.333,
+        "end": 3.6
+      },
+      {
+        "w": "Colombia:",
+        "start": 3.644,
+        "end": 4.4
+      },
+      {
+        "w": "fue",
+        "start": 4.44,
+        "end": 4.56
+      },
+      {
+        "w": "el",
+        "start": 4.587,
+        "end": 4.64
+      },
+      {
+        "w": "único",
+        "start": 4.707,
+        "end": 5.04
+      },
+      {
+        "w": "país",
+        "start": 5.104,
+        "end": 5.36
+      },
+      {
+        "w": "de",
+        "start": 5.387,
+        "end": 5.44
+      },
+      {
+        "w": "Latinoamérica",
+        "start": 5.486,
+        "end": 6.16
+      },
+      {
+        "w": "que",
+        "start": 6.2,
+        "end": 6.32
+      },
+      {
+        "w": "mandó",
+        "start": 6.368,
+        "end": 6.64
+      },
+      {
+        "w": "soldados.",
+        "start": 6.688,
+        "end": 7.28
+      },
+      {
+        "w": "Más",
+        "start": 7.44,
+        "end": 7.92
+      },
+      {
+        "w": "de",
+        "start": 7.947,
+        "end": 8
+      },
+      {
+        "w": "4.000",
+        "start": 8.046,
+        "end": 8.56
+      },
+      {
+        "w": "colombianos",
+        "start": 8.617,
+        "end": 9.28
+      },
+      {
+        "w": "cruzaron",
+        "start": 9.328,
+        "end": 9.76
+      },
+      {
+        "w": "el",
+        "start": 9.787,
+        "end": 9.84
+      },
+      {
+        "w": "mundo…",
+        "start": 9.907,
+        "end": 10.8
+      },
+      {
+        "w": "y",
+        "start": 10.88,
+        "end": 10.96
+      },
+      {
+        "w": "casi",
+        "start": 11.024,
+        "end": 11.28
+      },
+      {
+        "w": "200",
+        "start": 11.34,
+        "end": 11.92
+      },
+      {
+        "w": "no",
+        "start": 12.027,
+        "end": 12.24
+      },
+      {
+        "w": "volvieron.",
+        "start": 12.28,
+        "end": 12.88
+      }
+    ],
+    [
+      {
+        "w": "El",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "momento",
+        "start": 0.13,
+        "end": 0.48
+      },
+      {
+        "w": "más",
+        "start": 0.54,
+        "end": 0.72
+      },
+      {
+        "w": "peligroso",
+        "start": 0.76,
+        "end": 1.28
+      },
+      {
+        "w": "llegó",
+        "start": 1.328,
+        "end": 1.6
+      },
+      {
+        "w": "en",
+        "start": 1.627,
+        "end": 1.68
+      },
+      {
+        "w": "octubre",
+        "start": 1.72,
+        "end": 2.08
+      },
+      {
+        "w": "de",
+        "start": 2.133,
+        "end": 2.24
+      },
+      {
+        "w": "1962.",
+        "start": 2.28,
+        "end": 4.16
+      },
+      {
+        "w": "Los",
+        "start": 4.2,
+        "end": 4.32
+      },
+      {
+        "w": "soviéticos",
+        "start": 4.373,
+        "end": 4.96
+      },
+      {
+        "w": "pusieron",
+        "start": 5.02,
+        "end": 5.44
+      },
+      {
+        "w": "misiles",
+        "start": 5.5,
+        "end": 5.92
+      },
+      {
+        "w": "nucleares",
+        "start": 5.973,
+        "end": 6.48
+      },
+      {
+        "w": "en",
+        "start": 6.507,
+        "end": 6.56
+      },
+      {
+        "w": "Cuba,",
+        "start": 6.624,
+        "end": 7.04
+      },
+      {
+        "w": "a",
+        "start": 7.12,
+        "end": 7.2
+      },
+      {
+        "w": "menos",
+        "start": 7.24,
+        "end": 7.44
+      },
+      {
+        "w": "de",
+        "start": 7.493,
+        "end": 7.6
+      },
+      {
+        "w": "150",
+        "start": 7.64,
+        "end": 8.4
+      },
+      {
+        "w": "kilómetros",
+        "start": 8.46,
+        "end": 9.04
+      },
+      {
+        "w": "de",
+        "start": 9.067,
+        "end": 9.12
+      },
+      {
+        "w": "Estados",
+        "start": 9.16,
+        "end": 9.44
+      },
+      {
+        "w": "Unidos.",
+        "start": 9.509,
+        "end": 10.56
+      },
+      {
+        "w": "Durante",
+        "start": 10.58,
+        "end": 10.88
+      },
+      {
+        "w": "13",
+        "start": 10.94,
+        "end": 11.28
+      },
+      {
+        "w": "días,",
+        "start": 11.36,
+        "end": 12
+      },
+      {
+        "w": "el",
+        "start": 12.053,
+        "end": 12.16
+      },
+      {
+        "w": "mundo",
+        "start": 12.2,
+        "end": 12.4
+      },
+      {
+        "w": "estuvo",
+        "start": 12.46,
+        "end": 12.8
+      },
+      {
+        "w": "al",
+        "start": 12.853,
+        "end": 12.96
+      },
+      {
+        "w": "borde",
+        "start": 13,
+        "end": 13.28
+      },
+      {
+        "w": "de",
+        "start": 13.307,
+        "end": 13.36
+      },
+      {
+        "w": "la",
+        "start": 13.413,
+        "end": 13.52
+      },
+      {
+        "w": "guerra",
+        "start": 13.566,
+        "end": 13.84
+      },
+      {
+        "w": "nuclear.",
+        "start": 13.9,
+        "end": 14.4
+      }
+    ],
+    [
+      {
+        "w": "Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "en",
+        "start": 0.133,
+        "end": 0.24
+      },
+      {
+        "w": "medio",
+        "start": 0.28,
+        "end": 0.48
+      },
+      {
+        "w": "de",
+        "start": 0.533,
+        "end": 0.64
+      },
+      {
+        "w": "eso,",
+        "start": 0.72,
+        "end": 1.28
+      },
+      {
+        "w": "un",
+        "start": 1.333,
+        "end": 1.44
+      },
+      {
+        "w": "submarino",
+        "start": 1.497,
+        "end": 2
+      },
+      {
+        "w": "soviético",
+        "start": 2.053,
+        "end": 2.56
+      },
+      {
+        "w": "acorralado",
+        "start": 2.613,
+        "end": 3.2
+      },
+      {
+        "w": "estuvo",
+        "start": 3.24,
+        "end": 3.52
+      },
+      {
+        "w": "a",
+        "start": 3.6,
+        "end": 3.68
+      },
+      {
+        "w": "punto",
+        "start": 3.733,
+        "end": 4
+      },
+      {
+        "w": "de",
+        "start": 4.027,
+        "end": 4.08
+      },
+      {
+        "w": "lanzar",
+        "start": 4.128,
+        "end": 4.4
+      },
+      {
+        "w": "un",
+        "start": 4.453,
+        "end": 4.56
+      },
+      {
+        "w": "torpedo",
+        "start": 4.62,
+        "end": 5.04
+      },
+      {
+        "w": "nuclear.",
+        "start": 5.1,
+        "end": 5.6
+      },
+      {
+        "w": "Para",
+        "start": 5.68,
+        "end": 6
+      },
+      {
+        "w": "dispararlo,",
+        "start": 6.069,
+        "end": 6.96
+      },
+      {
+        "w": "3",
+        "start": 7.008,
+        "end": 7.2
+      },
+      {
+        "w": "oficiales",
+        "start": 7.253,
+        "end": 7.84
+      },
+      {
+        "w": "tenían",
+        "start": 7.88,
+        "end": 8.16
+      },
+      {
+        "w": "que",
+        "start": 8.2,
+        "end": 8.32
+      },
+      {
+        "w": "decir",
+        "start": 8.373,
+        "end": 8.64
+      },
+      {
+        "w": "que",
+        "start": 8.68,
+        "end": 8.8
+      },
+      {
+        "w": "sí.",
+        "start": 8.853,
+        "end": 9.12
+      },
+      {
+        "w": "Dos",
+        "start": 9.28,
+        "end": 9.76
+      },
+      {
+        "w": "dijeron",
+        "start": 9.8,
+        "end": 10.08
+      },
+      {
+        "w": "que",
+        "start": 10.12,
+        "end": 10.24
+      },
+      {
+        "w": "sí.",
+        "start": 10.293,
+        "end": 10.48
+      },
+      {
+        "w": "Uno",
+        "start": 10.66,
+        "end": 11.2
+      },
+      {
+        "w": "dijo",
+        "start": 11.248,
+        "end": 11.44
+      },
+      {
+        "w": "que",
+        "start": 11.48,
+        "end": 11.6
+      },
+      {
+        "w": "no:",
+        "start": 11.653,
+        "end": 11.84
+      },
+      {
+        "w": "Vasili",
+        "start": 12.06,
+        "end": 12.88
+      },
+      {
+        "w": "Arkhipov.",
+        "start": 12.94,
+        "end": 13.68
+      }
+    ],
+    [
+      {
+        "w": "En",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "Berlín",
+        "start": 0.14,
+        "end": 0.48
+      },
+      {
+        "w": "levantaron",
+        "start": 0.52,
+        "end": 1.04
+      },
+      {
+        "w": "un",
+        "start": 1.093,
+        "end": 1.2
+      },
+      {
+        "w": "muro",
+        "start": 1.26,
+        "end": 1.44
+      },
+      {
+        "w": "que",
+        "start": 1.48,
+        "end": 1.6
+      },
+      {
+        "w": "duró",
+        "start": 1.64,
+        "end": 1.84
+      },
+      {
+        "w": "28",
+        "start": 1.867,
+        "end": 2.48
+      },
+      {
+        "w": "años,",
+        "start": 2.576,
+        "end": 3.12
+      },
+      {
+        "w": "hasta",
+        "start": 3.147,
+        "end": 3.28
+      },
+      {
+        "w": "que",
+        "start": 3.32,
+        "end": 3.44
+      },
+      {
+        "w": "cayó",
+        "start": 3.52,
+        "end": 3.84
+      },
+      {
+        "w": "en",
+        "start": 3.867,
+        "end": 3.92
+      },
+      {
+        "w": "1989.",
+        "start": 3.96,
+        "end": 5.52
+      },
+      {
+        "w": "Y",
+        "start": 5.76,
+        "end": 6
+      },
+      {
+        "w": "en",
+        "start": 6.027,
+        "end": 6.08
+      },
+      {
+        "w": "la",
+        "start": 6.107,
+        "end": 6.16
+      },
+      {
+        "w": "Navidad",
+        "start": 6.22,
+        "end": 6.64
+      },
+      {
+        "w": "de",
+        "start": 6.693,
+        "end": 6.8
+      },
+      {
+        "w": "1991,",
+        "start": 6.84,
+        "end": 8.48
+      },
+      {
+        "w": "la",
+        "start": 8.587,
+        "end": 8.8
+      },
+      {
+        "w": "Unión",
+        "start": 8.853,
+        "end": 9.04
+      },
+      {
+        "w": "Soviética",
+        "start": 9.1,
+        "end": 9.68
+      },
+      {
+        "w": "dejó",
+        "start": 9.74,
+        "end": 10
+      },
+      {
+        "w": "de",
+        "start": 10.027,
+        "end": 10.08
+      },
+      {
+        "w": "existir.",
+        "start": 10.147,
+        "end": 10.72
+      },
+      {
+        "w": "Se",
+        "start": 10.907,
+        "end": 11.28
+      },
+      {
+        "w": "acabó",
+        "start": 11.328,
+        "end": 11.6
+      },
+      {
+        "w": "la",
+        "start": 11.653,
+        "end": 11.76
+      },
+      {
+        "w": "Guerra",
+        "start": 11.813,
+        "end": 12
+      },
+      {
+        "w": "Fría.",
+        "start": 12.08,
+        "end": 12.8
+      }
+    ],
+    [
+      {
+        "w": "Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "aquí",
+        "start": 0.144,
+        "end": 0.4
+      },
+      {
+        "w": "está",
+        "start": 0.464,
+        "end": 0.72
+      },
+      {
+        "w": "la",
+        "start": 0.747,
+        "end": 0.8
+      },
+      {
+        "w": "línea",
+        "start": 0.853,
+        "end": 1.12
+      },
+      {
+        "w": "de",
+        "start": 1.147,
+        "end": 1.2
+      },
+      {
+        "w": "tiempo",
+        "start": 1.257,
+        "end": 1.6
+      },
+      {
+        "w": "prometida:",
+        "start": 1.632,
+        "end": 2.32
+      },
+      {
+        "w": "del",
+        "start": 2.48,
+        "end": 2.96
+      },
+      {
+        "w": "cuarenta",
+        "start": 3.013,
+        "end": 3.44
+      },
+      {
+        "w": "y",
+        "start": 3.48,
+        "end": 3.52
+      },
+      {
+        "w": "cinco",
+        "start": 3.547,
+        "end": 3.68
+      },
+      {
+        "w": "al",
+        "start": 3.76,
+        "end": 3.92
+      },
+      {
+        "w": "noventa",
+        "start": 3.947,
+        "end": 4.24
+      },
+      {
+        "w": "y",
+        "start": 4.28,
+        "end": 4.32
+      },
+      {
+        "w": "uno,",
+        "start": 4.38,
+        "end": 4.8
+      },
+      {
+        "w": "en",
+        "start": 4.88,
+        "end": 5.04
+      },
+      {
+        "w": "una",
+        "start": 5.12,
+        "end": 5.36
+      },
+      {
+        "w": "sola",
+        "start": 5.408,
+        "end": 5.6
+      },
+      {
+        "w": "imagen.",
+        "start": 5.68,
+        "end": 6.24
+      },
+      {
+        "w": "Tómale",
+        "start": 6.36,
+        "end": 6.8
+      },
+      {
+        "w": "captura.",
+        "start": 6.864,
+        "end": 7.52
+      }
+    ],
+    [
+      {
+        "w": "¿Qué",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "otro",
+        "start": 0.208,
+        "end": 0.4
+      },
+      {
+        "w": "capítulo",
+        "start": 0.46,
+        "end": 0.96
+      },
+      {
+        "w": "de",
+        "start": 0.987,
+        "end": 1.04
+      },
+      {
+        "w": "la",
+        "start": 1.067,
+        "end": 1.12
+      },
+      {
+        "w": "historia",
+        "start": 1.164,
+        "end": 1.52
+      },
+      {
+        "w": "quieres",
+        "start": 1.56,
+        "end": 1.84
+      },
+      {
+        "w": "que",
+        "start": 1.88,
+        "end": 2
+      },
+      {
+        "w": "te",
+        "start": 2.027,
+        "end": 2.08
+      },
+      {
+        "w": "contemos?",
+        "start": 2.128,
+        "end": 2.8
+      },
+      {
+        "w": "Déjalo",
+        "start": 2.933,
+        "end": 3.36
+      },
+      {
+        "w": "en",
+        "start": 3.387,
+        "end": 3.44
+      },
+      {
+        "w": "los",
+        "start": 3.46,
+        "end": 3.52
+      },
+      {
+        "w": "comentarios.",
+        "start": 3.587,
+        "end": 4.4
+      },
+      {
+        "w": "Y",
+        "start": 4.8,
+        "end": 5.2
+      },
+      {
+        "w": "si",
+        "start": 5.253,
+        "end": 5.36
+      },
+      {
+        "w": "quieres",
+        "start": 5.4,
+        "end": 5.68
+      },
+      {
+        "w": "pisar",
+        "start": 5.74,
+        "end": 6
+      },
+      {
+        "w": "estos",
+        "start": 6.053,
+        "end": 6.32
+      },
+      {
+        "w": "lugares,",
+        "start": 6.37,
+        "end": 7.12
+      },
+      {
+        "w": "en",
+        "start": 7.173,
+        "end": 7.28
+      },
+      {
+        "w": "Zen",
+        "start": 7.34,
+        "end": 7.52
+      },
+      {
+        "w": "Travel",
+        "start": 7.573,
+        "end": 7.92
+      },
+      {
+        "w": "Medellín",
+        "start": 7.96,
+        "end": 8.4
+      },
+      {
+        "w": "te",
+        "start": 8.533,
+        "end": 8.8
+      },
+      {
+        "w": "armamos",
+        "start": 8.84,
+        "end": 9.28
+      },
+      {
+        "w": "el",
+        "start": 9.307,
+        "end": 9.36
+      },
+      {
+        "w": "viaje",
+        "start": 9.4,
+        "end": 9.68
+      },
+      {
+        "w": "a",
+        "start": 9.72,
+        "end": 9.76
+      },
+      {
+        "w": "tu",
+        "start": 9.787,
+        "end": 9.84
+      },
+      {
+        "w": "medida.",
+        "start": 9.897,
+        "end": 10.4
+      }
+    ]
+  ],
+  "voiceId": "yfUfwZTRubVrsUZWqzwp"
+}
