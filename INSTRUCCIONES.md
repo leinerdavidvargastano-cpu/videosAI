@@ -115,6 +115,43 @@ Todo video **educativo** de TanoSoft (serie de programación) explica el tema su
 - nunca sacrificar la precisión por una analogía graciosa;
 - primero lo sencillo y luego lo complejo.
 
+## Regla obligatoria: prioridad absoluta a la comprensión (2026-12-15)
+
+Pedido del usuario: **«No quiero animaciones que simplemente se vean bonitas. Quiero animaciones que enseñen.»** El objetivo del video es que cualquier persona entienda perfectamente lo que se explica. La animación es una herramienta de enseñanza, no un adorno. Prioridad: **comprensión → claridad → precisión técnica → estética visual**. Prefiere una animación sencilla de plastilina que explique perfectamente un proceso antes que una animación 3D de calidad cinematográfica que no se entiende. El espectador debe terminar el video entendiendo algo que antes no entendía.
+
+**1. De lo simple a lo técnico (4 niveles, en este orden)**
+1. *Explicación intuitiva*: como si se lo enseñaras a un niño, con objetos cotidianos (juguetes, plastilina, cajas, vehículos), sin palabras técnicas al comienzo. Primero se entiende la idea general.
+2. *Representación visual*: la animación muestra exactamente cómo funciona: los elementos, la relación entre ellos, flechas, movimientos, colores, comparaciones y etiquetas. Nada se mueve sin que se explique qué representa.
+3. *Explicación técnica*: los nombres correctos, relacionando cada término con lo que se acaba de ver, y qué pasa por dentro y por qué.
+4. *Aplicación práctica*: un ejemplo de la vida real, y cuando corresponda código, diagramas, interfaces o procedimientos reales, explicando cada paso.
+
+**2. Reglas para las animaciones**
+- Mostrar procesos completos, no solo resultados: qué entra, qué pasa adentro y qué sale.
+- Todo lo que se mueve tiene que dejar claro por qué se mueve y qué representa.
+- Acercamientos a las partes importantes y comparaciones antes/después.
+- Flechas para direcciones y relaciones; etiquetas sencillas en cada componente.
+- Colores consistentes: cada elemento conserva su color en todo el video.
+- Un proceso complejo se divide en etapas pequeñas.
+- Cada escena dura lo suficiente para entenderla; nada de transiciones rápidas que impidan seguir la explicación.
+
+**3. Regla de oro: mostrar exactamente lo que se dice.** Cada frase importante de la voz tiene su representación visual. Mal: explicar un procesador con circuitos futuristas, luces y partículas sin significado. Bien: una instrucción entra, se procesa y sale un resultado, cada etapa con su etiqueta. Si es una base de datos, no basta con un computador con números flotando: se muestra cómo llega la solicitud, cómo se consulta, cómo se encuentra el registro y cómo vuelve la respuesta.
+
+**4. Cada escena responde:** ¿qué estoy viendo?, ¿qué representa cada elemento?, ¿qué está pasando?, ¿por qué pasa?, ¿qué debo aprender? Si no ayuda a responder alguna, se simplifica o se reemplaza.
+
+**5. Simplicidad visual:** diagramas claros antes que escenarios 3D innecesarios (2D/3D solo cuando ayuden); no saturar con textos, números y elementos al mismo tiempo; fondos limpios y buen contraste; **un concepto principal por escena**.
+
+**6. Control de calidad antes de entregar:**
+- ¿Una persona sin conocimientos previos lo entiende?
+- ¿La animación explica lo que dice la narración?
+- ¿Se entiende qué hace cada componente?
+- ¿Se muestran los procesos y no solo los resultados?
+- ¿La explicación técnica es correcta?
+- ¿Se entiende sin investigar conceptos adicionales?
+
+Si alguna respuesta es no, se simplifica y se rehace la escena.
+
+**Relación con otras reglas:** esta regla manda sobre la del corte cada ~2 s. En las explicaciones, el diagrama se queda en pantalla el tiempo que haga falta, y el ritmo se mantiene con acercamientos, flechas y etapas que aparecen dentro de la misma escena. Los cortes rápidos quedan para el gancho, la venta y el cierre. El método de 9 partes y los niveles de plastilina siguen; esta regla define cómo debe verse cada explicación.
+
 ## Variedad entre videos (2026-11-29)
 
 Los videos se estaban viendo iguales. Desde ahora:
