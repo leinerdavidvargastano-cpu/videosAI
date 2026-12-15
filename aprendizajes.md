@@ -477,3 +477,11 @@ Detalle de cada repo y su revisión en [recursos.md](recursos.md#3d-física-y-ef
 - **Mapa de 1960** (historical-basemaps): trae «USSR», «East Germany», «West Germany», «Korea, Democratic People's Republic of»… Redondeado a 2 decimales y sin islas de menos de 0,15° quedó en 481 KB para el mundo entero.
 - **`wordAt` con palabras repetidas:** si la palabra con la que empieza el plano («y») ya aparece antes en la escena, hay que pedir la ocurrencia correcta (`wordAt(i, "y", "200", 2)`); si no, la animación sale antes de tiempo.
 - **Flechas que se frenan** (`stop: 0.42`) muestran «nunca se atacaron de frente» sin decir nada.
+
+## ¿Qué es Node.js? (TanoSoft, pedido del usuario, 2026-12-15)
+- **El gancho preguntó lo que la gente confunde:** «¿es un lenguaje? ¿un programa?». La respuesta, un sello rojo «NO», es una de las escenas más fuertes. Cada pregunta del gancho tiene su respuesta en voz: qué es, para qué sirve, Netflix y PayPal.
+- **Plastilina para lo abstracto:** el *event loop* se explicó con dos cajeras de panadería, una que espera frente al horno y otra que da fichas. El reto (A, C, B) usa la misma imagen, así que se puede pensar sin saber programar.
+- **El error se probó de verdad:** se corrió el servidor con y sin `res.end` y `curl` se quedó esperando (código 28). La escena del navegador cargando para siempre sale de esa prueba.
+- **Dato con memoria, no con certeza:** lo de Flickr es un recuerdo de Ryan Dahl, por eso la voz dice «recuerda haber visto». npm no publica cifra oficial, así que se dijo «más de cuatro millones».
+- **Transición nueva:** un anillo verde que se cierra y se abre, con una bolita de JavaScript dando la vuelta (el ciclo de eventos).
+- **Animación de anagrama:** las letras N-O-D-E cambian de lugar en un arco hasta formar D-E-N-O. Sirve para cualquier dato de «mismas letras».

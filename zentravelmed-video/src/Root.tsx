@@ -76,6 +76,7 @@ import { Comentarios, COMENTARIOS_TOTAL, MiniComentarios } from "./tanosoft/seri
 import { Letra, LETRA_TOTAL, MiniLetra } from "./tanosoft/serie/letra";
 import { AngularVideo, ANGULAR_TOTAL, MiniAngular } from "./tanosoft/serie/angular";
 import { WindowsLinux, WINDOWS_LINUX_TOTAL, MiniWindowsLinux } from "./tanosoft/serie/windowsLinux";
+import { NodeVideo, NODE_TOTAL, MiniNode } from "./tanosoft/serie/node";
 import { MiniTanixBienvenida, TANIX_BIENVENIDA_TOTAL, TanixBienvenida } from "./tanosoft/serie/tanixBienvenida";
 import { EdayInsumos, MiniEdayInsumos } from "./edaycopy/insumos";
 import { EdayErrores, MiniEdayErrores } from "./edaycopy/errores";
@@ -237,6 +238,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="TanoSoft-Letra" component={withCover(Letra, MiniLetra)} width={1080} height={1920} fps={30} durationInFrames={LETRA_TOTAL} />
       <Composition id="TanoSoft-Angular" component={withCover(AngularVideo, MiniAngular)} width={1080} height={1920} fps={30} durationInFrames={ANGULAR_TOTAL} />
       <Composition id="TanoSoft-WindowsLinux" component={withCover(WindowsLinux, MiniWindowsLinux)} width={1080} height={1920} fps={30} durationInFrames={WINDOWS_LINUX_TOTAL} />
+      <Composition id="TanoSoft-Node" component={withCover(NodeVideo, MiniNode)} width={1080} height={1920} fps={30} durationInFrames={NODE_TOTAL} />
       <Composition id="TanoSoft-TanixPoo" component={withCover(TanixPoo, MiniTanixPoo)} width={1080} height={1920} fps={30} durationInFrames={TANIX_POO_TOTAL} />
       <Composition id="TanoSoft-GTA6" component={withCover(TanoGta6.Component, MiniGta6)} width={1080} height={1920} fps={30} durationInFrames={TanoGta6.total} />
       <Composition id="EdayCopy-Insumos" component={withCover(EdayInsumos.Component, MiniEdayInsumos)} width={1080} height={1920} fps={30} durationInFrames={EdayInsumos.total} />
