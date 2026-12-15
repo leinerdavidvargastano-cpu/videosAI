@@ -1,0 +1,37 @@
+{
+  "nota": "EdayCopy Digital · Video comercial Epson EcoTank L3350 (pedido del usuario 2026-12-15, mismo formato que la MP 5054). Ejecuta: npm run voz -- --video eday-l3350",
+  "voz": "uCQe5kObQIjtylU0HL3m",
+  "voz_nombre": "Brian C. - Professional Latin Narrator",
+  "modelo": "eleven_v3",
+  "ajustes": { "stability": 0.5 },
+  "timestamps": true,
+  "pantalla": {
+    "Edai": "EdayCopy",
+    "Copi": "",
+    "ele tres tres cinco cero": "L3350",
+    "ele tres dos cinco cero": "L3250",
+    "tres mil seiscientas": "3.600",
+    "seis mil quinientas": "6.500",
+    "once páginas": "11 páginas",
+    "seis a color": "6 a color",
+    "veinte por ciento": "20 %",
+    "cinco mil setecientos sesenta por mil cuatrocientos cuarenta": "5760 × 1440",
+    "cien hojas": "100 hojas",
+    "ochocientas": "800",
+    "wifi": "Wi‑Fi"
+  },
+  "verificacion": "Ficha técnica oficial Epson Latinoamérica (Catsheet_EcoTank_L3350_C11CL62301_2026-05-08.pdf, epson.com.co, consultada 2026-12-15): multifuncional de tinta 4 colores CMYK MicroPiezo, Heat-Free; 11 ppm negro / 6 ppm color ISO (ISO/IEC 24734), sin tiempo de calentamiento; 5760x1440 dpi; copia 7,7/3,8 cpm ISO; escáner cama plana color CIS 1200x2400 dpi; USB, Wi-Fi 4, Wi-Fi Direct; Epson Smart Panel (IA), AirPrint, Mopria Print Service y Mopria Scan; bandeja trasera 100 hojas; tamaño máx. 21,59x35,56 cm (oficio/legal); ciclo de trabajo hasta 5.000 páginas/mes, volumen recomendado hasta 800/mes; tinta incluida rinde hasta 3.600 negro / 6.500 color (botellas 544 de 65 mL; reemplazo: 4.700 negro / 7.500 color); 20 % más rápida y hasta 20 % más compacta vs. L3250; cabezal permanente diseñado para la vida útil (hasta 50K impresiones). Sin ADF, sin dúplex automático, sin pantalla: no se mencionan. Categoría Epson: Hogar.",
+  "escenas": [
+    { "pieza": "Gancho", "texto": "¿Buscas una impresora para tu casa, tus tareas o tu emprendimiento? Hoy, Edai Copi Digital te presenta la nueva Epson EcoTank ele tres tres cinco cero." },
+    { "pieza": "Presentación", "texto": "Es una multifuncional de tinta a color, con wifi: imprime, copia y escanea." },
+    { "pieza": "Tanques", "texto": "¿Su gran diferencia? No usa cartuchos: se recarga con botellas de tinta. Y en la caja ya trae tinta para imprimir hasta tres mil seiscientas páginas en negro y seis mil quinientas a color." },
+    { "pieza": "Velocidad", "texto": "Imprime hasta once páginas por minuto en negro y seis a color, sin tiempo de calentamiento. Según Epson, es un veinte por ciento más rápida que el modelo anterior, la ele tres dos cinco cero, y más compacta." },
+    { "pieza": "Calidad", "texto": "Su resolución llega a cinco mil setecientos sesenta por mil cuatrocientos cuarenta puntos por pulgada, para fotos, tareas y diseños con colores vivos." },
+    { "pieza": "Celular", "texto": "Y puedes imprimir desde tu celular con la app Epson Smart Panel, que usa inteligencia artificial para mejorar tus fotos antes de imprimirlas." },
+    { "pieza": "Confiable", "texto": "Su cabezal está diseñado para durar toda la vida útil de la impresora, y su bandeja trasera recibe hasta cien hojas." },
+    { "pieza": "Para quién", "texto": "¿Para quién es ideal? Para el hogar, estudiantes, trabajo desde casa y pequeños emprendimientos, con un volumen de hasta unas ochocientas páginas al mes, que es lo que recomienda Epson." },
+    { "pieza": "Cierre", "texto": "Si quieres imprimir a color, mucho y sin depender de cartuchos, la Epson ele tres tres cinco cero es una gran opción. En Edai Copi Digital te asesoramos para que elijas la impresora ideal para ti." },
+    { "pieza": "Pregunta", "texto": "¿Para qué usarías más tu impresora: tareas, fotos o tu negocio? Cuéntanos en los comentarios, y síguenos para conocer más equipos." },
+    { "pieza": "Contacto", "texto": "Edai Copi Digital. ¡Contáctanos por WhatsApp!" }
+  ]
+}

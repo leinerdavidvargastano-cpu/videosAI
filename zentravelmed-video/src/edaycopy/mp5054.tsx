@@ -16,12 +16,12 @@ import { Center, Chip, clamp, Cue, EdayLogo, Escribenos, GREEN, INK, label, make
 const RATE = 1.12;
 const V = voice as unknown as VoiceJson;
 const { W, startsAt, shotsOf, at } = timing(V, RATE);
-const BLUE = "#1E63D6";
-const CYAN = "#5CC8FF";
-const DEEP = "#06122E";
+export const BLUE = "#1E63D6";
+export const CYAN = "#5CC8FF";
+export const DEEP = "#06122E";
 const dir = "maquinas/mp5054/";
 
-const tx = (size: number, color = "#FFFFFF", glow = true): React.CSSProperties => ({
+export const tx = (size: number, color = "#FFFFFF", glow = true): React.CSSProperties => ({
   fontFamily: sans,
   fontWeight: 800,
   fontSize: size,
@@ -32,7 +32,7 @@ const tx = (size: number, color = "#FFFFFF", glow = true): React.CSSProperties =
 });
 
 // ---------- Shared pieces ----------
-const Tech: React.FC<{ children?: React.ReactNode; tint?: string }> = ({ children, tint = "#12347A" }) => {
+export const Tech: React.FC<{ children?: React.ReactNode; tint?: string }> = ({ children, tint = "#12347A" }) => {
   const f = useCurrentFrame();
   return (
     <AbsoluteFill style={{ background: `radial-gradient(circle at 50% 38%, ${tint} 0%, ${DEEP} 75%)`, overflow: "hidden" }}>
@@ -41,7 +41,7 @@ const Tech: React.FC<{ children?: React.ReactNode; tint?: string }> = ({ childre
     </AbsoluteFill>
   );
 };
-const Credito: React.FC<{ t?: string }> = ({ t = "Foto: Ricoh" }) => (
+export const Credito: React.FC<{ t?: string }> = ({ t = "Foto: Ricoh" }) => (
   <div style={{ position: "absolute", right: 30, top: 112, ...label(24, "rgba(255,255,255,0.85)"), background: "rgba(0,0,0,0.35)", padding: "4px 12px", borderRadius: 8 }}>{t}</div>
 );
 // The real machine (Ricoh's official photo, cut out), with a floor shadow, a reflection and a light sweep.
@@ -70,7 +70,7 @@ const Foto: React.FC<{ src: string; pos?: string; z?: [number, number]; dur?: nu
   );
 };
 // The hummingbird from the EdayCopy logo: hovers, flutters and flies between points.
-const Colibri: React.FC<{ x: number; y: number; size?: number; a?: number; from?: [number, number]; flip?: boolean; fly?: number }> = ({ x, y, size = 200, a = 0, from, flip, fly = 20 }) => {
+export const Colibri: React.FC<{ x: number; y: number; size?: number; a?: number; from?: [number, number]; flip?: boolean; fly?: number }> = ({ x, y, size = 200, a = 0, from, flip, fly = 20 }) => {
   const f = useCurrentFrame();
   const p = interpolate(f, [a, a + fly], [0, 1], { ...clamp, easing: Easing.inOut(Easing.cubic) });
   const [fx, fy] = from ?? [x + (flip ? -700 : 700), y - 300];
@@ -83,18 +83,18 @@ const Colibri: React.FC<{ x: number; y: number; size?: number; a?: number; from?
     </div>
   );
 };
-const Counter: React.FC<{ to: number; a: number; dur?: number; top: number; size?: number; color?: string; suffix?: string; dec?: number }> = ({ to, a, dur = 24, top, size = 260, color = "#FFFFFF", suffix = "", dec = 0 }) => {
+export const Counter: React.FC<{ to: number; a: number; dur?: number; top: number; size?: number; color?: string; suffix?: string; dec?: number }> = ({ to, a, dur = 24, top, size = 260, color = "#FFFFFF", suffix = "", dec = 0 }) => {
   const f = useCurrentFrame();
   const v = interpolate(f, [a, a + dur], [0, to], { ...clamp, easing: Easing.out(Easing.cubic) });
   const kick = interpolate(f, [a + dur, a + dur + 4, a + dur + 10], [1, 1.1, 1], clamp);
   const txt = dec ? v.toFixed(dec).replace(".", ",") : Math.round(v).toLocaleString("es-CO");
   return <Center top={top} style={{ ...tx(size, color), scale: String(kick), opacity: f < a ? 0 : 1 }}>{txt}{suffix}</Center>;
 };
-const Tag: React.FC<{ t: string; x: number; y: number; a: number; c?: string; size?: number }> = ({ t, x, y, a, c = "#FFB020", size = 30 }) => {
+export const Tag: React.FC<{ t: string; x: number; y: number; a: number; c?: string; size?: number }> = ({ t, x, y, a, c = "#FFB020", size = 30 }) => {
   const f = useCurrentFrame();
   return <div style={{ position: "absolute", left: x, top: y, translate: "-50% -50%", scale: String(pop(f, a, 8)), background: c, color: INK, borderRadius: 10, padding: "6px 14px", ...label(size, INK), letterSpacing: 2 }}>{t}</div>;
 };
-const Card: React.FC<{ x: number; y: number; w: number; a: number; e: string; t: string; sub?: string; tag?: string }> = ({ x, y, w, a, e, t, sub, tag }) => {
+export const Card: React.FC<{ x: number; y: number; w: number; a: number; e: string; t: string; sub?: string; tag?: string }> = ({ x, y, w, a, e, t, sub, tag }) => {
   const f = useCurrentFrame();
   const p = pop(f, a, 10);
   return (
