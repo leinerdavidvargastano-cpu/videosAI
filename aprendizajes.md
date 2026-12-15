@@ -457,3 +457,11 @@ Detalle de cada repo y su revisión en [recursos.md](recursos.md#3d-física-y-ef
 - **El #1 se guarda para el final:** el gancho muestra el mapa con «?» en cada país y un «#1?»; el 1 tiene un plano de redoble (mapa oscuro con un foco que se mueve) antes de pintar el país.
 - **Fotos:** «Basílica de Chiquinquirá» en Commons trae sobre todo la de Maracaibo (Venezuela); revisar siempre la hoja de contacto antes de usar una foto de un lugar con nombre repetido.
 - **Regalo útil para una agencia:** la lista de puentes del año siguiente, calculada con la Pascua y la Ley Emiliani y cotejada con dos fuentes.
+
+## El país que más trabaja en el mundo (Zen Travel, pedido del usuario, 2026-12-15)
+
+- **Datos de la OIT sin navegador:** `https://rplumber.ilo.org/data/indicator/?id=HOW_2EMP_SEX_NB_A&sex=SEX_T&timefrom=2023&type=label&format=.csv` baja un CSV con las horas reales por semana de todos los países. Las *estimaciones modeladas* (`HOW_2EMP_...`) cubren 187 países con el mismo método; la encuesta (`HOW_TEMP_...`) no trae a Japón ni a China. Al ordenar hay que quitar las regiones (Asia, income, World…). Ojo: la columna del indicador lleva comas, así que se lee con `csv`, no con `cut`.
+- **Revisar los "vecinos":** antes de decir «el que más trabaja de Suramérica» se miró toda la lista: Guyana (43,3) supera a Colombia, así que la frase quedó «más que todos nuestros vecinos».
+- **Congo:** hay dos. El del top es la República del Congo (Brazzaville); la RD del Congo tiene 35,9. En pantalla se aclara.
+- **Fotos sin la API de Wikimedia:** la búsqueda de Commons devolvía vacío o 429. Openverse (`api.openverse.org/v1/images/?q=…&source=wikimedia`) da título, autor, licencia y URL; se baja la miniatura `.../thumb/X/XY/archivo/1280px-archivo` directo de upload.wikimedia.org.
+- **Estilo C para Zen:** mapa del mundo plano (Mercator) que hace zoom a cada país (escala 165 → 1000–9000) y lo pinta de amarillo; para islas diminutas (Santo Tomé) hay que llegar a escala 9000 y poner un anillo.

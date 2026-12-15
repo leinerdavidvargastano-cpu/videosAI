@@ -86,6 +86,7 @@ import { MiniZenPrimeraGuerra, ZenPrimeraGuerra } from "./marathon/primeraGuerra
 import { MiniZenMuroBerlin, ZenMuroBerlin } from "./marathon/muroBerlin";
 import { MiniZenSegundaGuerra, ZenSegundaGuerra } from "./marathon/segundaGuerra";
 import { MiniZenFiesteros, ZenFiesteros } from "./marathon/fiesteros";
+import { MiniZenTrabajo, ZenTrabajo } from "./marathon/trabajo";
 import { EdayAnuncio, MiniEdayAnuncio } from "./edaycopy/anuncio";
 import { EdayToner, MiniEdayToner } from "./edaycopy/toner";
 import { EdayBogota, MiniEdayBogota } from "./edaycopy/bogota";
@@ -246,6 +247,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="Zen-MuroBerlin" component={withCover(ZenMuroBerlin.Component, MiniZenMuroBerlin)} width={1080} height={1920} fps={30} durationInFrames={ZenMuroBerlin.total} />
       <Composition id="Zen-SegundaGuerra" component={withCover(ZenSegundaGuerra.Component, MiniZenSegundaGuerra)} width={1080} height={1920} fps={30} durationInFrames={ZenSegundaGuerra.total} />
       <Composition id="Zen-Fiesteros" component={withCover(ZenFiesteros.Component, MiniZenFiesteros)} width={1080} height={1920} fps={30} durationInFrames={ZenFiesteros.total} />
+      <Composition id="Zen-Trabajo" component={withCover(ZenTrabajo.Component, MiniZenTrabajo)} width={1080} height={1920} fps={30} durationInFrames={ZenTrabajo.total} />
       <Composition id="EdayCopy-Anuncio" component={withCover(EdayAnuncio.Component, MiniEdayAnuncio)} width={1080} height={1920} fps={30} durationInFrames={EdayAnuncio.total} />
       <Composition id="EdayCopy-Toner" component={withCover(EdayToner.Component, MiniEdayToner)} width={1080} height={1920} fps={30} durationInFrames={EdayToner.total} />
       <Composition id="EdayCopy-Bogota" component={withCover(EdayBogota.Component, MiniEdayBogota)} width={1080} height={1920} fps={30} durationInFrames={EdayBogota.total} />
