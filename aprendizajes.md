@@ -448,3 +448,12 @@ Detalle de cada repo y su revisión en [recursos.md](recursos.md#3d-física-y-ef
 - **Subtítulos con años compuestos:** el mapa `pantalla` aplica la primera frase que coincide, así que «mil novecientos cuarenta» se comía «mil novecientos cuarenta y uno» → «1940 y uno». Ordenar las claves de la más larga a la más corta. Para no volver a pagar la voz, se corrigió el `voiceover-*.json` uniendo las palabras con un script.
 - **Temas sensibles:** retrato de Hitler recortado por encima del brazalete (nada de esvásticas en pantalla); Holocausto con una vela y el número, sin fotos de víctimas; batallas como estallidos dibujados en el mapa.
 - **Wikimedia ocupado:** la búsqueda devuelve `cirrussearch-too-busy-error` dentro de un 200 (no un 429). `cs.py` ahora reintenta con espera cuando ve ese error.
+
+## Top 10 de los países más fiesteros (Zen Travel, pedido del usuario, 2026-12-15)
+
+- **Rankings con cifras que no coinciden:** cada fuente cuenta los feriados distinto (Chile sale con 16, 19 o 20; Uruguay con 12, 15 o 21). Se fija UNA regla (feriados nacionales del calendario oficial del año) y se verifica país por país; las cifras dudosas se dejan fuera o se nombran como empate. El desempate se dice en voz (Colombia gana porque sus 19 son de ley).
+- **Mapa que señala cada país (estilo B):** `Mapa` en `src/marathon/fiesteros.tsx` dibuja Latinoamérica con world-atlas 50m como papel (bordes blancos + sombra) sobre un `Desk`. `paint` pinta un país en un cuadro y `pins` le pone la etiqueta con el número. Los países ya contados se pasan acumulados (`C10…C2`), así el mapa se va llenando a medida que avanza el top.
+- **Cuenta regresiva:** `Num` propio (`Puesto10`) que escribe «#7» y lo estaciona a la derecha DEBAJO de la nota del regalo (y=540); en la posición por defecto chocaban.
+- **El #1 se guarda para el final:** el gancho muestra el mapa con «?» en cada país y un «#1?»; el 1 tiene un plano de redoble (mapa oscuro con un foco que se mueve) antes de pintar el país.
+- **Fotos:** «Basílica de Chiquinquirá» en Commons trae sobre todo la de Maracaibo (Venezuela); revisar siempre la hoja de contacto antes de usar una foto de un lugar con nombre repetido.
+- **Regalo útil para una agencia:** la lista de puentes del año siguiente, calculada con la Pascua y la Ley Emiliani y cotejada con dos fuentes.
