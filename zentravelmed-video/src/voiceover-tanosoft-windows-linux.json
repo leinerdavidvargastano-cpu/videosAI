@@ -1,6 +1,6 @@
 {
   "seconds": [
-    9.44,
+    15.12,
     13.04,
     11.28,
     15.36,
@@ -10,6 +10,7 @@
     20.32,
     12.08,
     7.36,
+    26.64,
     17.44,
     24.88,
     10.8,
@@ -20,109 +21,219 @@
   "words": [
     [
       {
-        "w": "En",
+        "w": "¿Windows",
         "start": 0,
-        "end": 0.08
+        "end": 0.64
       },
       {
-        "w": "mi",
-        "start": 0.107,
-        "end": 0.16
+        "w": "o",
+        "start": 0.76,
+        "end": 0.88
       },
       {
-        "w": "computador,",
-        "start": 0.217,
-        "end": 0.96
+        "w": "Linux?",
+        "start": 0.96,
+        "end": 1.84
       },
       {
-        "w": "esta",
-        "start": 1.008,
-        "end": 1.2
+        "w": "¿Cuál",
+        "start": 2,
+        "end": 2.24
       },
       {
-        "w": "página",
-        "start": 1.257,
-        "end": 1.6
+        "w": "es",
+        "start": 2.267,
+        "end": 2.32
       },
       {
-        "w": "se",
-        "start": 1.653,
-        "end": 1.76
+        "w": "la",
+        "start": 2.373,
+        "end": 2.48
       },
       {
-        "w": "veía",
-        "start": 1.813,
-        "end": 2.08
+        "w": "diferencia,",
+        "start": 2.538,
+        "end": 3.44
       },
       {
-        "w": "perfecta.",
-        "start": 2.15,
-        "end": 2.8
+        "w": "cuál",
+        "start": 3.467,
+        "end": 3.6
       },
       {
-        "w": "La",
-        "start": 2.96,
-        "end": 3.28
+        "w": "deberías",
+        "start": 3.653,
+        "end": 4.08
       },
       {
-        "w": "subí",
-        "start": 3.34,
-        "end": 3.68
-      },
-      {
-        "w": "a",
-        "start": 3.82,
-        "end": 3.96
-      },
-      {
-        "w": "internet…",
-        "start": 3.991,
-        "end": 4.72
-      },
-      {
-        "w": "y",
-        "start": 4.76,
+        "w": "escoger…",
+        "start": 4.14,
         "end": 4.8
       },
       {
-        "w": "el",
-        "start": 4.853,
-        "end": 4.96
+        "w": "y",
+        "start": 4.96,
+        "end": 5.12
       },
       {
-        "w": "logo",
-        "start": 5.04,
+        "w": "qué",
+        "start": 5.18,
         "end": 5.36
       },
       {
-        "w": "desapareció.",
-        "start": 5.42,
-        "end": 6.32
+        "w": "te",
+        "start": 5.44,
+        "end": 5.6
       },
       {
-        "w": "El",
-        "start": 6.533,
-        "end": 6.96
+        "w": "brinda",
+        "start": 5.627,
+        "end": 6
       },
       {
-        "w": "culpable:",
-        "start": 7.024,
-        "end": 8
+        "w": "Linux",
+        "start": 6.04,
+        "end": 6.48
       },
       {
-        "w": "una",
-        "start": 8.08,
-        "end": 8.32
+        "w": "que",
+        "start": 6.52,
+        "end": 6.64
       },
       {
-        "w": "letra",
-        "start": 8.387,
+        "w": "casi",
+        "start": 6.736,
+        "end": 7.12
+      },
+      {
+        "w": "nadie",
+        "start": 7.18,
+        "end": 7.44
+      },
+      {
+        "w": "te",
+        "start": 7.493,
+        "end": 7.6
+      },
+      {
+        "w": "cuenta?",
+        "start": 7.657,
+        "end": 8.08
+      },
+      {
+        "w": "Te",
+        "start": 8.267,
+        "end": 8.64
+      },
+      {
+        "w": "lo",
+        "start": 8.667,
         "end": 8.72
       },
       {
-        "w": "mayúscula.",
-        "start": 8.78,
+        "w": "explico",
+        "start": 8.76,
+        "end": 9.12
+      },
+      {
+        "w": "con",
+        "start": 9.16,
+        "end": 9.28
+      },
+      {
+        "w": "una",
+        "start": 9.32,
         "end": 9.44
+      },
+      {
+        "w": "página",
+        "start": 9.497,
+        "end": 9.84
+      },
+      {
+        "w": "que",
+        "start": 9.88,
+        "end": 10
+      },
+      {
+        "w": "se",
+        "start": 10.027,
+        "end": 10.08
+      },
+      {
+        "w": "me",
+        "start": 10.133,
+        "end": 10.24
+      },
+      {
+        "w": "cayó",
+        "start": 10.28,
+        "end": 10.56
+      },
+      {
+        "w": "por",
+        "start": 10.64,
+        "end": 10.88
+      },
+      {
+        "w": "una",
+        "start": 10.96,
+        "end": 11.2
+      },
+      {
+        "w": "sola",
+        "start": 11.28,
+        "end": 11.6
+      },
+      {
+        "w": "letra.",
+        "start": 11.667,
+        "end": 12.08
+      },
+      {
+        "w": "Y",
+        "start": 12.32,
+        "end": 12.56
+      },
+      {
+        "w": "al",
+        "start": 12.587,
+        "end": 12.64
+      },
+      {
+        "w": "final,",
+        "start": 12.707,
+        "end": 13.2
+      },
+      {
+        "w": "te",
+        "start": 13.253,
+        "end": 13.36
+      },
+      {
+        "w": "regalo",
+        "start": 13.42,
+        "end": 13.76
+      },
+      {
+        "w": "la",
+        "start": 13.787,
+        "end": 13.84
+      },
+      {
+        "w": "chuleta",
+        "start": 13.893,
+        "end": 14.32
+      },
+      {
+        "w": "de",
+        "start": 14.347,
+        "end": 14.4
+      },
+      {
+        "w": "comandos.",
+        "start": 14.46,
+        "end": 15.12
       }
     ],
     [
@@ -1746,6 +1857,313 @@
         "w": "minúscula.",
         "start": 6.68,
         "end": 7.36
+      }
+    ],
+    [
+      {
+        "w": "¿Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "qué",
+        "start": 0.12,
+        "end": 0.24
+      },
+      {
+        "w": "te",
+        "start": 0.293,
+        "end": 0.4
+      },
+      {
+        "w": "brinda",
+        "start": 0.453,
+        "end": 0.72
+      },
+      {
+        "w": "Linux?",
+        "start": 0.84,
+        "end": 1.44
+      },
+      {
+        "w": "Uno:",
+        "start": 1.66,
+        "end": 2.72
+      },
+      {
+        "w": "es",
+        "start": 2.8,
+        "end": 2.96
+      },
+      {
+        "w": "gratis",
+        "start": 3.029,
+        "end": 3.44
+      },
+      {
+        "w": "y",
+        "start": 3.52,
+        "end": 3.6
+      },
+      {
+        "w": "de",
+        "start": 3.627,
+        "end": 3.68
+      },
+      {
+        "w": "código",
+        "start": 3.749,
+        "end": 4.16
+      },
+      {
+        "w": "abierto;",
+        "start": 4.2,
+        "end": 4.88
+      },
+      {
+        "w": "puedes",
+        "start": 4.926,
+        "end": 5.2
+      },
+      {
+        "w": "ver",
+        "start": 5.24,
+        "end": 5.36
+      },
+      {
+        "w": "cómo",
+        "start": 5.408,
+        "end": 5.6
+      },
+      {
+        "w": "está",
+        "start": 5.648,
+        "end": 5.84
+      },
+      {
+        "w": "hecho",
+        "start": 5.907,
+        "end": 6.24
+      },
+      {
+        "w": "y",
+        "start": 6.32,
+        "end": 6.4
+      },
+      {
+        "w": "cambiarlo.",
+        "start": 6.47,
+        "end": 7.2
+      },
+      {
+        "w": "Dos:",
+        "start": 7.38,
+        "end": 8
+      },
+      {
+        "w": "revive",
+        "start": 8.103,
+        "end": 8.72
+      },
+      {
+        "w": "computadores",
+        "start": 8.777,
+        "end": 9.44
+      },
+      {
+        "w": "viejos;",
+        "start": 9.5,
+        "end": 10
+      },
+      {
+        "w": "hay",
+        "start": 10.08,
+        "end": 10.32
+      },
+      {
+        "w": "versiones",
+        "start": 10.37,
+        "end": 10.8
+      },
+      {
+        "w": "livianas",
+        "start": 10.84,
+        "end": 11.36
+      },
+      {
+        "w": "que",
+        "start": 11.38,
+        "end": 11.44
+      },
+      {
+        "w": "corren",
+        "start": 11.5,
+        "end": 11.84
+      },
+      {
+        "w": "donde",
+        "start": 11.893,
+        "end": 12.16
+      },
+      {
+        "w": "Windows",
+        "start": 12.28,
+        "end": 12.88
+      },
+      {
+        "w": "11",
+        "start": 12.96,
+        "end": 13.28
+      },
+      {
+        "w": "ya",
+        "start": 13.387,
+        "end": 13.6
+      },
+      {
+        "w": "no",
+        "start": 13.653,
+        "end": 13.76
+      },
+      {
+        "w": "se",
+        "start": 13.813,
+        "end": 13.92
+      },
+      {
+        "w": "deja",
+        "start": 13.984,
+        "end": 14.24
+      },
+      {
+        "w": "instalar.",
+        "start": 14.288,
+        "end": 15.16
+      },
+      {
+        "w": "Tres:",
+        "start": 15.34,
+        "end": 15.84
+      },
+      {
+        "w": "tú",
+        "start": 16,
+        "end": 16.32
+      },
+      {
+        "w": "mandas;",
+        "start": 16.384,
+        "end": 16.96
+      },
+      {
+        "w": "escoges",
+        "start": 17.06,
+        "end": 17.52
+      },
+      {
+        "w": "el",
+        "start": 17.573,
+        "end": 17.68
+      },
+      {
+        "w": "escritorio,",
+        "start": 17.737,
+        "end": 18.56
+      },
+      {
+        "w": "los",
+        "start": 18.58,
+        "end": 18.64
+      },
+      {
+        "w": "programas",
+        "start": 18.72,
+        "end": 19.44
+      },
+      {
+        "w": "y",
+        "start": 19.52,
+        "end": 19.6
+      },
+      {
+        "w": "cuándo",
+        "start": 19.707,
+        "end": 20.36
+      },
+      {
+        "w": "actualizar.",
+        "start": 20.393,
+        "end": 20.8
+      },
+      {
+        "w": "Y",
+        "start": 21.04,
+        "end": 21.28
+      },
+      {
+        "w": "cuatro:",
+        "start": 21.337,
+        "end": 21.84
+      },
+      {
+        "w": "aprendes",
+        "start": 21.931,
+        "end": 22.64
+      },
+      {
+        "w": "la",
+        "start": 22.667,
+        "end": 22.72
+      },
+      {
+        "w": "terminal,",
+        "start": 22.791,
+        "end": 23.44
+      },
+      {
+        "w": "la",
+        "start": 23.547,
+        "end": 23.76
+      },
+      {
+        "w": "misma",
+        "start": 23.813,
+        "end": 24.08
+      },
+      {
+        "w": "de",
+        "start": 24.107,
+        "end": 24.16
+      },
+      {
+        "w": "los",
+        "start": 24.18,
+        "end": 24.24
+      },
+      {
+        "w": "servidores",
+        "start": 24.288,
+        "end": 24.88
+      },
+      {
+        "w": "donde",
+        "start": 24.947,
+        "end": 25.28
+      },
+      {
+        "w": "viven",
+        "start": 25.36,
+        "end": 25.68
+      },
+      {
+        "w": "las",
+        "start": 25.72,
+        "end": 25.84
+      },
+      {
+        "w": "páginas.",
+        "start": 25.92,
+        "end": 26.64
       }
     ],
     [

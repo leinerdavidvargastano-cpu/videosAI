@@ -1,4 +1,4 @@
-# TanoSoft · Windows vs Linux: una mayúscula me tumbó la página (vertical 9:16, 3:08)
+# TanoSoft · Windows vs Linux: una mayúscula me tumbó la página (vertical 9:16, 3:34)
 
 - **Pedido (2026-12-14):** «otro tema windows vs linux».
 - **Método TANIX:**
@@ -18,7 +18,7 @@
 
 | Parte | Lo que se ve |
 |---|---|
-| Gancho | la página de Patitas Veterinaria, flecha de subir, el logo se rompe: «¿Y el logo?», L ≠ l |
+| Gancho (rehecho 2026-12-15 a pedido del usuario) | «¿Windows o Linux? ¿Cuál es la diferencia, cuál deberías escoger y qué te brinda Linux?» en 5 cortes: pantalla azul y amarilla, 3 diferencias lado a lado, balancín, caja de regalo que se abre, la página sin logo (L ≠ l) y la chuleta borrosa «al final» |
 | Historia | portátil con Windows, ✔ al probar, cohete al publicar, mensaje de la dueña: «¿y el perrito del logo?» |
 | Curiosidad | servidor con luces, «Linux», un pingüino y un dedo picado: la historia, al final |
 | Plastilina | casa amoblada azul (Windows, «$ PAGO») frente a casa por piezas amarilla (Linux, GRATIS) que cambia el color de sus paredes |
@@ -28,6 +28,7 @@
 | El error | `<img src="Logo.png">` frente al archivo `logo.png`; en Windows la página se ve ✔ y en Linux sale ✘ 404 |
 | La solución | regla: minúscula, sin espacios, sin tildes (`Foto Perro Café.JPG` ✘ → `foto-perro-cafe.jpg` ✔); el logo vuelve, con confeti |
 | Final de la historia | foto del perro real, que ahora es `logo.png` en minúscula |
+| Qué te brinda Linux | 1 gratis y de código abierto ($0 + código que se puede leer), 2 revive PCs viejos (Windows 11 «no cumple los requisitos» → enciende con Linux), 3 tú mandas (escritorio que cambia de tema, actualizar «Sí / Luego»), 4 la terminal, la misma de los servidores |
 | Cuál aprender | Windows: juegos, Excel, oficina; Linux: servidores, programar, páginas web; «¡LOS DOS!»; una terminal Linux (WSL) dentro de Windows |
 | El pingüino | terminal verde de 1991: «es solo un pasatiempo, no será grande»; zoológico en Australia, el pingüino pica el dedo, «PINGÜINITIS», TUX |
 | Venta | «probado donde va a vivir», SOFTWARE A TU MEDIDA |
@@ -56,9 +57,13 @@
 
 ## Descripción para publicar
 
-> En mi computador la página se veía perfecta… la subí a internet y el logo desapareció 😱 El culpable: UNA letra mayúscula.
-> Windows vs Linux: dónde vive cada uno, las 3 diferencias que todo programador debe saber, cuál aprender y la historia del pingüino que picó al creador de Linux 🐧
+> ¿Windows o Linux? 🤔 Cuál es la diferencia, cuál escoger y qué te brinda Linux que casi nadie te cuenta… explicado con una página que se me cayó por UNA letra mayúscula 😱
+> Dónde vive cada uno, las 3 diferencias que todo programador debe saber, 4 cosas que te da Linux gratis y la historia del pingüino que picó al creador de Linux 🐧
 > 🎁 Chuleta de 6 comandos al final.
 > Reto: archivo Gato.JPG y en el código gato.jpg… en Linux, ¿se ve? 👇
 > Software a tu medida: tanosoft.onrender.com
 > #TanoSoft #Linux #Windows #Programacion #DesarrolloWeb #Tecnologia
+
+## Verificación de la escena nueva (2026-12-15)
+- Windows 11 pide TPM 2.0 y procesadores recientes, así que muchos PCs viejos no pueden instalarlo. Hay distribuciones livianas de Linux para equipos viejos.
+- Linux es libre y de código abierto: licencia GPL.

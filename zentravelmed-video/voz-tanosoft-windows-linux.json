@@ -36,7 +36,7 @@
   "escenas": [
     {
       "pieza": "Gancho",
-      "texto": "En mi computador, esta página se veía perfecta. La subí a internet… y el logo desapareció. El culpable: una letra mayúscula."
+      "texto": "¿Uíndous o Línux? ¿Cuál es la diferencia, cuál deberías escoger… y qué te brinda Línux que casi nadie te cuenta? Te lo explico con una página que se me cayó por una sola letra. Y al final, te regalo la chuleta de comandos."
     },
     {
       "pieza": "Historia",
@@ -73,6 +73,10 @@
     {
       "pieza": "Final de la historia",
       "texto": "La dueña me mandó una foto de su perro de verdad. Ahora es el logo, y se llama logo, en minúscula."
+    },
+    {
+      "pieza": "Qué te brinda Linux",
+      "texto": "¿Y qué te brinda Línux? Uno: es gratis y de código abierto; puedes ver cómo está hecho y cambiarlo. Dos: revive computadores viejos; hay versiones livianas que corren donde Uíndous once ya no se deja instalar. Tres: tú mandas; escoges el escritorio, los programas y cuándo actualizar. Y cuatro: aprendes la terminal, la misma de los servidores donde viven las páginas."
     },
     {
       "pieza": "Cuál aprender",

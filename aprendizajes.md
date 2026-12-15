@@ -431,6 +431,9 @@ Detalle de cada repo y su revisión en [recursos.md](recursos.md#3d-física-y-ef
 - **Mapa `pantalla` con frases que se cruzan:** «ce ele ese,» quedó como «ce ls,» porque la frase «ele ese» se aplicó primero. «clir.» y «Línus Tórvalds,» no se mapearon. Se corrigieron a mano en `boca-*.json` y `voiceover-*.json`; una palabra vacía `""` sirve para borrar una. Los subtítulos filtran las palabras vacías.
 - **Duración:** 3.018 caracteres a velocidad 1,25 dieron 3:04 de voz. Es el más largo de la serie: para el próximo, no pasar de unos 2.600 caracteres.
 
+- **Corrección del usuario (2026-12-15): el gancho debe preguntar el tema tal cual.** La historia de la mayúscula sola no bastaba. Ahora abre con «¿Windows o Linux? ¿Cuál es la diferencia, cuál escoger y qué te brinda Linux?» y la historia queda como ejemplo. En un video «A vs B», las primeras palabras son las preguntas que la gente busca.
+- **Rehacer solo unas escenas:** `npm run voz -- --video NOMBRE 1 11` cobra solo esas escenas (590 caracteres). Para meter una escena en medio, primero se corren los mp3 (`escena-11` → `escena-12`…) y las listas `seconds` y `words` del voiceover; después se vuelve a correr `boca.py`. Las correcciones a mano de los subtítulos se conservan.
+
 ## El muro que se abrió por un error: caída del Muro de Berlín (Zen Travel, pedido del usuario, 2026-12-14)
 
 - **Segundo video de historia con la misma receta** que la Primera Guerra (`muroBerlin.tsx` copia Archivo, Ancha, Maquina, Titulo, Sello y Marca). Para no repetir el look, el pasado va con tinte frío azul gris en vez de sepia: cambia todo el ambiente con una sola capa.
@@ -465,3 +468,10 @@ Detalle de cada repo y su revisión en [recursos.md](recursos.md#3d-física-y-ef
 - **Congo:** hay dos. El del top es la República del Congo (Brazzaville); la RD del Congo tiene 35,9. En pantalla se aclara.
 - **Fotos sin la API de Wikimedia:** la búsqueda de Commons devolvía vacío o 429. Openverse (`api.openverse.org/v1/images/?q=…&source=wikimedia`) da título, autor, licencia y URL; se baja la miniatura `.../thumb/X/XY/archivo/1280px-archivo` directo de upload.wikimedia.org.
 - **Estilo C para Zen:** mapa del mundo plano (Mercator) que hace zoom a cada país (escala 165 → 1000–9000) y lo pinta de amarillo; para islas diminutas (Santo Tomé) hay que llegar a escala 9000 y poner un anillo.
+
+## La Guerra Fría, resumida (Zen Travel, pedido del usuario, 2026-12-15)
+
+- **Fotos cuando el buscador de Commons está «too busy»:** pedir las imágenes de los artículos de Wikipedia del tema (`en.wikipedia.org/w/api.php?action=query&prop=images&titles=Cuban Missile Crisis|Soviet submarine B-59|...`) da los nombres exactos de archivo; luego `dl.py` los baja con crédito. También sirve consultar varios títulos de una vez con `prop=imageinfo&titles=File:A|File:B` para saber cuáles existen.
+- **Mapa de 1960** (historical-basemaps): trae «USSR», «East Germany», «West Germany», «Korea, Democratic People's Republic of»… Redondeado a 2 decimales y sin islas de menos de 0,15° quedó en 481 KB para el mundo entero.
+- **`wordAt` con palabras repetidas:** si la palabra con la que empieza el plano («y») ya aparece antes en la escena, hay que pedir la ocurrencia correcta (`wordAt(i, "y", "200", 2)`); si no, la animación sale antes de tiempo.
+- **Flechas que se frenan** (`stop: 0.42`) muestran «nunca se atacaron de frente» sin decir nada.

@@ -45,7 +45,7 @@ const cue = (() => {
 })();
 
 const T = {
-  subi: cue("subí"), desaparecio: cue("desapareció"), culpable: cue("culpable"),
+  hkO: cue("o"), dif: cue("diferencia"), escoger: cue("escoger"), brinda: cue("brinda"), nadie: cue("nadie"), pagina0: cue("página"), letra: cue("letra."), regalo: cue("regalo"), chuleta0: cue("chuleta"),
   le: cue("Le"), windows0: cue("Windows"), probe: cue("probé"), publique: cue("publiqué"), escribio: cue("escribió"), perrito: cue("perrito"),
   servidor: cue("servidor"), linux0: cue("Linux"), pinguino0: cue("pingüino"), pico0: cue("picó"), final: cue("final"),
   mira: cue("Mira"), windows1: cue("Windows"), pagas: cue("pagas"), linux1: cue("Linux"), piezas: cue("piezas"), paredes: cue("paredes"),
@@ -55,6 +55,7 @@ const T = {
   mira2: cue("Mira"), logo: cue("Logo"), archivo: cue("archivo"), winDice: cue("Windows"), linDice: cue("Linux"), existe: cue("existe"), por: cue("Por"),
   lo: cue("Lo"), nombres: cue("nombres"), cambie: cue("Cambié"), aparecio: cue("apareció"),
   la: cue("La"), foto: cue("foto"), ahora: cue("Ahora"),
+  qY: cue("¿Y"), uno: cue("Uno"), gratis: cue("gratis"), codigo: cue("código"), cambiarlo: cue("cambiarlo"), dosB: cue("Dos"), revive: cue("revive"), w11: cue("11"), tresB: cue("Tres"), escritorio: cue("escritorio"), actualizar: cue("actualizar"), cuatro: cue("cuatro"), termB: cue("terminal"), servB: cue("servidores"),
   entonces: cue("Entonces"), juegos: cue("juegos"), servidores: cue("servidores"), dos: cue("dos"), wsl: cue("WSL"),
   yP: cue("¿Y"), mil: cue("mil"), linus: cue("Linus"), pasatiempo: cue("pasatiempo"), zoo: cue("zoológico"), pico: cue("picó"), pinguinitis: cue("pingüinitis"), tux: cue("Tux"),
   tanosoft: cue("TanoSoft"), medida: cue("medida"),
@@ -64,9 +65,9 @@ const T = {
 };
 
 const POSES: [number, number][] = [
-  [0, 11], [T.desaparecio, 9], [T.le, 5], [T.probe, 13], [T.escribio, 9], [T.servidor, 6], [T.final, 11],
+  [0, 11], [T.escoger, 12], [T.brinda, 13], [T.pagina0, 9], [T.regalo, 22], [T.le, 5], [T.probe, 13], [T.escribio, 9], [T.servidor, 6], [T.final, 11],
   [T.mira, 12], [T.donde, 5], [T.si, 18], [T.tres, 12], [T.mira2, 6], [T.lo, 5], [T.aparecio, 15], [T.la, 21],
-  [T.entonces, 6], [T.dos, 13], [T.yP, 11], [T.pico, 9], [T.tux, 7], [T.tanosoft, 17], [T.te, 22], [T.reto, 2],
+  [T.qY, 11], [T.gratis, 15], [T.revive, 13], [T.tresB, 18], [T.cuatro, 12], [T.entonces, 6], [T.dos, 13], [T.yP, 11], [T.pico, 9], [T.tux, 7], [T.tanosoft, 17], [T.te, 22], [T.reto, 2],
   [T.proximo, 6], [T.sigue2, 4], [VOICE_END, 21],
 ];
 const poseFor = (f: number) => {
@@ -156,22 +157,105 @@ const typed = (f: number, at: number, text: string, speed = 2) => text.slice(0, 
 type Shot = { from: number; draw: (f: number) => React.ReactNode };
 const SHOTS: Shot[] = [
   {
-    from: 0, // the logo disappears
+    from: 0, // hook: Windows or Linux?
     draw: (f) => {
-      const broken = f >= T.desaparecio;
+      const k = pop(f, 0, 12);
       return (
         <>
-          <Bg f={f} tone={broken ? "#3A0A10" : "#0E3A2E"} />
-          <div style={{ position: "absolute", left: 90, top: 220, rotate: "-2deg" }}><Site w={900} broken={broken} /></div>
-          {f >= T.subi && !broken ? <div style={{ position: "absolute", left: 470, top: 120, fontSize: 110, translate: `0 ${-((f - T.subi) % 20) * 3}px` }}>⬆️</div> : null}
-          {f >= T.culpable ? (
-            <div style={{ position: "absolute", left: 0, right: 0, top: 1000, textAlign: "center", scale: String(pop(f, T.culpable)) }}>
+          <AbsoluteFill style={{ background: `linear-gradient(90deg, ${WIN} 50%, ${LNX} 50%)` }} />
+          <AbsoluteFill style={{ backgroundImage: "linear-gradient(rgba(255,255,255,0.08) 2px, transparent 2px), linear-gradient(90deg, rgba(255,255,255,0.08) 2px, transparent 2px)", backgroundSize: "60px 60px", translate: `0 ${(f * 0.7) % 60}px` }} />
+          <div style={{ position: "absolute", left: 0, width: 540, top: 260, textAlign: "center", fontFamily: clay, fontSize: 130, color: "#FFFFFF", textShadow: `7px 7px 0 ${INK}`, translate: `${(1 - k) * -500}px 0` }}>Windows</div>
+          <div style={{ position: "absolute", left: 540, width: 540, top: 260, textAlign: "center", fontFamily: clay, fontSize: 130, color: INK, textShadow: "5px 5px 0 #FFFFFF", translate: `${(1 - k) * 500}px 0` }}>Linux</div>
+          <div style={{ position: "absolute", left: 250, top: 520, fontSize: 230, scale: String(pop(f, 4)), rotate: `${Math.sin(f / 9) * 4}deg` }}>🪟</div>
+          <div style={{ position: "absolute", left: 700, top: 520, fontSize: 230, scale: String(pop(f, 8)), rotate: `${Math.sin(f / 7) * 8}deg` }}>🐧</div>
+          <div style={{ position: "absolute", left: 0, right: 0, top: 860, textAlign: "center", fontFamily: px, fontSize: 200, color: YEL, textShadow: `8px 8px 0 ${INK}`, scale: String(pop(f, T.hkO)), opacity: vis(pop(f, T.hkO)) }}>¿?</div>
+          <Tanix f={f} x={540} y={1560} s={1.1} />
+        </>
+      );
+    },
+  },
+  {
+    from: T.dif - 3, // the difference: three things that change
+    draw: (f) => (
+      <>
+        <Bg f={f} tone="#14243A" />
+        <Title f={f} at={T.dif} top={110} size={76} text="¿LA DIFERENCIA?" />
+        {[["C:\\fotos", "/home/fotos"], ["dir", "ls"], ["Logo = logo", "Logo ≠ logo"]].map(([w, l], i) => {
+          const p = pop(f, T.dif + 2 + i * 4, 6);
+          return (
+            <div key={i} style={{ position: "absolute", left: 50, right: 50, top: 300 + i * 260, display: "flex", gap: 30, scale: String(p), opacity: vis(p) }}>
+              <div style={{ flex: 1, padding: "34px 0", background: WIN, border: `6px solid ${INK}`, boxShadow: `8px 8px 0 ${INK}`, textAlign: "center", fontFamily: mono, fontSize: 54, color: "#FFFFFF" }}>{w}</div>
+              <div style={{ flex: 1, padding: "34px 0", background: LNX, border: `6px solid ${INK}`, boxShadow: `8px 8px 0 ${INK}`, textAlign: "center", fontFamily: mono, fontSize: 54, color: INK }}>{l}</div>
+            </div>
+          );
+        })}
+      </>
+    ),
+  },
+  {
+    from: T.escoger - 3, // which one to choose: a seesaw
+    draw: (f) => {
+      const tilt = Math.sin((f - T.escoger) / 9) * 12;
+      return (
+        <>
+          <AbsoluteFill style={{ background: "linear-gradient(180deg, #FFE9B0 0%, #F7C96B 100%)" }} />
+          <Title f={f} at={T.escoger} top={110} size={80} color={INK} text="¿CUÁL ESCOJO?" font={clay} />
+          <div style={{ position: "absolute", left: 90, top: 760, width: 900, height: 26, background: INK, borderRadius: 13, rotate: `${tilt}deg` }}>
+            <div style={{ position: "absolute", left: 0, top: -230, width: 230, height: 220, background: WIN, border: `7px solid ${INK}`, borderRadius: 20, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: clay, fontSize: 52, color: "#FFFFFF", rotate: `${-tilt}deg` }}>Windows</div>
+            <div style={{ position: "absolute", right: 0, top: -230, width: 230, height: 220, background: LNX, border: `7px solid ${INK}`, borderRadius: 20, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: clay, fontSize: 60, color: INK, rotate: `${-tilt}deg` }}>Linux</div>
+          </div>
+          <div style={{ position: "absolute", left: 470, top: 786, width: 0, height: 0, borderLeft: "70px solid transparent", borderRight: "70px solid transparent", borderBottom: `150px solid ${WINE}` }} />
+          <Tanix f={f} x={540} y={1560} s={1.1} />
+        </>
+      );
+    },
+  },
+  {
+    from: T.brinda - 3, // what Linux gives you: a gift box
+    draw: (f) => {
+      const open = f >= T.nadie;
+      return (
+        <>
+          <Bg f={f} tone="#3A2A00" />
+          <Title f={f} at={T.brinda} top={110} size={64} color={LNX} text="¿QUÉ TE BRINDA LINUX?" />
+          <div style={{ position: "absolute", left: 340, top: 560, width: 400, height: 340, background: LNX, border: `8px solid ${INK}`, boxShadow: `12px 12px 0 ${INK}` }}>
+            <div style={{ position: "absolute", left: 170, top: 0, width: 44, height: "100%", background: WINE }} />
+          </div>
+          <div style={{ position: "absolute", left: 310, top: 470, width: 460, height: 100, background: LNX, border: `8px solid ${INK}`, translate: open ? `0 ${-Math.min(240, (f - T.nadie) * 24)}px` : "0 0", rotate: open ? "-14deg" : `${Math.sin(f) * 3}deg` }}>
+            <div style={{ position: "absolute", left: 186, top: 0, width: 44, height: "100%", background: WINE }} />
+          </div>
+          {open ? <div style={{ position: "absolute", left: 0, right: 0, top: 360, textAlign: "center", fontFamily: px, fontSize: 200, color: YEL, textShadow: `8px 8px 0 ${INK}`, scale: String(pop(f, T.nadie + 4)) }}>?</div> : null}
+          {open ? <Title f={f} at={T.nadie + 4} top={1010} size={56} text="LO QUE CASI NADIE TE CUENTA" /> : null}
+        </>
+      );
+    },
+  },
+  {
+    from: T.pagina0 - 3, // one letter took down a site + gift at the end
+    draw: (f) => {
+      const gift = f >= T.regalo - 3;
+      return gift ? (
+        <>
+          <AbsoluteFill style={{ background: `linear-gradient(180deg, ${WINE} 0%, #3A0F1C 100%)` }} />
+          <PixelFx fx={confetti} x={540} y={300} scale={8} at={T.regalo} />
+          <div style={{ position: "absolute", left: 150, top: 330, width: 780, height: 820, background: PAPER, border: `8px solid ${INK}`, boxShadow: `14px 14px 0 ${INK}`, rotate: "-3deg", padding: 40, boxSizing: "border-box", filter: "blur(9px)" }}>
+            {["dir   ·  ls", "cls   ·  clear", "cd    ·  cd", "copy  ·  cp", "del   ·  rm", "type  ·  cat"].map((t) => <div key={t} style={{ fontFamily: mono, fontSize: 56, color: INK, marginBottom: 40 }}>{t}</div>)}
+          </div>
+          <Title f={f} at={T.regalo} top={110} size={70} color={YEL} text="🎁 CHULETA DE COMANDOS" />
+          <Title f={f} at={T.chuleta0} top={1220} size={80} text="AL FINAL" />
+        </>
+      ) : (
+        <>
+          <Bg f={f} tone="#3A0A10" />
+          <div style={{ position: "absolute", left: 90, top: 200, rotate: "-2deg" }}><Site w={900} broken={f >= T.pagina0 + 12} /></div>
+          {f >= T.letra ? (
+            <div style={{ position: "absolute", left: 0, right: 0, top: 1000, textAlign: "center", scale: String(pop(f, T.letra)) }}>
               <span style={{ fontFamily: mono, fontSize: 240, color: RED, textShadow: `8px 8px 0 ${INK}` }}>L</span>
               <span style={{ fontFamily: px, fontSize: 120, color: "#FFFFFF", margin: "0 30px" }}>≠</span>
               <span style={{ fontFamily: mono, fontSize: 240, color: GREEN, textShadow: `8px 8px 0 ${INK}` }}>l</span>
             </div>
           ) : null}
-          <Title f={f} at={T.desaparecio} top={90} size={70} color={RED} text="¿Y EL LOGO?" />
+          <Title f={f} at={T.pagina0 + 12} top={90} size={64} color={RED} text="¿Y EL LOGO?" />
         </>
       );
     },
@@ -398,6 +482,88 @@ const SHOTS: Shot[] = [
     ),
   },
   {
+    from: T.qY - 3, // what Linux gives you: 1 free and open
+    draw: (f) => (
+      <>
+        <Bg f={f} tone="#123A22" />
+        <Title f={f} at={T.qY} top={90} size={58} color={LNX} text="LO QUE TE BRINDA LINUX" />
+        <div style={{ position: "absolute", left: 60, top: 230, fontFamily: px, fontSize: 150, color: YEL, textShadow: `6px 6px 0 ${INK}`, scale: String(pop(f, T.uno)) }}>1</div>
+        <div style={{ position: "absolute", left: 220, top: 260, padding: "20px 40px", background: GREEN, border: `7px solid ${INK}`, boxShadow: `10px 10px 0 ${INK}`, fontFamily: px, fontSize: 110, color: INK, rotate: "-4deg", scale: String(pop(f, T.gratis)), opacity: vis(pop(f, T.gratis)) }}>$0 GRATIS</div>
+        {f >= T.codigo ? (
+          <Term x={80} y={560} w={920} h={520} title="kernel/main.c  🔓" color={LNX} style={{ scale: String(pop(f, T.codigo)) }}>
+            {typed(f, T.codigo + 4, "int main(void) {\n  arrancar();\n  // ¡puedes leerlo\n  //  y cambiarlo!\n}", 1)}
+          </Term>
+        ) : null}
+        {f >= T.cambiarlo ? <div style={{ position: "absolute", left: 760, top: 900, fontSize: 150, scale: String(pop(f, T.cambiarlo)), rotate: `${Math.sin(f / 4) * 10}deg` }}>✏️</div> : null}
+      </>
+    ),
+  },
+  {
+    from: T.dosB - 3, // 2 revives old computers
+    draw: (f) => {
+      const on = f >= T.w11 + 24;
+      return (
+        <>
+          <AbsoluteFill style={{ background: "linear-gradient(180deg, #5B4A3A 0%, #2A211A 100%)" }} />
+          <div style={{ position: "absolute", left: 60, top: 140, fontFamily: px, fontSize: 150, color: YEL, textShadow: `6px 6px 0 ${INK}` }}>2</div>
+          <Title f={f} at={T.revive} top={180} size={60} text="REVIVE PCS VIEJOS" />
+          <div style={{ position: "absolute", left: 200, top: 420, width: 680, height: 520, background: "#CFC6B0", border: `10px solid ${INK}`, borderRadius: 30, padding: 40, boxSizing: "border-box", rotate: on ? "0deg" : "-1deg" }}>
+            <div style={{ width: "100%", height: "100%", background: on ? "linear-gradient(160deg, #F5A800, #C86B00)" : "#1A1A1A", border: `6px solid ${INK}`, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: px, fontSize: 60, color: on ? INK : "#555", flexDirection: "column", gap: 10 }}>
+              {on ? <><span style={{ fontSize: 140 }}>🐧</span>¡ENCENDIÓ!</> : f >= T.w11 ? <span style={{ color: RED, fontFamily: sans, fontWeight: 800, fontSize: 44, textAlign: "center", padding: 20, whiteSpace: "pre-line" }}>Windows 11:{"\n"}este equipo no cumple{"\n"}los requisitos ✘</span> : "zzz"}
+            </div>
+          </div>
+          <div style={{ position: "absolute", left: 320, top: 940, width: 440, height: 70, background: "#B5AC96", border: `8px solid ${INK}` }} />
+          {!on ? <div style={{ position: "absolute", left: 760, top: 380, fontSize: 90, opacity: 0.8 }}>🕸️</div> : null}
+          {on ? <PixelFx fx={sunburst} x={540} y={680} scale={4} at={T.w11 + 24} opts={{ palette: ["#3a2a00", "#7a5200", LNX, "#ffd36b", "#fff6d8", "#ffffff"] }} /> : null}
+        </>
+      );
+    },
+  },
+  {
+    from: T.tresB - 3, // 3 you are in charge
+    draw: (f) => {
+      const themes = [["#2E3440", "#88C0D0"], ["#3B0A45", "#FF79C6"], ["#0F3D2E", "#7FD36B"], ["#F7F3EA", "#E8262B"]];
+      const [bg, ac] = themes[Math.floor(Math.max(0, f - T.escritorio) / 9) % 4];
+      return (
+        <>
+          <Bg f={f} tone="#2A1A3A" />
+          <div style={{ position: "absolute", left: 60, top: 140, fontFamily: px, fontSize: 150, color: YEL, textShadow: `6px 6px 0 ${INK}` }}>3</div>
+          <Title f={f} at={T.tresB} top={180} size={76} text="TÚ MANDAS" />
+          <div style={{ position: "absolute", left: 80, top: 400, width: 920, height: 620, background: bg, border: `8px solid ${INK}`, borderRadius: 16, boxShadow: `12px 12px 0 ${INK}`, overflow: "hidden" }}>
+            <div style={{ height: 56, background: ac, display: "flex", alignItems: "center", gap: 20, paddingLeft: 20, fontSize: 36 }}>🐧 📁 🌐 🎵</div>
+            {["📁", "🖼️", "🎮", "📝"].map((ic, i) => <div key={i} style={{ position: "absolute", left: 60 + (i % 2) * 160, top: 120 + Math.floor(i / 2) * 170, width: 120, height: 120, background: ac, border: `5px solid ${INK}`, borderRadius: 24, display: "flex", alignItems: "center", justifyContent: "center", fontSize: 64 }}>{ic}</div>)}
+          </div>
+          {f >= T.actualizar ? (
+            <div style={{ position: "absolute", left: 140, top: 1080, width: 800, padding: "24px 30px", background: PAPER, border: `6px solid ${INK}`, boxShadow: `10px 10px 0 ${INK}`, fontFamily: sans, fontWeight: 800, fontSize: 44, color: INK, scale: String(pop(f, T.actualizar)) }}>
+              ¿Actualizar ahora? <span style={{ color: GREEN }}>[Sí]</span> <span style={{ color: RED }}>[Luego]</span>
+            </div>
+          ) : null}
+        </>
+      );
+    },
+  },
+  {
+    from: T.cuatro - 3, // 4 the terminal, same as the servers
+    draw: (f) => (
+      <>
+        <Bg f={f} tone="#0B2A1A" />
+        <div style={{ position: "absolute", left: 60, top: 140, fontFamily: px, fontSize: 150, color: YEL, textShadow: `6px 6px 0 ${INK}` }}>4</div>
+        <Title f={f} at={T.cuatro} top={180} size={66} text="LA TERMINAL" />
+        <Term x={80} y={400} w={560} h={360} title="TU PC" color={LNX} style={{ scale: String(pop(f, T.termB)) }}>
+          {"$ " + typed(f, T.termB + 4, "ls", 3)}{f >= T.termB + 14 ? "\nindex.html" : ""}
+        </Term>
+        {f >= T.servB ? (
+          <>
+            <div style={{ position: "absolute", left: 640, top: 560, width: 120, height: 10, background: GREEN, scale: `${pop(f, T.servB)} 1`, transformOrigin: "0 50%" }} />
+            {[0, 1, 2].map((i) => <div key={i} style={{ position: "absolute", left: 780, top: 420 + i * 120, width: 240, height: 100, background: "#22242C", border: `6px solid ${INK}`, borderRadius: 10, display: "flex", alignItems: "center", gap: 12, paddingLeft: 18, scale: String(pop(f, T.servB + i * 4)) }}>{[0, 1, 2].map((j) => <div key={j} style={{ width: 18, height: 18, borderRadius: 9, background: (Math.floor(f / 6) + i + j) % 3 ? GREEN : "#114422" }} />)}</div>)}
+            <Title f={f} at={T.servB} top={900} size={52} color={GREEN} text="¡LA MISMA DE LOS SERVIDORES!" />
+          </>
+        ) : null}
+        <Tanix f={f} x={540} y={1560} s={1.0} />
+      </>
+    ),
+  },
+  {
     from: T.entonces - 3, // which one to learn + WSL
     draw: (f) => {
       const wsl = f >= T.wsl - 6;
@@ -587,7 +753,10 @@ export const WindowsLinux: React.FC = () => {
       <Audio src={staticFile("voiceover/tanosoft-windows-linux/voz.wav")} />
       <Audio src={staticFile("music/circuit.mp3")} volume={(fr) => interpolate(fr, [0, 20, WINDOWS_LINUX_TOTAL - 50, WINDOWS_LINUX_TOTAL], [0, 0.07, 0.07, 0], clamp)} />
       {CUTS.map((c) => <Sfx key={c} at={c - 3} src="whoosh_1.wav" volume={0.14} />)}
-      <Sfx at={T.desaparecio} src="glitch_1.wav" volume={0.3} />
+      <Sfx at={T.pagina0 + 12} src="glitch_1.wav" volume={0.3} />
+      <Sfx at={T.nadie} src="pop_3.wav" volume={0.35} />
+      <Sfx at={T.gratis} src="pop_1.wav" volume={0.35} />
+      <Sfx at={T.w11 + 24} src="riser_1.wav" volume={0.25} />
       <Sfx at={T.escribio} src="notify_1.wav" volume={0.4} />
       <Sfx at={T.pico0} src="impact_1.wav" volume={0.3} />
       <Sfx at={T.pagas} src="pop_1.wav" volume={0.35} />
@@ -609,7 +778,7 @@ export const MiniWindowsLinux: React.FC = () => (
     <div style={{ position: "absolute", left: 540, width: 540, top: 140, textAlign: "center", fontFamily: clay, fontSize: 120, color: INK, textShadow: "5px 5px 0 #FFFFFF" }}>Linux</div>
     <div style={{ position: "absolute", left: 0, right: 0, top: 300, textAlign: "center", fontFamily: px, fontSize: 90, color: "#FFFFFF", textShadow: `6px 6px 0 ${INK}` }}>VS</div>
     <div style={{ position: "absolute", left: 90, top: 500, rotate: "-2deg" }}><Site w={900} broken /></div>
-    <div style={{ position: "absolute", left: 0, right: 0, top: 1150, textAlign: "center", fontFamily: px, fontSize: 70, color: "#FFFFFF", textShadow: `6px 6px 0 ${INK}` }}>UNA MAYÚSCULA ME TUMBÓ LA PÁGINA</div>
+    <div style={{ position: "absolute", left: 0, right: 0, top: 1110, textAlign: "center", fontFamily: px, fontSize: 60, color: YEL, textShadow: `6px 6px 0 ${INK}` }}>¿CUÁL ESCOGER Y QUÉ TE BRINDA LINUX?</div>
     <Img src={staticFile("tanix/v2/pose-09.png")} style={{ position: "absolute", left: 540, bottom: 140, translate: "-50% 0", scale: "1.5", transformOrigin: "50% 100%", imageRendering: "pixelated" }} />
     <div style={{ position: "absolute", right: 36, top: 40 }}>
       <TanoMark size={90} />
