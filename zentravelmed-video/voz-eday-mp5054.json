@@ -1,0 +1,33 @@
+{
+  "nota": "EdayCopy Digital · Video comercial Ricoh MP 5054 (pedido del usuario 2026-12-15, guion propio del usuario ajustado a la ficha oficial). Ejecuta: npm run voz -- --video eday-mp5054",
+  "voz": "uCQe5kObQIjtylU0HL3m",
+  "voz_nombre": "Brian C. - Professional Latin Narrator",
+  "modelo": "eleven_v3",
+  "ajustes": { "stability": 0.5 },
+  "timestamps": true,
+  "pantalla": {
+    "Edai": "EdayCopy",
+    "Copi": "",
+    "eme pe cincuenta cincuenta y cuatro": "MP 5054",
+    "cincuenta páginas": "50 páginas",
+    "mil doscientas por mil doscientas": "1200 × 1200",
+    "quinientas cincuenta": "550",
+    "mil doscientas hojas": "1.200 hojas",
+    "cuatro mil setecientas": "4.700",
+    "ciento ochenta": "180",
+    "cien": "100"
+  },
+  "verificacion": "Ficha oficial Ricoh USA (ricoh-usa.com, MP 5054, consultada 2026-12-15): 50 ppm copia/impresión B/N; primera página 2,9 s; impresión hasta 1200x1200 dpi; papel estándar 1.200 hojas (2 bandejas de 550 + bypass de 100), máximo 4.700 con LCT tándem + LCT lateral (opcionales); SPDF (alimentador de una sola pasada), escaneo a color y B/N a 180 ipm; fax OPCIONAL (Fax Option Type M12); finalizadores y unidad de perforado opcionales; volumen máximo mensual 50.000. El guion del usuario decía que integra fax: se corrigió a opcional.",
+  "escenas": [
+    { "pieza": "Gancho", "texto": "¿Buscas una fotocopiadora que pueda seguirle el ritmo a tu negocio? Hoy, Edai Copi Digital te presenta una máquina pensada para grandes volúmenes de documentos: ¡la Ricoh eme pe cincuenta cincuenta y cuatro!" },
+    { "pieza": "Presentación", "texto": "Es una multifuncional láser en blanco y negro: imprime, copia y escanea a color… y si lo necesitas, se le puede agregar fax." },
+    { "pieza": "Velocidad", "texto": "¿Su gran ventaja? Imprime hasta cincuenta páginas por minuto, y la primera sale en menos de tres segundos. Un ritmo pensado para oficinas y centros de copiado." },
+    { "pieza": "Calidad", "texto": "Además, imprime hasta mil doscientas por mil doscientas puntos por pulgada, para textos y detalles bien definidos." },
+    { "pieza": "Capacidad", "texto": "De fábrica trae dos bandejas de quinientas cincuenta hojas y una bandeja manual de cien: mil doscientas hojas. Y con bandejas opcionales de gran capacidad, puede llegar hasta cuatro mil setecientas." },
+    { "pieza": "Funciones", "texto": "Su alimentador escanea las dos caras de una sola pasada, hasta ciento ochenta imágenes por minuto. Y con acabados opcionales, como grapado y perforado, centralizas buena parte del trabajo documental de tu empresa." },
+    { "pieza": "Para quién", "texto": "¿Para quién es ideal? Para negocios que imprimen todos los días, oficinas con varios usuarios, colegios y universidades, y centros de copiado." },
+    { "pieza": "Cierre", "texto": "Si buscas velocidad, calidad y capacidad en un solo equipo, la Ricoh eme pe cincuenta cincuenta y cuatro merece estar entre tus opciones. En Edai Copi Digital te ayudamos a encontrar la solución que necesita tu negocio." },
+    { "pieza": "Pregunta", "texto": "¿Qué valoras más en una fotocopiadora: velocidad, calidad o capacidad de trabajo? Cuéntanos en los comentarios, y síguenos para conocer más máquinas." },
+    { "pieza": "Contacto", "texto": "Edai Copi Digital. ¡Contáctanos por WhatsApp!" }
+  ]
+}
