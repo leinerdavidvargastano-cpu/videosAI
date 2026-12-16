@@ -1,0 +1,39 @@
+{
+  "nota": "TanoSoft · ¿Cómo leer el nombre de una RTX? (pedido del usuario 2026-12-16). Gancho de ADVERTENCIA + pregunta del tema. Método TANIX: un amigo duda entre una 3080 usada y una 4060 nueva, TANIX escoge por el número más grande → plastilina: camisetas con año de colección y talla → generación (20/30/40/50) y gama (50..90) → letras RTX, Ti, SUPER → recompensa a mitad: la trampa de los portátiles → el error corregido con la prueba → la trampa: 4090 de portátil ≈ 4070 Ti de escritorio → práctica: ver tu tarjeta en el Administrador de tareas → FAQ → venta → chuleta → reto 5050 vs 4070 → pregunta de comentarios. Ejecuta: npm run voz -- --video tanosoft-rtx",
+  "voz": "uCQe5kObQIjtylU0HL3m",
+  "voz_nombre": "Brian C. - Professional Latin Narrator (voz de TANIX)",
+  "modelo": "eleven_v3",
+  "ajustes": { "stability": 0.5 },
+  "timestamps": true,
+  "pantalla": {
+    "erre te equis": "RTX",
+    "ge te equis": "GTX",
+    "treinta ochenta": "3080",
+    "cuarenta sesenta": "4060",
+    "cuarenta setenta": "4070",
+    "cuarenta noventa": "4090",
+    "cincuenta cincuenta": "5050",
+    "cincuenta setenta": "5070",
+    "Súper": "SUPER",
+    "láptop": "Laptop",
+    "Tanosóft": "TanoSoft"
+  },
+  "verificacion": "Generaciones GeForce RTX: 20 (Turing, a la venta 20 sep 2018), 30 (Ampere, 2020), 40 (Ada Lovelace, 2022), 50 (Blackwell, enero 2025). RTX 5050 de escritorio anunciada 24 jun 2025, la más económica de la serie 50 (NVIDIA). A dic 2026 NVIDIA no ha anunciado la serie 60 (solo rumores 2027/2028) ni las 50 SUPER. RTX: la marca se creó por el trazado de rayos en tiempo real; las tarjetas RTX traen núcleos RT, las GTX no (blog de NVIDIA). Gama por los dos últimos dígitos: 50 entrada, 60, 70, 80, 90 la más alta. Ti y SUPER = versiones reforzadas del mismo número (4070 < 4070 SUPER < 4070 Ti). RTX 3080 vs 4060: la 3080 es ~24 % más rápida a 1080p (Technical City) y 19,7 vs 12,5 puntos en 3DMark (Notebookcheck); la 4060 gasta mucho menos (115 W vs 320 W). RTX 4090 Laptop GPU: chip AD103 (el de la 4080 de escritorio), 80-150 W frente a 450 W; rinde parecido a una 4070 Ti de escritorio (Notebookcheck), 31-39 % detrás de la 4090 de escritorio (TechSpot). Windows: Ctrl+Shift+Esc → Rendimiento → GPU muestra el nombre arriba a la derecha. Reto: 4070 > 5050 (la 5050 rinde por debajo de una 4060, PC Gamer).",
+  "escenas": [
+    { "pieza": "Gancho", "texto": "Si vas a comprar una tarjeta de video, primero mira esto. ¿Qué significan los números y las letras de una erre te equis? ¿Cuarenta sesenta, cincuenta setenta Ti… cuál es mejor? Al final te dejo una chuleta para que nunca más te confundan." },
+    { "pieza": "Historia", "texto": "Un amigo me pidió ayuda. Tenía dos opciones: una erre te equis treinta ochenta usada, o una cuarenta sesenta nueva. Y yo pensé: fácil. Cuarenta es más que treinta… ¿verdad?" },
+    { "pieza": "Curiosidad", "texto": "Me equivoqué. Y con los portátiles hay una trampa todavía peor." },
+    { "pieza": "Plastilina", "texto": "Imagina camisetas de plastilina. Cada una trae dos datos en la etiqueta: el año de la colección y la talla. Una camiseta de este año, pero talla S, sigue siendo pequeña. Ser nueva no la hace más grande." },
+    { "pieza": "Generación y gama", "texto": "Con las tarjetas pasa igual. Mira la cuarenta setenta. Los primeros dos números, el cuarenta, son la generación: el año de la colección. La veinte salió en 2018, la treinta en 2020, la cuarenta en 2022 y la cincuenta en 2025. Los dos últimos, el setenta, son la gama: la talla. Cincuenta es la básica, sesenta la popular, setenta y ochenta las fuertes, y noventa, la más potente." },
+    { "pieza": "Las letras", "texto": "¿Y las letras? erre te equis quiere decir que trae núcleos especiales para el trazado de rayos: luces, sombras y reflejos más reales. Ti y Súper son versiones reforzadas del mismo número: una cuarenta setenta Ti rinde más que una cuarenta setenta normal." },
+    { "pieza": "Recompensa a mitad", "texto": "Guarda esta regla, pero no te vayas: lo de los portátiles es lo que casi nadie revisa antes de pagar." },
+    { "pieza": "El error", "texto": "Volvamos a mi error. La treinta ochenta es de una colección más vieja, pero es talla ochenta: de las fuertes. La cuarenta sesenta es más nueva, pero talla sesenta. En pruebas de juegos, la treinta ochenta salió cerca de un veinticuatro por ciento más rápida. Eso sí: la cuarenta sesenta gasta mucha menos energía. Lección: primero mira la talla, y después el año." },
+    { "pieza": "La trampa del portátil", "texto": "Y ahora, la trampa. En un portátil, la misma etiqueta no rinde igual. Una cuarenta noventa de portátil usa un chip más pequeño y mucha menos energía: rinde parecido a una cuarenta setenta Ti de escritorio. Si el nombre dice láptop, es la versión de portátil." },
+    { "pieza": "Práctica", "texto": "¿Y cuál tienes tú? En Windows, presiona control, shift y escape. Entra a Rendimiento y toca GPU. Arriba a la derecha aparece el nombre completo." },
+    { "pieza": "Preguntas", "texto": "Dos preguntas rápidas. ¿Ya salió la serie sesenta? No: hasta hoy, la más nueva es la cincuenta. ¿Y ge te equis es lo mismo? No: las ge te equis no traen esos núcleos de trazado de rayos." },
+    { "pieza": "Venta", "texto": "En Tanosóft pensamos igual con el software: no te vendemos el más grande, te hacemos el que tu negocio de verdad necesita. A tu medida." },
+    { "pieza": "Regalo", "texto": "Aquí está la chuleta: año, talla, letras, y la advertencia del portátil. Tómale captura." },
+    { "pieza": "Reto", "texto": "Reto: erre te equis cincuenta cincuenta, o cuarenta setenta. ¿Cuál es más potente? Te leo en los comentarios." },
+    { "pieza": "Cierre", "texto": "Y cuéntame: ¿qué tarjeta tienes tú? Escribe el nombre completo y te digo su año y su talla. Sígueme, que todavía hay mucho por descubrir." }
+  ]
+}

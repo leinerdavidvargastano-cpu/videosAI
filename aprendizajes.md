@@ -512,3 +512,12 @@ Detalle de cada repo y su revisión en [recursos.md](recursos.md#3d-física-y-ef
 - **Bandera de Corea dibujada:** sin las 4 barras negras (trigramas) se confunde con la de Japón.
 - **Emojis de bandera** (🇨🇴) en Windows salen como letras «CO»: mejor dibujarlas con divs.
 - **Créditos fijos en el código:** no importar el `creditos.json` de `public/`, porque esa carpeta no va al repo.
+
+## ¿Cómo leer el nombre de una RTX? (TanoSoft, pedido del usuario, 2026-12-16)
+- **Primero con «animaciones que enseñan»:** cada idea tiene un color fijo en todo el video (año en azul, talla en naranja, letras en verde, trampa en rojo). El nombre «RTX 40 70» se apaga y solo se enciende la parte que la voz explica en ese momento (`NamePlate` con `lit`).
+- **Plastilina que sirve de verdad:** camisetas con etiqueta (año de la colección y talla) explican por qué una tarjeta nueva de gama baja no le gana a una vieja de gama alta. La misma camiseta vuelve en el error, en la venta («a tu medida») y en el reto.
+- **Menos cortes en las explicaciones:** unas 32 tomas en 2:57, en promedio una cada ~5 s. El ritmo lo dan las piezas que aparecen con cada palabra (la línea de tiempo, la escalera de tallas, los rayos de luz que se dibujan). El gancho sí corta cada ~3 s.
+- **Revisar cuándo aparece cada etiqueta, no solo la toma:** en la primera revisión, la etiqueta «talla» se veía apenas 0,3 s antes del corte. Se movió el corte, y las tomas que arrancaban vacías ahora muestran su primer elemento en cuanto empiezan.
+- **Simular los `cue` antes de renderizar:** un script de Python recorre las palabras del voiceover con la misma regla de `cue` y muestra dónde cae cada una. Así se detectó que «¿4060,» empieza con «¿» y por eso no la encontraba `cue("4060")`.
+- **Recompensa a mitad (prompt maestro):** la trampa del portátil se anuncia en el minuto 1:20 y se entrega en el 1:47. La pregunta de comentarios es concreta: «¿qué tarjeta tienes tú? Te digo su año y su talla».
+- **Datos sin fuente oficial, fuera:** no se dijo qué significan las siglas RTX ni que «Ti» venga de titanio, porque ninguna fuente lo confirma. Las cifras de rendimiento salen con su fuente en pantalla.
