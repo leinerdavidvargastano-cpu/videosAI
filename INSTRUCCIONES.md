@@ -29,6 +29,7 @@ La meta es **audiencia**: que la gente vea lo que sea, pero que **se quede viend
 ## Prompts maestros y aprobación del guion (2026-12-02)
 
 - Cuando el usuario manda un **prompt maestro** (rol, estructura, reglas, entregables), se guarda en [prompts/README.md](prompts/README.md) y **primero se presenta el guion y la planificación**; el video se produce solo cuando el usuario dice «hazlo» / «haz el video». Si pide «mándame el guion», se le envía como archivo `.md`.
+- **Prompt maestro de alta retención (2026-12-16, rige para todos los videos):** [prompts/PROMPT-MAESTRO-RETENCION.md](prompts/PROMPT-MAESTRO-RETENCION.md). Lo clave: rotar el tipo de gancho (curiosidad, comparación, advertencia, misterio, desafío), encadenar curiosidades, **promesa de recompensa a mitad del video que de verdad se cumpla al final**, pregunta de comentarios concreta (nunca «¿qué opinas?»), FAQ de 2–3 preguntas si aporta, cierre natural invitando a seguir y a proponer el próximo tema.
 - Si el guion del usuario tiene un error (un dato que no cuadra con la pregunta final, una foto hecha con IA que deforma un lugar), se le dice antes y se propone el cambio.
 - Todo dato se comprueba en fuentes antes de generar la voz, y se anota en `verificacion` del `voz-*.json` y en el `GUION-*.md` (con links).
 
