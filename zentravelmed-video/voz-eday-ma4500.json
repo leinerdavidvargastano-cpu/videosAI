@@ -1,0 +1,64 @@
+{
+  "nota": "EdayCopy Digital · Kyocera ECOSYS MA4500 (2026-12-16). El usuario pidió entrar directo: 'te presento la Kyocera MA4500 y sus características'. Sin mascota que hable: el colibrí del logo se anima en 2D al final. Fotos oficiales de Kyocera en public/maquinas/ma4500, fuera del repo. No se dice remanufacturada ni precio (no lo sabemos). Ejecuta: npm run voz -- --video eday-ma4500",
+  "voz": "uCQe5kObQIjtylU0HL3m",
+  "voz_nombre": "Brian C. - Professional Latin Narrator",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pantalla": {
+    "Edai": "EdayCopy",
+    "Copi": "",
+    "Kiosera": "Kyocera",
+    "Ecosis": "ECOSYS",
+    "eme a cuatro mil quinientos": "MA4500",
+    "cuarenta y siete": "47",
+    "setenta y cinco": "75",
+    "sesenta y dos": "62",
+    "siete pulgadas": "7 pulgadas",
+    "quinientas": "500",
+    "cien": "100",
+    "dos mil seiscientas": "2.600",
+    "ciento cincuenta mil": "150.000"
+  },
+  "verificacion": "Ficha técnica oficial en español 'KDA_ECOSYS_MA4500ix_ES' (Kyocera Document Solutions America, 2023): 'MFP A4 monocromo'; 'Impresión/Copia/Escaneado'; 'Carta: 47 ppm'; 'Velocidad de impresión a doble cara: Carta: 23,5 ppm'; 'Panel de control con pantalla táctil en color de 7\"'; 'Procesador automático de documentos inverso (RADP) / 75 hojas'; 'Escáner en color y blanco y negro'; 'Simplex BW/Color @200dpi y @300dpi: 62ipm/42ipm'; envío por 'E-mail Send (SMTP)', 'PC Send (SMB)', 'Envío USB'; 'Copia de tarjeta ID'; 'Dúplex automático'; 'Bandeja simple de 500 hojas, bandeja multiuso de 100 hojas'; 'Capacidad Estándar / Máxima de Papel: 600 Hojas / 2,600 Hojas' (PF-3110 opcional, 500 x 4); 'Ciclo de trabajo mensual máximo: 150.000 páginas'; 'Impresión móvil: KYOCERA Mobile Print, Apple AirPrint, Mopria'. El Wi-Fi y el fax (versión ifx) NO se mencionan: el Wi-Fi es opcional (IB-37/38).",
+  "escenas": [
+    {
+      "pieza": "Presentación",
+      "texto": "Te presento la Kiosera Ecosis eme a cuatro mil quinientos y sus características. Es una multifuncional láser en blanco y negro: imprime, copia y escanea. Y en la mitad del video te muestro un botón que te va a ahorrar tiempo con las cédulas."
+    },
+    {
+      "pieza": "Recorrido",
+      "texto": "Mírala por partes. Arriba, el alimentador automático. Al frente, la pantalla táctil. Al lado, un puerto USB. Y abajo, la bandeja de papel."
+    },
+    {
+      "pieza": "Velocidad",
+      "texto": "Imprime hasta cuarenta y siete páginas por minuto en tamaño carta: casi una hoja por segundo. Y las imprime por las dos caras, sola, sin que tengas que voltear el papel."
+    },
+    {
+      "pieza": "Escaneo",
+      "texto": "Pones el fajo de hasta setenta y cinco hojas arriba, y el alimentador las pasa una por una, incluso por las dos caras. Escanea hasta sesenta y dos páginas por minuto, en blanco y negro o a color, y te las manda a tu correo, a una carpeta del computador o a una memoria USB."
+    },
+    {
+      "pieza": "Cédula",
+      "texto": "Y aquí está el botón que te prometí: copia de cédula. Pones el frente, luego el respaldo, y te sale todo en una sola hoja. Ideal para trámites, matrículas y papelerías."
+    },
+    {
+      "pieza": "Panel",
+      "texto": "La pantalla táctil a color es de siete pulgadas, y funciona como un celular: tocas copiar, enviar o USB, y listo. Y desde tu celular también puedes imprimir, conectada a la red de tu oficina."
+    },
+    {
+      "pieza": "Papel",
+      "texto": "De fábrica trae una bandeja de quinientas hojas y una bandeja multiuso de cien. ¿Imprimes más? Le puedes agregar bandejas opcionales hasta dos mil seiscientas hojas. Y aguanta hasta ciento cincuenta mil páginas al mes."
+    },
+    {
+      "pieza": "Para quién",
+      "texto": "¿Para quién es? Para oficinas pequeñas y medianas, consultorios, colegios y papelerías que imprimen mucho en blanco y negro y quieren un equipo rápido y que no se complique."
+    },
+    {
+      "pieza": "Cierre",
+      "texto": "En Edai Copi Digital te asesoramos para que elijas la que de verdad necesitas. Cuéntanos en los comentarios: ¿cuántas hojas imprime tu negocio al mes? Y síguenos, que vienen más equipos."
+    }
+  ]
+}

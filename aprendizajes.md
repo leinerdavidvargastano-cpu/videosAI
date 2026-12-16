@@ -336,6 +336,14 @@ Detalle de cada repo y su revisión en [recursos.md](recursos.md#3d-física-y-ef
 - **Tarjeta de contacto al final:** dentro del último plano de `makeSerieVideo` el tiempo se estira con `END_HOLD`, así que calcularla desde las palabras la dejaba fuera. Va mejor como `<Sequence from={total - 100}>` encima de todo.
 - **Marca de agua:** logo a 100 px arriba a la derecha (top 40) para que no choque con los títulos 3D que empiezan en y ≈ 200.
 
+## Kyocera ECOSYS MA4500 (EdayCopy, 2026-12-16)
+- Pedido corto ("entra de una vez diciendo te presento…"): la primera frase de la voz ES el título; el gancho es la foto real de cerca + el nombre. La promesa del premio va en la misma escena ("en la mitad te muestro un botón…").
+- Kyocera EE. UU. tiene ficha técnica **en español** (`KDA_..._ES_pdf.download.pdf`): se descarga con curl y se lee con pypdf. Las fotos de la galería salen del HTML de la página (`/adobe/dynamicmedia/deliver/...png`); la portada del PDF trae una foto de cerca grande con fondo transparente, ideal para hacer zoom a cada parte (componente `Zoom` con coordenadas de la foto).
+- Premio a la mitad con un botón REAL del panel ("ID Card Copy") encerrado en la foto oficial del panel: se demuestra sin inventar nada.
+- Velocidad creíble: hojas saliendo a ritmo real (47/min = una cada ~38 fotogramas) con cronómetro.
+- `backface-visibility` no sirvió en el render: para voltear una hoja, escalar en X con cos(ángulo) y cambiar el número a los 90°.
+- En el borrador, todo lo que estaba por debajo de y≈1400 quedó tapado por los subtítulos: dejar textos y llamadas arriba de 1400.
+
 ## Ricoh IM C4500 y MP C4000 (EdayCopy, prompt del usuario, 2026-12-16)
 - **Confirmar el modelo antes de producir:** el afiche del cliente decía «IM C4000», que no existe a color (solo la IM 4000 en blanco y negro y la vieja MP C4000). Se le preguntó al usuario y era la MP C4000. Un afiche hecho con IA no sirve para identificar modelos.
 - **Fotos de Ricoh sin bloqueo:** las páginas de ricoh-usa.com cargan las fotos desde `images.salsify.com`, que sí responde a `curl`. Para modelos viejos (MP C4000) la página latina solo trae un ícono: las fotos reales salen del folleto oficial en PDF con `pypdf` (`page.images`), y el mismo PDF da las especificaciones con `extract_text()`.
