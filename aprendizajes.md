@@ -521,3 +521,13 @@ Detalle de cada repo y su revisión en [recursos.md](recursos.md#3d-física-y-ef
 - **Simular los `cue` antes de renderizar:** un script de Python recorre las palabras del voiceover con la misma regla de `cue` y muestra dónde cae cada una. Así se detectó que «¿4060,» empieza con «¿» y por eso no la encontraba `cue("4060")`.
 - **Recompensa a mitad (prompt maestro):** la trampa del portátil se anuncia en el minuto 1:20 y se entrega en el 1:47. La pregunta de comentarios es concreta: «¿qué tarjeta tienes tú? Te digo su año y su talla».
 - **Datos sin fuente oficial, fuera:** no se dijo qué significan las siglas RTX ni que «Ti» venga de titanio, porque ninguna fuente lo confirma. Las cifras de rendimiento salen con su fuente en pantalla.
+
+## ¿Por qué en Colombia no hay estaciones? (Zen Travel, 2026-12-16, estilo A)
+
+- **Globo 3D con países reales:** pintar `world-atlas` con `geoPath(geoEquirectangular(), ctx)` en un `<canvas>` de 2048×1024 y usarlo como `THREE.CanvasTexture` (con `colorSpace = SRGBColorSpace`) sobre una esfera. Con `rotation.y = 0` queda de frente la longitud −90°; Colombia queda de frente con `spin ≈ −0.28`.
+- **Video vertical y 3D:** el ancho visible es la mitad del alto. Las órbitas van como elipses estiradas en z (`scale={[2.5, 1, 3.3]}`) y con la cámara baja; si se hacen circulares, la Tierra se sale de la pantalla.
+- **Brillo del sol:** `AdditiveBlending` sobre el canvas transparente de ThreeCanvas sale como un anillo café. Hay que usar esferas normales semitransparentes.
+- **Luz de puntos en three 0.187:** `pointLight` necesita `decay={0}` para alumbrar a distancia.
+- **Cortes del gancho:** con 5 cortes en 4 segundos, las transiciones se comen los planos y sale un cuadro vacío. Va mejor un collage donde las fotos caen con cada palabra.
+- **Muñequitos con título encima:** `look` con y ≈ 1.75 baja al muñeco en el cuadro para que el título no le tape la cabeza.
+- **Duración del día:** se calcula con la declinación solar y la refracción (−0,833°) para tener la cifra exacta de cualquier ciudad.

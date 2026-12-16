@@ -1,0 +1,36 @@
+{
+  "nota": "Zen Travel Medellín · ¿Por qué en Colombia no hay estaciones? (tema sorpresa, 2026-12-16). Prompt maestro de retención: gancho de pregunta → bucle (al final, calendario de estaciones para viajar) → mito del sol → la inclinación (demostración 3D) → Colombia en la cintura del planeta → duración del día → promesa a mitad (nieve en Colombia) → invierno = lluvias → recompensa cumplida (la altura) → giro → calendario para captura → pregunta para comentar + seguir. Ejecuta: npm run voz -- --video zen-estaciones",
+  "voz": "yfUfwZTRubVrsUZWqzwp",
+  "voz_nombre": "Lina - Colombian Warm & Confident (voz fija de Zen Travel Medellín)",
+  "modelo": "eleven_v3",
+  "ajustes": { "stability": 0.5 },
+  "timestamps": true,
+  "pantalla": {
+    "dos mil seiscientos": "2.600",
+    "mil quinientos": "1.500",
+    "veintitrés": "23",
+    "quince": "15",
+    "nueve": "9",
+    "doce": "12",
+    "seis": "6",
+    "Trável": "Travel",
+    "Sen": "Zen"
+  },
+  "verificacion": "Comprobado el 2026-12-16 (links en GUION-ZEN-ESTACIONES.md). Perihelio a comienzos de enero (3-I-2026): la Tierra está más cerca del Sol en pleno invierno del norte; las estaciones las causa la inclinación del eje (~23,4°), no la distancia (NASA APOD, National Geographic, EarthSky). Duración del día (cálculo astronómico con refracción, coincide con timeanddate): Madrid ~15 h el 21-VI y ~9 h 17 min el 21-XII (casi 6 h de diferencia); Bogotá ~12 h 24 min y ~11 h 51 min (≈ media hora). Lluvias en la región andina: régimen bimodal, marzo–mayo y septiembre–noviembre, por el paso de la Zona de Convergencia Intertropical (IDEAM). Pisos térmicos: la temperatura baja con la altura; Bogotá ~2.600 m, frío (10–17 °C según colombia.travel); Medellín ~1.500 m, clima templado de eterna primavera (17–24 °C); Cartagena, costa caribe, cálida todo el año; nieve permanente en los nevados (Ruiz, Santa Isabel, Cocuy, Sierra Nevada de Santa Marta). Calendario: cerezos de Tokio a finales de marzo y comienzos de abril (JNTO, japan-guide); esquí en Cerro Catedral (Bariloche) de finales de junio/julio a septiembre; otoño en Nueva York entre octubre y noviembre; auroras en el norte de Noruega de septiembre a marzo (Visit Norway).",
+  "escenas": [
+    { "pieza": "Gancho", "texto": "¿Por qué en Colombia no hay invierno, ni otoño, ni primavera como en las películas?" },
+    { "pieza": "Bucle", "texto": "Te lo explico fácil, y quédate hasta el final, porque te dejo un calendario para vivir cada estación del mundo." },
+    { "pieza": "El mito", "texto": "Mucha gente cree que es por la distancia al sol. Pero mira esto: la Tierra está más cerca del sol en enero… justo cuando en Europa es pleno invierno." },
+    { "pieza": "La inclinación", "texto": "El secreto es que la Tierra está inclinada, unos veintitrés grados. Y mientras le da la vuelta al sol, unos meses el norte mira hacia el sol, y otros meses mira el sur." },
+    { "pieza": "El norte", "texto": "Cuando el norte mira al sol, allá los días son largos y calientes: es verano. Seis meses después, los días son cortos y fríos: llega el invierno." },
+    { "pieza": "Colombia", "texto": "Pero Colombia está en la cintura del planeta, muy cerca de la línea del ecuador. Ahí el sol pega casi igual todo el año." },
+    { "pieza": "El día", "texto": "Mira la prueba: en Madrid, el día más largo dura unas quince horas, y el más corto, poco más de nueve. En Bogotá, entre el día más largo y el más corto hay apenas media hora de diferencia." },
+    { "pieza": "Promesa", "texto": "Entonces, ¿por qué aquí decimos invierno y verano? Y quédate, porque en Colombia sí puedes vivir el frío, y hasta ver nieve. Ya te digo cómo." },
+    { "pieza": "Lluvias", "texto": "Aquí, invierno es la temporada de lluvias, y verano, la temporada seca. En la región andina llueve más dos veces al año: de marzo a mayo, y de septiembre a noviembre." },
+    { "pieza": "Lo prometido", "texto": "Y aquí está lo prometido: en Colombia, el clima no depende del mes, depende de la altura. En Cartagena, junto al mar, hace calor todo el año. Medellín, a unos mil quinientos metros, es la eterna primavera. Bogotá, a dos mil seiscientos, es fría. Y más arriba, en los nevados, hay nieve todo el año." },
+    { "pieza": "El giro", "texto": "O sea, en Colombia las estaciones no se esperan… se viajan. Subes la montaña, y en unas horas pasas del verano al invierno." },
+    { "pieza": "Calendario", "texto": "Y aquí está tu calendario. Cerezos en Japón: finales de marzo y abril. Esquí en Argentina: de julio a septiembre. Otoño de colores en Nueva York: octubre y noviembre. Y auroras en Noruega: de septiembre a marzo. ¡Tómale captura!" },
+    { "pieza": "Pregunta", "texto": "Ahora dime tú: si pudieras vivir una sola estación, ¿cuál escogerías? ¿Nieve, cerezos, hojas de otoño o auroras? Te leo en los comentarios." },
+    { "pieza": "Cierre", "texto": "Síguenos para más curiosidades del mundo. Y si quieres vivir tu estación favorita, en Sen Trável Medellín te armamos el viaje a tu medida." }
+  ]
+}

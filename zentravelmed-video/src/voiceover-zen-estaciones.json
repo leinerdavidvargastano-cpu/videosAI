@@ -1,0 +1,2069 @@
+{
+  "seconds": [
+    4.32,
+    5.92,
+    9.12,
+    10.64,
+    9.76,
+    7.52,
+    12.08,
+    8.96,
+    9.84,
+    18.24,
+    8.56,
+    16.24,
+    11.04,
+    7.36
+  ],
+  "words": [
+    [
+      {
+        "w": "¿Por",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "qué",
+        "start": 0.12,
+        "end": 0.24
+      },
+      {
+        "w": "en",
+        "start": 0.293,
+        "end": 0.4
+      },
+      {
+        "w": "Colombia",
+        "start": 0.444,
+        "end": 0.8
+      },
+      {
+        "w": "no",
+        "start": 0.827,
+        "end": 0.88
+      },
+      {
+        "w": "hay",
+        "start": 0.9,
+        "end": 0.96
+      },
+      {
+        "w": "invierno,",
+        "start": 1.02,
+        "end": 1.52
+      },
+      {
+        "w": "ni",
+        "start": 1.6,
+        "end": 1.76
+      },
+      {
+        "w": "otoño,",
+        "start": 1.86,
+        "end": 2.4
+      },
+      {
+        "w": "ni",
+        "start": 2.427,
+        "end": 2.48
+      },
+      {
+        "w": "primavera",
+        "start": 2.528,
+        "end": 3.12
+      },
+      {
+        "w": "como",
+        "start": 3.152,
+        "end": 3.28
+      },
+      {
+        "w": "en",
+        "start": 3.307,
+        "end": 3.36
+      },
+      {
+        "w": "las",
+        "start": 3.4,
+        "end": 3.52
+      },
+      {
+        "w": "películas?",
+        "start": 3.57,
+        "end": 4.32
+      }
+    ],
+    [
+      {
+        "w": "Te",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "lo",
+        "start": 0.107,
+        "end": 0.16
+      },
+      {
+        "w": "explico",
+        "start": 0.22,
+        "end": 0.64
+      },
+      {
+        "w": "fácil,",
+        "start": 0.72,
+        "end": 1.2
+      },
+      {
+        "w": "y",
+        "start": 1.24,
+        "end": 1.28
+      },
+      {
+        "w": "quédate",
+        "start": 1.34,
+        "end": 1.68
+      },
+      {
+        "w": "hasta",
+        "start": 1.707,
+        "end": 1.84
+      },
+      {
+        "w": "el",
+        "start": 1.867,
+        "end": 1.92
+      },
+      {
+        "w": "final,",
+        "start": 1.973,
+        "end": 2.32
+      },
+      {
+        "w": "porque",
+        "start": 2.354,
+        "end": 2.56
+      },
+      {
+        "w": "te",
+        "start": 2.613,
+        "end": 2.72
+      },
+      {
+        "w": "dejo",
+        "start": 2.773,
+        "end": 3.04
+      },
+      {
+        "w": "un",
+        "start": 3.067,
+        "end": 3.12
+      },
+      {
+        "w": "calendario",
+        "start": 3.177,
+        "end": 3.76
+      },
+      {
+        "w": "para",
+        "start": 3.792,
+        "end": 3.92
+      },
+      {
+        "w": "vivir",
+        "start": 3.96,
+        "end": 4.24
+      },
+      {
+        "w": "cada",
+        "start": 4.32,
+        "end": 4.64
+      },
+      {
+        "w": "estación",
+        "start": 4.68,
+        "end": 5.04
+      },
+      {
+        "w": "del",
+        "start": 5.08,
+        "end": 5.2
+      },
+      {
+        "w": "mundo.",
+        "start": 5.267,
+        "end": 5.92
+      }
+    ],
+    [
+      {
+        "w": "Mucha",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "w": "gente",
+        "start": 0.347,
+        "end": 0.48
+      },
+      {
+        "w": "cree",
+        "start": 0.544,
+        "end": 0.8
+      },
+      {
+        "w": "que",
+        "start": 0.84,
+        "end": 0.96
+      },
+      {
+        "w": "es",
+        "start": 1.013,
+        "end": 1.12
+      },
+      {
+        "w": "por",
+        "start": 1.14,
+        "end": 1.2
+      },
+      {
+        "w": "la",
+        "start": 1.253,
+        "end": 1.36
+      },
+      {
+        "w": "distancia",
+        "start": 1.408,
+        "end": 1.84
+      },
+      {
+        "w": "al",
+        "start": 1.867,
+        "end": 1.92
+      },
+      {
+        "w": "sol.",
+        "start": 2,
+        "end": 2.32
+      },
+      {
+        "w": "Pero",
+        "start": 2.432,
+        "end": 2.88
+      },
+      {
+        "w": "mira",
+        "start": 2.92,
+        "end": 3.12
+      },
+      {
+        "w": "esto:",
+        "start": 3.184,
+        "end": 3.52
+      },
+      {
+        "w": "la",
+        "start": 3.787,
+        "end": 4.32
+      },
+      {
+        "w": "Tierra",
+        "start": 4.373,
+        "end": 4.64
+      },
+      {
+        "w": "está",
+        "start": 4.688,
+        "end": 4.88
+      },
+      {
+        "w": "más",
+        "start": 4.96,
+        "end": 5.2
+      },
+      {
+        "w": "cerca",
+        "start": 5.253,
+        "end": 5.52
+      },
+      {
+        "w": "del",
+        "start": 5.56,
+        "end": 5.68
+      },
+      {
+        "w": "sol",
+        "start": 5.72,
+        "end": 5.84
+      },
+      {
+        "w": "en",
+        "start": 5.893,
+        "end": 6
+      },
+      {
+        "w": "enero…",
+        "start": 6.053,
+        "end": 6.72
+      },
+      {
+        "w": "justo",
+        "start": 6.773,
+        "end": 7.04
+      },
+      {
+        "w": "cuando",
+        "start": 7.086,
+        "end": 7.36
+      },
+      {
+        "w": "en",
+        "start": 7.387,
+        "end": 7.44
+      },
+      {
+        "w": "Europa",
+        "start": 7.52,
+        "end": 8
+      },
+      {
+        "w": "es",
+        "start": 8.053,
+        "end": 8.16
+      },
+      {
+        "w": "pleno",
+        "start": 8.213,
+        "end": 8.48
+      },
+      {
+        "w": "invierno.",
+        "start": 8.52,
+        "end": 9.12
+      }
+    ],
+    [
+      {
+        "w": "El",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "secreto",
+        "start": 0.147,
+        "end": 0.64
+      },
+      {
+        "w": "es",
+        "start": 0.693,
+        "end": 0.8
+      },
+      {
+        "w": "que",
+        "start": 0.82,
+        "end": 0.88
+      },
+      {
+        "w": "la",
+        "start": 0.933,
+        "end": 1.04
+      },
+      {
+        "w": "Tierra",
+        "start": 1.093,
+        "end": 1.36
+      },
+      {
+        "w": "está",
+        "start": 1.392,
+        "end": 1.52
+      },
+      {
+        "w": "inclinada,",
+        "start": 1.568,
+        "end": 2.48
+      },
+      {
+        "w": "unos",
+        "start": 2.544,
+        "end": 2.8
+      },
+      {
+        "w": "23",
+        "start": 2.827,
+        "end": 3.4
+      },
+      {
+        "w": "grados.",
+        "start": 3.44,
+        "end": 4
+      },
+      {
+        "w": "Y",
+        "start": 4.2,
+        "end": 4.4
+      },
+      {
+        "w": "mientras",
+        "start": 4.462,
+        "end": 4.96
+      },
+      {
+        "w": "le",
+        "start": 5.013,
+        "end": 5.12
+      },
+      {
+        "w": "da",
+        "start": 5.147,
+        "end": 5.2
+      },
+      {
+        "w": "la",
+        "start": 5.253,
+        "end": 5.36
+      },
+      {
+        "w": "vuelta",
+        "start": 5.392,
+        "end": 5.68
+      },
+      {
+        "w": "al",
+        "start": 5.707,
+        "end": 5.76
+      },
+      {
+        "w": "sol,",
+        "start": 5.82,
+        "end": 6.48
+      },
+      {
+        "w": "unos",
+        "start": 6.528,
+        "end": 6.72
+      },
+      {
+        "w": "meses",
+        "start": 6.787,
+        "end": 7.12
+      },
+      {
+        "w": "el",
+        "start": 7.173,
+        "end": 7.28
+      },
+      {
+        "w": "norte",
+        "start": 7.32,
+        "end": 7.6
+      },
+      {
+        "w": "mira",
+        "start": 7.66,
+        "end": 7.92
+      },
+      {
+        "w": "hacia",
+        "start": 7.947,
+        "end": 8.08
+      },
+      {
+        "w": "el",
+        "start": 8.107,
+        "end": 8.16
+      },
+      {
+        "w": "sol,",
+        "start": 8.24,
+        "end": 8.56
+      },
+      {
+        "w": "y",
+        "start": 8.8,
+        "end": 9.04
+      },
+      {
+        "w": "otros",
+        "start": 9.093,
+        "end": 9.36
+      },
+      {
+        "w": "meses",
+        "start": 9.427,
+        "end": 9.76
+      },
+      {
+        "w": "mira",
+        "start": 9.84,
+        "end": 10.16
+      },
+      {
+        "w": "el",
+        "start": 10.187,
+        "end": 10.24
+      },
+      {
+        "w": "sur.",
+        "start": 10.32,
+        "end": 10.64
+      }
+    ],
+    [
+      {
+        "w": "Cuando",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "w": "el",
+        "start": 0.267,
+        "end": 0.32
+      },
+      {
+        "w": "norte",
+        "start": 0.4,
+        "end": 0.72
+      },
+      {
+        "w": "mira",
+        "start": 0.78,
+        "end": 1.04
+      },
+      {
+        "w": "al",
+        "start": 1.067,
+        "end": 1.12
+      },
+      {
+        "w": "sol,",
+        "start": 1.2,
+        "end": 1.84
+      },
+      {
+        "w": "allá",
+        "start": 1.88,
+        "end": 2.08
+      },
+      {
+        "w": "los",
+        "start": 2.12,
+        "end": 2.24
+      },
+      {
+        "w": "días",
+        "start": 2.288,
+        "end": 2.48
+      },
+      {
+        "w": "son",
+        "start": 2.52,
+        "end": 2.64
+      },
+      {
+        "w": "largos",
+        "start": 2.72,
+        "end": 3.12
+      },
+      {
+        "w": "y",
+        "start": 3.16,
+        "end": 3.2
+      },
+      {
+        "w": "calientes:",
+        "start": 3.26,
+        "end": 4.24
+      },
+      {
+        "w": "es",
+        "start": 4.293,
+        "end": 4.4
+      },
+      {
+        "w": "verano.",
+        "start": 4.44,
+        "end": 4.96
+      },
+      {
+        "w": "Seis",
+        "start": 5.173,
+        "end": 5.68
+      },
+      {
+        "w": "meses",
+        "start": 5.733,
+        "end": 6
+      },
+      {
+        "w": "después,",
+        "start": 6.07,
+        "end": 6.88
+      },
+      {
+        "w": "los",
+        "start": 6.92,
+        "end": 7.04
+      },
+      {
+        "w": "días",
+        "start": 7.088,
+        "end": 7.28
+      },
+      {
+        "w": "son",
+        "start": 7.32,
+        "end": 7.44
+      },
+      {
+        "w": "cortos",
+        "start": 7.52,
+        "end": 7.92
+      },
+      {
+        "w": "y",
+        "start": 7.96,
+        "end": 8
+      },
+      {
+        "w": "fríos:",
+        "start": 8.053,
+        "end": 8.8
+      },
+      {
+        "w": "llega",
+        "start": 8.848,
+        "end": 9.08
+      },
+      {
+        "w": "el",
+        "start": 9.093,
+        "end": 9.12
+      },
+      {
+        "w": "invierno.",
+        "start": 9.18,
+        "end": 9.76
+      }
+    ],
+    [
+      {
+        "w": "Pero",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "Colombia",
+        "start": 0.213,
+        "end": 0.64
+      },
+      {
+        "w": "está",
+        "start": 0.688,
+        "end": 0.88
+      },
+      {
+        "w": "en",
+        "start": 0.907,
+        "end": 0.96
+      },
+      {
+        "w": "la",
+        "start": 0.987,
+        "end": 1.04
+      },
+      {
+        "w": "cintura",
+        "start": 1.08,
+        "end": 1.52
+      },
+      {
+        "w": "del",
+        "start": 1.54,
+        "end": 1.6
+      },
+      {
+        "w": "planeta,",
+        "start": 1.648,
+        "end": 2.64
+      },
+      {
+        "w": "muy",
+        "start": 2.68,
+        "end": 2.8
+      },
+      {
+        "w": "cerca",
+        "start": 2.867,
+        "end": 3.2
+      },
+      {
+        "w": "de",
+        "start": 3.227,
+        "end": 3.28
+      },
+      {
+        "w": "la",
+        "start": 3.333,
+        "end": 3.44
+      },
+      {
+        "w": "línea",
+        "start": 3.48,
+        "end": 3.68
+      },
+      {
+        "w": "del",
+        "start": 3.7,
+        "end": 3.76
+      },
+      {
+        "w": "ecuador.",
+        "start": 3.813,
+        "end": 4.88
+      },
+      {
+        "w": "Ahí",
+        "start": 4.933,
+        "end": 5.12
+      },
+      {
+        "w": "el",
+        "start": 5.147,
+        "end": 5.2
+      },
+      {
+        "w": "sol",
+        "start": 5.26,
+        "end": 5.44
+      },
+      {
+        "w": "pega",
+        "start": 5.52,
+        "end": 5.76
+      },
+      {
+        "w": "casi",
+        "start": 5.856,
+        "end": 6.24
+      },
+      {
+        "w": "igual",
+        "start": 6.307,
+        "end": 6.64
+      },
+      {
+        "w": "todo",
+        "start": 6.704,
+        "end": 6.96
+      },
+      {
+        "w": "el",
+        "start": 7.013,
+        "end": 7.12
+      },
+      {
+        "w": "año.",
+        "start": 7.2,
+        "end": 7.52
+      }
+    ],
+    [
+      {
+        "w": "Mira",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "la",
+        "start": 0.187,
+        "end": 0.24
+      },
+      {
+        "w": "prueba:",
+        "start": 0.286,
+        "end": 1.12
+      },
+      {
+        "w": "en",
+        "start": 1.173,
+        "end": 1.28
+      },
+      {
+        "w": "Madrid,",
+        "start": 1.349,
+        "end": 2
+      },
+      {
+        "w": "el",
+        "start": 2.053,
+        "end": 2.16
+      },
+      {
+        "w": "día",
+        "start": 2.22,
+        "end": 2.4
+      },
+      {
+        "w": "más",
+        "start": 2.46,
+        "end": 2.64
+      },
+      {
+        "w": "largo",
+        "start": 2.693,
+        "end": 2.96
+      },
+      {
+        "w": "dura",
+        "start": 3,
+        "end": 3.2
+      },
+      {
+        "w": "unas",
+        "start": 3.264,
+        "end": 3.52
+      },
+      {
+        "w": "15",
+        "start": 3.573,
+        "end": 3.92
+      },
+      {
+        "w": "horas,",
+        "start": 3.987,
+        "end": 4.48
+      },
+      {
+        "w": "y",
+        "start": 4.52,
+        "end": 4.56
+      },
+      {
+        "w": "el",
+        "start": 4.587,
+        "end": 4.64
+      },
+      {
+        "w": "más",
+        "start": 4.7,
+        "end": 4.88
+      },
+      {
+        "w": "corto,",
+        "start": 4.944,
+        "end": 5.44
+      },
+      {
+        "w": "poco",
+        "start": 5.488,
+        "end": 5.68
+      },
+      {
+        "w": "más",
+        "start": 5.72,
+        "end": 5.84
+      },
+      {
+        "w": "de",
+        "start": 5.893,
+        "end": 6
+      },
+      {
+        "w": "9.",
+        "start": 6.04,
+        "end": 6.4
+      },
+      {
+        "w": "En",
+        "start": 6.64,
+        "end": 7.12
+      },
+      {
+        "w": "Bogotá,",
+        "start": 7.16,
+        "end": 7.84
+      },
+      {
+        "w": "entre",
+        "start": 7.893,
+        "end": 8.16
+      },
+      {
+        "w": "el",
+        "start": 8.187,
+        "end": 8.24
+      },
+      {
+        "w": "día",
+        "start": 8.3,
+        "end": 8.48
+      },
+      {
+        "w": "más",
+        "start": 8.54,
+        "end": 8.72
+      },
+      {
+        "w": "largo",
+        "start": 8.773,
+        "end": 9.04
+      },
+      {
+        "w": "y",
+        "start": 9.08,
+        "end": 9.12
+      },
+      {
+        "w": "el",
+        "start": 9.147,
+        "end": 9.2
+      },
+      {
+        "w": "más",
+        "start": 9.26,
+        "end": 9.44
+      },
+      {
+        "w": "corto",
+        "start": 9.504,
+        "end": 9.84
+      },
+      {
+        "w": "hay",
+        "start": 9.92,
+        "end": 10.16
+      },
+      {
+        "w": "apenas",
+        "start": 10.229,
+        "end": 10.64
+      },
+      {
+        "w": "media",
+        "start": 10.693,
+        "end": 10.96
+      },
+      {
+        "w": "hora",
+        "start": 11.008,
+        "end": 11.2
+      },
+      {
+        "w": "de",
+        "start": 11.253,
+        "end": 11.36
+      },
+      {
+        "w": "diferencia.",
+        "start": 11.418,
+        "end": 12.08
+      }
+    ],
+    [
+      {
+        "w": "Entonces,",
+        "start": 0,
+        "end": 0.88
+      },
+      {
+        "w": "¿por",
+        "start": 0.9,
+        "end": 0.96
+      },
+      {
+        "w": "qué",
+        "start": 1,
+        "end": 1.12
+      },
+      {
+        "w": "aquí",
+        "start": 1.152,
+        "end": 1.28
+      },
+      {
+        "w": "decimos",
+        "start": 1.32,
+        "end": 1.84
+      },
+      {
+        "w": "invierno",
+        "start": 1.9,
+        "end": 2.4
+      },
+      {
+        "w": "y",
+        "start": 2.48,
+        "end": 2.56
+      },
+      {
+        "w": "verano?",
+        "start": 2.62,
+        "end": 3.6
+      },
+      {
+        "w": "Y",
+        "start": 3.64,
+        "end": 3.68
+      },
+      {
+        "w": "quédate,",
+        "start": 3.72,
+        "end": 4.24
+      },
+      {
+        "w": "porque",
+        "start": 4.274,
+        "end": 4.48
+      },
+      {
+        "w": "en",
+        "start": 4.507,
+        "end": 4.56
+      },
+      {
+        "w": "Colombia",
+        "start": 4.613,
+        "end": 5.04
+      },
+      {
+        "w": "sí",
+        "start": 5.12,
+        "end": 5.28
+      },
+      {
+        "w": "puedes",
+        "start": 5.337,
+        "end": 5.68
+      },
+      {
+        "w": "vivir",
+        "start": 5.72,
+        "end": 5.92
+      },
+      {
+        "w": "el",
+        "start": 5.973,
+        "end": 6.08
+      },
+      {
+        "w": "frío,",
+        "start": 6.133,
+        "end": 6.64
+      },
+      {
+        "w": "y",
+        "start": 6.68,
+        "end": 6.72
+      },
+      {
+        "w": "hasta",
+        "start": 6.773,
+        "end": 7.04
+      },
+      {
+        "w": "ver",
+        "start": 7.08,
+        "end": 7.2
+      },
+      {
+        "w": "nieve.",
+        "start": 7.26,
+        "end": 7.68
+      },
+      {
+        "w": "Ya",
+        "start": 7.813,
+        "end": 8.08
+      },
+      {
+        "w": "te",
+        "start": 8.133,
+        "end": 8.24
+      },
+      {
+        "w": "digo",
+        "start": 8.28,
+        "end": 8.48
+      },
+      {
+        "w": "cómo.",
+        "start": 8.544,
+        "end": 8.96
+      }
+    ],
+    [
+      {
+        "w": "Aquí,",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "w": "invierno",
+        "start": 0.52,
+        "end": 0.96
+      },
+      {
+        "w": "es",
+        "start": 0.987,
+        "end": 1.04
+      },
+      {
+        "w": "la",
+        "start": 1.067,
+        "end": 1.12
+      },
+      {
+        "w": "temporada",
+        "start": 1.176,
+        "end": 1.68
+      },
+      {
+        "w": "de",
+        "start": 1.707,
+        "end": 1.76
+      },
+      {
+        "w": "lluvias,",
+        "start": 1.813,
+        "end": 2.48
+      },
+      {
+        "w": "y",
+        "start": 2.52,
+        "end": 2.56
+      },
+      {
+        "w": "verano,",
+        "start": 2.6,
+        "end": 3.12
+      },
+      {
+        "w": "la",
+        "start": 3.173,
+        "end": 3.28
+      },
+      {
+        "w": "temporada",
+        "start": 3.328,
+        "end": 3.76
+      },
+      {
+        "w": "seca.",
+        "start": 3.813,
+        "end": 4.16
+      },
+      {
+        "w": "En",
+        "start": 4.373,
+        "end": 4.8
+      },
+      {
+        "w": "la",
+        "start": 4.853,
+        "end": 4.96
+      },
+      {
+        "w": "región",
+        "start": 5,
+        "end": 5.28
+      },
+      {
+        "w": "andina",
+        "start": 5.32,
+        "end": 5.68
+      },
+      {
+        "w": "llueve",
+        "start": 5.707,
+        "end": 5.92
+      },
+      {
+        "w": "más",
+        "start": 5.98,
+        "end": 6.16
+      },
+      {
+        "w": "dos",
+        "start": 6.2,
+        "end": 6.32
+      },
+      {
+        "w": "veces",
+        "start": 6.387,
+        "end": 6.72
+      },
+      {
+        "w": "al",
+        "start": 6.773,
+        "end": 6.88
+      },
+      {
+        "w": "año:",
+        "start": 6.94,
+        "end": 7.2
+      },
+      {
+        "w": "de",
+        "start": 7.307,
+        "end": 7.52
+      },
+      {
+        "w": "marzo",
+        "start": 7.573,
+        "end": 7.84
+      },
+      {
+        "w": "a",
+        "start": 7.94,
+        "end": 8.04
+      },
+      {
+        "w": "mayo,",
+        "start": 8.08,
+        "end": 8.32
+      },
+      {
+        "w": "y",
+        "start": 8.4,
+        "end": 8.48
+      },
+      {
+        "w": "de",
+        "start": 8.533,
+        "end": 8.64
+      },
+      {
+        "w": "septiembre",
+        "start": 8.688,
+        "end": 9.12
+      },
+      {
+        "w": "a",
+        "start": 9.16,
+        "end": 9.2
+      },
+      {
+        "w": "noviembre.",
+        "start": 9.24,
+        "end": 9.84
+      }
+    ],
+    [
+      {
+        "w": "Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "aquí",
+        "start": 0.128,
+        "end": 0.32
+      },
+      {
+        "w": "está",
+        "start": 0.368,
+        "end": 0.56
+      },
+      {
+        "w": "lo",
+        "start": 0.587,
+        "end": 0.64
+      },
+      {
+        "w": "prometido:",
+        "start": 0.688,
+        "end": 1.52
+      },
+      {
+        "w": "en",
+        "start": 1.573,
+        "end": 1.68
+      },
+      {
+        "w": "Colombia,",
+        "start": 1.742,
+        "end": 2.28
+      },
+      {
+        "w": "el",
+        "start": 2.293,
+        "end": 2.32
+      },
+      {
+        "w": "clima",
+        "start": 2.373,
+        "end": 2.8
+      },
+      {
+        "w": "no",
+        "start": 2.827,
+        "end": 2.88
+      },
+      {
+        "w": "depende",
+        "start": 2.937,
+        "end": 3.36
+      },
+      {
+        "w": "del",
+        "start": 3.38,
+        "end": 3.44
+      },
+      {
+        "w": "mes,",
+        "start": 3.52,
+        "end": 4
+      },
+      {
+        "w": "depende",
+        "start": 4.046,
+        "end": 4.4
+      },
+      {
+        "w": "de",
+        "start": 4.427,
+        "end": 4.48
+      },
+      {
+        "w": "la",
+        "start": 4.507,
+        "end": 4.56
+      },
+      {
+        "w": "altura.",
+        "start": 4.617,
+        "end": 5.2
+      },
+      {
+        "w": "En",
+        "start": 5.253,
+        "end": 5.36
+      },
+      {
+        "w": "Cartagena,",
+        "start": 5.408,
+        "end": 6
+      },
+      {
+        "w": "junto",
+        "start": 6.04,
+        "end": 6.24
+      },
+      {
+        "w": "al",
+        "start": 6.267,
+        "end": 6.32
+      },
+      {
+        "w": "mar,",
+        "start": 6.38,
+        "end": 6.72
+      },
+      {
+        "w": "hace",
+        "start": 6.768,
+        "end": 6.96
+      },
+      {
+        "w": "calor",
+        "start": 7.013,
+        "end": 7.28
+      },
+      {
+        "w": "todo",
+        "start": 7.376,
+        "end": 7.76
+      },
+      {
+        "w": "el",
+        "start": 7.787,
+        "end": 7.84
+      },
+      {
+        "w": "año.",
+        "start": 7.92,
+        "end": 8.36
+      },
+      {
+        "w": "Medellín,",
+        "start": 8.41,
+        "end": 8.96
+      },
+      {
+        "w": "a",
+        "start": 9,
+        "end": 9.04
+      },
+      {
+        "w": "unos",
+        "start": 9.104,
+        "end": 9.36
+      },
+      {
+        "w": "1.500",
+        "start": 9.4,
+        "end": 10.08
+      },
+      {
+        "w": "metros,",
+        "start": 10.137,
+        "end": 10.72
+      },
+      {
+        "w": "es",
+        "start": 10.8,
+        "end": 10.96
+      },
+      {
+        "w": "la",
+        "start": 10.987,
+        "end": 11.04
+      },
+      {
+        "w": "eterna",
+        "start": 11.12,
+        "end": 11.6
+      },
+      {
+        "w": "primavera.",
+        "start": 11.632,
+        "end": 12.16
+      },
+      {
+        "w": "Bogotá,",
+        "start": 12.26,
+        "end": 12.96
+      },
+      {
+        "w": "a",
+        "start": 13,
+        "end": 13.04
+      },
+      {
+        "w": "2.600,",
+        "start": 13.08,
+        "end": 14.24
+      },
+      {
+        "w": "es",
+        "start": 14.293,
+        "end": 14.4
+      },
+      {
+        "w": "fría.",
+        "start": 14.453,
+        "end": 14.92
+      },
+      {
+        "w": "Y",
+        "start": 14.98,
+        "end": 15.04
+      },
+      {
+        "w": "más",
+        "start": 15.1,
+        "end": 15.28
+      },
+      {
+        "w": "arriba,",
+        "start": 15.333,
+        "end": 15.84
+      },
+      {
+        "w": "en",
+        "start": 15.867,
+        "end": 15.92
+      },
+      {
+        "w": "los",
+        "start": 15.96,
+        "end": 16.08
+      },
+      {
+        "w": "nevados,",
+        "start": 16.12,
+        "end": 16.64
+      },
+      {
+        "w": "hay",
+        "start": 16.74,
+        "end": 17.04
+      },
+      {
+        "w": "nieve",
+        "start": 17.1,
+        "end": 17.36
+      },
+      {
+        "w": "todo",
+        "start": 17.44,
+        "end": 17.76
+      },
+      {
+        "w": "el",
+        "start": 17.787,
+        "end": 17.84
+      },
+      {
+        "w": "año.",
+        "start": 17.9,
+        "end": 18.24
+      }
+    ],
+    [
+      {
+        "w": "O",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "sea,",
+        "start": 0.18,
+        "end": 0.8
+      },
+      {
+        "w": "en",
+        "start": 0.827,
+        "end": 0.88
+      },
+      {
+        "w": "Colombia",
+        "start": 0.933,
+        "end": 1.36
+      },
+      {
+        "w": "las",
+        "start": 1.4,
+        "end": 1.52
+      },
+      {
+        "w": "estaciones",
+        "start": 1.56,
+        "end": 2.16
+      },
+      {
+        "w": "no",
+        "start": 2.213,
+        "end": 2.32
+      },
+      {
+        "w": "se",
+        "start": 2.347,
+        "end": 2.4
+      },
+      {
+        "w": "esperan…",
+        "start": 2.467,
+        "end": 3.36
+      },
+      {
+        "w": "se",
+        "start": 3.413,
+        "end": 3.52
+      },
+      {
+        "w": "viajan.",
+        "start": 3.6,
+        "end": 4.16
+      },
+      {
+        "w": "Subes",
+        "start": 4.32,
+        "end": 4.96
+      },
+      {
+        "w": "la",
+        "start": 4.987,
+        "end": 5.04
+      },
+      {
+        "w": "montaña,",
+        "start": 5.088,
+        "end": 5.68
+      },
+      {
+        "w": "y",
+        "start": 5.88,
+        "end": 6.08
+      },
+      {
+        "w": "en",
+        "start": 6.107,
+        "end": 6.16
+      },
+      {
+        "w": "unas",
+        "start": 6.224,
+        "end": 6.48
+      },
+      {
+        "w": "horas",
+        "start": 6.533,
+        "end": 6.8
+      },
+      {
+        "w": "pasas",
+        "start": 6.88,
+        "end": 7.2
+      },
+      {
+        "w": "del",
+        "start": 7.24,
+        "end": 7.36
+      },
+      {
+        "w": "verano",
+        "start": 7.42,
+        "end": 7.76
+      },
+      {
+        "w": "al",
+        "start": 7.813,
+        "end": 7.92
+      },
+      {
+        "w": "invierno.",
+        "start": 7.96,
+        "end": 8.56
+      }
+    ],
+    [
+      {
+        "w": "Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "aquí",
+        "start": 0.128,
+        "end": 0.32
+      },
+      {
+        "w": "está",
+        "start": 0.384,
+        "end": 0.64
+      },
+      {
+        "w": "tu",
+        "start": 0.693,
+        "end": 0.8
+      },
+      {
+        "w": "calendario.",
+        "start": 0.846,
+        "end": 1.8
+      },
+      {
+        "w": "Cerezos",
+        "start": 1.94,
+        "end": 2.48
+      },
+      {
+        "w": "en",
+        "start": 2.507,
+        "end": 2.56
+      },
+      {
+        "w": "Japón:",
+        "start": 2.62,
+        "end": 3.12
+      },
+      {
+        "w": "finales",
+        "start": 3.22,
+        "end": 3.76
+      },
+      {
+        "w": "de",
+        "start": 3.787,
+        "end": 3.84
+      },
+      {
+        "w": "marzo",
+        "start": 3.907,
+        "end": 4.24
+      },
+      {
+        "w": "y",
+        "start": 4.28,
+        "end": 4.32
+      },
+      {
+        "w": "abril.",
+        "start": 4.4,
+        "end": 4.88
+      },
+      {
+        "w": "Esquí",
+        "start": 5.147,
+        "end": 5.84
+      },
+      {
+        "w": "en",
+        "start": 5.867,
+        "end": 5.92
+      },
+      {
+        "w": "Argentina:",
+        "start": 5.992,
+        "end": 6.8
+      },
+      {
+        "w": "de",
+        "start": 6.853,
+        "end": 6.96
+      },
+      {
+        "w": "julio",
+        "start": 7.02,
+        "end": 7.28
+      },
+      {
+        "w": "a",
+        "start": 7.36,
+        "end": 7.44
+      },
+      {
+        "w": "septiembre.",
+        "start": 7.472,
+        "end": 8.08
+      },
+      {
+        "w": "Otoño",
+        "start": 8.48,
+        "end": 9.12
+      },
+      {
+        "w": "de",
+        "start": 9.147,
+        "end": 9.2
+      },
+      {
+        "w": "colores",
+        "start": 9.26,
+        "end": 9.68
+      },
+      {
+        "w": "en",
+        "start": 9.707,
+        "end": 9.76
+      },
+      {
+        "w": "Nueva",
+        "start": 9.8,
+        "end": 10
+      },
+      {
+        "w": "York:",
+        "start": 10.08,
+        "end": 10.64
+      },
+      {
+        "w": "octubre",
+        "start": 10.7,
+        "end": 11.04
+      },
+      {
+        "w": "y",
+        "start": 11.08,
+        "end": 11.12
+      },
+      {
+        "w": "noviembre.",
+        "start": 11.16,
+        "end": 11.76
+      },
+      {
+        "w": "Y",
+        "start": 11.96,
+        "end": 12.16
+      },
+      {
+        "w": "auroras",
+        "start": 12.24,
+        "end": 12.72
+      },
+      {
+        "w": "en",
+        "start": 12.747,
+        "end": 12.8
+      },
+      {
+        "w": "Noruega:",
+        "start": 12.84,
+        "end": 13.36
+      },
+      {
+        "w": "de",
+        "start": 13.467,
+        "end": 13.68
+      },
+      {
+        "w": "septiembre",
+        "start": 13.744,
+        "end": 14.24
+      },
+      {
+        "w": "a",
+        "start": 14.38,
+        "end": 14.52
+      },
+      {
+        "w": "marzo.",
+        "start": 14.567,
+        "end": 15.04
+      },
+      {
+        "w": "¡Tómale",
+        "start": 15.16,
+        "end": 15.6
+      },
+      {
+        "w": "captura!",
+        "start": 15.648,
+        "end": 16.24
+      }
+    ],
+    [
+      {
+        "w": "Ahora",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "w": "dime",
+        "start": 0.288,
+        "end": 0.48
+      },
+      {
+        "w": "tú:",
+        "start": 0.56,
+        "end": 0.8
+      },
+      {
+        "w": "si",
+        "start": 0.987,
+        "end": 1.36
+      },
+      {
+        "w": "pudieras",
+        "start": 1.42,
+        "end": 1.76
+      },
+      {
+        "w": "vivir",
+        "start": 1.8,
+        "end": 2.08
+      },
+      {
+        "w": "una",
+        "start": 2.12,
+        "end": 2.24
+      },
+      {
+        "w": "sola",
+        "start": 2.32,
+        "end": 2.64
+      },
+      {
+        "w": "estación,",
+        "start": 2.68,
+        "end": 3.36
+      },
+      {
+        "w": "¿cuál",
+        "start": 3.4,
+        "end": 3.52
+      },
+      {
+        "w": "escogerías?",
+        "start": 3.58,
+        "end": 4.4
+      },
+      {
+        "w": "¿Nieve,",
+        "start": 4.72,
+        "end": 5.52
+      },
+      {
+        "w": "cerezos,",
+        "start": 5.648,
+        "end": 6.84
+      },
+      {
+        "w": "hojas",
+        "start": 6.96,
+        "end": 7.36
+      },
+      {
+        "w": "de",
+        "start": 7.387,
+        "end": 7.44
+      },
+      {
+        "w": "otoño",
+        "start": 7.52,
+        "end": 8.08
+      },
+      {
+        "w": "o",
+        "start": 8.24,
+        "end": 8.4
+      },
+      {
+        "w": "auroras?",
+        "start": 8.46,
+        "end": 9.04
+      },
+      {
+        "w": "Te",
+        "start": 9.253,
+        "end": 9.68
+      },
+      {
+        "w": "leo",
+        "start": 9.74,
+        "end": 9.92
+      },
+      {
+        "w": "en",
+        "start": 9.947,
+        "end": 10
+      },
+      {
+        "w": "los",
+        "start": 10.04,
+        "end": 10.16
+      },
+      {
+        "w": "comentarios.",
+        "start": 10.22,
+        "end": 11.04
+      }
+    ],
+    [
+      {
+        "w": "Síguenos",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "w": "para",
+        "start": 0.448,
+        "end": 0.64
+      },
+      {
+        "w": "más",
+        "start": 0.68,
+        "end": 0.8
+      },
+      {
+        "w": "curiosidades",
+        "start": 0.84,
+        "end": 1.52
+      },
+      {
+        "w": "del",
+        "start": 1.56,
+        "end": 1.68
+      },
+      {
+        "w": "mundo.",
+        "start": 1.733,
+        "end": 2.16
+      },
+      {
+        "w": "Y",
+        "start": 2.28,
+        "end": 2.4
+      },
+      {
+        "w": "si",
+        "start": 2.453,
+        "end": 2.56
+      },
+      {
+        "w": "quieres",
+        "start": 2.6,
+        "end": 2.88
+      },
+      {
+        "w": "vivir",
+        "start": 2.92,
+        "end": 3.12
+      },
+      {
+        "w": "tu",
+        "start": 3.173,
+        "end": 3.28
+      },
+      {
+        "w": "estación",
+        "start": 3.32,
+        "end": 3.68
+      },
+      {
+        "w": "favorita,",
+        "start": 3.733,
+        "end": 4.56
+      },
+      {
+        "w": "en",
+        "start": 4.587,
+        "end": 4.64
+      },
+      {
+        "w": "Zen",
+        "start": 4.7,
+        "end": 4.88
+      },
+      {
+        "w": "Travel",
+        "start": 4.907,
+        "end": 5.2
+      },
+      {
+        "w": "Medellín",
+        "start": 5.24,
+        "end": 5.6
+      },
+      {
+        "w": "te",
+        "start": 5.653,
+        "end": 5.76
+      },
+      {
+        "w": "armamos",
+        "start": 5.8,
+        "end": 6.16
+      },
+      {
+        "w": "el",
+        "start": 6.187,
+        "end": 6.24
+      },
+      {
+        "w": "viaje",
+        "start": 6.3,
+        "end": 6.56
+      },
+      {
+        "w": "a",
+        "start": 6.6,
+        "end": 6.64
+      },
+      {
+        "w": "tu",
+        "start": 6.667,
+        "end": 6.72
+      },
+      {
+        "w": "medida.",
+        "start": 6.789,
+        "end": 7.36
+      }
+    ]
+  ],
+  "voiceId": "yfUfwZTRubVrsUZWqzwp"
+}
