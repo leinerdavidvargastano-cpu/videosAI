@@ -160,3 +160,10 @@ Guion: `zentravelmed-video/GUION-TANOSOFT-REACT-NEXT.md`.
 **Dirección visual:** fotos y videos de Cartagena + recreaciones del siglo XIX marcadas como ilustración, primeros planos de objetos, subtítulos grandes, música instrumental caribeña, marca de agua todo el video y logo al final.
 **Rigor:** no inventar personajes, diálogos, fechas ni anécdotas; no decir que la fórmula actual es de 1865 ni que fue la primera gaseosa del mundo; separar el origen de la bebida del sabor actual; contrastar todo dato.
 **Verificación (2026-12-11):** varias fechas del prompt no aparecen en las fuentes o las contradicen; ver `zentravelmed-video/GUION-ZEN-KOLA-ROMAN.md`.
+
+## 2026-12-16 · EdayCopy · Ricoh IM C4500 y MP C4000 remanufacturadas
+
+**Formato:** 9:16, ~90 s, narración en español latino, subtítulos dinámicos, música corporativa, marca de agua de EdayCopy todo el video.
+**Escenas del usuario:** 1 gancho («¿Tu empresa necesita imprimir, copiar y digitalizar documentos sin complicarse con varios equipos diferentes?», oficina → máquinas) → 2 presentación del equipo (vista frontal, panel, bandejas, alimentador, salida) → 3 funciones (color con documento digital → impresión y gris vs color; multifuncional; velocidad 40 y 45 ppm con hojas saliendo; escaneo: documento al alimentador → archivo; panel; gestión de papel según accesorios) → 4 por qué elegirlos (empresas, presentaciones a color, colegios, digitalización, centralizar) → 5 diferencia entre modelos (solo velocidad; no decir que uno es mejor para todos) → 6 cierre («En Edaycopy Digital te ayudamos a encontrar la solución de impresión…», comentario, próximo video, seguir, logo con colibrí animado).
+**Reglas:** cada función se muestra tal como pasa en la máquina; no inventar ni atribuir opcionales a todos; no confundir los modelos; fotos del modelo exacto.
+**Corrección:** el prompt y el afiche decían «IM C4000»; el usuario confirmó **MP C4000**. Guion: `zentravelmed-video/GUION-EDAYCOPY-C4500.md`.

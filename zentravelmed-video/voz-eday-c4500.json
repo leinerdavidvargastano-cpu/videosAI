@@ -1,0 +1,60 @@
+{
+  "nota": "EdayCopy Digital · Ricoh IM C4500 y MP C4000 remanufacturadas (2026-12-16), desde el prompt del usuario. El usuario confirmó los modelos (el afiche decía 'IM C4000', que no existe a color). Sin mascota que hable (sin créditos de Higgsfield): el colibrí del logo se anima en 2D al final. Fotos oficiales de Ricoh en public/maquinas/c4500 y public/maquinas/mpc4000, fuera del repo. Ejecuta: npm run voz -- --video eday-c4500",
+  "voz": "uCQe5kObQIjtylU0HL3m",
+  "voz_nombre": "Brian C. - Professional Latin Narrator",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pantalla": {
+    "Edai": "EdayCopy",
+    "Copi": "",
+    "i eme ce cuatro mil quinientos": "IM C4500",
+    "eme pe ce cuatro mil": "MP C4000",
+    "diez punto una": "10,1"
+  },
+  "verificacion": "IM C4500: folleto oficial Ricoh 'IM C4500 / IM C6000' (2019): 'Continuous output speed 45 ppm'; 'SPDF capacity 220 sheets'; 'COPIER (STANDARD)', 'PRINTER (STANDARD)', 'SCANNER (STANDARD)'; 'easy-to-use 10.1\" Smart Operation Panel with touch screen controls'; 'Paper input: standard 1,200 sheets / maximum 4,700'; doble cara (pesos de papel 'Duplex'); fax y Wi-Fi son OPCIONALES (no se mencionan). MP C4000: folleto oficial Ricoh 'Aficio MP C4000/C5000': 'Output Speed MP C4000: 40-ppm Full-Color/BW'; 'Automatic Reversing Document Feeder (ARDF)/Standard Original capacity: 100 sheets'; 'Standard Automatic Stackless Duplexing'; 'Printer Controller Specifications (Standard)'; 'Scanner Specifications (Standard)' con Scan-to-Email y Scan-to-Folder; 'Two Standard Paper Trays each hold 550 sheets. With the 100-Sheet Bypass Tray, total standard paper capacity is 1,200 sheets'; 'large, full-color W-VGA control panel'; fax OPCIONAL. 'Remanufacturadas' viene del afiche del cliente.",
+  "escenas": [
+    {
+      "pieza": "Gancho",
+      "texto": "¿Tu empresa necesita imprimir, copiar y digitalizar documentos sin complicarse con varios equipos diferentes? Quédate, porque al final te digo cómo saber cuál de estas dos te conviene."
+    },
+    {
+      "pieza": "Presentación",
+      "texto": "Hoy Edai Copi Digital te presenta dos equipos Ricoh remanufacturados, para llevar la productividad de tu oficina a otro nivel: la i eme ce cuatro mil quinientos y la eme pe ce cuatro mil."
+    },
+    {
+      "pieza": "Recorrido",
+      "texto": "Míralas por partes. Arriba, el alimentador automático. Al frente, el panel de control. Abajo, las bandejas de papel. Y en el centro, la salida de tus documentos."
+    },
+    {
+      "pieza": "Color y tres en uno",
+      "texto": "Las dos imprimen a color y en blanco y negro: lo que ves en tu pantalla sale igual en papel. Y una presentación en gris no dice lo mismo que una a color. Además, imprimen, copian y escanean desde un solo equipo."
+    },
+    {
+      "pieza": "Velocidad",
+      "texto": "¿Qué tan rápido? La eme pe ce cuatro mil saca hasta cuarenta páginas por minuto, y la i eme ce cuatro mil quinientos, hasta cuarenta y cinco."
+    },
+    {
+      "pieza": "Escaneo",
+      "texto": "Para digitalizar, pones el fajo de hojas en el alimentador. La máquina las pasa una por una, y cada página termina convertida en un archivo, directo a tu correo o a una carpeta."
+    },
+    {
+      "pieza": "Panel y papel",
+      "texto": "Todo se controla desde el panel a color; en la i eme ce cuatro mil quinientos es una pantalla táctil de diez punto una pulgadas, como una tablet. Y de fábrica, las dos traen dos bandejas de quinientas cincuenta hojas y una bandeja manual. Si imprimes más, se les pueden agregar bandejas opcionales."
+    },
+    {
+      "pieza": "Por qué",
+      "texto": "Empresas que imprimen mucho, oficinas que presentan a color, colegios, negocios que digitalizan todos los días: cuando necesitas productividad, calidad y orden, el equipo adecuado marca la diferencia."
+    },
+    {
+      "pieza": "Cuál elegir",
+      "texto": "¿Y cuál te conviene? Las dos imprimen, copian y escanean a color, y las dos hacen doble cara. Lo que cambia es la velocidad. Por eso no hay una mejor para todos: depende de cuánto imprime tu empresa."
+    },
+    {
+      "pieza": "Cierre",
+      "texto": "En Edai Copi Digital te ayudamos a encontrar la solución de impresión que tu empresa necesita. ¿Cuál se adapta mejor a tu negocio? Déjanos tu comentario: tu caso puede ser el tema de nuestro próximo video. Y síguenos para conocer más equipos."
+    }
+  ]
+}

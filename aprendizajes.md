@@ -336,6 +336,15 @@ Detalle de cada repo y su revisión en [recursos.md](recursos.md#3d-física-y-ef
 - **Tarjeta de contacto al final:** dentro del último plano de `makeSerieVideo` el tiempo se estira con `END_HOLD`, así que calcularla desde las palabras la dejaba fuera. Va mejor como `<Sequence from={total - 100}>` encima de todo.
 - **Marca de agua:** logo a 100 px arriba a la derecha (top 40) para que no choque con los títulos 3D que empiezan en y ≈ 200.
 
+## Ricoh IM C4500 y MP C4000 (EdayCopy, prompt del usuario, 2026-12-16)
+- **Confirmar el modelo antes de producir:** el afiche del cliente decía «IM C4000», que no existe a color (solo la IM 4000 en blanco y negro y la vieja MP C4000). Se le preguntó al usuario y era la MP C4000. Un afiche hecho con IA no sirve para identificar modelos.
+- **Fotos de Ricoh sin bloqueo:** las páginas de ricoh-usa.com cargan las fotos desde `images.salsify.com`, que sí responde a `curl`. Para modelos viejos (MP C4000) la página latina solo trae un ícono: las fotos reales salen del folleto oficial en PDF con `pypdf` (`page.images`), y el mismo PDF da las especificaciones con `extract_text()`.
+- **Fotos de folleto con mucho blanco:** recortarlas con PIL (`ImageChops.difference` contra blanco + `getbbox`) antes de usarlas, o la máquina sale diminuta en la caja.
+- **Texto sobre fondos claros:** el estilo `big()` blanco con contorno se pierde en fondos claros; en esas escenas usar azul oscuro.
+- **Nada debajo de y ≈ 1500:** ahí van los subtítulos; títulos, flechas y etiquetas arriba de esa línea.
+- **Comparar velocidades con el mismo reloj:** las dos pilas de hojas arrancan en el mismo cuadro y crecen según sus ppm; si cada una arranca cuando la voz la nombra, la lenta parece la rápida.
+- **Colibrí animado sin alterar el logo:** el logo HD se parte en dos PNG (colibrí y resto, `public/edaycopy-colibri/`); el colibrí vuela y termina exactamente en su posición, así que el último cuadro es el logo original.
+
 ## La guerra que cambió el mundo: Primera Guerra Mundial (Zen Travel, prompt maestro, 2026-12-11)
 - **Mapas históricos reales, no dibujados a mano:** las fronteras de 1914 y 1920 salen de `historical-basemaps` (A. Ourednik, GPL-3.0, `geojson/world_1914.geojson` y `world_1920.geojson` en GitHub). Se recortan a Europa y se redondean a 2 decimales con Python → `src/marathon/primera-guerra-mapas.json` (~385 KB) y se proyectan con `d3-geo` (`geoMercator`, escala 1250 centrada en 16° E, 51° N para que Europa quepa en vertical). Crédito del mapa en pantalla.
 - **Componente `MapaEuropa`:** las fronteras se dibujan solas con `pathLength={1}` + `strokeDasharray`; cada país se pinta cuando la voz lo nombra (`wordAt(escena, palabraDeInicio, palabra)` saca el cuadro desde los tiempos de ElevenLabs); `fadeGrey` apaga a Rusia cuando sale; `morph` cruza 1914 → 1920; `labels` con `strike` tachan los imperios que caen.
