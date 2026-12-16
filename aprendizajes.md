@@ -503,3 +503,12 @@ Detalle de cada repo y su revisión en [recursos.md](recursos.md#3d-física-y-ef
 - **Curiosidad que no se pudo comprobar, descartada:** se decía en internet que TJ «no era una sola persona». No apareció fuente seria, así que se usó su carta de despedida (2014), que sí está documentada.
 - **Subtítulos:** una palabra con signos (`¿Andefáind?`) o con coma (`Gou,`) no se cambió con el mapa `pantalla` y hubo que corregirla a mano en el voiceover. Desde ahora se agregan al mapa las palabras sin signos.
 - **Reutilizar helpers:** `express.tsx` se armó tomando el encabezado y los helpers de `node.tsx` con un script, y solo se escribieron las escenas nuevas.
+
+## Colombia y Corea del Sur (Zen Travel, 2026-12-16, primer video con el prompt maestro de retención)
+
+- **Promesa a mitad del video hecha objeto:** un sobre cerrado «no abrir hasta el final» aparece a la mitad y se abre cuando llega lo prometido. Se entiende sin leer.
+- **Dos recompensas distintas:** el bucle del inicio promete algo práctico (cómo viajar a Corea, lista para captura) y la promesa de la mitad promete la parte emocionante (2023). Así no se repite la misma promesa.
+- **Wikimedia con límite (429):** tanto la API como upload.wikimedia.org cortan si se piden muchas fotos seguidas. Sirve buscar en Openverse (`source=wikimedia`), sacar el nombre del archivo de la URL (`r['url']`) y bajar con `dl.py` en tandas, quitando de la lista lo que ya no hace falta. Si sale un `.jpg` de 0 bytes, hay que borrarlo antes de hacer la hoja de contacto.
+- **Bandera de Corea dibujada:** sin las 4 barras negras (trigramas) se confunde con la de Japón.
+- **Emojis de bandera** (🇨🇴) en Windows salen como letras «CO»: mejor dibujarlas con divs.
+- **Créditos fijos en el código:** no importar el `creditos.json` de `public/`, porque esa carpeta no va al repo.

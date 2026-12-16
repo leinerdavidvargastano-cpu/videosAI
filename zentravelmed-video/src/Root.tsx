@@ -91,6 +91,7 @@ import { MiniZenSegundaGuerra, ZenSegundaGuerra } from "./marathon/segundaGuerra
 import { MiniZenFiesteros, ZenFiesteros } from "./marathon/fiesteros";
 import { MiniZenTrabajo, ZenTrabajo } from "./marathon/trabajo";
 import { MiniZenGuerraFria, ZenGuerraFria } from "./marathon/guerraFria";
+import { MiniZenColombiaCorea, ZenColombiaCorea } from "./marathon/colombiaCorea";
 import { EdayAnuncio, MiniEdayAnuncio } from "./edaycopy/anuncio";
 import { EdayToner, MiniEdayToner } from "./edaycopy/toner";
 import { EdayBogota, MiniEdayBogota } from "./edaycopy/bogota";
@@ -257,6 +258,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="Zen-Fiesteros" component={withCover(ZenFiesteros.Component, MiniZenFiesteros)} width={1080} height={1920} fps={30} durationInFrames={ZenFiesteros.total} />
       <Composition id="Zen-Trabajo" component={withCover(ZenTrabajo.Component, MiniZenTrabajo)} width={1080} height={1920} fps={30} durationInFrames={ZenTrabajo.total} />
       <Composition id="Zen-GuerraFria" component={withCover(ZenGuerraFria.Component, MiniZenGuerraFria)} width={1080} height={1920} fps={30} durationInFrames={ZenGuerraFria.total} />
+      <Composition id="Zen-ColombiaCorea" component={withCover(ZenColombiaCorea.Component, MiniZenColombiaCorea)} width={1080} height={1920} fps={30} durationInFrames={ZenColombiaCorea.total} />
       <Composition id="EdayCopy-Anuncio" component={withCover(EdayAnuncio.Component, MiniEdayAnuncio)} width={1080} height={1920} fps={30} durationInFrames={EdayAnuncio.total} />
       <Composition id="EdayCopy-Toner" component={withCover(EdayToner.Component, MiniEdayToner)} width={1080} height={1920} fps={30} durationInFrames={EdayToner.total} />
       <Composition id="EdayCopy-Bogota" component={withCover(EdayBogota.Component, MiniEdayBogota)} width={1080} height={1920} fps={30} durationInFrames={EdayBogota.total} />
