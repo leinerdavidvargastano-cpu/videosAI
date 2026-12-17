@@ -539,3 +539,10 @@ Detalle de cada repo y su revisión en [recursos.md](recursos.md#3d-física-y-ef
 - **Cortes del gancho:** con 5 cortes en 4 segundos, las transiciones se comen los planos y sale un cuadro vacío. Va mejor un collage donde las fotos caen con cada palabra.
 - **Muñequitos con título encima:** `look` con y ≈ 1.75 baja al muñeco en el cuadro para que el título no le tape la cabeza.
 - **Duración del día:** se calcula con la declinación solar y la refracción (−0,833°) para tener la cifra exacta de cualquier ciudad.
+
+## ¿Por qué se cayeron Tigo y Movistar? (TanoSoft, noticia del día, 2026-12-17)
+- **Noticia en curso = decir la fecha de corte:** la voz dice «hasta hoy, 17 de diciembre» y separa lo confirmado (fechas, CRC, compensación) de lo preliminar («fuentes de la empresa», sello «causa oficial: pendiente»). En pantalla, «versión preliminar» y «según Tigo».
+- **Plastilina para redes:** dos pueblos con carretera propia que pasan a compartir una sola carretera explican por qué una falla tumba a las dos marcas. El mismo dibujo (`Roads` con `m` de 0 a 1 y `blocked`) sirve para el antes, la fusión y la caída, así el espectador no tiene que aprender un dibujo nuevo.
+- **Cuota de ElevenLabs corta:** con ~4.000 caracteres libres, un guion de 2.540 dio 2:21 de voz y deja margen para repetir una escena si sale mal.
+- **Cruz que se dibuja:** un SVG con `strokeLinecap="round"` y largo 0 deja puntos rojos visibles antes de tiempo; hay que no dibujarlo hasta su cue.
+- **Cortes que se comen un remate:** si el «¡Error!» cae justo antes del corte, la cruz se ve medio segundo. Mover el corte unos cuadros después de la palabra.

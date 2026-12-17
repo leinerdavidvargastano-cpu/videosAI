@@ -1,0 +1,2378 @@
+{
+  "seconds": [
+    9.76,
+    14.24,
+    21.12,
+    24.4,
+    16,
+    16.32,
+    18.88,
+    11.92,
+    11.44,
+    12.96,
+    4.96,
+    9.84
+  ],
+  "words": [
+    [
+      {
+        "w": "¿Por",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "qué",
+        "start": 0.12,
+        "end": 0.24
+      },
+      {
+        "w": "Tigo",
+        "start": 0.28,
+        "end": 0.56
+      },
+      {
+        "w": "y",
+        "start": 0.6,
+        "end": 0.64
+      },
+      {
+        "w": "Movistar",
+        "start": 0.68,
+        "end": 1.12
+      },
+      {
+        "w": "se",
+        "start": 1.173,
+        "end": 1.28
+      },
+      {
+        "w": "cayeron",
+        "start": 1.32,
+        "end": 1.76
+      },
+      {
+        "w": "al",
+        "start": 1.813,
+        "end": 1.92
+      },
+      {
+        "w": "mismo",
+        "start": 2,
+        "end": 2.4
+      },
+      {
+        "w": "tiempo?",
+        "start": 2.48,
+        "end": 3.04
+      },
+      {
+        "w": "Si",
+        "start": 3.173,
+        "end": 3.44
+      },
+      {
+        "w": "te",
+        "start": 3.467,
+        "end": 3.52
+      },
+      {
+        "w": "quedaste",
+        "start": 3.552,
+        "end": 3.92
+      },
+      {
+        "w": "sin",
+        "start": 3.96,
+        "end": 4.08
+      },
+      {
+        "w": "señal",
+        "start": 4.16,
+        "end": 4.56
+      },
+      {
+        "w": "esta",
+        "start": 4.64,
+        "end": 4.96
+      },
+      {
+        "w": "semana,",
+        "start": 5.029,
+        "end": 5.6
+      },
+      {
+        "w": "quédate:",
+        "start": 5.62,
+        "end": 6.4
+      },
+      {
+        "w": "al",
+        "start": 6.427,
+        "end": 6.48
+      },
+      {
+        "w": "final",
+        "start": 6.533,
+        "end": 6.8
+      },
+      {
+        "w": "te",
+        "start": 6.827,
+        "end": 6.88
+      },
+      {
+        "w": "dejo",
+        "start": 6.933,
+        "end": 7.2
+      },
+      {
+        "w": "qué",
+        "start": 7.26,
+        "end": 7.44
+      },
+      {
+        "w": "hacer",
+        "start": 7.507,
+        "end": 7.84
+      },
+      {
+        "w": "la",
+        "start": 7.893,
+        "end": 8
+      },
+      {
+        "w": "próxima",
+        "start": 8.06,
+        "end": 8.48
+      },
+      {
+        "w": "vez",
+        "start": 8.56,
+        "end": 8.8
+      },
+      {
+        "w": "que",
+        "start": 8.84,
+        "end": 8.96
+      },
+      {
+        "w": "se",
+        "start": 9.013,
+        "end": 9.12
+      },
+      {
+        "w": "caiga.",
+        "start": 9.173,
+        "end": 9.76
+      }
+    ],
+    [
+      {
+        "w": "Martes",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "w": "quince",
+        "start": 0.453,
+        "end": 0.72
+      },
+      {
+        "w": "de",
+        "start": 0.8,
+        "end": 0.96
+      },
+      {
+        "w": "diciembre,",
+        "start": 1.008,
+        "end": 1.76
+      },
+      {
+        "w": "cerca",
+        "start": 1.827,
+        "end": 2.16
+      },
+      {
+        "w": "de",
+        "start": 2.187,
+        "end": 2.24
+      },
+      {
+        "w": "las",
+        "start": 2.3,
+        "end": 2.48
+      },
+      {
+        "w": "dos",
+        "start": 2.54,
+        "end": 2.72
+      },
+      {
+        "w": "de",
+        "start": 2.747,
+        "end": 2.8
+      },
+      {
+        "w": "la",
+        "start": 2.853,
+        "end": 2.96
+      },
+      {
+        "w": "tarde.",
+        "start": 3.027,
+        "end": 3.68
+      },
+      {
+        "w": "Miles",
+        "start": 3.733,
+        "end": 4
+      },
+      {
+        "w": "de",
+        "start": 4.027,
+        "end": 4.08
+      },
+      {
+        "w": "personas",
+        "start": 4.142,
+        "end": 4.64
+      },
+      {
+        "w": "ven",
+        "start": 4.7,
+        "end": 4.88
+      },
+      {
+        "w": "lo",
+        "start": 4.933,
+        "end": 5.04
+      },
+      {
+        "w": "mismo",
+        "start": 5.093,
+        "end": 5.36
+      },
+      {
+        "w": "en",
+        "start": 5.387,
+        "end": 5.44
+      },
+      {
+        "w": "el",
+        "start": 5.467,
+        "end": 5.52
+      },
+      {
+        "w": "celular:",
+        "start": 5.58,
+        "end": 6.32
+      },
+      {
+        "w": "sin",
+        "start": 6.38,
+        "end": 6.56
+      },
+      {
+        "w": "servicio.",
+        "start": 6.64,
+        "end": 7.44
+      },
+      {
+        "w": "Ni",
+        "start": 7.493,
+        "end": 7.6
+      },
+      {
+        "w": "internet",
+        "start": 7.653,
+        "end": 8.08
+      },
+      {
+        "w": "en",
+        "start": 8.133,
+        "end": 8.24
+      },
+      {
+        "w": "la",
+        "start": 8.267,
+        "end": 8.32
+      },
+      {
+        "w": "casa,",
+        "start": 8.4,
+        "end": 8.96
+      },
+      {
+        "w": "ni",
+        "start": 8.987,
+        "end": 9.04
+      },
+      {
+        "w": "datos",
+        "start": 9.107,
+        "end": 9.44
+      },
+      {
+        "w": "en",
+        "start": 9.467,
+        "end": 9.52
+      },
+      {
+        "w": "la",
+        "start": 9.547,
+        "end": 9.6
+      },
+      {
+        "w": "calle.",
+        "start": 9.667,
+        "end": 10.28
+      },
+      {
+        "w": "Bogotá,",
+        "start": 10.35,
+        "end": 11.2
+      },
+      {
+        "w": "Antioquia,",
+        "start": 11.26,
+        "end": 12
+      },
+      {
+        "w": "el",
+        "start": 12.053,
+        "end": 12.16
+      },
+      {
+        "w": "Valle…",
+        "start": 12.227,
+        "end": 12.8
+      },
+      {
+        "w": "durante",
+        "start": 12.86,
+        "end": 13.28
+      },
+      {
+        "w": "varias",
+        "start": 13.337,
+        "end": 13.68
+      },
+      {
+        "w": "horas.",
+        "start": 13.76,
+        "end": 14.24
+      }
+    ],
+    [
+      {
+        "w": "Para",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "entenderlo,",
+        "start": 0.222,
+        "end": 1.04
+      },
+      {
+        "w": "imagina",
+        "start": 1.104,
+        "end": 1.6
+      },
+      {
+        "w": "dos",
+        "start": 1.7,
+        "end": 2
+      },
+      {
+        "w": "pueblos,",
+        "start": 2.04,
+        "end": 2.88
+      },
+      {
+        "w": "cada",
+        "start": 2.928,
+        "end": 3.12
+      },
+      {
+        "w": "uno",
+        "start": 3.18,
+        "end": 3.36
+      },
+      {
+        "w": "con",
+        "start": 3.42,
+        "end": 3.6
+      },
+      {
+        "w": "su",
+        "start": 3.653,
+        "end": 3.76
+      },
+      {
+        "w": "propia",
+        "start": 3.806,
+        "end": 4.08
+      },
+      {
+        "w": "carretera.",
+        "start": 4.14,
+        "end": 5
+      },
+      {
+        "w": "Así",
+        "start": 5.093,
+        "end": 5.44
+      },
+      {
+        "w": "era",
+        "start": 5.48,
+        "end": 5.6
+      },
+      {
+        "w": "antes:",
+        "start": 5.68,
+        "end": 6.48
+      },
+      {
+        "w": "Tigo",
+        "start": 6.54,
+        "end": 6.72
+      },
+      {
+        "w": "por",
+        "start": 6.76,
+        "end": 6.88
+      },
+      {
+        "w": "un",
+        "start": 6.907,
+        "end": 6.96
+      },
+      {
+        "w": "lado,",
+        "start": 7.04,
+        "end": 7.52
+      },
+      {
+        "w": "Movistar",
+        "start": 7.58,
+        "end": 8.16
+      },
+      {
+        "w": "por",
+        "start": 8.18,
+        "end": 8.24
+      },
+      {
+        "w": "el",
+        "start": 8.293,
+        "end": 8.4
+      },
+      {
+        "w": "otro.",
+        "start": 8.464,
+        "end": 8.8
+      },
+      {
+        "w": "Pero",
+        "start": 8.912,
+        "end": 9.36
+      },
+      {
+        "w": "en",
+        "start": 9.387,
+        "end": 9.44
+      },
+      {
+        "w": "octubre",
+        "start": 9.48,
+        "end": 9.92
+      },
+      {
+        "w": "Movistar",
+        "start": 10.04,
+        "end": 10.8
+      },
+      {
+        "w": "pasó",
+        "start": 10.9,
+        "end": 11.28
+      },
+      {
+        "w": "a",
+        "start": 11.32,
+        "end": 11.36
+      },
+      {
+        "w": "ser",
+        "start": 11.42,
+        "end": 11.6
+      },
+      {
+        "w": "Tigo,",
+        "start": 11.68,
+        "end": 12.4
+      },
+      {
+        "w": "y",
+        "start": 12.44,
+        "end": 12.48
+      },
+      {
+        "w": "los",
+        "start": 12.52,
+        "end": 12.64
+      },
+      {
+        "w": "dos",
+        "start": 12.68,
+        "end": 12.8
+      },
+      {
+        "w": "pueblos",
+        "start": 12.88,
+        "end": 13.28
+      },
+      {
+        "w": "empezaron",
+        "start": 13.36,
+        "end": 13.92
+      },
+      {
+        "w": "a",
+        "start": 13.96,
+        "end": 14
+      },
+      {
+        "w": "usar",
+        "start": 14.064,
+        "end": 14.32
+      },
+      {
+        "w": "la",
+        "start": 14.453,
+        "end": 14.72
+      },
+      {
+        "w": "misma",
+        "start": 14.8,
+        "end": 15.2
+      },
+      {
+        "w": "carretera.",
+        "start": 15.24,
+        "end": 15.92
+      },
+      {
+        "w": "Y",
+        "start": 16.16,
+        "end": 16.4
+      },
+      {
+        "w": "ojo:",
+        "start": 16.48,
+        "end": 17.12
+      },
+      {
+        "w": "juntos",
+        "start": 17.16,
+        "end": 17.52
+      },
+      {
+        "w": "manejan",
+        "start": 17.584,
+        "end": 18.08
+      },
+      {
+        "w": "cuatro",
+        "start": 18.16,
+        "end": 18.64
+      },
+      {
+        "w": "de",
+        "start": 18.693,
+        "end": 18.8
+      },
+      {
+        "w": "cada",
+        "start": 18.864,
+        "end": 19.12
+      },
+      {
+        "w": "diez",
+        "start": 19.18,
+        "end": 19.44
+      },
+      {
+        "w": "líneas",
+        "start": 19.52,
+        "end": 19.84
+      },
+      {
+        "w": "de",
+        "start": 19.867,
+        "end": 19.92
+      },
+      {
+        "w": "celular",
+        "start": 19.98,
+        "end": 20.4
+      },
+      {
+        "w": "del",
+        "start": 20.44,
+        "end": 20.56
+      },
+      {
+        "w": "país.",
+        "start": 20.656,
+        "end": 21.12
+      }
+    ],
+    [
+      {
+        "w": "Entonces,",
+        "start": 0,
+        "end": 0.64
+      },
+      {
+        "w": "si",
+        "start": 0.693,
+        "end": 0.8
+      },
+      {
+        "w": "esa",
+        "start": 0.86,
+        "end": 1.04
+      },
+      {
+        "w": "carretera",
+        "start": 1.1,
+        "end": 1.6
+      },
+      {
+        "w": "se",
+        "start": 1.653,
+        "end": 1.76
+      },
+      {
+        "w": "tapa,",
+        "start": 1.82,
+        "end": 2.4
+      },
+      {
+        "w": "se",
+        "start": 2.453,
+        "end": 2.56
+      },
+      {
+        "w": "quedan",
+        "start": 2.592,
+        "end": 2.88
+      },
+      {
+        "w": "quietos",
+        "start": 2.933,
+        "end": 3.36
+      },
+      {
+        "w": "los",
+        "start": 3.44,
+        "end": 3.68
+      },
+      {
+        "w": "dos",
+        "start": 3.76,
+        "end": 4
+      },
+      {
+        "w": "pueblos",
+        "start": 4.04,
+        "end": 4.4
+      },
+      {
+        "w": "a",
+        "start": 4.44,
+        "end": 4.48
+      },
+      {
+        "w": "la",
+        "start": 4.507,
+        "end": 4.56
+      },
+      {
+        "w": "vez.",
+        "start": 4.66,
+        "end": 5.04
+      },
+      {
+        "w": "Y",
+        "start": 5.32,
+        "end": 5.6
+      },
+      {
+        "w": "en",
+        "start": 5.627,
+        "end": 5.68
+      },
+      {
+        "w": "diciembre",
+        "start": 5.744,
+        "end": 6.24
+      },
+      {
+        "w": "se",
+        "start": 6.347,
+        "end": 6.56
+      },
+      {
+        "w": "tapó",
+        "start": 6.62,
+        "end": 6.88
+      },
+      {
+        "w": "dos",
+        "start": 6.94,
+        "end": 7.12
+      },
+      {
+        "w": "veces.",
+        "start": 7.2,
+        "end": 7.76
+      },
+      {
+        "w": "El",
+        "start": 7.92,
+        "end": 8.24
+      },
+      {
+        "w": "tres",
+        "start": 8.288,
+        "end": 8.48
+      },
+      {
+        "w": "de",
+        "start": 8.507,
+        "end": 8.56
+      },
+      {
+        "w": "diciembre,",
+        "start": 8.624,
+        "end": 9.44
+      },
+      {
+        "w": "Tigo",
+        "start": 9.48,
+        "end": 9.76
+      },
+      {
+        "w": "dijo",
+        "start": 9.808,
+        "end": 10
+      },
+      {
+        "w": "que",
+        "start": 10.04,
+        "end": 10.16
+      },
+      {
+        "w": "fue",
+        "start": 10.22,
+        "end": 10.4
+      },
+      {
+        "w": "vandalismo:",
+        "start": 10.457,
+        "end": 11.52
+      },
+      {
+        "w": "cortaron",
+        "start": 11.552,
+        "end": 11.92
+      },
+      {
+        "w": "cables",
+        "start": 11.966,
+        "end": 12.24
+      },
+      {
+        "w": "de",
+        "start": 12.293,
+        "end": 12.4
+      },
+      {
+        "w": "fibra",
+        "start": 12.46,
+        "end": 12.72
+      },
+      {
+        "w": "óptica",
+        "start": 12.8,
+        "end": 13.2
+      },
+      {
+        "w": "en",
+        "start": 13.307,
+        "end": 13.52
+      },
+      {
+        "w": "varias",
+        "start": 13.566,
+        "end": 13.84
+      },
+      {
+        "w": "zonas.",
+        "start": 13.92,
+        "end": 14.4
+      },
+      {
+        "w": "El",
+        "start": 14.56,
+        "end": 14.88
+      },
+      {
+        "w": "quince",
+        "start": 14.933,
+        "end": 15.28
+      },
+      {
+        "w": "fue",
+        "start": 15.36,
+        "end": 15.6
+      },
+      {
+        "w": "peor:",
+        "start": 15.653,
+        "end": 16.4
+      },
+      {
+        "w": "fuentes",
+        "start": 16.44,
+        "end": 16.72
+      },
+      {
+        "w": "de",
+        "start": 16.747,
+        "end": 16.8
+      },
+      {
+        "w": "la",
+        "start": 16.827,
+        "end": 16.88
+      },
+      {
+        "w": "empresa",
+        "start": 16.94,
+        "end": 17.36
+      },
+      {
+        "w": "hablaron",
+        "start": 17.42,
+        "end": 17.84
+      },
+      {
+        "w": "de",
+        "start": 17.867,
+        "end": 17.92
+      },
+      {
+        "w": "una",
+        "start": 17.98,
+        "end": 18.16
+      },
+      {
+        "w": "falla",
+        "start": 18.224,
+        "end": 18.56
+      },
+      {
+        "w": "en",
+        "start": 18.667,
+        "end": 18.88
+      },
+      {
+        "w": "una",
+        "start": 18.94,
+        "end": 19.12
+      },
+      {
+        "w": "plataforma",
+        "start": 19.171,
+        "end": 19.68
+      },
+      {
+        "w": "tecnológica,",
+        "start": 19.744,
+        "end": 20.88
+      },
+      {
+        "w": "como",
+        "start": 20.944,
+        "end": 21.2
+      },
+      {
+        "w": "si",
+        "start": 21.253,
+        "end": 21.36
+      },
+      {
+        "w": "se",
+        "start": 21.413,
+        "end": 21.52
+      },
+      {
+        "w": "trabara",
+        "start": 21.568,
+        "end": 21.84
+      },
+      {
+        "w": "el",
+        "start": 21.867,
+        "end": 21.92
+      },
+      {
+        "w": "semáforo",
+        "start": 21.98,
+        "end": 22.64
+      },
+      {
+        "w": "central",
+        "start": 22.67,
+        "end": 22.88
+      },
+      {
+        "w": "de",
+        "start": 22.987,
+        "end": 23.2
+      },
+      {
+        "w": "toda",
+        "start": 23.28,
+        "end": 23.6
+      },
+      {
+        "w": "la",
+        "start": 23.627,
+        "end": 23.68
+      },
+      {
+        "w": "carretera.",
+        "start": 23.74,
+        "end": 24.4
+      }
+    ],
+    [
+      {
+        "w": "Ahora",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "w": "lo",
+        "start": 0.293,
+        "end": 0.4
+      },
+      {
+        "w": "que",
+        "start": 0.42,
+        "end": 0.48
+      },
+      {
+        "w": "te",
+        "start": 0.533,
+        "end": 0.64
+      },
+      {
+        "w": "sirve",
+        "start": 0.68,
+        "end": 0.96
+      },
+      {
+        "w": "de",
+        "start": 0.987,
+        "end": 1.04
+      },
+      {
+        "w": "verdad:",
+        "start": 1.12,
+        "end": 2
+      },
+      {
+        "w": "plata.",
+        "start": 2.08,
+        "end": 3.04
+      },
+      {
+        "w": "Según",
+        "start": 3.1,
+        "end": 3.36
+      },
+      {
+        "w": "la",
+        "start": 3.413,
+        "end": 3.52
+      },
+      {
+        "w": "CRC,",
+        "start": 3.627,
+        "end": 4.64
+      },
+      {
+        "w": "si",
+        "start": 4.667,
+        "end": 4.72
+      },
+      {
+        "w": "estuviste",
+        "start": 4.76,
+        "end": 5.28
+      },
+      {
+        "w": "sin",
+        "start": 5.32,
+        "end": 5.44
+      },
+      {
+        "w": "servicio",
+        "start": 5.493,
+        "end": 5.92
+      },
+      {
+        "w": "más",
+        "start": 5.98,
+        "end": 6.16
+      },
+      {
+        "w": "de",
+        "start": 6.24,
+        "end": 6.4
+      },
+      {
+        "w": "dos",
+        "start": 6.46,
+        "end": 6.64
+      },
+      {
+        "w": "horas",
+        "start": 6.68,
+        "end": 6.88
+      },
+      {
+        "w": "y",
+        "start": 6.92,
+        "end": 6.96
+      },
+      {
+        "w": "media,",
+        "start": 7.027,
+        "end": 7.68
+      },
+      {
+        "w": "te",
+        "start": 7.707,
+        "end": 7.76
+      },
+      {
+        "w": "tienen",
+        "start": 7.829,
+        "end": 8.24
+      },
+      {
+        "w": "que",
+        "start": 8.28,
+        "end": 8.4
+      },
+      {
+        "w": "compensar.",
+        "start": 8.46,
+        "end": 9.2
+      },
+      {
+        "w": "Y",
+        "start": 9.4,
+        "end": 9.6
+      },
+      {
+        "w": "no",
+        "start": 9.653,
+        "end": 9.76
+      },
+      {
+        "w": "tienes",
+        "start": 9.817,
+        "end": 10.16
+      },
+      {
+        "w": "que",
+        "start": 10.18,
+        "end": 10.24
+      },
+      {
+        "w": "reclamar:",
+        "start": 10.288,
+        "end": 10.8
+      },
+      {
+        "w": "es",
+        "start": 10.96,
+        "end": 11.28
+      },
+      {
+        "w": "automático,",
+        "start": 11.333,
+        "end": 12.32
+      },
+      {
+        "w": "en",
+        "start": 12.373,
+        "end": 12.48
+      },
+      {
+        "w": "tu",
+        "start": 12.56,
+        "end": 12.72
+      },
+      {
+        "w": "factura,",
+        "start": 12.78,
+        "end": 13.52
+      },
+      {
+        "w": "según",
+        "start": 13.56,
+        "end": 13.76
+      },
+      {
+        "w": "el",
+        "start": 13.787,
+        "end": 13.84
+      },
+      {
+        "w": "tiempo",
+        "start": 13.897,
+        "end": 14.24
+      },
+      {
+        "w": "que",
+        "start": 14.26,
+        "end": 14.32
+      },
+      {
+        "w": "estuviste",
+        "start": 14.38,
+        "end": 15.04
+      },
+      {
+        "w": "sin",
+        "start": 15.12,
+        "end": 15.36
+      },
+      {
+        "w": "señal.",
+        "start": 15.42,
+        "end": 16
+      }
+    ],
+    [
+      {
+        "w": "Yo",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "ese",
+        "start": 0.14,
+        "end": 0.32
+      },
+      {
+        "w": "día",
+        "start": 0.4,
+        "end": 0.64
+      },
+      {
+        "w": "la",
+        "start": 0.693,
+        "end": 0.8
+      },
+      {
+        "w": "embarré.",
+        "start": 0.84,
+        "end": 1.28
+      },
+      {
+        "w": "Pensé",
+        "start": 1.376,
+        "end": 1.84
+      },
+      {
+        "w": "que",
+        "start": 1.86,
+        "end": 1.92
+      },
+      {
+        "w": "era",
+        "start": 1.96,
+        "end": 2.08
+      },
+      {
+        "w": "mi",
+        "start": 2.133,
+        "end": 2.24
+      },
+      {
+        "w": "celular:",
+        "start": 2.3,
+        "end": 2.96
+      },
+      {
+        "w": "lo",
+        "start": 3.013,
+        "end": 3.12
+      },
+      {
+        "w": "reinicié,",
+        "start": 3.168,
+        "end": 4
+      },
+      {
+        "w": "saqué",
+        "start": 4.053,
+        "end": 4.32
+      },
+      {
+        "w": "la",
+        "start": 4.373,
+        "end": 4.48
+      },
+      {
+        "w": "SIM,",
+        "start": 4.56,
+        "end": 5
+      },
+      {
+        "w": "y",
+        "start": 5.1,
+        "end": 5.2
+      },
+      {
+        "w": "casi",
+        "start": 5.296,
+        "end": 5.68
+      },
+      {
+        "w": "lo",
+        "start": 5.733,
+        "end": 5.84
+      },
+      {
+        "w": "borro",
+        "start": 5.88,
+        "end": 6.16
+      },
+      {
+        "w": "de",
+        "start": 6.187,
+        "end": 6.24
+      },
+      {
+        "w": "fábrica.",
+        "start": 6.32,
+        "end": 6.88
+      },
+      {
+        "w": "Error.",
+        "start": 7,
+        "end": 7.92
+      },
+      {
+        "w": "Primero",
+        "start": 7.984,
+        "end": 8.4
+      },
+      {
+        "w": "mira",
+        "start": 8.44,
+        "end": 8.64
+      },
+      {
+        "w": "si",
+        "start": 8.72,
+        "end": 8.88
+      },
+      {
+        "w": "es",
+        "start": 8.933,
+        "end": 9.04
+      },
+      {
+        "w": "la",
+        "start": 9.067,
+        "end": 9.12
+      },
+      {
+        "w": "red:",
+        "start": 9.2,
+        "end": 9.84
+      },
+      {
+        "w": "pregúntale",
+        "start": 9.872,
+        "end": 10.32
+      },
+      {
+        "w": "a",
+        "start": 10.36,
+        "end": 10.4
+      },
+      {
+        "w": "alguien",
+        "start": 10.44,
+        "end": 10.72
+      },
+      {
+        "w": "de",
+        "start": 10.773,
+        "end": 10.88
+      },
+      {
+        "w": "otra",
+        "start": 10.912,
+        "end": 11.04
+      },
+      {
+        "w": "empresa.",
+        "start": 11.1,
+        "end": 11.6
+      },
+      {
+        "w": "Si",
+        "start": 11.733,
+        "end": 12
+      },
+      {
+        "w": "a",
+        "start": 12.04,
+        "end": 12.08
+      },
+      {
+        "w": "todos",
+        "start": 12.147,
+        "end": 12.48
+      },
+      {
+        "w": "los",
+        "start": 12.52,
+        "end": 12.64
+      },
+      {
+        "w": "de",
+        "start": 12.667,
+        "end": 12.72
+      },
+      {
+        "w": "tu",
+        "start": 12.773,
+        "end": 12.88
+      },
+      {
+        "w": "operador",
+        "start": 12.928,
+        "end": 13.36
+      },
+      {
+        "w": "les",
+        "start": 13.42,
+        "end": 13.6
+      },
+      {
+        "w": "falla,",
+        "start": 13.648,
+        "end": 14.16
+      },
+      {
+        "w": "tu",
+        "start": 14.213,
+        "end": 14.32
+      },
+      {
+        "w": "celular",
+        "start": 14.4,
+        "end": 14.96
+      },
+      {
+        "w": "no",
+        "start": 15.067,
+        "end": 15.28
+      },
+      {
+        "w": "tiene",
+        "start": 15.347,
+        "end": 15.68
+      },
+      {
+        "w": "la",
+        "start": 15.707,
+        "end": 15.76
+      },
+      {
+        "w": "culpa.",
+        "start": 15.84,
+        "end": 16.32
+      }
+    ],
+    [
+      {
+        "w": "¿Y",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "qué",
+        "start": 0.18,
+        "end": 0.24
+      },
+      {
+        "w": "se",
+        "start": 0.293,
+        "end": 0.4
+      },
+      {
+        "w": "sabe",
+        "start": 0.464,
+        "end": 0.72
+      },
+      {
+        "w": "hasta",
+        "start": 0.76,
+        "end": 0.96
+      },
+      {
+        "w": "hoy,",
+        "start": 1.02,
+        "end": 1.36
+      },
+      {
+        "w": "diecisiete",
+        "start": 1.42,
+        "end": 2
+      },
+      {
+        "w": "de",
+        "start": 2.053,
+        "end": 2.16
+      },
+      {
+        "w": "diciembre?",
+        "start": 2.224,
+        "end": 2.8
+      },
+      {
+        "w": "La",
+        "start": 3.04,
+        "end": 3.52
+      },
+      {
+        "w": "CRC",
+        "start": 3.627,
+        "end": 4.32
+      },
+      {
+        "w": "le",
+        "start": 4.453,
+        "end": 4.72
+      },
+      {
+        "w": "pidió",
+        "start": 4.8,
+        "end": 5.12
+      },
+      {
+        "w": "a",
+        "start": 5.16,
+        "end": 5.2
+      },
+      {
+        "w": "Tigo",
+        "start": 5.24,
+        "end": 5.6
+      },
+      {
+        "w": "explicar",
+        "start": 5.68,
+        "end": 6.24
+      },
+      {
+        "w": "la",
+        "start": 6.293,
+        "end": 6.4
+      },
+      {
+        "w": "causa",
+        "start": 6.48,
+        "end": 6.88
+      },
+      {
+        "w": "con",
+        "start": 6.92,
+        "end": 7.04
+      },
+      {
+        "w": "pruebas",
+        "start": 7.093,
+        "end": 7.52
+      },
+      {
+        "w": "técnicas,",
+        "start": 7.56,
+        "end": 8.4
+      },
+      {
+        "w": "y",
+        "start": 8.44,
+        "end": 8.48
+      },
+      {
+        "w": "el",
+        "start": 8.507,
+        "end": 8.56
+      },
+      {
+        "w": "plazo",
+        "start": 8.64,
+        "end": 9.04
+      },
+      {
+        "w": "vence",
+        "start": 9.12,
+        "end": 9.52
+      },
+      {
+        "w": "hoy.",
+        "start": 9.6,
+        "end": 9.92
+      },
+      {
+        "w": "La",
+        "start": 10.053,
+        "end": 10.32
+      },
+      {
+        "w": "causa",
+        "start": 10.387,
+        "end": 10.72
+      },
+      {
+        "w": "oficial",
+        "start": 10.79,
+        "end": 11.28
+      },
+      {
+        "w": "todavía",
+        "start": 11.36,
+        "end": 12
+      },
+      {
+        "w": "no",
+        "start": 12.053,
+        "end": 12.16
+      },
+      {
+        "w": "se",
+        "start": 12.213,
+        "end": 12.32
+      },
+      {
+        "w": "conoce.",
+        "start": 12.38,
+        "end": 12.96
+      },
+      {
+        "w": "Y",
+        "start": 13.2,
+        "end": 13.44
+      },
+      {
+        "w": "aparte,",
+        "start": 13.507,
+        "end": 14.08
+      },
+      {
+        "w": "la",
+        "start": 14.107,
+        "end": 14.16
+      },
+      {
+        "w": "Superintendencia",
+        "start": 14.227,
+        "end": 15.12
+      },
+      {
+        "w": "de",
+        "start": 15.147,
+        "end": 15.2
+      },
+      {
+        "w": "Industria",
+        "start": 15.246,
+        "end": 15.6
+      },
+      {
+        "w": "y",
+        "start": 15.64,
+        "end": 15.68
+      },
+      {
+        "w": "Comercio",
+        "start": 15.74,
+        "end": 16.24
+      },
+      {
+        "w": "revisa",
+        "start": 16.347,
+        "end": 16.96
+      },
+      {
+        "w": "quejas",
+        "start": 17.02,
+        "end": 17.36
+      },
+      {
+        "w": "por",
+        "start": 17.42,
+        "end": 17.6
+      },
+      {
+        "w": "alzas",
+        "start": 17.653,
+        "end": 17.92
+      },
+      {
+        "w": "en",
+        "start": 17.973,
+        "end": 18.08
+      },
+      {
+        "w": "las",
+        "start": 18.1,
+        "end": 18.16
+      },
+      {
+        "w": "tarifas.",
+        "start": 18.227,
+        "end": 18.88
+      }
+    ],
+    [
+      {
+        "w": "Dos",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "dudas",
+        "start": 0.2,
+        "end": 0.48
+      },
+      {
+        "w": "rápidas.",
+        "start": 0.56,
+        "end": 1.28
+      },
+      {
+        "w": "¿Movistar",
+        "start": 1.36,
+        "end": 1.92
+      },
+      {
+        "w": "desapareció?",
+        "start": 1.96,
+        "end": 2.92
+      },
+      {
+        "w": "La",
+        "start": 3.013,
+        "end": 3.2
+      },
+      {
+        "w": "marca",
+        "start": 3.253,
+        "end": 3.52
+      },
+      {
+        "w": "sí,",
+        "start": 3.6,
+        "end": 4
+      },
+      {
+        "w": "ahora",
+        "start": 4.067,
+        "end": 4.4
+      },
+      {
+        "w": "es",
+        "start": 4.48,
+        "end": 4.64
+      },
+      {
+        "w": "Tigo,",
+        "start": 4.68,
+        "end": 5.28
+      },
+      {
+        "w": "pero",
+        "start": 5.312,
+        "end": 5.44
+      },
+      {
+        "w": "tu",
+        "start": 5.493,
+        "end": 5.6
+      },
+      {
+        "w": "número",
+        "start": 5.669,
+        "end": 6.08
+      },
+      {
+        "w": "sigue",
+        "start": 6.12,
+        "end": 6.32
+      },
+      {
+        "w": "siendo",
+        "start": 6.389,
+        "end": 6.8
+      },
+      {
+        "w": "tuyo.",
+        "start": 6.84,
+        "end": 7.48
+      },
+      {
+        "w": "¿Me",
+        "start": 7.62,
+        "end": 7.84
+      },
+      {
+        "w": "puedo",
+        "start": 7.88,
+        "end": 8.08
+      },
+      {
+        "w": "cambiar",
+        "start": 8.12,
+        "end": 8.4
+      },
+      {
+        "w": "de",
+        "start": 8.427,
+        "end": 8.48
+      },
+      {
+        "w": "operador?",
+        "start": 8.528,
+        "end": 9.32
+      },
+      {
+        "w": "Sí,",
+        "start": 9.46,
+        "end": 9.88
+      },
+      {
+        "w": "y",
+        "start": 9.94,
+        "end": 10
+      },
+      {
+        "w": "te",
+        "start": 10.053,
+        "end": 10.16
+      },
+      {
+        "w": "llevas",
+        "start": 10.224,
+        "end": 10.64
+      },
+      {
+        "w": "el",
+        "start": 10.747,
+        "end": 10.96
+      },
+      {
+        "w": "mismo",
+        "start": 11.027,
+        "end": 11.36
+      },
+      {
+        "w": "número.",
+        "start": 11.429,
+        "end": 11.92
+      }
+    ],
+    [
+      {
+        "w": "Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "si",
+        "start": 0.107,
+        "end": 0.16
+      },
+      {
+        "w": "tu",
+        "start": 0.213,
+        "end": 0.32
+      },
+      {
+        "w": "negocio",
+        "start": 0.38,
+        "end": 0.8
+      },
+      {
+        "w": "se",
+        "start": 0.853,
+        "end": 0.96
+      },
+      {
+        "w": "paraliza",
+        "start": 0.98,
+        "end": 1.44
+      },
+      {
+        "w": "cada",
+        "start": 1.52,
+        "end": 1.84
+      },
+      {
+        "w": "vez",
+        "start": 1.9,
+        "end": 2.08
+      },
+      {
+        "w": "que",
+        "start": 2.12,
+        "end": 2.24
+      },
+      {
+        "w": "se",
+        "start": 2.293,
+        "end": 2.4
+      },
+      {
+        "w": "va",
+        "start": 2.427,
+        "end": 2.48
+      },
+      {
+        "w": "el",
+        "start": 2.507,
+        "end": 2.56
+      },
+      {
+        "w": "internet,",
+        "start": 2.613,
+        "end": 3.36
+      },
+      {
+        "w": "en",
+        "start": 3.413,
+        "end": 3.52
+      },
+      {
+        "w": "TanoSoft",
+        "start": 3.58,
+        "end": 4.16
+      },
+      {
+        "w": "te",
+        "start": 4.24,
+        "end": 4.4
+      },
+      {
+        "w": "hacemos",
+        "start": 4.42,
+        "end": 4.8
+      },
+      {
+        "w": "software",
+        "start": 4.844,
+        "end": 5.2
+      },
+      {
+        "w": "a",
+        "start": 5.24,
+        "end": 5.28
+      },
+      {
+        "w": "la",
+        "start": 5.307,
+        "end": 5.36
+      },
+      {
+        "w": "medida",
+        "start": 5.417,
+        "end": 5.76
+      },
+      {
+        "w": "que",
+        "start": 5.82,
+        "end": 6
+      },
+      {
+        "w": "sigue",
+        "start": 6.053,
+        "end": 6.32
+      },
+      {
+        "w": "vendiendo",
+        "start": 6.384,
+        "end": 6.88
+      },
+      {
+        "w": "sin",
+        "start": 6.92,
+        "end": 7.04
+      },
+      {
+        "w": "conexión,",
+        "start": 7.111,
+        "end": 8.08
+      },
+      {
+        "w": "y",
+        "start": 8.12,
+        "end": 8.16
+      },
+      {
+        "w": "cuando",
+        "start": 8.206,
+        "end": 8.48
+      },
+      {
+        "w": "vuelve",
+        "start": 8.52,
+        "end": 8.8
+      },
+      {
+        "w": "la",
+        "start": 8.827,
+        "end": 8.88
+      },
+      {
+        "w": "señal,",
+        "start": 8.96,
+        "end": 9.6
+      },
+      {
+        "w": "sincroniza",
+        "start": 9.664,
+        "end": 10.4
+      },
+      {
+        "w": "todo",
+        "start": 10.48,
+        "end": 10.8
+      },
+      {
+        "w": "solito.",
+        "start": 10.86,
+        "end": 11.44
+      }
+    ],
+    [
+      {
+        "w": "Lo",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "prometido.",
+        "start": 0.144,
+        "end": 1.12
+      },
+      {
+        "w": "Si",
+        "start": 1.173,
+        "end": 1.28
+      },
+      {
+        "w": "se",
+        "start": 1.333,
+        "end": 1.44
+      },
+      {
+        "w": "cae",
+        "start": 1.493,
+        "end": 1.68
+      },
+      {
+        "w": "la",
+        "start": 1.707,
+        "end": 1.76
+      },
+      {
+        "w": "señal:",
+        "start": 1.84,
+        "end": 2.64
+      },
+      {
+        "w": "uno,",
+        "start": 2.7,
+        "end": 3.28
+      },
+      {
+        "w": "revisa",
+        "start": 3.347,
+        "end": 3.76
+      },
+      {
+        "w": "si",
+        "start": 3.787,
+        "end": 3.84
+      },
+      {
+        "w": "le",
+        "start": 3.893,
+        "end": 4
+      },
+      {
+        "w": "pasa",
+        "start": 4.08,
+        "end": 4.4
+      },
+      {
+        "w": "a",
+        "start": 4.44,
+        "end": 4.48
+      },
+      {
+        "w": "más",
+        "start": 4.54,
+        "end": 4.72
+      },
+      {
+        "w": "gente.",
+        "start": 4.787,
+        "end": 5.6
+      },
+      {
+        "w": "Dos,",
+        "start": 5.7,
+        "end": 6.32
+      },
+      {
+        "w": "anota",
+        "start": 6.373,
+        "end": 6.72
+      },
+      {
+        "w": "la",
+        "start": 6.747,
+        "end": 6.8
+      },
+      {
+        "w": "hora",
+        "start": 6.848,
+        "end": 7.04
+      },
+      {
+        "w": "en",
+        "start": 7.067,
+        "end": 7.12
+      },
+      {
+        "w": "que",
+        "start": 7.14,
+        "end": 7.2
+      },
+      {
+        "w": "se",
+        "start": 7.28,
+        "end": 7.44
+      },
+      {
+        "w": "fue",
+        "start": 7.5,
+        "end": 7.68
+      },
+      {
+        "w": "y",
+        "start": 7.76,
+        "end": 7.84
+      },
+      {
+        "w": "en",
+        "start": 7.893,
+        "end": 8
+      },
+      {
+        "w": "que",
+        "start": 8.02,
+        "end": 8.08
+      },
+      {
+        "w": "volvió.",
+        "start": 8.14,
+        "end": 8.64
+      },
+      {
+        "w": "Tres,",
+        "start": 8.84,
+        "end": 9.36
+      },
+      {
+        "w": "busca",
+        "start": 9.467,
+        "end": 10
+      },
+      {
+        "w": "el",
+        "start": 10.027,
+        "end": 10.08
+      },
+      {
+        "w": "descuento",
+        "start": 10.128,
+        "end": 10.48
+      },
+      {
+        "w": "en",
+        "start": 10.507,
+        "end": 10.56
+      },
+      {
+        "w": "tu",
+        "start": 10.613,
+        "end": 10.72
+      },
+      {
+        "w": "próxima",
+        "start": 10.78,
+        "end": 11.2
+      },
+      {
+        "w": "factura.",
+        "start": 11.27,
+        "end": 11.92
+      },
+      {
+        "w": "Tómale",
+        "start": 12,
+        "end": 12.32
+      },
+      {
+        "w": "captura.",
+        "start": 12.368,
+        "end": 12.96
+      }
+    ],
+    [
+      {
+        "w": "Reto:",
+        "start": 0,
+        "end": 0.68
+      },
+      {
+        "w": "si",
+        "start": 0.773,
+        "end": 0.96
+      },
+      {
+        "w": "la",
+        "start": 0.987,
+        "end": 1.04
+      },
+      {
+        "w": "caída",
+        "start": 1.12,
+        "end": 1.52
+      },
+      {
+        "w": "dura",
+        "start": 1.56,
+        "end": 1.76
+      },
+      {
+        "w": "dos",
+        "start": 1.84,
+        "end": 2.08
+      },
+      {
+        "w": "horas",
+        "start": 2.133,
+        "end": 2.4
+      },
+      {
+        "w": "exactas,",
+        "start": 2.467,
+        "end": 3.12
+      },
+      {
+        "w": "¿te",
+        "start": 3.24,
+        "end": 3.44
+      },
+      {
+        "w": "compensan",
+        "start": 3.52,
+        "end": 4.24
+      },
+      {
+        "w": "o",
+        "start": 4.4,
+        "end": 4.56
+      },
+      {
+        "w": "no?",
+        "start": 4.64,
+        "end": 4.96
+      }
+    ],
+    [
+      {
+        "w": "Y",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "cuéntame",
+        "start": 0.133,
+        "end": 0.48
+      },
+      {
+        "w": "en",
+        "start": 0.507,
+        "end": 0.56
+      },
+      {
+        "w": "los",
+        "start": 0.6,
+        "end": 0.72
+      },
+      {
+        "w": "comentarios:",
+        "start": 0.773,
+        "end": 1.52
+      },
+      {
+        "w": "¿en",
+        "start": 1.72,
+        "end": 2
+      },
+      {
+        "w": "qué",
+        "start": 2.04,
+        "end": 2.16
+      },
+      {
+        "w": "ciudad",
+        "start": 2.217,
+        "end": 2.56
+      },
+      {
+        "w": "estabas",
+        "start": 2.6,
+        "end": 3.04
+      },
+      {
+        "w": "y",
+        "start": 3.16,
+        "end": 3.28
+      },
+      {
+        "w": "a",
+        "start": 3.32,
+        "end": 3.36
+      },
+      {
+        "w": "qué",
+        "start": 3.42,
+        "end": 3.6
+      },
+      {
+        "w": "hora",
+        "start": 3.632,
+        "end": 3.76
+      },
+      {
+        "w": "te",
+        "start": 3.813,
+        "end": 3.92
+      },
+      {
+        "w": "volvió",
+        "start": 3.96,
+        "end": 4.24
+      },
+      {
+        "w": "la",
+        "start": 4.293,
+        "end": 4.4
+      },
+      {
+        "w": "señal?",
+        "start": 4.46,
+        "end": 4.96
+      },
+      {
+        "w": "Sígueme,",
+        "start": 5.16,
+        "end": 5.84
+      },
+      {
+        "w": "que",
+        "start": 5.86,
+        "end": 5.92
+      },
+      {
+        "w": "aquí",
+        "start": 5.952,
+        "end": 6.08
+      },
+      {
+        "w": "te",
+        "start": 6.107,
+        "end": 6.16
+      },
+      {
+        "w": "explico",
+        "start": 6.22,
+        "end": 6.72
+      },
+      {
+        "w": "las",
+        "start": 6.8,
+        "end": 7.04
+      },
+      {
+        "w": "noticias",
+        "start": 7.111,
+        "end": 7.68
+      },
+      {
+        "w": "de",
+        "start": 7.733,
+        "end": 7.84
+      },
+      {
+        "w": "tecnología",
+        "start": 7.888,
+        "end": 8.72
+      },
+      {
+        "w": "sin",
+        "start": 8.8,
+        "end": 9.04
+      },
+      {
+        "w": "enredos.",
+        "start": 9.093,
+        "end": 9.84
+      }
+    ]
+  ],
+  "voiceId": "uCQe5kObQIjtylU0HL3m"
+}

@@ -1,0 +1,28 @@
+{
+  "nota": "TanoSoft · Noticia: ¿por qué se cayeron Tigo y Movistar al tiempo? (pedido del usuario 2026-12-17). Gancho de MISTERIO + pregunta del tema. Plastilina: dos pueblos que pasan a usar una sola carretera → se tapa la carretera y se quedan quietos los dos → 3 dic fibra cortada / 15 dic falla en una plataforma → recompensa a mitad: compensación automática → error de TANIX (pensó que era su celular) → qué se sabe hasta hoy 17 dic → FAQ → venta (software que funciona sin internet) → regalo: lista para la próxima caída → reto 2 horas → pregunta de comentarios. Ejecuta: npm run voz -- --video tanosoft-tigo",
+  "voz": "uCQe5kObQIjtylU0HL3m",
+  "voz_nombre": "Brian C. - Professional Latin Narrator (voz de TANIX)",
+  "modelo": "eleven_v3",
+  "ajustes": { "stability": 0.5 },
+  "timestamps": true,
+  "pantalla": {
+    "ce erre ce": "CRC",
+    "Tanosóft": "TanoSoft",
+    "sim": "SIM"
+  },
+  "verificacion": "Movistar pasó a ser Tigo: anuncio en Bogotá el 14 oct 2026 tras la compra de Coltel por Millicom; la marca Movistar desaparece en noviembre sin cambiar contratos ni tarifas (Infobae, Forbes, Blu Radio). Juntos 42,5 % de las líneas móviles según la CRC (El Colombiano) → 'cuatro de cada diez'. 3 dic 2026: caída en la mañana; Tigo la atribuyó a cortes de fibra óptica por vandalismo (Publimetro). 15 dic 2026: la CRC identificó hacia las 2:00 p. m. una falla en la red de Tigo (Movistar) en internet fijo y móvil en varias regiones (X de la CRC); reportes en Bogotá, Antioquia y Valle (El Tiempo); duró entre 2,5 y 4 horas; fuentes del operador hablaron de una falla crítica en una plataforma tecnológica, causa oficial NO confirmada (El Tiempo, Cambio). CRC pidió soportes técnicos con plazo 17 dic. Compensación automática en la factura, proporcional al tiempo, cuando la interrupción supera dos horas y media (El Heraldo, IFM, RTVC). SIC ordenó inspección a Tigo por quejas de alzas en tarifas (El Colombiano). Portabilidad numérica: cambiar de operador conservando el número.",
+  "escenas": [
+    { "pieza": "Gancho", "texto": "¿Por qué Tigo y Movistar se cayeron al mismo tiempo? Si te quedaste sin señal esta semana, quédate: al final te dejo qué hacer la próxima vez que se caiga." },
+    { "pieza": "Historia", "texto": "Martes quince de diciembre, cerca de las dos de la tarde. Miles de personas ven lo mismo en el celular: sin servicio. Ni internet en la casa, ni datos en la calle. Bogotá, Antioquia, el Valle… durante varias horas." },
+    { "pieza": "Plastilina", "texto": "Para entenderlo, imagina dos pueblos, cada uno con su propia carretera. Así era antes: Tigo por un lado, Movistar por el otro. Pero en octubre Movistar pasó a ser Tigo, y los dos pueblos empezaron a usar la misma carretera. Y ojo: juntos manejan cuatro de cada diez líneas de celular del país." },
+    { "pieza": "Qué pasó", "texto": "Entonces, si esa carretera se tapa, se quedan quietos los dos pueblos a la vez. Y en diciembre se tapó dos veces. El tres de diciembre, Tigo dijo que fue vandalismo: cortaron cables de fibra óptica en varias zonas. El quince fue peor: fuentes de la empresa hablaron de una falla en una plataforma tecnológica, como si se trabara el semáforo central de toda la carretera." },
+    { "pieza": "Recompensa a mitad", "texto": "Ahora lo que te sirve de verdad: plata. Según la ce erre ce, si estuviste sin servicio más de dos horas y media, te tienen que compensar. Y no tienes que reclamar: es automático, en tu factura, según el tiempo que estuviste sin señal." },
+    { "pieza": "El error", "texto": "Yo ese día la embarré. Pensé que era mi celular: lo reinicié, saqué la sim, y casi lo borro de fábrica. Error. Primero mira si es la red: pregúntale a alguien de otra empresa. Si a todos los de tu operador les falla, tu celular no tiene la culpa." },
+    { "pieza": "Hasta hoy", "texto": "¿Y qué se sabe hasta hoy, diecisiete de diciembre? La ce erre ce le pidió a Tigo explicar la causa con pruebas técnicas, y el plazo vence hoy. La causa oficial todavía no se conoce. Y aparte, la Superintendencia de Industria y Comercio revisa quejas por alzas en las tarifas." },
+    { "pieza": "Preguntas", "texto": "Dos dudas rápidas. ¿Movistar desapareció? La marca sí, ahora es Tigo, pero tu número sigue siendo tuyo. ¿Me puedo cambiar de operador? Sí, y te llevas el mismo número." },
+    { "pieza": "Venta", "texto": "Y si tu negocio se paraliza cada vez que se va el internet, en Tanosóft te hacemos software a la medida que sigue vendiendo sin conexión, y cuando vuelve la señal, sincroniza todo solito." },
+    { "pieza": "Regalo", "texto": "Lo prometido. Si se cae la señal: uno, revisa si le pasa a más gente. Dos, anota la hora en que se fue y en que volvió. Tres, busca el descuento en tu próxima factura. Tómale captura." },
+    { "pieza": "Reto", "texto": "Reto: si la caída dura dos horas exactas, ¿te compensan o no?" },
+    { "pieza": "Cierre", "texto": "Y cuéntame en los comentarios: ¿en qué ciudad estabas y a qué hora te volvió la señal? Sígueme, que aquí te explico las noticias de tecnología sin enredos." }
+  ]
+}
