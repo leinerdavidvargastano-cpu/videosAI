@@ -336,6 +336,15 @@ Detalle de cada repo y su revisión en [recursos.md](recursos.md#3d-física-y-ef
 - **Tarjeta de contacto al final:** dentro del último plano de `makeSerieVideo` el tiempo se estira con `END_HOLD`, así que calcularla desde las palabras la dejaba fuera. Va mejor como `<Sequence from={total - 100}>` encima de todo.
 - **Marca de agua:** logo a 100 px arriba a la derecha (top 40) para que no choque con los títulos 3D que empiezan en y ≈ 200.
 
+## Ricoh M 320F (EdayCopy, 2026-12-17)
+- Mismo arranque que le gustó al usuario: "Te presento la [máquina] y sus características". Guion y fuentes en `zentravelmed-video/GUION-EDAYCOPY-M320.md`.
+- Fotos oficiales de Ricoh: la página de EE. UU. trae PNG transparentes (`images.salsify.com/...eqp-m-320f-10.png`, 508×524) y la de Latinoamérica una vista de arriba del panel de 1008×546 (`media-library/m-320f-...-2.jpg`). Esa vista sirve para acercarse a la pantalla, el teclado y el punto NFC: se dibuja con `mixBlendMode: multiply` sobre fondo claro para que el blanco desaparezca.
+- Medir el panel con una cuadrícula roja/azul cada 50 px antes de poner aros y dedos; la clave (2-5-8-0 + tecla verde) cayó justo sobre las teclas reales.
+- En los acercamientos al panel los títulos quedan sobre plástico negro: van en una placa blanca (`PlateTitle`), no como texto suelto.
+- Una frase del mapa `pantalla` se vuelve UNA palabra ("siete segundos" → "7 segundos", "4 en 1"): `wordIn` debe buscar la palabra completa, no "7".
+- Un corte en "y" o "de" puede caer en una palabra anterior ("blanco y negro", "app de Ricoh"): cortar en una palabra única ("mitad") y anclar `wordIn` desde una que salga una sola vez ("fábrica").
+- Premio a la mitad que no es un botón: la impresión bloqueada ("un truco para que nadie vea lo que imprimes") funciona bien como promesa.
+
 ## Kyocera ECOSYS MA4500 (EdayCopy, 2026-12-16)
 - Pedido corto ("entra de una vez diciendo te presento…"): la primera frase de la voz ES el título; el gancho es la foto real de cerca + el nombre. La promesa del premio va en la misma escena ("en la mitad te muestro un botón…").
 - Kyocera EE. UU. tiene ficha técnica **en español** (`KDA_..._ES_pdf.download.pdf`): se descarga con curl y se lee con pypdf. Las fotos de la galería salen del HTML de la página (`/adobe/dynamicmedia/deliver/...png`); la portada del PDF trae una foto de cerca grande con fondo transparente, ideal para hacer zoom a cada parte (componente `Zoom` con coordenadas de la foto).

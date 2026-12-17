@@ -1,0 +1,66 @@
+{
+  "nota": "EdayCopy Digital · Ricoh M 320F (2026-12-17). Igual que la Kyocera: entra directo con 'te presento la Ricoh M 320F y sus características'. Premio a la mitad: impresión bloqueada (Locked Print). Fotos oficiales de Ricoh en public/maquinas/m320, fuera del repo. No se dice remanufacturada ni precio. Ejecuta: npm run voz -- --video eday-m320",
+  "voz": "uCQe5kObQIjtylU0HL3m",
+  "voz_nombre": "Brian C. - Professional Latin Narrator",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pantalla": {
+    "Edai": "EdayCopy",
+    "Copi": "",
+    "eme trescientos veinte efe": "M 320F",
+    "cuatro en uno": "4 en 1",
+    "treinta y cinco": "35",
+    "cuatro punto tres pulgadas": "4,3 pulgadas",
+    "treinta y cuatro": "34",
+    "siete segundos": "7 segundos",
+    "Er print": "AirPrint",
+    "ene efe ce": "NFC",
+    "doscientas cincuenta": "250",
+    "cincuenta": "50",
+    "quinientas cincuenta": "550",
+    "siete mil": "7.000",
+    "cuarenta centímetros": "40 centímetros"
+  },
+  "verificacion": "Folleto oficial Ricoh 'M320F_P311_Brochure_CAEN' (Ricoh USA/Canadá): '4-in-1 MFP' (copia, impresión, fax, escáner); 'Continuous output speed 34 ppm (Letter)'; 'First output speed 7.1 seconds (Letter)'; 'Duplex Yes'; 'ARDF capacity 35 sheets'; '4.3\" colour touchscreen panel'; 'Scan modes E-mail, Folder, FTP, USB'; 'Internet fax Standard', 'LAN fax Standard'; 'Mobile printing capability Apple AirPrint, Mopria, RICOH Smart Device Connector'; 'Optional interface IEEE 802.11'; 'Locked Print is offered as a standard feature, which ensures only the owner can release their print jobs'; 'Paper input: standard 250 sheets + 50 sheets (bypass)', 'maximum 550 sheets (with optional tray)'; 404 x 391 x 419 mm. Folleto Ricoh Latinoamérica 'M_320F_P_311_Brochure_Es_La': 'Cartucho de impresión inicial Todo en Uno (AIO) incluido', 'Tóner de inicio 7.000 impresiones', 'Trabajo desde Casa'. NFC: guía de instalación del M 320F ('Perform printing by touching the NFC from RICOH Smart Device Connector') y etiqueta NFC visible en la foto oficial del panel.",
+  "escenas": [
+    {
+      "pieza": "Presentación",
+      "texto": "Te presento la Ricoh eme trescientos veinte efe y sus características. Es una multifuncional láser en blanco y negro, cuatro en uno: imprime, copia, escanea y manda fax. Y en la mitad del video te enseño un truco para que nadie vea lo que imprimes."
+    },
+    {
+      "pieza": "Recorrido",
+      "texto": "Mírala de cerca. Arriba, un alimentador automático de treinta y cinco hojas. Al frente, una pantalla táctil a color de cuatro punto tres pulgadas. Al lado, su teclado de números. Y abajo, la bandeja de papel."
+    },
+    {
+      "pieza": "Velocidad",
+      "texto": "Imprime hasta treinta y cuatro páginas por minuto en tamaño carta, y la primera hoja sale en unos siete segundos. También imprime por las dos caras, sin que tengas que voltear el papel."
+    },
+    {
+      "pieza": "Escaneo y fax",
+      "texto": "Pones las hojas en el alimentador, escaneas en blanco y negro o a color, y te las manda a tu correo, a una carpeta del computador o a una memoria USB. Y además trae fax: envía y recibe, incluso desde el computador."
+    },
+    {
+      "pieza": "Truco",
+      "texto": "Y aquí está el truco que te prometí: impresión bloqueada. Mandas el documento desde el computador con una clave, y la máquina no lo suelta hasta que tú escribes esa clave en el teclado. Así nadie se queda con tus papeles en la bandeja."
+    },
+    {
+      "pieza": "Celular",
+      "texto": "Desde tu celular también puedes imprimir, con Er print, Mopria o la app de Ricoh. En el panel tiene un punto ene efe ce: acercas el celular con la app y se conecta. De fábrica va por cable de red o USB, y el wifi es opcional."
+    },
+    {
+      "pieza": "Papel y tóner",
+      "texto": "Trae una bandeja de doscientas cincuenta hojas y una entrada manual de cincuenta. ¿Imprimes más? Le agregas una bandeja opcional y llega a quinientas cincuenta. Y el tóner de inicio ya viene incluido: rinde hasta siete mil páginas."
+    },
+    {
+      "pieza": "Para quién",
+      "texto": "¿Para quién es? Para oficinas pequeñas, consultorios, emprendimientos y para trabajar desde casa. Hace de todo y mide unos cuarenta centímetros por lado, así que cabe en tu escritorio."
+    },
+    {
+      "pieza": "Cierre",
+      "texto": "En Edai Copi Digital te ayudamos a escoger el equipo que de verdad te sirve. Cuéntanos en los comentarios: ¿la pondrías en tu oficina o en tu casa? Y síguenos, que vienen más máquinas."
+    }
+  ]
+}
