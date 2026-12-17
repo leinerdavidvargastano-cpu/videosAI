@@ -555,3 +555,14 @@ Detalle de cada repo y su revisión en [recursos.md](recursos.md#3d-física-y-ef
 - **Cuota de ElevenLabs corta:** con ~4.000 caracteres libres, un guion de 2.540 dio 2:21 de voz y deja margen para repetir una escena si sale mal.
 - **Cruz que se dibuja:** un SVG con `strokeLinecap="round"` y largo 0 deja puntos rojos visibles antes de tiempo; hay que no dibujarlo hasta su cue.
 - **Cortes que se comen un remate:** si el «¡Error!» cae justo antes del corte, la cruz se ve medio segundo. Mover el corte unos cuadros después de la palabra.
+
+## ¿Cómo perdió Colombia el Canal de Panamá? (Zen Travel, 2026-12-17, estilo D)
+
+- **Mapa de las Américas en vertical:** historical-basemaps 1920 recortado a las Américas (lon −170 a −20) pesa solo 157 KB. Panamá, Colombia y Costa Rica van con 3 decimales para el zoom al istmo; el resto, con 2. Con Mercator, escala 620 centrada en −82°, −2° cabe de Nueva York al cabo de Hornos.
+- **«Panamá era Colombia» sin otro mapa:** basta pintar Colombia y Panamá del mismo color y, en la separación, cambiar Panamá a rojo. No hace falta el mapa de 1900.
+- **Rutas que se dibujan con un barquito:** la función `along()` corta la polilínea proyectada según el avance y pone el barco en la punta, girado con el último tramo. Ruta del cabo de Hornos en blanco punteado y el atajo en dorado encima.
+- **Esclusas = corte animado en un solo plano:** un mundo de 3 cámaras, el lago y 3 cámaras, con la cámara que sigue al barco. El barco va por fotogramas clave atados a las palabras («entra», «compuerta», «sube», «lago», «cruza», «baja»). El agua de cada cámara sube con el barco y la regla de 26 m aparece en «lago». La bajada debe ser rápida (unos 33 cuadros): si dura más, el corte se come el final.
+- **Emojis que no tiene la fuente:** 🦟 sale como puntitos. Dibujé el mosquito en SVG. 🏊 y 🚢 sí salen.
+- **Commons lento (429):** `generator=search` se quedó pegado. Listar la categoría con `list=categorymembers` respondió al instante. Las descargas se trabaron en dos fotos y bastó relanzar solo esas.
+- **Retratos pequeños:** si una foto mide menos de 1000 px (Lesseps a 435 px), buscar otra versión en la categoría (un grabado de 1920 px) o ponerla en banda (`Ancha`) en vez de a pantalla completa.
+- **Precios para viajar, con fecha:** la mini guía lleva «datos de visitcanaldepanama.com (17-XII-2026), confírmalos antes de ir», porque horario y precio cambian.
