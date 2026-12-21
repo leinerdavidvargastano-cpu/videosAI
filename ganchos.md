@@ -92,3 +92,11 @@ Frases de venta ya usadas: Funciones → «Una función hace el trabajo una vez 
 | ¿Comprar una fotocopiadora es de verdad más barato que alquilarla? | EdayCopy · Comprar o alquilar |
 | ¿Primer crucero? Antes de empacar, mira esto: seis trucos, y el último te puede dejar en tierra. | Zen Travel · Primer crucero |
 | Hay países que tienen playas, otros tienen montañas y otros tienen selvas… ¡pero Colombia tiene prácticamente un mundo entero dentro de sus fronteras! (texto del usuario) | Zen Travel · Colombia, varios mundos |
+
+### «¿Sabías que…?» absurdo (2026-12-21, ejemplo del usuario)
+
+Fórmula: «[final de la frase]… porque, ¿sabías que cuando X, lo recomendable es Y? Y no Z», con Z gigantesco y cifras de verdad. Termina repitiendo la pregunta para que el video quede en bucle.
+
+> Ejemplo del usuario: «Derribando todo hasta llegar a su sala, porque ¿sabías que cuando tu novia te llama para decirte "te extraño", lo recomendable es responderle "yo también"? Y no ir a verla manejando la excavadora más grande del mundo: 14.000 toneladas, 96 metros de alto […] porque así ella se queda sin casa y tú sin novia.»
+
+Primer video: EdayCopy, la fotocopiadora y el Saturno V.

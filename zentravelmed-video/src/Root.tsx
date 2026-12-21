@@ -105,6 +105,7 @@ import { EdayC125 } from "./edaycopy/c125";
 import { EdayC4500 } from "./edaycopy/c4500";
 import { EdayMA4500 } from "./edaycopy/ma4500";
 import { EdayM320 } from "./edaycopy/m320";
+import { EdayCohete } from "./edaycopy/cohete";
 import { EdayComparar2701, MiniEdayComparar2701 } from "./edaycopy/comparar2701";
 import { EdayComprarAlquilar, MiniEdayComprarAlquilar } from "./edaycopy/comprarAlquilar";
 import { ZenOpiniones, MiniZenOpiniones } from "./marathon/opiniones";
@@ -278,6 +279,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="EdayCopy-C4500" component={EdayC4500.Component} width={1080} height={1920} fps={30} durationInFrames={EdayC4500.total} />
       <Composition id="EdayCopy-MA4500" component={EdayMA4500.Component} width={1080} height={1920} fps={30} durationInFrames={EdayMA4500.total} />
       <Composition id="EdayCopy-M320" component={EdayM320.Component} width={1080} height={1920} fps={30} durationInFrames={EdayM320.total} />
+      <Composition id="EdayCopy-Cohete" component={EdayCohete.Component} width={1080} height={1920} fps={30} durationInFrames={EdayCohete.total} />
       <Composition id="EdayCopy-M2701-vs-IM2702" component={withCover(EdayComparar2701.Component, MiniEdayComparar2701)} width={1080} height={1920} fps={30} durationInFrames={EdayComparar2701.total} />
       <Composition id="EdayCopy-Comprar-o-Alquilar" component={withCover(EdayComprarAlquilar.Component, MiniEdayComprarAlquilar)} width={1080} height={1920} fps={30} durationInFrames={EdayComprarAlquilar.total} />
       <Composition id="Zen-Opiniones-Google" component={withCover(ZenOpiniones.Component, MiniZenOpiniones)} width={1080} height={1920} fps={30} durationInFrames={ZenOpiniones.total} />

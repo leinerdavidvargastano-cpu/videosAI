@@ -1,0 +1,32 @@
+{
+  "nota": "EdayCopy Digital · ¿Sabías que…? El cohete (2026-12-21). Formato chistoso pedido por el usuario (ejemplo: la novia y la excavadora): '¿sabías que cuando X, lo recomendable es Y? Y no Z', datos de verdad pero absurdos, remate y bucle (la última frase se completa con la primera). Ejecuta: npm run voz -- --video eday-cohete",
+  "voz": "uCQe5kObQIjtylU0HL3m",
+  "voz_nombre": "Brian C. - Professional Latin Narrator",
+  "modelo": "eleven_v3",
+  "ajustes": { "stability": 0.5 },
+  "timestamps": true,
+  "pantalla": {
+    "Edai": "EdayCopy",
+    "Copi": "",
+    "Saturno Cinco": "Saturno V",
+    "ciento diez": "110",
+    "treinta y seis": "36",
+    "dos mil ochocientas": "2.800",
+    "cuatrocientos": "400",
+    "trece": "13",
+    "cuarenta mil": "40.000",
+    "trescientos ochenta y cuatro mil": "384.000",
+    "ciento veinte": "120",
+    "ciento treinta": "130"
+  },
+  "verificacion": "NASA 'What Was the Saturn V?': 111 m (363 pies), 'about the height of a 36-story-tall building'; 2,8 millones de kg con combustible, 'the weight of about 400 elephants'. Consumo de los 5 motores F-1: 12.890 kg/s (Wikipedia, Rocketdyne F-1) ≈ 13 t/s. Velocidad al salir hacia la Luna: 35.545 pies/s ≈ 39.000 km/h (NASA Apollo 11 Flight Journal). Viaje del Apolo 11: despegue 16-jul-1969, órbita lunar 19-jul-1969 (NASA) = 3 días. Distancia media 384.400 km (JPL/NASA). Temperaturas en el ecuador lunar: 120 °C de día y −130 °C de noche (Space.com, NASA).",
+  "escenas": [
+    { "pieza": "Gancho", "texto": "¡Directo a la Luna, atravesando el techo de la oficina! Porque, ¿sabías que cuando la fotocopiadora de tu empresa muestra un error, lo recomendable es llamar a un técnico?" },
+    { "pieza": "El cohete", "texto": "Y no amarrarla al Saturno Cinco, el cohete que llevó al hombre a la Luna: ciento diez metros de alto, como un edificio de treinta y seis pisos, y dos mil ochocientas toneladas. O sea, cuatrocientos elefantes... con una fotocopiadora encima." },
+    { "pieza": "Despegue", "texto": "Un cohete que se traga trece toneladas de combustible por segundo, y alcanza casi cuarenta mil kilómetros por hora. Todo eso, para no leer un mensajito que decía: papel atascado." },
+    { "pieza": "La Luna", "texto": "Tres días después, llega a la Luna. ¿Y adivina qué? ¡El papel sigue atascado! Solo que ahora está a trescientos ochenta y cuatro mil kilómetros, con ciento veinte grados de día, ciento treinta bajo cero de noche, y ni un solo técnico." },
+    { "pieza": "Remate", "texto": "Porque así, la Luna se queda con tu fotocopiadora, tú te quedas sin copias, y tu jefe se queda sin techo." },
+    { "pieza": "Truco", "texto": "Mejor haz esto, que es gratis: tómale una foto al error, anota el código, y no le metas ni cuchillo ni destornillador. Así el técnico llega sabiendo qué buscar." },
+    { "pieza": "Cierre", "texto": "Y ese técnico es de Edai Copi Digital: reparamos tu fotocopiadora sin cohete y sin tumbarte el techo. Cuéntame: ¿a quién de tu oficina mandarías en ese cohete? Y sígueme, para más datos que nadie pidió. Porque, ¿sabías que cuando la fotocopiadora de tu empresa muestra un error, lo recomendable es mandarla...?" }
+  ]
+}

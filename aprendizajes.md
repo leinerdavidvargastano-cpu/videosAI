@@ -566,3 +566,11 @@ Detalle de cada repo y su revisión en [recursos.md](recursos.md#3d-física-y-ef
 - **Commons lento (429):** `generator=search` se quedó pegado. Listar la categoría con `list=categorymembers` respondió al instante. Las descargas se trabaron en dos fotos y bastó relanzar solo esas.
 - **Retratos pequeños:** si una foto mide menos de 1000 px (Lesseps a 435 px), buscar otra versión en la categoría (un grabado de 1920 px) o ponerla en banda (`Ancha`) en vez de a pantalla completa.
 - **Precios para viajar, con fecha:** la mini guía lleva «datos de visitcanaldepanama.com (17-XII-2026), confírmalos antes de ir», porque horario y precio cambian.
+
+## ¿Sabías que…? El cohete (EdayCopy, formato chistoso pedido por el usuario, 2026-12-21)
+- **Fórmula:** «¿Sabías que cuando [problema común], lo recomendable es [lo normal]? Y no [algo gigantesco y absurdo]», con cifras de verdad de esa cosa, y remate de tres: «porque así X se queda con…, tú te quedas sin… y tu jefe sin…». La risa sale de que las cifras son ciertas y dichas en serio.
+- **Bucle:** el video empieza por el final de la frase («¡Directo a la Luna…!») y termina a la mitad («lo recomendable es mandarla…»). Aquí no van los 3 s de aire ni tarjeta final: el contacto va en una franja durante todo el cierre.
+- **Quitar el aire sin tocar la plantilla:** `SerieTemplate` estira el último paso 90 cuadros. Hay que dárselos a la última toma y restarlos del total; si no, todos los cortes del cierre se atrasan.
+- **El dato útil va después del remate** (foto, código, no meter nada): 10 s, y conecta el chiste con la venta.
+- **Fotogramas de prueba:** `--sequence --every-nth-frame` falla con audio; hay que agregar `--muted`. Son 100 fotogramas en unos 25 s.
+- **Ideas para la serie:** el tóner y un petrolero, la hoja arrugada y una aplanadora, el jefe y un portaaviones.
