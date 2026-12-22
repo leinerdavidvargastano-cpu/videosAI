@@ -574,3 +574,10 @@ Detalle de cada repo y su revisión en [recursos.md](recursos.md#3d-física-y-ef
 - **El dato útil va después del remate** (foto, código, no meter nada): 10 s, y conecta el chiste con la venta.
 - **Fotogramas de prueba:** `--sequence --every-nth-frame` falla con audio; hay que agregar `--muted`. Son 100 fotogramas en unos 25 s.
 - **Ideas para la serie:** el tóner y un petrolero, la hoja arrugada y una aplanadora, el jefe y un portaaviones.
+
+## ¿Con qué edito mis videos? ¿Y Claude? (TanoSoft, 2026-12-21, borrador)
+- **Borrador de voz gratis e inmediato:** `python -I scripts/voz-borrador.py NOMBRE` usa a Raúl, la voz es-MX que trae Windows, y saca el tiempo de cada palabra. Sirve para armar y revisar el video entero sin gastar créditos; después se corre `npm run voz` y las tomas se reacomodan con `cue`. Es solo para borradores.
+- **CosyVoice (VoiceStudio) no sirve para TANIX:** la voz por defecto sale aguda (unos 300 Hz) y tardó casi 2 minutos en una frase.
+- **Pixelify Sans confunde la C con la O:** «CAPCUT» se leía «OAPOUT». Para títulos con nombres o palabras con C, usar Fredoka (`clay`).
+- **Títulos sobre fondo claro:** letra oscura sin sombra (`dark` en `Title`); la blanca con sombra se ve borrosa.
+- **Mostrar el código cambiando la escena:** «azul» → «verde» y 1 → 2 con efecto en vivo explica qué es «video hecho con código» mejor que cualquier definición.

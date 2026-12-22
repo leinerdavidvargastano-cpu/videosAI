@@ -80,6 +80,7 @@ import { WindowsLinux, WINDOWS_LINUX_TOTAL, MiniWindowsLinux } from "./tanosoft/
 import { NodeVideo, NODE_TOTAL, MiniNode } from "./tanosoft/serie/node";
 import { ExpressVideo, EXPRESS_TOTAL, MiniExpress } from "./tanosoft/serie/express";
 import { RtxVideo, RTX_TOTAL, MiniRtx } from "./tanosoft/serie/rtx";
+import { EditarVideo, EDITAR_TOTAL, MiniEditar } from "./tanosoft/serie/editar";
 import { TigoVideo, TIGO_TOTAL, MiniTigo } from "./tanosoft/serie/tigo";
 import { MiniTanixBienvenida, TANIX_BIENVENIDA_TOTAL, TanixBienvenida } from "./tanosoft/serie/tanixBienvenida";
 import { EdayInsumos, MiniEdayInsumos } from "./edaycopy/insumos";
@@ -253,6 +254,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="TanoSoft-Node" component={withCover(NodeVideo, MiniNode)} width={1080} height={1920} fps={30} durationInFrames={NODE_TOTAL} />
       <Composition id="TanoSoft-Express" component={withCover(ExpressVideo, MiniExpress)} width={1080} height={1920} fps={30} durationInFrames={EXPRESS_TOTAL} />
       <Composition id="TanoSoft-RTX" component={withCover(RtxVideo, MiniRtx)} width={1080} height={1920} fps={30} durationInFrames={RTX_TOTAL} />
+      <Composition id="TanoSoft-Editar" component={withCover(EditarVideo, MiniEditar)} width={1080} height={1920} fps={30} durationInFrames={EDITAR_TOTAL} />
       <Composition id="TanoSoft-Tigo" component={withCover(TigoVideo, MiniTigo)} width={1080} height={1920} fps={30} durationInFrames={TIGO_TOTAL} />
       <Composition id="TanoSoft-TanixPoo" component={withCover(TanixPoo, MiniTanixPoo)} width={1080} height={1920} fps={30} durationInFrames={TANIX_POO_TOTAL} />
       <Composition id="TanoSoft-GTA6" component={withCover(TanoGta6.Component, MiniGta6)} width={1080} height={1920} fps={30} durationInFrames={TanoGta6.total} />
