@@ -6,7 +6,7 @@ import React from "react";
 import { Audio } from "@remotion/media";
 import { loadFont as loadPixel } from "@remotion/google-fonts/PixelifySans";
 import { loadFont as loadFredoka } from "@remotion/google-fonts/Fredoka";
-import { AbsoluteFill, Easing, Img, interpolate, Sequence, staticFile, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Easing, Img, interpolate, OffthreadVideo, Sequence, staticFile, useCurrentFrame } from "remotion";
 import * as confetti from "pixelfx/fx/ui/confetti";
 import { sans } from "../../fonts";
 import { PixelFx } from "../../marathon/paseo/pixel";
@@ -84,8 +84,8 @@ const T = {
   escena: cue("escena"),
   son: cue("Son"),
   uno: cue("Uno"),
-  node: cue("Node"),
-  ccode: cue("Claude"),
+  node: cue("dos"),
+  ccode: cue("pantalla"),
   gratis2: cue("gratis"),
   dos: cue("Dos"),
   tresP: cue("Tres"),
@@ -687,6 +687,24 @@ const FilmCut: React.FC<{ f: number; at: number }> = ({ f, at }) => {
   );
 };
 
+// memes: they fill the silences that boca.py leaves in the voice ("pausas" in the voice script)
+const MEMES = boca.pauses.map((p) => ({ ...p, from: Math.round(p.start * FPS), frames: Math.round(p.seconds * FPS) }));
+const Meme: React.FC<{ m: (typeof MEMES)[number] }> = ({ m }) => {
+  const f = useCurrentFrame();
+  return (
+    <AbsoluteFill style={{ background: "#0B0B0F" }}>
+      <div style={{ position: "absolute", left: 0, top: 380, width: 1080, height: 1000, overflow: "hidden", scale: String(interpolate(f, [0, 4, m.frames], [0.86, 1, 1.05], clamp)) }}>
+        <OffthreadVideo src={staticFile(`memes/${m.clip}.mp4`)} volume={0.8} style={{ width: 1080, height: 1000 }} />
+      </div>
+      <div style={{ position: "absolute", left: 60, top: 1440, width: 960, textAlign: "center", fontFamily: clay, fontSize: 84, lineHeight: 1.05, color: "#FFFFFF" }}>{m.text}</div>
+    </AbsoluteFill>
+  );
+};
+// music: Kevin MacLeod (CC BY 4.0, credit in the caption). It drops out while a meme speaks.
+const MUSIC = 0.26;
+const quiet = (fr: number) => MEMES.reduce((v, m) => v * interpolate(fr, [m.from - 5, m.from, m.from + m.frames, m.from + m.frames + 8], [1, 0.12, 0.12, 1], clamp), 1);
+const inError = (fr: number) => interpolate(fr, [T.eso - 10, T.eso, T.adivina - 10, T.adivina], [0, 1, 1, 0], clamp);
+
 export const EditarVideo: React.FC = () => {
   const f = useCurrentFrame();
   let shot = SHOTS[0];
@@ -696,9 +714,13 @@ export const EditarVideo: React.FC = () => {
       <AbsoluteFill style={{ isolation: "isolate" }}>{shot.draw(f)}</AbsoluteFill>
       {CUTS.map((c) => <FilmCut key={c} f={f} at={c} />)}
       <Subtitulos f={f} />
+      {MEMES.map((m) => <Sequence key={m.clip} from={m.from} durationInFrames={m.frames}><Meme m={m} /></Sequence>)}
       <div style={{ position: "absolute", right: 36, top: 40, opacity: 0.75 }}><TanoMark size={70} /></div>
       <Audio src={staticFile("voiceover/tanosoft-editar/voz.wav")} />
-      <Audio src={staticFile("music/funky.mp3")} volume={(fr) => interpolate(fr, [0, 20, EDITAR_TOTAL - 50, EDITAR_TOTAL], [0, 0.05, 0.05, 0], clamp)} />
+      <Audio src={staticFile("music/carefree.mp3")} volume={(fr) => MUSIC * quiet(fr) * (1 - inError(fr)) * interpolate(fr, [0, 15, EDITAR_TOTAL - 50, EDITAR_TOTAL], [0, 1, 1, 0], clamp)} />
+      <Sequence from={T.eso - 10} durationInFrames={T.adivina - T.eso + 10} layout="none">
+        <Audio src={staticFile("music/sneaky-snitch.mp3")} volume={(fr) => 0.22 * quiet(fr + T.eso - 10) * inError(fr + T.eso - 10)} />
+      </Sequence>
       {CUTS.map((c) => <Sfx key={c} at={c - 4} src="whoosh_1.wav" volume={0.12} />)}
       <Sfx at={0} src="impact_1.wav" volume={0.3} />
       <Sfx at={T.final} src="notify_1.wav" volume={0.3} />
@@ -711,6 +733,16 @@ export const EditarVideo: React.FC = () => {
       <Sfx at={T.dos} src="typing_1.wav" volume={0.3} />
       <Sfx at={T.mp4 + 12} src="notify_2.wav" volume={0.3} />
       <Sfx at={T.sigueme} src="click_1.wav" volume={0.45} />
+      {[T.verdad, T.capcut, T.premiere, T.entra, T.remotion, T.falta].map((t) => <Sfx key={`p${t}`} at={t} src="pop_2.wav" volume={0.3} />)}
+      {[T.tema, T.duracion, T.formato, T.escena].map((t) => <Sfx key={`c${t}`} at={t} src="click_1.wav" volume={0.4} />)}
+      {[T.uno, T.dos, T.tresP, T.cuatroP].map((t) => <Sfx key={`n${t}`} at={t} src="pop_3.wav" volume={0.32} />)}
+      <Sfx at={T.k4} src="notify_1.wav" volume={0.25} />
+      <Sfx at={T.paga} src="subdrop_1.wav" volume={0.25} />
+      <Sfx at={T.medida} src="impact_1.wav" volume={0.25} />
+      <Sfx at={T.prometido} src="notify_2.wav" volume={0.3} />
+      <Sfx at={T.reto} src="riser_1.wav" volume={0.22} />
+      <Sfx at={T.capcut3} src="swipe_1.wav" volume={0.3} />
+      <Sfx at={T.claude3} src="swipe_1.wav" volume={0.3} />
     </AbsoluteFill>
   );
 };

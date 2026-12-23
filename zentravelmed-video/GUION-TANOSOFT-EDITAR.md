@@ -3,7 +3,9 @@
 Pedido del usuario: «hazme un video de programas para editar videos ... y como hacer videos con ia en claude».
 Composición `TanoSoft-Editar` · código `src/tanosoft/serie/editar.tsx` · guion de voz `voz-tanosoft-editar.json` · 2:23.
 
-**Estado: versión final (2026-12-23)**, con la voz de Leiner clonada en su PC (VoiceStudio con CosyVoice, perfil autorizado y aprobado por él). El audio no se sube al repositorio, porque es público.
+**Estado: versión final (2026-12-23)**, con la voz de Leiner clonada en su PC (VoiceStudio con CosyVoice, perfil autorizado y aprobado por él). El audio no se sube al repositorio, porque es público. Tampoco los clips de memes (`public/memes/`): tienen dueño y están solo en el PC de Leiner.
+
+Música: «Carefree» y «Sneaky Snitch», de Kevin MacLeod (CC BY 4.0, con crédito en la descripción). Memes en los silencios que dejan las `pausas` del guion.
 
 ```
 npm run voz -- --local --video tanosoft-editar
@@ -41,4 +43,5 @@ Respuesta del reto: **CapCut**. Las fotos ya existen y es para hoy: solo hay que
 > 🎁 Al final: la instrucción lista para copiar.
 > Reto: 20 fotos y el video es para hoy, ¿CapCut o Claude? 👇
 > Software a tu medida: tanosoft.onrender.com
+> 🎵 «Carefree» y «Sneaky Snitch», de Kevin MacLeod (incompetech.com), licencia CC BY 4.0
 > #TanoSoft #Claude #Remotion #CapCut #DaVinciResolve #EdicionDeVideo #IA

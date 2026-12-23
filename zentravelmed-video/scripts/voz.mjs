@@ -106,7 +106,7 @@ for (const [i, escena] of config.escenas.entries()) {
   // With "timestamps": true the API also returns when each character is spoken,
   // which becomes word timings for synced captions (manifest.words[i]).
   const withTimes = config.timestamps === true;
-  const r = await (local ? slowFetch : fetch)(
+  const send = () => (local ? slowFetch : fetch)(
     `${base}/v1/text-to-speech/${(local ? config.voz_local : config.voz) || (local ? "default" : voiceId)}${withTimes ? "/with-timestamps" : ""}`,
     {
       method: "POST",
@@ -114,6 +114,12 @@ for (const [i, escena] of config.escenas.entries()) {
       body: JSON.stringify({ text: escena.texto, model_id: config.modelo, voice_settings: config.ajustes, ...(local ? { language_code: "es" } : {}) }),
     },
   );
+  let r = await send();
+  // VoiceStudio does one request at a time and keeps working on cancelled ones: wait for its turn.
+  for (let k = 0; local && r.status === 429 && k < 20; k++) {
+    await new Promise((ok) => setTimeout(ok, 30000));
+    r = await send();
+  }
   if (!r.ok) {
     console.error(`\nElevenLabs respondió ${r.status}: ${(await r.text()).slice(0, 300)}`);
     process.exit(1);

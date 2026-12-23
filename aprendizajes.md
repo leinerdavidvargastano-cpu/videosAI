@@ -583,9 +583,15 @@ Detalle de cada repo y su revisión en [recursos.md](recursos.md#3d-física-y-ef
 - **Mostrar el código cambiando la escena:** «azul» → «verde» y 1 → 2 con efecto en vivo explica qué es «video hecho con código» mejor que cualquier definición.
 
 ## Voz propia de Leiner, clonada en el PC (2026-12-23)
-- **Desde ahora los videos de TanoSoft llevan la voz de Leiner**, también TANIX. El guion lleva `"voz_local": "ac29f860"` y se genera con `npm run voz -- --local --video NOMBRE` (gratis, unos 20 s por cada segundo de audio).
+- **Desde ahora los videos de TanoSoft llevan la voz de Leiner**, también TANIX. El guion lleva `"voz_local": "f951a7f7"` y se genera con `npm run voz -- --local --video NOMBRE` (gratis, unos 20 s por cada segundo de audio).
 - **Después de la voz local, siempre `python -I scripts/alinear.py NOMBRE`:** los tiempos por palabra de VoiceStudio son aproximados (hasta 1 s de error); este script los mide de verdad. Luego `boca.py` con velocidad 1.12.
 - **Leer lo que se oyó:** el motor a veces agrega una sílaba al inicio («¿Sí?») o deforma una palabra suelta. Se arregla regenerando solo esa frase y empalmando en un silencio.
-- **Escritura que funcionó:** «Clod» (Claude), «Premier» (Premiere), «Nóud» (Node). «Reto:» solo sonó a «Cheto»; «Este es el reto:» salió bien.
+- **Todo en español latino (pedido de Leiner):** el motor lee en inglés lo que está escrito en inglés. Escribir como se dice: «Clod» (Claude), «Premier» (Premiere), «Cap Cut» en dos palabras (CapCut), «Davínchi» (DaVinci), «Remóshon» (Remotion). Node se dice «nou»; mejor mostrarlo y no decirlo. «Reto:» solo sonó a «Cheto»; «Este es el reto:» salió bien.
 - **VoiceStudio no abre por Avast:** iniciarlo con la variable `UV_SYSTEM_CERTS=1`.
 - **Las grabaciones y el audio de su voz no van al repositorio público.**
+- **Escuchar primero:** mandar una frase de prueba y las escenas con nombres en inglés antes de generar todo. A Leiner le gustó la prueba 2, sacada de un trozo hablado y expresivo; una grabación cantada da una voz arrastrada.
+- **Voz más nítida:** `"limpieza": true` en el guion (en `boca.py`): menos ruido y retumbo, más presencia y brillo, volumen parejo. Aprobada por Leiner.
+- **Pausas en comas y puntos:** `"respiros": { ".": 0.45, ",": 0.22 }`; agrega silencio solo donde la voz se comió la pausa.
+- **Memes:** `"pausas"` en el guion abre un silencio después de una palabra y muestra el clip. Máximo unos 2 s y sin groserías. Los clips tienen dueño: avisar del riesgo.
+- **Música:** voz a −15 LUFS y música unos 17 dB más abajo; la del 5 % no se oía. Del pack «sin copyright» de Leiner, solo la de Kevin MacLeod tiene licencia clara (con crédito); hay temas de Nintendo, Sega y otros.
+- **No cancelar un pedido a VoiceStudio:** sigue trabajando en él y rechaza el siguiente; `voz.mjs` ya espera su turno.
