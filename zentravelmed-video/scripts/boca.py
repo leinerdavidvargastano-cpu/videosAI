@@ -7,7 +7,7 @@ name = sys.argv[1]
 rate = float(sys.argv[2]) if len(sys.argv) > 2 else 1.2
 start = float(sys.argv[3]) if len(sys.argv) > 3 else 0.4
 gap = float(sys.argv[4]) if len(sys.argv) > 4 else 0.3
-FPS, SR = 30, 16000
+FPS, SR = 30, 24000
 vo = json.load(open(f"src/voiceover-{name}.json", encoding="utf8"))
 n = len(vo["seconds"])
 track = [np.zeros(int(start * SR), np.float32)]

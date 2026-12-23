@@ -197,10 +197,10 @@ for (const [i, escena] of config.escenas.entries()) {
   manifest.seconds[i] = Math.round(seconds * 100) / 100;
   console.log(`${manifest.seconds[i]} s`);
   // Save after every scene, so a quota error halfway does not lose the scenes already paid for.
-  manifest.voiceId = config.voz || voiceId;
+  manifest.voiceId = (local ? config.voz_local : config.voz) || (local ? "default" : voiceId);
   writeFileSync(manifestPath, JSON.stringify(manifest, null, 2) + "\n");
 }
 
-manifest.voiceId = config.voz || voiceId;
+manifest.voiceId = (local ? config.voz_local : config.voz) || (local ? "default" : voiceId);
 writeFileSync(manifestPath, JSON.stringify(manifest, null, 2) + "\n");
-console.log(`Listo. ${chars} caracteres usados de tu cuota de ElevenLabs.`);
+console.log(local ? `Listo. ${chars} caracteres con la voz local, sin gastar cuota.` : `Listo. ${chars} caracteres usados de tu cuota de ElevenLabs.`);

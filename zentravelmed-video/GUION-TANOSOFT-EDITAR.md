@@ -1,17 +1,16 @@
 # TanoSoft · ¿Con qué programa edito mis videos? ¿Y Claude los puede hacer? (2026-12-21)
 
 Pedido del usuario: «hazme un video de programas para editar videos ... y como hacer videos con ia en claude».
-Composición `TanoSoft-Editar` · código `src/tanosoft/serie/editar.tsx` · guion de voz `voz-tanosoft-editar.json` (1.733 caracteres) · 2:11 en borrador.
+Composición `TanoSoft-Editar` · código `src/tanosoft/serie/editar.tsx` · guion de voz `voz-tanosoft-editar.json` · 2:23.
 
-**Estado: BORRADOR.** La voz es la de Windows (Raúl, es-MX), porque a ElevenLabs le quedaban 489 caracteres hasta el 9 de enero de 2027. Para la versión final con Brian:
+**Estado: versión final (2026-12-23)**, con la voz de Leiner clonada en su PC (VoiceStudio con CosyVoice, perfil autorizado y aprobado por él). El audio no se sube al repositorio, porque es público.
 
 ```
-npm run voz -- --video tanosoft-editar
-python -I scripts/boca.py tanosoft-editar 1.25 0.2 0.3
+npm run voz -- --local --video tanosoft-editar
+python -I scripts/alinear.py tanosoft-editar
+python -I scripts/boca.py tanosoft-editar 1.12 0.2 0.3
 npx remotion render TanoSoft-Editar out/tanosoft-editar.mp4
 ```
-
-Las tomas se acomodan solas a la voz nueva (`cue`). Aun así, revisar los cuadros antes de publicar.
 
 | Parte | Lo que se ve |
 |---|---|

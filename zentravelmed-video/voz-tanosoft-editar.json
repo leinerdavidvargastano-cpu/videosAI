@@ -1,23 +1,25 @@
 {
-  "nota": "TanoSoft · ¿Con qué programa edito mis videos? ¿Y Claude los puede hacer? (pedido del usuario 2026-12-21). Gancho de COMPARACIÓN + pregunta del tema. Plastilina: cocina (editar = picar ingredientes que ya tienes; Claude = dictar la receta). Recompensa a mitad: este mismo video es código, se cambia en vivo. Error de TANIX: instrucción vaga. Con ElevenLabs: npm run voz -- --video tanosoft-editar && python -I scripts/boca.py tanosoft-editar 1.25 0.2 0.3 · Borrador gratis: python -I scripts/voz-borrador.py tanosoft-editar && python -I scripts/boca.py tanosoft-editar 1.12 0.2 0.3",
+  "nota": "TanoSoft · ¿Con qué programa edito mis videos? ¿Y Claude los puede hacer? (pedido del usuario 2026-12-21). Gancho de COMPARACIÓN + pregunta del tema. Plastilina: cocina (editar = picar ingredientes que ya tienes; Claude = dictar la receta). Recompensa a mitad: este mismo video es código, se cambia en vivo. Error de TANIX: instrucción vaga. Voz de Leiner: npm run voz -- --local --video tanosoft-editar && python -I scripts/boca.py tanosoft-editar 1.25 0.2 0.3 · Borrador gratis: python -I scripts/voz-borrador.py tanosoft-editar && python -I scripts/boca.py tanosoft-editar 1.12 0.2 0.3",
   "voz": "uCQe5kObQIjtylU0HL3m",
   "voz_nombre": "Brian C. - Professional Latin Narrator (voz de TANIX)",
+  "voz_local": "ac29f860",
+  "voz_local_nombre": "Leiner (voz propia, clonada con su autorización en VoiceStudio; aprobada 2026-12-23)",
   "modelo": "eleven_v3",
   "ajustes": { "stability": 0.5 },
   "timestamps": true,
-  "pantalla": { "Clod": "Claude", "Tanosóft": "TanoSoft", "eme pe cuatro": "MP4", "cuatro ka": "4K" },
+  "pantalla": { "Clod": "Claude", "Nóud": "Node", "Premier": "Premiere", "Tanosóft": "TanoSoft", "eme pe cuatro": "MP4", "cuatro ka": "4K" },
   "escenas": [
     { "pieza": "Gancho", "texto": "¿Con qué programa edito mis videos? ¿Y es verdad que Clod los puede hacer? Al final te llevas la instrucción lista para copiar." },
     { "pieza": "Plastilina", "texto": "Piensa en una cocina. Editar es picar ingredientes que ya tienes: tus grabaciones. Hacerlo con Clod es dictarle la receta, y él cocina desde cero." },
-    { "pieza": "Programas", "texto": "Si ya grabaste, hay tres caminos. CapCut: rápido y desde el celular, pero ojo, algunas funciones son de pago. DaVinci Resolve: su versión gratis exporta hasta en cuatro ka, aunque pide un buen computador. Y Premiere: muy usado por profesionales, y se paga por suscripción." },
+    { "pieza": "Programas", "texto": "Si ya grabaste, hay tres caminos. CapCut: rápido y desde el celular, pero ojo, algunas funciones son de pago. DaVinci Resolve: su versión gratis exporta hasta en cuatro ka, aunque pide un buen computador. Y Premier: muy usado por profesionales, y se paga por suscripción." },
     { "pieza": "Claude", "texto": "¿Y si no grabaste nada? Ahí entra Clod. No filma: escribe código. Y una herramienta llamada Remotion convierte ese código en video." },
     { "pieza": "Recompensa a mitad", "texto": "¿No me crees? El video que estás viendo está hecho así. Mira: cambio una palabra del código, y mi fondo pasa de azul a verde. Cambio un número, y yo crezco." },
     { "pieza": "El error", "texto": "Eso sí, la primera vez fallé. Le escribí: hazme un video bonito. Y salió cualquier cosa. Clod no adivina: dile el tema, la duración, el formato y qué se ve en cada escena." },
-    { "pieza": "Pasos", "texto": "Son cuatro pasos. Uno: instala Node y Clod Code. El plan gratis no lo incluye. Dos: crea el proyecto de Remotion. Tres: abre Clod y pide tu video. Cuatro: revisa, corrige y expórtalo en eme pe cuatro." },
+    { "pieza": "Pasos", "texto": "Son cuatro pasos. Uno: instala Nóud, y también Clod Code. El plan gratis no lo incluye. Dos: crea el proyecto de Remotion. Tres: abre Clod y pide tu video. Cuatro: revisa, corrige y expórtalo en eme pe cuatro." },
     { "pieza": "Preguntas", "texto": "¿Necesito saber programar? Para empezar, no; pero revisa siempre el resultado. ¿Sirve para editar mi paseo? Para eso, mejor CapCut o DaVinci." },
     { "pieza": "Venta", "texto": "Y si lo que te falta es un programa para tu negocio, en Tanosóft lo hacemos a tu medida." },
     { "pieza": "Regalo", "texto": "Lo prometido: pausa y copia esta instrucción. Solo cambia lo que está en amarillo." },
-    { "pieza": "Reto", "texto": "Reto: tienes veinte fotos de un cumpleaños y quieres el video hoy mismo. ¿CapCut o Clod?" },
+    { "pieza": "Reto", "texto": "Este es el reto: tienes veinte fotos de un cumpleaños y quieres el video hoy mismo. ¿CapCut o Clod?" },
     { "pieza": "Cierre", "texto": "Dime en los comentarios qué video quieres hacer, y te digo con cuál empezar. Sígueme, que aquí la tecnología se aprende haciéndola." }
   ]
 }

@@ -106,7 +106,7 @@ const T = {
   medida: cue("medida"),
   prometido: cue("prometido"),
   cambia: cue("cambia"),
-  reto: cue("Reto"),
+  reto: cue("reto"),
   veinte: cue("veinte"),
   hoy: cue("hoy"),
   capcut3: cue("¿CapCut"),

@@ -575,9 +575,17 @@ Detalle de cada repo y su revisión en [recursos.md](recursos.md#3d-física-y-ef
 - **Fotogramas de prueba:** `--sequence --every-nth-frame` falla con audio; hay que agregar `--muted`. Son 100 fotogramas en unos 25 s.
 - **Ideas para la serie:** el tóner y un petrolero, la hoja arrugada y una aplanadora, el jefe y un portaaviones.
 
-## ¿Con qué edito mis videos? ¿Y Claude? (TanoSoft, 2026-12-21, borrador)
+## ¿Con qué edito mis videos? ¿Y Claude? (TanoSoft, 2026-12-21)
 - **Borrador de voz gratis e inmediato:** `python -I scripts/voz-borrador.py NOMBRE` usa a Raúl, la voz es-MX que trae Windows, y saca el tiempo de cada palabra. Sirve para armar y revisar el video entero sin gastar créditos; después se corre `npm run voz` y las tomas se reacomodan con `cue`. Es solo para borradores.
 - **CosyVoice (VoiceStudio) no sirve para TANIX:** la voz por defecto sale aguda (unos 300 Hz) y tardó casi 2 minutos en una frase.
 - **Pixelify Sans confunde la C con la O:** «CAPCUT» se leía «OAPOUT». Para títulos con nombres o palabras con C, usar Fredoka (`clay`).
 - **Títulos sobre fondo claro:** letra oscura sin sombra (`dark` en `Title`); la blanca con sombra se ve borrosa.
 - **Mostrar el código cambiando la escena:** «azul» → «verde» y 1 → 2 con efecto en vivo explica qué es «video hecho con código» mejor que cualquier definición.
+
+## Voz propia de Leiner, clonada en el PC (2026-12-23)
+- **Desde ahora los videos de TanoSoft llevan la voz de Leiner**, también TANIX. El guion lleva `"voz_local": "ac29f860"` y se genera con `npm run voz -- --local --video NOMBRE` (gratis, unos 20 s por cada segundo de audio).
+- **Después de la voz local, siempre `python -I scripts/alinear.py NOMBRE`:** los tiempos por palabra de VoiceStudio son aproximados (hasta 1 s de error); este script los mide de verdad. Luego `boca.py` con velocidad 1.12.
+- **Leer lo que se oyó:** el motor a veces agrega una sílaba al inicio («¿Sí?») o deforma una palabra suelta. Se arregla regenerando solo esa frase y empalmando en un silencio.
+- **Escritura que funcionó:** «Clod» (Claude), «Premier» (Premiere), «Nóud» (Node). «Reto:» solo sonó a «Cheto»; «Este es el reto:» salió bien.
+- **VoiceStudio no abre por Avast:** iniciarlo con la variable `UV_SYSTEM_CERTS=1`.
+- **Las grabaciones y el audio de su voz no van al repositorio público.**

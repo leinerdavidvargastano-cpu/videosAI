@@ -1,1573 +1,1593 @@
 {
   "seconds": [
-    9.23,
-    11.16,
-    21.01,
-    11.04,
-    12.57,
-    14.15,
-    18.36,
-    12.49,
-    5.77,
-    6.49,
-    7.05,
-    9.0
+    10.95,
+    11.6,
+    21.87,
+    12.33,
+    12.58,
+    16.85,
+    21.26,
+    13.35,
+    6.16,
+    6.45,
+    7.78,
+    10.06
   ],
   "words": [
     [
       {
         "w": "¿Con",
-        "start": 0.101,
-        "end": 0.351
+        "start": 0.0,
+        "end": 0.86
       },
       {
         "w": "qué",
-        "start": 0.381,
-        "end": 0.466
+        "start": 0.86,
+        "end": 1.04
       },
       {
         "w": "programa",
-        "start": 0.496,
-        "end": 0.946
+        "start": 1.04,
+        "end": 1.68
       },
       {
         "w": "edito",
-        "start": 0.976,
-        "end": 1.276
+        "start": 1.68,
+        "end": 2.36
       },
       {
         "w": "mis",
-        "start": 1.306,
-        "end": 1.491
+        "start": 2.36,
+        "end": 2.58
       },
       {
         "w": "videos?",
-        "start": 1.521,
-        "end": 2.881
+        "start": 2.58,
+        "end": 3.0
       },
       {
         "w": "¿Y",
-        "start": 2.911,
-        "end": 2.971
+        "start": 3.62,
+        "end": 3.84
       },
       {
         "w": "es",
-        "start": 3.001,
-        "end": 3.141
+        "start": 3.84,
+        "end": 3.92
       },
       {
         "w": "verdad",
-        "start": 3.171,
-        "end": 3.516
+        "start": 3.92,
+        "end": 4.32
       },
       {
         "w": "que",
-        "start": 3.546,
-        "end": 3.661
+        "start": 4.32,
+        "end": 4.62
       },
       {
         "w": "Claude",
-        "start": 3.691,
-        "end": 3.941
+        "start": 4.62,
+        "end": 4.98
       },
       {
         "w": "los",
-        "start": 3.971,
-        "end": 4.141
+        "start": 4.98,
+        "end": 5.3
       },
       {
         "w": "puede",
-        "start": 4.171,
-        "end": 4.451
+        "start": 5.3,
+        "end": 5.56
       },
       {
         "w": "hacer?",
-        "start": 4.481,
-        "end": 5.661
+        "start": 5.56,
+        "end": 5.92
       },
       {
         "w": "Al",
-        "start": 5.691,
-        "end": 5.781
+        "start": 6.46,
+        "end": 6.72
       },
       {
         "w": "final",
-        "start": 5.811,
-        "end": 6.126
+        "start": 6.72,
+        "end": 6.98
       },
       {
         "w": "te",
-        "start": 6.156,
-        "end": 6.261
+        "start": 6.98,
+        "end": 7.22
       },
       {
         "w": "llevas",
-        "start": 6.291,
-        "end": 6.656
+        "start": 7.22,
+        "end": 7.66
       },
       {
         "w": "la",
-        "start": 6.686,
-        "end": 6.751
+        "start": 7.66,
+        "end": 8.04
       },
       {
         "w": "instrucción",
-        "start": 6.781,
-        "end": 7.361
+        "start": 8.04,
+        "end": 9.04
       },
       {
         "w": "lista",
-        "start": 7.391,
-        "end": 7.691
+        "start": 9.04,
+        "end": 9.7
       },
       {
         "w": "para",
-        "start": 7.721,
-        "end": 7.916
+        "start": 9.7,
+        "end": 10.28
       },
       {
         "w": "copiar.",
-        "start": 7.946,
-        "end": 9.203
+        "start": 10.28,
+        "end": 10.8
       }
     ],
     [
       {
         "w": "Piensa",
-        "start": 0.101,
-        "end": 0.521
+        "start": 0.0,
+        "end": 0.62
       },
       {
         "w": "en",
-        "start": 0.551,
-        "end": 0.616
+        "start": 0.62,
+        "end": 0.78
       },
       {
         "w": "una",
-        "start": 0.646,
-        "end": 0.811
+        "start": 0.78,
+        "end": 0.98
       },
       {
         "w": "cocina.",
-        "start": 0.841,
-        "end": 2.196
+        "start": 0.98,
+        "end": 1.48
       },
       {
         "w": "Editar",
-        "start": 2.226,
-        "end": 2.586
+        "start": 1.72,
+        "end": 2.12
       },
       {
         "w": "es",
-        "start": 2.616,
-        "end": 2.731
+        "start": 2.12,
+        "end": 2.56
       },
       {
         "w": "picar",
-        "start": 2.761,
-        "end": 3.071
+        "start": 2.56,
+        "end": 2.98
       },
       {
         "w": "ingredientes",
-        "start": 3.101,
-        "end": 3.741
+        "start": 2.98,
+        "end": 3.84
       },
       {
         "w": "que",
-        "start": 3.771,
-        "end": 3.871
+        "start": 3.84,
+        "end": 4.02
       },
       {
         "w": "ya",
-        "start": 3.901,
-        "end": 4.056
+        "start": 4.02,
+        "end": 4.24
       },
       {
         "w": "tienes:",
-        "start": 4.086,
-        "end": 4.811
+        "start": 4.24,
+        "end": 4.58
       },
       {
         "w": "tus",
-        "start": 4.841,
-        "end": 5.031
+        "start": 5.06,
+        "end": 5.38
       },
       {
         "w": "grabaciones.",
-        "start": 5.061,
-        "end": 6.716
+        "start": 5.38,
+        "end": 6.14
       },
       {
         "w": "Hacerlo",
-        "start": 6.746,
-        "end": 7.116
+        "start": 6.72,
+        "end": 7.14
       },
       {
         "w": "con",
-        "start": 7.146,
-        "end": 7.301
+        "start": 7.14,
+        "end": 7.48
       },
       {
         "w": "Claude",
-        "start": 7.331,
-        "end": 7.561
+        "start": 7.48,
+        "end": 7.78
       },
       {
         "w": "es",
-        "start": 7.591,
-        "end": 7.701
+        "start": 7.78,
+        "end": 8.08
       },
       {
         "w": "dictarle",
-        "start": 7.731,
-        "end": 8.161
+        "start": 8.08,
+        "end": 8.54
       },
       {
         "w": "la",
-        "start": 8.191,
-        "end": 8.281
+        "start": 8.54,
+        "end": 8.82
       },
       {
         "w": "receta,",
-        "start": 8.311,
-        "end": 9.076
+        "start": 8.82,
+        "end": 9.32
       },
       {
         "w": "y",
-        "start": 9.106,
-        "end": 9.166
+        "start": 9.32,
+        "end": 9.64
       },
       {
         "w": "él",
-        "start": 9.196,
-        "end": 9.291
+        "start": 9.64,
+        "end": 9.92
       },
       {
         "w": "cocina",
-        "start": 9.321,
-        "end": 9.716
+        "start": 9.92,
+        "end": 10.5
       },
       {
         "w": "desde",
-        "start": 9.746,
-        "end": 9.996
+        "start": 10.5,
+        "end": 10.94
       },
       {
         "w": "cero.",
-        "start": 10.026,
-        "end": 11.133
+        "start": 10.94,
+        "end": 11.3
       }
     ],
     [
       {
         "w": "Si",
-        "start": 0.101,
-        "end": 0.296
+        "start": 0.0,
+        "end": 0.52
       },
       {
         "w": "ya",
-        "start": 0.326,
-        "end": 0.476
+        "start": 0.52,
+        "end": 0.76
       },
       {
         "w": "grabaste,",
-        "start": 0.506,
-        "end": 1.371
+        "start": 0.76,
+        "end": 1.28
       },
       {
         "w": "hay",
-        "start": 1.401,
-        "end": 1.516
+        "start": 1.28,
+        "end": 1.64
       },
       {
         "w": "tres",
-        "start": 1.546,
-        "end": 1.816
+        "start": 1.64,
+        "end": 1.96
       },
       {
         "w": "caminos.",
-        "start": 1.846,
-        "end": 3.261
+        "start": 1.96,
+        "end": 2.58
       },
       {
         "w": "CapCut:",
-        "start": 3.291,
-        "end": 4.086
+        "start": 2.84,
+        "end": 3.36
       },
       {
         "w": "rápido",
-        "start": 4.116,
-        "end": 4.516
+        "start": 3.64,
+        "end": 3.92
       },
       {
         "w": "y",
-        "start": 4.546,
-        "end": 4.596
+        "start": 3.92,
+        "end": 4.2
       },
       {
         "w": "desde",
-        "start": 4.626,
-        "end": 4.866
+        "start": 4.2,
+        "end": 4.58
       },
       {
         "w": "el",
-        "start": 4.896,
-        "end": 4.941
+        "start": 4.58,
+        "end": 4.9
       },
       {
         "w": "celular,",
-        "start": 4.971,
-        "end": 5.731
+        "start": 4.9,
+        "end": 5.36
       },
       {
         "w": "pero",
-        "start": 5.761,
-        "end": 6.031
+        "start": 5.82,
+        "end": 6.08
       },
       {
         "w": "ojo,",
-        "start": 6.061,
-        "end": 6.641
+        "start": 6.08,
+        "end": 6.72
       },
       {
         "w": "algunas",
-        "start": 6.671,
-        "end": 7.106
+        "start": 7.12,
+        "end": 7.36
       },
       {
         "w": "funciones",
-        "start": 7.136,
-        "end": 7.671
+        "start": 7.36,
+        "end": 7.92
       },
       {
         "w": "son",
-        "start": 7.701,
-        "end": 7.871
+        "start": 7.92,
+        "end": 8.18
       },
       {
         "w": "de",
-        "start": 7.901,
-        "end": 7.971
+        "start": 8.18,
+        "end": 8.38
       },
       {
         "w": "pago.",
-        "start": 8.001,
-        "end": 9.186
+        "start": 8.38,
+        "end": 8.9
       },
       {
         "w": "DaVinci",
-        "start": 9.216,
-        "end": 9.691
+        "start": 9.38,
+        "end": 9.94
       },
       {
         "w": "Resolve:",
-        "start": 9.721,
-        "end": 10.436
+        "start": 9.94,
+        "end": 10.62
       },
       {
         "w": "su",
-        "start": 10.466,
-        "end": 10.601
+        "start": 10.82,
+        "end": 10.94
       },
       {
         "w": "versión",
-        "start": 10.631,
-        "end": 11.021
+        "start": 10.94,
+        "end": 11.36
       },
       {
         "w": "gratis",
-        "start": 11.051,
-        "end": 11.416
+        "start": 11.36,
+        "end": 12.02
       },
       {
         "w": "exporta",
-        "start": 11.446,
-        "end": 12.006
+        "start": 12.02,
+        "end": 12.78
       },
       {
         "w": "hasta",
-        "start": 12.036,
-        "end": 12.276
+        "start": 12.78,
+        "end": 13.08
       },
       {
         "w": "en",
-        "start": 12.306,
-        "end": 12.386
+        "start": 13.08,
+        "end": 13.5
       },
       {
         "w": "4K,",
-        "start": 12.416,
-        "end": 13.306
+        "start": 13.5,
+        "end": 14.42
       },
       {
         "w": "aunque",
-        "start": 13.336,
-        "end": 13.581
+        "start": 14.62,
+        "end": 14.86
       },
       {
         "w": "pide",
-        "start": 13.611,
-        "end": 13.881
+        "start": 14.86,
+        "end": 15.28
       },
       {
         "w": "un",
-        "start": 13.911,
-        "end": 14.026
+        "start": 15.28,
+        "end": 15.6
       },
       {
         "w": "buen",
-        "start": 14.056,
-        "end": 14.271
+        "start": 15.6,
+        "end": 15.76
       },
       {
         "w": "computador.",
-        "start": 14.301,
-        "end": 15.856
+        "start": 15.76,
+        "end": 16.48
       },
       {
         "w": "Y",
-        "start": 15.886,
-        "end": 15.931
+        "start": 16.98,
+        "end": 17.3
       },
       {
         "w": "Premiere:",
-        "start": 15.961,
-        "end": 16.726
+        "start": 17.3,
+        "end": 17.62
       },
       {
         "w": "muy",
-        "start": 16.756,
-        "end": 16.926
+        "start": 17.62,
+        "end": 18.1
       },
       {
         "w": "usado",
-        "start": 16.956,
-        "end": 17.301
+        "start": 18.1,
+        "end": 18.68
       },
       {
         "w": "por",
-        "start": 17.331,
-        "end": 17.501
+        "start": 18.68,
+        "end": 19.04
       },
       {
         "w": "profesionales,",
-        "start": 17.531,
-        "end": 18.661
+        "start": 19.04,
+        "end": 19.96
       },
       {
         "w": "y",
-        "start": 18.691,
-        "end": 18.726
+        "start": 19.96,
+        "end": 20.24
       },
       {
         "w": "se",
-        "start": 18.756,
-        "end": 18.891
+        "start": 20.24,
+        "end": 20.44
       },
       {
         "w": "paga",
-        "start": 18.921,
-        "end": 19.181
+        "start": 20.44,
+        "end": 20.8
       },
       {
         "w": "por",
-        "start": 19.211,
-        "end": 19.366
+        "start": 20.8,
+        "end": 21.1
       },
       {
         "w": "suscripción.",
-        "start": 19.396,
-        "end": 20.978
+        "start": 21.1,
+        "end": 21.66
       }
     ],
     [
       {
         "w": "¿Y",
-        "start": 0.101,
-        "end": 0.136
+        "start": 0.0,
+        "end": 0.56
       },
       {
         "w": "si",
-        "start": 0.166,
-        "end": 0.296
+        "start": 0.56,
+        "end": 0.9
       },
       {
         "w": "no",
-        "start": 0.326,
-        "end": 0.441
+        "start": 0.9,
+        "end": 1.1
       },
       {
         "w": "grabaste",
-        "start": 0.471,
-        "end": 0.946
+        "start": 1.1,
+        "end": 1.44
       },
       {
         "w": "nada?",
-        "start": 0.976,
-        "end": 2.156
+        "start": 1.44,
+        "end": 1.84
       },
       {
         "w": "Ahí",
-        "start": 2.186,
-        "end": 2.406
+        "start": 2.36,
+        "end": 2.74
       },
       {
         "w": "entra",
-        "start": 2.436,
-        "end": 2.746
+        "start": 2.74,
+        "end": 3.1
       },
       {
         "w": "Claude.",
-        "start": 2.776,
-        "end": 3.991
+        "start": 3.1,
+        "end": 3.94
       },
       {
         "w": "No",
-        "start": 4.021,
-        "end": 4.136
+        "start": 4.24,
+        "end": 4.62
       },
       {
         "w": "filma:",
-        "start": 4.166,
-        "end": 4.946
+        "start": 4.98,
+        "end": 5.48
       },
       {
         "w": "escribe",
-        "start": 4.976,
-        "end": 5.466
+        "start": 5.9,
+        "end": 6.34
       },
       {
         "w": "código.",
-        "start": 5.496,
-        "end": 6.831
+        "start": 6.34,
+        "end": 6.84
       },
       {
         "w": "Y",
-        "start": 6.861,
-        "end": 6.921
+        "start": 7.32,
+        "end": 7.52
       },
       {
         "w": "una",
-        "start": 6.951,
-        "end": 7.116
+        "start": 7.52,
+        "end": 7.76
       },
       {
         "w": "herramienta",
-        "start": 7.146,
-        "end": 7.636
+        "start": 7.76,
+        "end": 8.36
       },
       {
         "w": "llamada",
-        "start": 7.666,
-        "end": 8.041
+        "start": 8.36,
+        "end": 9.06
       },
       {
         "w": "Remotion",
-        "start": 8.071,
-        "end": 8.541
+        "start": 9.06,
+        "end": 9.88
       },
       {
         "w": "convierte",
-        "start": 8.571,
-        "end": 9.096
+        "start": 9.88,
+        "end": 10.68
       },
       {
         "w": "ese",
-        "start": 9.126,
-        "end": 9.311
+        "start": 10.68,
+        "end": 11.1
       },
       {
         "w": "código",
-        "start": 9.341,
-        "end": 9.726
+        "start": 11.1,
+        "end": 11.5
       },
       {
         "w": "en",
-        "start": 9.756,
-        "end": 9.821
+        "start": 11.5,
+        "end": 11.9
       },
       {
         "w": "video.",
-        "start": 9.851,
-        "end": 11.013
+        "start": 11.9,
+        "end": 12.12
       }
     ],
     [
       {
         "w": "¿No",
-        "start": 0.101,
-        "end": 0.221
+        "start": 0.0,
+        "end": 0.28
       },
       {
         "w": "me",
-        "start": 0.251,
-        "end": 0.351
+        "start": 0.28,
+        "end": 0.52
       },
       {
         "w": "crees?",
-        "start": 0.381,
-        "end": 1.681
+        "start": 0.52,
+        "end": 0.82
       },
       {
         "w": "El",
-        "start": 1.711,
-        "end": 1.806
+        "start": 1.28,
+        "end": 1.5
       },
       {
         "w": "video",
-        "start": 1.836,
-        "end": 2.146
+        "start": 1.5,
+        "end": 1.86
       },
       {
         "w": "que",
-        "start": 2.176,
-        "end": 2.251
+        "start": 1.86,
+        "end": 2.04
       },
       {
         "w": "estás",
-        "start": 2.281,
-        "end": 2.591
+        "start": 2.04,
+        "end": 2.28
       },
       {
         "w": "viendo",
-        "start": 2.621,
-        "end": 2.896
+        "start": 2.28,
+        "end": 2.76
       },
       {
         "w": "está",
-        "start": 2.926,
-        "end": 3.171
+        "start": 2.76,
+        "end": 3.22
       },
       {
         "w": "hecho",
-        "start": 3.201,
-        "end": 3.421
+        "start": 3.22,
+        "end": 3.66
       },
       {
         "w": "así.",
-        "start": 3.451,
-        "end": 4.586
+        "start": 3.66,
+        "end": 4.44
       },
       {
         "w": "Mira:",
-        "start": 4.616,
-        "end": 5.191
+        "start": 4.78,
+        "end": 5.0
       },
       {
         "w": "cambio",
-        "start": 5.221,
-        "end": 5.581
+        "start": 5.4,
+        "end": 5.62
       },
       {
         "w": "una",
-        "start": 5.611,
-        "end": 5.786
+        "start": 5.62,
+        "end": 5.98
       },
       {
         "w": "palabra",
-        "start": 5.816,
-        "end": 6.216
+        "start": 5.98,
+        "end": 6.46
       },
       {
         "w": "del",
-        "start": 6.246,
-        "end": 6.381
+        "start": 6.46,
+        "end": 6.76
       },
       {
         "w": "código,",
-        "start": 6.411,
-        "end": 7.161
+        "start": 6.76,
+        "end": 7.16
       },
       {
         "w": "y",
-        "start": 7.191,
-        "end": 7.241
+        "start": 7.16,
+        "end": 7.64
       },
       {
         "w": "mi",
-        "start": 7.271,
-        "end": 7.366
+        "start": 7.64,
+        "end": 7.82
       },
       {
         "w": "fondo",
-        "start": 7.396,
-        "end": 7.701
+        "start": 7.82,
+        "end": 8.16
       },
       {
         "w": "pasa",
-        "start": 7.731,
-        "end": 8.006
+        "start": 8.16,
+        "end": 8.56
       },
       {
         "w": "de",
-        "start": 8.036,
-        "end": 8.131
+        "start": 8.56,
+        "end": 8.92
       },
       {
         "w": "azul",
-        "start": 8.161,
-        "end": 8.416
+        "start": 8.92,
+        "end": 9.24
       },
       {
         "w": "a",
-        "start": 8.446,
-        "end": 8.486
+        "start": 9.24,
+        "end": 9.5
       },
       {
         "w": "verde.",
-        "start": 8.516,
-        "end": 9.726
+        "start": 9.5,
+        "end": 9.82
       },
       {
         "w": "Cambio",
-        "start": 9.756,
-        "end": 10.171
+        "start": 10.08,
+        "end": 10.52
       },
       {
         "w": "un",
-        "start": 10.201,
-        "end": 10.296
+        "start": 10.52,
+        "end": 10.72
       },
       {
         "w": "número,",
-        "start": 10.326,
-        "end": 11.011
+        "start": 10.72,
+        "end": 11.0
       },
       {
         "w": "y",
-        "start": 11.041,
-        "end": 11.076
+        "start": 11.0,
+        "end": 11.52
       },
       {
         "w": "yo",
-        "start": 11.106,
-        "end": 11.271
+        "start": 11.52,
+        "end": 11.98
       },
       {
         "w": "crezco.",
-        "start": 11.301,
-        "end": 12.543
+        "start": 11.98,
+        "end": 12.4
       }
     ],
     [
       {
         "w": "Eso",
-        "start": 0.101,
-        "end": 0.351
+        "start": 0.0,
+        "end": 0.44
       },
       {
         "w": "sí,",
-        "start": 0.381,
-        "end": 0.926
+        "start": 0.44,
+        "end": 0.78
       },
       {
         "w": "la",
-        "start": 0.956,
-        "end": 1.051
+        "start": 1.2,
+        "end": 1.4
       },
       {
         "w": "primera",
-        "start": 1.081,
-        "end": 1.466
+        "start": 1.4,
+        "end": 1.72
       },
       {
         "w": "vez",
-        "start": 1.496,
-        "end": 1.701
+        "start": 1.72,
+        "end": 2.1
       },
       {
         "w": "fallé.",
-        "start": 1.731,
-        "end": 2.926
+        "start": 2.1,
+        "end": 2.76
       },
       {
         "w": "Le",
-        "start": 2.956,
-        "end": 3.036
+        "start": 3.06,
+        "end": 3.38
       },
       {
         "w": "escribí:",
-        "start": 3.066,
-        "end": 3.911
+        "start": 3.38,
+        "end": 4.18
       },
       {
         "w": "hazme",
-        "start": 3.941,
-        "end": 4.201
+        "start": 4.36,
+        "end": 4.92
       },
       {
         "w": "un",
-        "start": 4.231,
-        "end": 4.336
+        "start": 4.92,
+        "end": 5.08
       },
       {
         "w": "video",
-        "start": 4.366,
-        "end": 4.676
+        "start": 5.08,
+        "end": 5.68
       },
       {
         "w": "bonito.",
-        "start": 4.706,
-        "end": 6.006
+        "start": 5.68,
+        "end": 6.18
       },
       {
         "w": "Y",
-        "start": 6.036,
-        "end": 6.071
+        "start": 6.6,
+        "end": 6.88
       },
       {
         "w": "salió",
-        "start": 6.101,
-        "end": 6.396
+        "start": 6.88,
+        "end": 7.36
       },
       {
         "w": "cualquier",
-        "start": 6.426,
-        "end": 6.891
+        "start": 7.36,
+        "end": 7.84
       },
       {
         "w": "cosa.",
-        "start": 6.921,
-        "end": 8.151
+        "start": 7.84,
+        "end": 8.38
       },
       {
         "w": "Claude",
-        "start": 8.181,
-        "end": 8.511
+        "start": 9.0,
+        "end": 9.46
       },
       {
         "w": "no",
-        "start": 8.541,
-        "end": 8.636
+        "start": 9.46,
+        "end": 9.82
       },
       {
         "w": "adivina:",
-        "start": 8.666,
-        "end": 9.426
+        "start": 9.82,
+        "end": 10.46
       },
       {
         "w": "dile",
-        "start": 9.456,
-        "end": 9.681
+        "start": 10.94,
+        "end": 11.3
       },
       {
         "w": "el",
-        "start": 9.711,
-        "end": 9.781
+        "start": 11.3,
+        "end": 11.58
       },
       {
         "w": "tema,",
-        "start": 9.811,
-        "end": 10.421
+        "start": 11.58,
+        "end": 11.88
       },
       {
         "w": "la",
-        "start": 10.451,
-        "end": 10.536
+        "start": 12.42,
+        "end": 12.6
       },
       {
         "w": "duración,",
-        "start": 10.566,
-        "end": 11.396
+        "start": 12.6,
+        "end": 13.3
       },
       {
         "w": "el",
-        "start": 11.426,
-        "end": 11.511
+        "start": 13.84,
+        "end": 14.0
       },
       {
         "w": "formato",
-        "start": 11.541,
-        "end": 12.031
+        "start": 14.0,
+        "end": 14.58
       },
       {
         "w": "y",
-        "start": 12.061,
-        "end": 12.106
+        "start": 14.58,
+        "end": 14.96
       },
       {
         "w": "qué",
-        "start": 12.136,
-        "end": 12.236
+        "start": 14.96,
+        "end": 15.12
       },
       {
         "w": "se",
-        "start": 12.266,
-        "end": 12.396
+        "start": 15.12,
+        "end": 15.38
       },
       {
         "w": "ve",
-        "start": 12.426,
-        "end": 12.536
+        "start": 15.38,
+        "end": 15.58
       },
       {
         "w": "en",
-        "start": 12.566,
-        "end": 12.661
+        "start": 15.58,
+        "end": 15.96
       },
       {
         "w": "cada",
-        "start": 12.691,
-        "end": 12.921
+        "start": 15.96,
+        "end": 16.24
       },
       {
         "w": "escena.",
-        "start": 12.951,
-        "end": 14.123
+        "start": 16.24,
+        "end": 16.66
       }
     ],
     [
       {
         "w": "Son",
-        "start": 0.101,
-        "end": 0.371
+        "start": 0.0,
+        "end": 0.4
       },
       {
         "w": "cuatro",
-        "start": 0.401,
-        "end": 0.761
+        "start": 0.4,
+        "end": 0.74
       },
       {
         "w": "pasos.",
-        "start": 0.791,
-        "end": 2.136
+        "start": 0.74,
+        "end": 1.66
       },
       {
         "w": "Uno:",
-        "start": 2.166,
-        "end": 2.706
+        "start": 1.88,
+        "end": 2.2
       },
       {
         "w": "instala",
-        "start": 2.736,
-        "end": 3.166
+        "start": 2.72,
+        "end": 2.94
       },
       {
-        "w": "Node",
-        "start": 3.196,
-        "end": 3.486
+        "w": "Node,",
+        "start": 2.94,
+        "end": 3.28
       },
       {
         "w": "y",
-        "start": 3.516,
-        "end": 3.551
+        "start": 3.28,
+        "end": 3.82
+      },
+      {
+        "w": "también",
+        "start": 3.82,
+        "end": 4.58
       },
       {
         "w": "Claude",
-        "start": 3.581,
-        "end": 3.841
+        "start": 4.58,
+        "end": 4.92
       },
       {
         "w": "Code.",
-        "start": 3.871,
-        "end": 5.136
+        "start": 4.92,
+        "end": 5.38
       },
       {
         "w": "El",
-        "start": 5.166,
-        "end": 5.261
+        "start": 5.78,
+        "end": 5.98
       },
       {
         "w": "plan",
-        "start": 5.291,
-        "end": 5.551
+        "start": 5.98,
+        "end": 6.22
       },
       {
         "w": "gratis",
-        "start": 5.581,
-        "end": 5.986
+        "start": 6.22,
+        "end": 6.98
       },
       {
         "w": "no",
-        "start": 6.016,
-        "end": 6.131
+        "start": 6.98,
+        "end": 7.24
       },
       {
         "w": "lo",
-        "start": 6.161,
-        "end": 6.246
+        "start": 7.24,
+        "end": 7.56
       },
       {
         "w": "incluye.",
-        "start": 6.276,
-        "end": 7.626
+        "start": 7.56,
+        "end": 8.12
       },
       {
         "w": "Dos:",
-        "start": 7.656,
-        "end": 8.256
+        "start": 8.5,
+        "end": 8.92
       },
       {
         "w": "crea",
-        "start": 8.286,
-        "end": 8.536
+        "start": 9.3,
+        "end": 9.72
       },
       {
         "w": "el",
-        "start": 8.566,
-        "end": 8.651
+        "start": 9.72,
+        "end": 10.0
       },
       {
         "w": "proyecto",
-        "start": 8.681,
-        "end": 9.151
+        "start": 10.0,
+        "end": 10.46
       },
       {
         "w": "de",
-        "start": 9.181,
-        "end": 9.276
+        "start": 10.46,
+        "end": 10.98
       },
       {
         "w": "Remotion.",
-        "start": 9.306,
-        "end": 10.706
+        "start": 10.98,
+        "end": 11.58
       },
       {
         "w": "Tres:",
-        "start": 10.736,
-        "end": 11.476
+        "start": 12.22,
+        "end": 12.68
       },
       {
         "w": "abre",
-        "start": 11.506,
-        "end": 11.716
+        "start": 13.02,
+        "end": 13.14
       },
       {
         "w": "Claude",
-        "start": 11.746,
-        "end": 12.006
+        "start": 13.14,
+        "end": 13.62
       },
       {
         "w": "y",
-        "start": 12.036,
-        "end": 12.071
+        "start": 13.62,
+        "end": 14.06
       },
       {
         "w": "pide",
-        "start": 12.101,
-        "end": 12.366
+        "start": 14.06,
+        "end": 14.48
       },
       {
         "w": "tu",
-        "start": 12.396,
-        "end": 12.511
+        "start": 14.48,
+        "end": 14.74
       },
       {
         "w": "video.",
-        "start": 12.541,
-        "end": 13.781
+        "start": 14.74,
+        "end": 15.18
       },
       {
         "w": "Cuatro:",
-        "start": 13.811,
-        "end": 14.606
+        "start": 15.82,
+        "end": 16.38
       },
       {
         "w": "revisa,",
-        "start": 14.636,
-        "end": 15.381
+        "start": 16.68,
+        "end": 17.16
       },
       {
         "w": "corrige",
-        "start": 15.411,
-        "end": 15.891
+        "start": 17.64,
+        "end": 17.96
       },
       {
         "w": "y",
-        "start": 15.921,
-        "end": 16.001
+        "start": 17.96,
+        "end": 18.54
       },
       {
         "w": "expórtalo",
-        "start": 16.031,
-        "end": 16.636
+        "start": 18.54,
+        "end": 19.14
       },
       {
         "w": "en",
-        "start": 16.666,
-        "end": 16.731
+        "start": 19.14,
+        "end": 19.92
       },
       {
         "w": "MP4.",
-        "start": 16.761,
-        "end": 18.333
+        "start": 19.92,
+        "end": 21.06
       }
     ],
     [
       {
         "w": "¿Necesito",
-        "start": 0.101,
-        "end": 0.621
+        "start": 0.0,
+        "end": 0.86
       },
       {
         "w": "saber",
-        "start": 0.651,
-        "end": 0.976
+        "start": 0.86,
+        "end": 1.22
       },
       {
         "w": "programar?",
-        "start": 1.006,
-        "end": 2.481
+        "start": 1.22,
+        "end": 2.0
       },
       {
         "w": "Para",
-        "start": 2.511,
-        "end": 2.796
+        "start": 2.46,
+        "end": 2.68
       },
       {
         "w": "empezar,",
-        "start": 2.826,
-        "end": 3.616
+        "start": 2.68,
+        "end": 3.1
       },
       {
         "w": "no;",
-        "start": 3.646,
-        "end": 4.176
+        "start": 3.8,
+        "end": 4.12
       },
       {
         "w": "pero",
-        "start": 4.206,
-        "end": 4.431
+        "start": 4.58,
+        "end": 5.06
       },
       {
         "w": "revisa",
-        "start": 4.461,
-        "end": 4.851
+        "start": 5.06,
+        "end": 5.62
       },
       {
         "w": "siempre",
-        "start": 4.881,
-        "end": 5.251
+        "start": 5.62,
+        "end": 6.14
       },
       {
         "w": "el",
-        "start": 5.281,
-        "end": 5.351
+        "start": 6.14,
+        "end": 6.56
       },
       {
         "w": "resultado.",
-        "start": 5.381,
-        "end": 6.876
+        "start": 6.56,
+        "end": 7.04
       },
       {
         "w": "¿Sirve",
-        "start": 6.906,
-        "end": 7.231
+        "start": 7.62,
+        "end": 8.06
       },
       {
         "w": "para",
-        "start": 7.261,
-        "end": 7.446
+        "start": 8.06,
+        "end": 8.38
       },
       {
         "w": "editar",
-        "start": 7.476,
-        "end": 7.826
+        "start": 8.38,
+        "end": 8.78
       },
       {
         "w": "mi",
-        "start": 7.856,
-        "end": 7.946
+        "start": 8.78,
+        "end": 8.98
       },
       {
         "w": "paseo?",
-        "start": 7.976,
-        "end": 9.256
+        "start": 8.98,
+        "end": 9.7
       },
       {
         "w": "Para",
-        "start": 9.286,
-        "end": 9.641
+        "start": 9.74,
+        "end": 9.98
       },
       {
         "w": "eso,",
-        "start": 9.671,
-        "end": 10.231
+        "start": 9.98,
+        "end": 10.38
       },
       {
         "w": "mejor",
-        "start": 10.261,
-        "end": 10.591
+        "start": 10.38,
+        "end": 11.1
       },
       {
         "w": "CapCut",
-        "start": 10.621,
-        "end": 11.036
+        "start": 11.1,
+        "end": 11.94
       },
       {
         "w": "o",
-        "start": 11.066,
-        "end": 11.106
+        "start": 11.94,
+        "end": 12.38
       },
       {
         "w": "DaVinci.",
-        "start": 11.136,
-        "end": 12.458
+        "start": 12.38,
+        "end": 12.84
       }
     ],
     [
       {
         "w": "Y",
-        "start": 0.101,
-        "end": 0.136
+        "start": 0.0,
+        "end": 0.48
       },
       {
         "w": "si",
-        "start": 0.166,
-        "end": 0.306
+        "start": 0.48,
+        "end": 0.64
       },
       {
         "w": "lo",
-        "start": 0.336,
-        "end": 0.416
+        "start": 0.64,
+        "end": 0.78
       },
       {
         "w": "que",
-        "start": 0.446,
-        "end": 0.546
+        "start": 0.78,
+        "end": 0.86
       },
       {
         "w": "te",
-        "start": 0.576,
-        "end": 0.686
+        "start": 0.86,
+        "end": 1.08
       },
       {
         "w": "falta",
-        "start": 0.716,
-        "end": 1.071
+        "start": 1.08,
+        "end": 1.32
       },
       {
         "w": "es",
-        "start": 1.101,
-        "end": 1.236
+        "start": 1.32,
+        "end": 1.54
       },
       {
         "w": "un",
-        "start": 1.266,
-        "end": 1.356
+        "start": 1.54,
+        "end": 1.7
       },
       {
         "w": "programa",
-        "start": 1.386,
-        "end": 1.831
+        "start": 1.7,
+        "end": 2.08
       },
       {
         "w": "para",
-        "start": 1.861,
-        "end": 2.056
+        "start": 2.08,
+        "end": 2.36
       },
       {
         "w": "tu",
-        "start": 2.086,
-        "end": 2.196
+        "start": 2.36,
+        "end": 2.52
       },
       {
         "w": "negocio,",
-        "start": 2.226,
-        "end": 2.986
+        "start": 2.52,
+        "end": 3.2
       },
       {
         "w": "en",
-        "start": 3.016,
-        "end": 3.121
+        "start": 3.68,
+        "end": 3.74
       },
       {
         "w": "TanoSoft",
-        "start": 3.151,
-        "end": 3.711
+        "start": 3.74,
+        "end": 4.32
       },
       {
         "w": "lo",
-        "start": 3.741,
-        "end": 3.821
+        "start": 4.32,
+        "end": 4.6
       },
       {
         "w": "hacemos",
-        "start": 3.851,
-        "end": 4.291
+        "start": 4.6,
+        "end": 5.14
       },
       {
         "w": "a",
-        "start": 4.321,
-        "end": 4.346
+        "start": 5.14,
+        "end": 5.5
       },
       {
         "w": "tu",
-        "start": 4.376,
-        "end": 4.486
+        "start": 5.5,
+        "end": 5.6
       },
       {
         "w": "medida.",
-        "start": 4.516,
-        "end": 5.743
+        "start": 5.6,
+        "end": 5.94
       }
     ],
     [
       {
         "w": "Lo",
-        "start": 0.101,
-        "end": 0.201
+        "start": 0.0,
+        "end": 0.34
       },
       {
         "w": "prometido:",
-        "start": 0.231,
-        "end": 1.136
+        "start": 0.34,
+        "end": 1.12
       },
       {
         "w": "pausa",
-        "start": 1.166,
-        "end": 1.551
+        "start": 1.52,
+        "end": 1.92
       },
       {
         "w": "y",
-        "start": 1.581,
-        "end": 1.626
+        "start": 1.92,
+        "end": 2.26
       },
       {
         "w": "copia",
-        "start": 1.656,
-        "end": 2.011
+        "start": 2.26,
+        "end": 2.8
       },
       {
         "w": "esta",
-        "start": 2.041,
-        "end": 2.261
+        "start": 2.8,
+        "end": 3.12
       },
       {
         "w": "instrucción.",
-        "start": 2.291,
-        "end": 3.876
+        "start": 3.12,
+        "end": 3.92
       },
       {
         "w": "Solo",
-        "start": 3.906,
-        "end": 4.201
+        "start": 4.16,
+        "end": 4.44
       },
       {
         "w": "cambia",
-        "start": 4.231,
-        "end": 4.551
+        "start": 4.44,
+        "end": 4.98
       },
       {
         "w": "lo",
-        "start": 4.581,
-        "end": 4.681
+        "start": 4.98,
+        "end": 5.2
       },
       {
         "w": "que",
-        "start": 4.711,
-        "end": 4.786
+        "start": 5.2,
+        "end": 5.42
       },
       {
         "w": "está",
-        "start": 4.816,
-        "end": 5.051
+        "start": 5.42,
+        "end": 5.7
       },
       {
         "w": "en",
-        "start": 5.081,
-        "end": 5.161
+        "start": 5.7,
+        "end": 5.92
       },
       {
         "w": "amarillo.",
-        "start": 5.191,
-        "end": 6.463
+        "start": 5.92,
+        "end": 6.32
       }
     ],
     [
       {
-        "w": "Reto:",
-        "start": 0.101,
-        "end": 0.746
+        "w": "Este",
+        "start": 0.0,
+        "end": 0.44
       },
       {
-        "w": "tienes",
-        "start": 0.776,
-        "end": 1.141
-      },
-      {
-        "w": "veinte",
-        "start": 1.171,
-        "end": 1.451
-      },
-      {
-        "w": "fotos",
-        "start": 1.481,
-        "end": 1.821
-      },
-      {
-        "w": "de",
-        "start": 1.851,
-        "end": 1.981
-      },
-      {
-        "w": "un",
-        "start": 2.011,
-        "end": 2.141
-      },
-      {
-        "w": "cumpleaños",
-        "start": 2.171,
-        "end": 2.841
-      },
-      {
-        "w": "y",
-        "start": 2.871,
-        "end": 2.911
-      },
-      {
-        "w": "quieres",
-        "start": 2.941,
-        "end": 3.281
+        "w": "es",
+        "start": 0.44,
+        "end": 0.76
       },
       {
         "w": "el",
-        "start": 3.311,
-        "end": 3.401
+        "start": 0.76,
+        "end": 0.88
+      },
+      {
+        "w": "reto:",
+        "start": 0.88,
+        "end": 1.4
+      },
+      {
+        "w": "tienes",
+        "start": 1.62,
+        "end": 1.92
+      },
+      {
+        "w": "veinte",
+        "start": 1.92,
+        "end": 2.38
+      },
+      {
+        "w": "fotos",
+        "start": 2.38,
+        "end": 2.8
+      },
+      {
+        "w": "de",
+        "start": 2.8,
+        "end": 3.0
+      },
+      {
+        "w": "un",
+        "start": 3.0,
+        "end": 3.2
+      },
+      {
+        "w": "cumpleaños",
+        "start": 3.2,
+        "end": 3.9
+      },
+      {
+        "w": "y",
+        "start": 3.9,
+        "end": 4.32
+      },
+      {
+        "w": "quieres",
+        "start": 4.32,
+        "end": 4.66
+      },
+      {
+        "w": "el",
+        "start": 4.66,
+        "end": 4.94
       },
       {
         "w": "video",
-        "start": 3.431,
-        "end": 3.776
+        "start": 4.94,
+        "end": 5.34
       },
       {
         "w": "hoy",
-        "start": 3.806,
-        "end": 3.961
+        "start": 5.34,
+        "end": 5.74
       },
       {
         "w": "mismo.",
-        "start": 3.991,
-        "end": 5.226
+        "start": 5.74,
+        "end": 6.16
       },
       {
         "w": "¿CapCut",
-        "start": 5.256,
-        "end": 5.756
+        "start": 6.6,
+        "end": 7.04
       },
       {
         "w": "o",
-        "start": 5.786,
-        "end": 5.841
+        "start": 7.04,
+        "end": 7.4
       },
       {
         "w": "Claude?",
-        "start": 5.871,
-        "end": 7.018
+        "start": 7.4,
+        "end": 7.64
       }
     ],
     [
       {
         "w": "Dime",
-        "start": 0.101,
-        "end": 0.346
+        "start": 0.0,
+        "end": 0.5
       },
       {
         "w": "en",
-        "start": 0.376,
-        "end": 0.431
+        "start": 0.5,
+        "end": 0.58
       },
       {
         "w": "los",
-        "start": 0.461,
-        "end": 0.606
+        "start": 0.58,
+        "end": 0.82
       },
       {
         "w": "comentarios",
-        "start": 0.636,
-        "end": 1.306
+        "start": 0.82,
+        "end": 1.32
       },
       {
         "w": "qué",
-        "start": 1.336,
-        "end": 1.436
+        "start": 1.32,
+        "end": 1.58
       },
       {
         "w": "video",
-        "start": 1.466,
-        "end": 1.781
+        "start": 1.58,
+        "end": 2.02
       },
       {
         "w": "quieres",
-        "start": 1.811,
-        "end": 2.151
+        "start": 2.02,
+        "end": 2.42
       },
       {
         "w": "hacer,",
-        "start": 2.181,
-        "end": 2.786
+        "start": 2.42,
+        "end": 2.92
       },
       {
         "w": "y",
-        "start": 2.816,
-        "end": 2.861
+        "start": 2.92,
+        "end": 3.34
       },
       {
         "w": "te",
-        "start": 2.891,
-        "end": 3.001
+        "start": 3.34,
+        "end": 3.52
       },
       {
         "w": "digo",
-        "start": 3.031,
-        "end": 3.261
+        "start": 3.52,
+        "end": 3.98
       },
       {
         "w": "con",
-        "start": 3.291,
-        "end": 3.446
+        "start": 3.98,
+        "end": 4.48
       },
       {
         "w": "cuál",
-        "start": 3.476,
-        "end": 3.681
+        "start": 4.48,
+        "end": 4.86
       },
       {
         "w": "empezar.",
-        "start": 3.711,
-        "end": 5.096
+        "start": 4.86,
+        "end": 5.5
       },
       {
         "w": "Sígueme,",
-        "start": 5.126,
-        "end": 5.876
+        "start": 5.96,
+        "end": 6.5
       },
       {
         "w": "que",
-        "start": 5.906,
-        "end": 6.011
+        "start": 6.5,
+        "end": 6.96
       },
       {
         "w": "aquí",
-        "start": 6.041,
-        "end": 6.236
+        "start": 6.96,
+        "end": 7.2
       },
       {
         "w": "la",
-        "start": 6.266,
-        "end": 6.351
+        "start": 7.2,
+        "end": 7.44
       },
       {
         "w": "tecnología",
-        "start": 6.381,
-        "end": 7.026
+        "start": 7.44,
+        "end": 8.04
       },
       {
         "w": "se",
-        "start": 7.056,
-        "end": 7.161
+        "start": 8.04,
+        "end": 8.66
       },
       {
         "w": "aprende",
-        "start": 7.191,
-        "end": 7.576
+        "start": 8.66,
+        "end": 9.28
       },
       {
         "w": "haciéndola.",
-        "start": 7.606,
-        "end": 8.968
+        "start": 9.28,
+        "end": 9.88
       }
     ]
   ],
-  "voiceId": "borrador-windows-raul"
+  "voiceId": "ac29f860"
 }
