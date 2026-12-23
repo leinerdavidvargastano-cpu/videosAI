@@ -1,0 +1,101 @@
+{
+  "nota": "TanoSoft · versión corta de tanosoft-editar, con la voz de Leiner en ElevenLabs. Las escenas 1 y 3 salen de la frase de prueba que aprobó (mi-voz/prueba-elevenlabs.mp3): no regenerarlas. La 1 y la 10 llevan frases empalmadas (mi-voz/elevenlabs-corto/). npm run voz -- --video tanosoft-editar-corto 2 4 5 6 7 8 9 10 && python -I scripts/alinear.py tanosoft-editar-corto && python -I scripts/boca.py tanosoft-editar-corto 1 0.15 0.25",
+  "voz": "env:VOZ_LEINER",
+  "voz_nombre": "Leiner (voz propia en ElevenLabs, con limpieza; elegida el 2026-12-23)",
+  "voz_local": "f951a7f7",
+  "voz_local_nombre": "Leiner (voz propia, clonada con su autorización en VoiceStudio; prueba 2, elegida el 2026-12-23)",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "timestamps": true,
+  "pantalla": {
+    "Clod": "Claude",
+    "Nóud": "Node",
+    "Cápcut": "CapCut",
+    "Cap Cut": "CapCut",
+    "Davínchi": "DaVinci",
+    "Remóshon": "Remotion",
+    "Premier": "Premiere",
+    "Tanosóft": "TanoSoft",
+    "eme pe cuatro": "MP4",
+    "cuatro ka": "4K"
+  },
+  "limpieza": true,
+  "respiros": {
+    ".": 0.45,
+    ",": 0.22
+  },
+  "pausas": [
+    {
+      "escena": 4,
+      "tras": "4K",
+      "seg": 1.55,
+      "clip": "oferton",
+      "texto": "¡QUÉ OFERTÓN!"
+    },
+    {
+      "escena": 4,
+      "tras": "suscripción",
+      "seg": 2.05,
+      "clip": "precio",
+      "texto": "UN PRECIO RAZONABLE…"
+    },
+    {
+      "escena": 6,
+      "tras": "crezco",
+      "seg": 2.3,
+      "clip": "mente",
+      "texto": "¿QUÉEE?"
+    },
+    {
+      "escena": 7,
+      "tras": "cosa",
+      "seg": 1.95,
+      "clip": "rayos",
+      "texto": "¿QUÉ RAYOS ES ESA COSA?"
+    }
+  ],
+  "escenas": [
+    {
+      "pieza": "Gancho",
+      "texto": "¿Con qué programa edito mis videos? ¿Y es verdad que Claude los puede hacer?"
+    },
+    {
+      "pieza": "Premio",
+      "texto": "Al final te llevas la instrucción lista para copiar."
+    },
+    {
+      "pieza": "CapCut",
+      "texto": "Si ya grabaste, usa CapCut: rápido y desde el celular."
+    },
+    {
+      "pieza": "Programas",
+      "texto": "Davínchi exporta gratis hasta en cuatro ka, pero pide un buen computador. Y Premier se paga por suscripción."
+    },
+    {
+      "pieza": "Claude",
+      "texto": "¿Y si no grabaste nada? Ahí entra Claude. No filma: escribe código. Y Remóshon convierte ese código en video."
+    },
+    {
+      "pieza": "Recompensa a mitad",
+      "texto": "¿No me crees? Este video está hecho así. Mira esto: cambio una palabra del código, y mi fondo pasa de azul a verde. Cambio un número, y yo crezco."
+    },
+    {
+      "pieza": "El error",
+      "texto": "Eso sí: le pedí un video bonito, y salió cualquier cosa. Claude no adivina: dile el tema, la duración, el formato y qué se ve en cada escena."
+    },
+    {
+      "pieza": "Venta",
+      "texto": "¿Y si lo que te falta es un programa para tu negocio? En Tanosóft lo hacemos a tu medida."
+    },
+    {
+      "pieza": "Regalo",
+      "texto": "Lo prometido: pausa y copia esta instrucción. Solo cambia lo que está en amarillo."
+    },
+    {
+      "pieza": "Reto y cierre",
+      "texto": "Este es el reto: tienes veinte fotos de un cumpleaños y quieres el video hoy mismo. ¿CapCut o Claude? Dime en los comentarios. Sígueme, que aquí la tecnología se aprende haciéndola."
+    }
+  ]
+}

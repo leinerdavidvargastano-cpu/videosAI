@@ -84,6 +84,13 @@ if (videoFlag >= 0 && !/^[a-z0-9-]+$/.test(video ?? "")) {
   process.exit(1);
 }
 const config = JSON.parse(readFileSync(join(root, video ? `voz-${video}.json` : "voz.json"), "utf8"));
+// "voz": "env:NAME" reads the voice id from NAME in .env, so a personal voice's id stays out of the public repo.
+const voiceLabel = (local ? config.voz_local : config.voz) || (local ? "default" : voiceId);
+const useVoice = voiceLabel.startsWith("env:") ? env[voiceLabel.slice(4)] : voiceLabel;
+if (!useVoice) {
+  console.error(`Falta ${voiceLabel.slice(4)} en .env (el ID de la voz en ElevenLabs).`);
+  process.exit(1);
+}
 const only = args
   .filter((_, i) => videoFlag < 0 || (i !== videoFlag && i !== videoFlag + 1))
   .map(Number)
@@ -107,7 +114,7 @@ for (const [i, escena] of config.escenas.entries()) {
   // which becomes word timings for synced captions (manifest.words[i]).
   const withTimes = config.timestamps === true;
   const send = () => (local ? slowFetch : fetch)(
-    `${base}/v1/text-to-speech/${(local ? config.voz_local : config.voz) || (local ? "default" : voiceId)}${withTimes ? "/with-timestamps" : ""}`,
+    `${base}/v1/text-to-speech/${useVoice}${withTimes ? "/with-timestamps" : ""}`,
     {
       method: "POST",
       headers: { ...(local ? {} : { "xi-api-key": key }), "Content-Type": "application/json", Accept: withTimes ? "application/json" : "audio/mpeg" },
@@ -203,10 +210,10 @@ for (const [i, escena] of config.escenas.entries()) {
   manifest.seconds[i] = Math.round(seconds * 100) / 100;
   console.log(`${manifest.seconds[i]} s`);
   // Save after every scene, so a quota error halfway does not lose the scenes already paid for.
-  manifest.voiceId = (local ? config.voz_local : config.voz) || (local ? "default" : voiceId);
+  manifest.voiceId = voiceLabel;
   writeFileSync(manifestPath, JSON.stringify(manifest, null, 2) + "\n");
 }
 
-manifest.voiceId = (local ? config.voz_local : config.voz) || (local ? "default" : voiceId);
+manifest.voiceId = voiceLabel;
 writeFileSync(manifestPath, JSON.stringify(manifest, null, 2) + "\n");
 console.log(local ? `Listo. ${chars} caracteres con la voz local, sin gastar cuota.` : `Listo. ${chars} caracteres usados de tu cuota de ElevenLabs.`);

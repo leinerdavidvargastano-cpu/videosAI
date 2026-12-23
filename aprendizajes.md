@@ -595,3 +595,8 @@ Detalle de cada repo y su revisión en [recursos.md](recursos.md#3d-física-y-ef
 - **Memes:** `"pausas"` en el guion abre un silencio después de una palabra y muestra el clip. Máximo unos 2 s y sin groserías. Los clips tienen dueño: avisar del riesgo.
 - **Música:** voz a −15 LUFS y música unos 17 dB más abajo; la del 5 % no se oía. Del pack «sin copyright» de Leiner, solo la de Kevin MacLeod tiene licencia clara (con crédito); hay temas de Nintendo, Sega y otros.
 - **No cancelar un pedido a VoiceStudio:** sigue trabajando en él y rechaza el siguiente; `voz.mjs` ya espera su turno.
+- **Voz vigente (2026-12-23): el clon de Leiner en ElevenLabs con `"limpieza": true`.** Los clones locales no le gustaron en el video completo. En el guion va `"voz": "env:VOZ_LEINER"`; el ID vive solo en `.env`.
+- **Gasto real con esa voz (eleven_v3):** 0,4 créditos por letra (89 letras = 36). El saldo de la API tarda más de un minuto en bajar. Generar una escena, mirar el gasto y seguir.
+- **Ahorrar créditos:** la frase de prueba aprobada se puede usar en el video; escribirla con texto del guion. Para arreglar una palabra, regenerar solo esa frase y empalmar en un silencio.
+- **No empezar una escena con dos sílabas sueltas:** «Te reto» sonó a «perreto»; «Este es el reto» salió bien.
+- **Versión corta de un video largo:** guion, voz y composición aparte (`editarCorto.tsx`); la venta y la página deben verse al menos 1,5 s.
